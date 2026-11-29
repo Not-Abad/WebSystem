@@ -75,7 +75,7 @@
                         <th>Semestre</th>
                         <th>Área propedéutica</th>
                         <th>Cupo</th>
-                        <th>Fecha de conclusión</th>
+                        <th>Vencimiento</th>
                         <th>Alumnos</th>
                         <th>Clases</th>
                         <th>Acciones</th>

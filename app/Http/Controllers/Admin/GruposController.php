@@ -53,7 +53,7 @@ class GruposController extends Controller
     {
         return view('admin.grupos.form', array_merge([
             'titulo' => 'Nuevo grupo',
-            'subtitulo' => 'El plan define las materias disponibles; el área se requiere desde 5º semestre.',
+            'subtitulo' => 'El plan define las materias disponibles, el área se requiere desde 5º semestre y el vencimiento es obligatorio.',
             'icono' => 'fa-plus',
             'etiqueta' => 'Grupos y clases',
             'grupo' => null,
@@ -221,8 +221,8 @@ class GruposController extends Controller
             'nombre.regex' => 'El nombre solo puede contener letras, números y guiones.',
             'cupo_maximo.required' => 'Ingresa el cupo máximo.',
             'cupo_maximo.min' => 'El cupo debe ser al menos 1.',
-            'fecha_conclusion.required' => 'Ingresa la fecha de conclusión del semestre.',
-            'fecha_conclusion.date_format' => 'La fecha de conclusión debe tener el formato AAAA-MM-DD.',
+            'fecha_conclusion.required' => 'Ingresa la fecha de vencimiento del grupo.',
+            'fecha_conclusion.date_format' => 'La fecha de vencimiento debe tener el formato AAAA-MM-DD.',
         ];
     }
 }

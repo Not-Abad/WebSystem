@@ -175,6 +175,11 @@ class ModulosAcademicosTest extends TestCase
     {
         $this->actingAs($this->administrador());
 
+        $this->get(route('admin.grupos.create'))
+            ->assertOk()
+            ->assertSee('Fecha de vencimiento del grupo')
+            ->assertSee('Obligatoria. Al llegar esta fecha');
+
         $this->post(route('admin.grupos.store'), [
             'id_plan' => 1,
             'id_semestre' => 3,
@@ -213,6 +218,7 @@ class ModulosAcademicosTest extends TestCase
             'nombre' => '2-D',
             'cupo_maximo' => 30,
         ])->assertSessionHasErrors('fecha_conclusion');
+        $this->assertDatabaseMissing('grupos', ['nombre' => '2-D']);
 
         $this->post(route('admin.grupos.store'), [
             'id_plan' => 1,
