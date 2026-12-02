@@ -134,7 +134,6 @@ class AlumnosController extends Controller
         abort_unless($clase->id_grupo === $alumno->id_grupo && $clase->is_active, 404);
 
         $clase->load([
-            'materia.plan',
             'materia.semestre',
             'grupo.semestre',
             'docente',
@@ -151,17 +150,26 @@ class AlumnosController extends Controller
             ->keyBy('id_evaluacion');
 
         $parciales = $clase->evaluaciones->map(function (Evaluacion $evaluacion) use ($alumno, $aceptaciones) {
-            return array_merge(
-                ['evaluacion' => $evaluacion],
-                CalificacionService::resumenEvaluacion(
-                    $evaluacion,
-                    $alumno,
-                    $aceptaciones->get($evaluacion->id_evaluacion)
-                )
+            $resumen = CalificacionService::resumenEvaluacion(
+                $evaluacion,
+                $alumno,
+                $aceptaciones->get($evaluacion->id_evaluacion)
             );
+
+            if (! $resumen['aceptada']) {
+                $resumen['criterios'] = collect($resumen['criterios'])->map(fn (array $criterio) => array_merge($criterio, [
+                    'porcentaje_obtenido' => null,
+                    'calificacion' => null,
+                    'aportacion' => null,
+                ]));
+                $resumen['calificacion'] = null;
+                $resumen['tieneCalificacion'] = false;
+            }
+
+            return array_merge(['evaluacion' => $evaluacion], $resumen);
         });
 
-        $calificacionFinal = CalificacionService::calificacionFinal($parciales, false);
+        $calificacionFinal = CalificacionService::calificacionFinal($parciales, true);
 
         return view('tutor.alumnos.materia', [
             'titulo' => $clase->materia->nombre,

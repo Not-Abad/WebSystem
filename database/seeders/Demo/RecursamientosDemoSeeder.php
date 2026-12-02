@@ -3,13 +3,15 @@
 namespace Database\Seeders\Demo;
 
 use App\Models\EstadoAlumno;
+use App\Models\KardexMateria;
+use App\Models\Recursamiento;
 use Illuminate\Database\Seeder;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Hash;
 
 /**
- * Demo del módulo de R: un alumno en R1 y otro en R2, ambos con el alumno,
- * materia, semestre y docente perfectamente identificados en el módulo docente.
+ * Demo del módulo de R: un alumno con R2 pendiente y otro que llegó a R4 con
+ * baja temporal. Ambos conservan el grupo original del que provenían.
  */
 class RecursamientosDemoSeeder extends Seeder
 {
@@ -44,9 +46,9 @@ class RecursamientosDemoSeeder extends Seeder
             'alumno.r1',
             'R1',
             $materias->first()->id_materia,
+            2,
             1,
-            1,
-            null,
+            Recursamiento::PENDIENTE,
             5.50,
             $docente->id_docente,
             $password,
@@ -57,9 +59,9 @@ class RecursamientosDemoSeeder extends Seeder
             'alumno.r2',
             'R2',
             $materias->last()->id_materia,
+            4,
             2,
-            2,
-            1,
+            Recursamiento::BAJA_TEMPORAL,
             5.20,
             $docente->id_docente,
             $password,
@@ -73,12 +75,13 @@ class RecursamientosDemoSeeder extends Seeder
         int $idMateria,
         int $ronda,
         int $semestre,
-        ?int $rondaAnterior,
+        string $estatusActual,
         float $calificacion,
         int $idDocente,
         string $password,
         string $ahora
     ): void {
+        $esBaja = $estatusActual === Recursamiento::BAJA_TEMPORAL;
         $idUsuario = DB::table('usuarios')->where('username', $username)->value('id_usuario');
 
         if (! $idUsuario) {
@@ -88,9 +91,14 @@ class RecursamientosDemoSeeder extends Seeder
                 'id_rol' => 4,
                 'username' => $username,
                 'password_hash' => $password,
-                'is_active' => 1,
+                'is_active' => $esBaja ? 0 : 1,
                 'intentos_fallidos' => 0,
                 'created_at' => $ahora,
+                'updated_at' => $ahora,
+            ]);
+        } else {
+            DB::table('usuarios')->where('id_usuario', $idUsuario)->update([
+                'is_active' => $esBaja ? 0 : 1,
                 'updated_at' => $ahora,
             ]);
         }
@@ -98,7 +106,7 @@ class RecursamientosDemoSeeder extends Seeder
         $idAlumno = DB::table('alumnos')->where('id_usuario', $idUsuario)->value('id_alumno');
         $datos = [
             'id_tutor' => 1,
-            'id_estado_alumno' => EstadoAlumno::REINSCRIPCION,
+            'id_estado_alumno' => $esBaja ? EstadoAlumno::BAJA_TEMPORAL : EstadoAlumno::REINSCRIPCION,
             'id_plan' => 1,
             'id_semestre' => 2,
             'id_grupo' => null,
@@ -124,31 +132,37 @@ class RecursamientosDemoSeeder extends Seeder
         DB::table('recursamientos')->where('id_alumno', $idAlumno)->delete();
         DB::table('kardex_materias')->where('id_alumno', $idAlumno)->delete();
 
+        $idGrupoOriginal = DB::table('grupos')
+            ->where('id_plan', 1)
+            ->where('id_semestre', $semestre)
+            ->orderBy('id_grupo')
+            ->value('id_grupo');
+
         DB::table('kardex_materias')->insert([
             'id_alumno' => $idAlumno,
             'id_materia' => $idMateria,
             'id_plan' => 1,
             'semestre' => $semestre,
-            'estatus' => 'r'.$ronda,
-            'calificacion_final' => $calificacion,
+            'estatus' => $esBaja ? KardexMateria::BAJA_TEMPORAL : 'r'.$ronda,
+            'calificacion_final' => $esBaja ? $calificacion : null,
             'fecha_finalizacion' => '2026-06-30',
-            'id_grupo' => null,
+            'id_grupo' => $idGrupoOriginal,
             'created_at' => $ahora,
             'updated_at' => $ahora,
         ]);
 
-        if ($rondaAnterior !== null) {
+        for ($rondaAnterior = 1; $rondaAnterior < $ronda; $rondaAnterior++) {
             DB::table('recursamientos')->insert([
                 'id_alumno' => $idAlumno,
                 'id_materia' => $idMateria,
                 'id_plan' => 1,
                 'semestre' => $semestre,
-                'id_grupo_original' => null,
+                'id_grupo_original' => $idGrupoOriginal,
                 'id_docente' => $idDocente,
                 'ronda' => $rondaAnterior,
-                'estatus' => 'reprobada',
+                'estatus' => Recursamiento::REPROBADA,
                 'calificacion_final' => $calificacion,
-                'fecha_examen' => '2026-07-05',
+                'fecha_examen' => '2026-07-0'.$rondaAnterior,
                 'created_at' => $ahora,
                 'updated_at' => $ahora,
             ]);
@@ -159,11 +173,12 @@ class RecursamientosDemoSeeder extends Seeder
             'id_materia' => $idMateria,
             'id_plan' => 1,
             'semestre' => $semestre,
-            'id_grupo_original' => null,
+            'id_grupo_original' => $idGrupoOriginal,
             'id_docente' => $idDocente,
             'ronda' => $ronda,
-            'estatus' => 'pendiente',
-            'calificacion_final' => null,
+            'estatus' => $estatusActual,
+            'calificacion_final' => $esBaja ? $calificacion : null,
+            'fecha_examen' => $esBaja ? '2026-07-05' : null,
             'created_at' => $ahora,
             'updated_at' => $ahora,
         ]);

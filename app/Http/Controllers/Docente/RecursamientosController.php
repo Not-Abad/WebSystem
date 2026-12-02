@@ -31,13 +31,45 @@ class RecursamientosController extends Controller
         return $recursamiento;
     }
 
+    private function claveHistorial(Recursamiento $recursamiento): string
+    {
+        return $recursamiento->id_alumno.':'.$recursamiento->id_materia;
+    }
+
     public function index(Request $request)
     {
         $docente = $this->docente();
-        $estatus = $request->input('estatus', 'pendiente');
+        $busqueda = trim((string) $request->input('q', ''));
+        $estatusSolicitado = (string) $request->input('estatus', Recursamiento::PENDIENTE);
+        $estatus = in_array($estatusSolicitado, [
+            Recursamiento::PENDIENTE,
+            Recursamiento::APROBADA,
+            Recursamiento::REPROBADA,
+            Recursamiento::BAJA_TEMPORAL,
+        ], true) ? $estatusSolicitado : '';
 
-        $recursamientos = Recursamiento::where('id_docente', $docente->id_docente)
-            ->when($estatus !== '', fn ($query) => $query->where('estatus', $estatus))
+        $like = '%'.addcslashes($busqueda, '%_\\').'%';
+
+        $todos = Recursamiento::where('id_docente', $docente->id_docente)
+            ->when($busqueda !== '', function ($query) use ($like) {
+                $query->where(function ($query) use ($like) {
+                    $query->where('semestre', 'like', $like)
+                        ->orWhereHas('alumno', function ($query) use ($like) {
+                            $query->where('nombre', 'like', $like)
+                                ->orWhere('apellido_paterno', 'like', $like)
+                                ->orWhere('apellido_materno', 'like', $like)
+                                ->orWhereHas('usuario', fn ($q) => $q->where('username', 'like', $like));
+                        })
+                        ->orWhereHas('materia.semestre', function ($query) use ($like) {
+                            $query->where('nombre', 'like', $like)
+                                ->orWhere('numero_semestre', 'like', $like);
+                        })
+                        ->orWhereHas('grupoOriginal', function ($query) use ($like) {
+                            $query->where('nombre', 'like', $like)
+                                ->orWhereHas('semestre', fn ($q) => $q->where('nombre', 'like', $like));
+                        });
+                });
+            })
             ->with([
                 'alumno.usuario',
                 'materia.semestre',
@@ -48,13 +80,29 @@ class RecursamientosController extends Controller
             ->orderBy('id_recursamiento')
             ->get();
 
+        $historiales = $todos->groupBy(fn (Recursamiento $recursamiento) => $this->claveHistorial($recursamiento))
+            ->map(fn ($grupo) => $grupo->sortBy('ronda')->values());
+
+        $recursamientos = $historiales
+            ->map(fn ($grupo) => $grupo->last())
+            ->filter(fn (Recursamiento $recursamiento) => $estatus === '' || $recursamiento->estatus === $estatus)
+            ->sortBy(fn (Recursamiento $recursamiento) => sprintf(
+                '%s|%s|%02d',
+                $recursamiento->alumno?->nombreCompleto() ?? '',
+                $recursamiento->materia?->nombre ?? '',
+                $recursamiento->ronda
+            ))
+            ->values();
+
         return view('docente.recursamientos.index', [
             'titulo' => 'Recursamientos (R)',
-            'subtitulo' => 'Exámenes de recuperación asignados a tus materias.',
+            'subtitulo' => 'Una sola fila por alumno y materia con su ronda vigente; las rondas anteriores se muestran en el historial.',
             'icono' => 'fa-rotate-left',
             'etiqueta' => 'Docente',
             'recursamientos' => $recursamientos,
+            'historiales' => $historiales,
             'estatus' => $estatus,
+            'busqueda' => $busqueda,
         ]);
     }
 

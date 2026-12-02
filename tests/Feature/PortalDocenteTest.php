@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 
 use Database\Seeders\Demo\DemoDataSeeder;
+use App\Models\AceptacionCriterio;
 use App\Models\Clase;
 use App\Models\ReincoExportacion;
 use App\Models\User;
@@ -248,6 +249,12 @@ class PortalDocenteTest extends TestCase
             'nombre_rubro' => 'Examen',
             'porcentaje' => 40.00,
         ]);
+        $this->assertSame(
+            '2026-11-30',
+            (string) DB::table('criterios_evaluacion')
+                ->where('id_evaluacion', $evaluacion->id_evaluacion)
+                ->value('fecha_entrega')
+        );
         $this->assertDatabaseMissing('criterios_evaluacion', [
             'id_evaluacion' => $evaluacion->id_evaluacion,
             'nombre_rubro' => 'Actividades en clase',
@@ -268,6 +275,68 @@ class PortalDocenteTest extends TestCase
                 ['seleccionado' => 1, 'nombre_rubro' => 'Proyecto', 'tipo_evidencia' => 'Proyecto', 'porcentaje' => 50, 'fecha_entrega' => ''],
             ],
         ])->assertSessionHasErrors('criterios');
+    }
+
+    public function test_el_banco_de_criterios_no_pide_fecha_por_evidencia(): void
+    {
+        $docente = $this->usuario('docente.historia');
+        $clase = $this->configurarEvaluaciones($docente);
+
+        $this->actingAs($docente)
+            ->get(route('docente.clases.show', $clase))
+            ->assertOk()
+            ->assertDontSee('name="criterios[0][fecha_entrega]"', false)
+            ->assertDontSee('class="criterio-fecha"', false)
+            ->assertSee('Fecha de examen')
+            ->assertSee('Fecha de entrega de proyecto');
+    }
+
+    public function test_docente_ve_quienes_aceptaron_y_quienes_no_los_criterios(): void
+    {
+        $docente = $this->usuario('docente.historia');
+        $clase = $this->configurarEvaluaciones($docente);
+        $alumnos = $clase->alumnosActivos()->values();
+        $evaluaciones = $clase->evaluaciones->pluck('id_evaluacion');
+        $pendiente = $alumnos->last();
+        AceptacionCriterio::whereIn('id_evaluacion', $evaluaciones)->delete();
+
+        foreach ($alumnos as $alumno) {
+            if ($alumno->id_alumno === $pendiente->id_alumno) {
+                continue;
+            }
+
+            foreach ($evaluaciones as $idEvaluacion) {
+                AceptacionCriterio::create([
+                    'id_alumno' => $alumno->id_alumno,
+                    'id_clase' => $clase->id_clase,
+                    'id_evaluacion' => $idEvaluacion,
+                    'criterios' => [],
+                    'fecha_aceptacion' => now(),
+                ]);
+            }
+        }
+
+        $this->actingAs($docente)
+            ->get(route('docente.clases.show', $clase))
+            ->assertOk()
+            ->assertSee('Aceptación de criterios de evaluación')
+            ->assertSee('Ya aceptaron')
+            ->assertSee('Pendientes')
+            ->assertSee($pendiente->nombreCompleto());
+
+        foreach ($evaluaciones as $idEvaluacion) {
+            AceptacionCriterio::create([
+                'id_alumno' => $pendiente->id_alumno,
+                'id_clase' => $clase->id_clase,
+                'id_evaluacion' => $idEvaluacion,
+                'criterios' => [],
+                'fecha_aceptacion' => now(),
+            ]);
+        }
+
+        $this->get(route('docente.clases.show', $clase))
+            ->assertOk()
+            ->assertDontSee('Aceptación de criterios de evaluación');
     }
 
     public function test_calificaciones_se_calculan_y_el_alumno_puede_consultarlas(): void

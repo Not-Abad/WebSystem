@@ -4,6 +4,7 @@ namespace Tests\Feature;
 
 
 use Database\Seeders\Demo\DemoDataSeeder;
+use App\Models\AceptacionCriterio;
 use App\Models\Alumno;
 use App\Models\Calificacion;
 use App\Models\Clase;
@@ -98,6 +99,7 @@ class ModulosTutorTest extends TestCase
     {
         $usuario = User::where('username', 'tutor.prueba')->firstOrFail();
         $alumno = Alumno::findOrFail(1);
+        AceptacionCriterio::where('id_alumno', $alumno->id_alumno)->delete();
         $clase = Clase::where('id_grupo', $alumno->id_grupo)
             ->where('is_active', true)
             ->firstOrFail();
@@ -139,13 +141,36 @@ class ModulosTutorTest extends TestCase
             ->assertDontSee('<th>Evidencia</th>', false)
             ->assertDontSee('<th>Rubro</th>', false)
             ->assertSee('70.00 %')
-            ->assertSee('8.00')
-            ->assertSee('Calificación obtenida en el parcial')
+            ->assertSee('aún no aceptó los criterios')
+            ->assertDontSee('8.00')
+            ->assertDontSee('Calificación obtenida en el parcial')
             ->assertDontSee('80.00 %')
             ->assertDontSee('Calificación (0–10)')
             ->assertDontSee('Aportación al parcial')
             ->assertDontSee('5.60')
+            ->assertDontSee('<span>RFC</span>', false)
+            ->assertDontSee('<span>Plan de estudio</span>', false)
+            ->assertDontSee('<span>Tipo de materia</span>', false)
             ->assertDontSee('site-footer');
+
+        AceptacionCriterio::create([
+            'id_alumno' => $alumno->id_alumno,
+            'id_clase' => $clase->id_clase,
+            'id_evaluacion' => $evaluacion->id_evaluacion,
+            'criterios' => [[
+                'id_criterio' => $criterio->id_criterio,
+                'nombre_rubro' => 'Examen',
+                'tipo_evidencia' => 'Examen',
+                'porcentaje' => 70.0,
+                'fecha_entrega' => null,
+            ]],
+            'fecha_aceptacion' => now(),
+        ]);
+
+        $this->get(route('tutor.alumnos.materia', [$alumno, $clase]))
+            ->assertOk()
+            ->assertSee('8.00')
+            ->assertSee('Calificación obtenida en el parcial');
     }
 
     public function test_tutor_no_puede_ver_materias_de_otro_alumno_ni_de_otro_grupo(): void

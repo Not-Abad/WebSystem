@@ -213,6 +213,37 @@
     @endforeach
 </section>
 
+@if ($pendientesAceptacion->isNotEmpty())
+    <section class="modulo-card" id="aceptacion-criterios">
+        <div class="docente-cabecera">
+            <div>
+                <h2>Aceptación de criterios de evaluación</h2>
+                <p class="docente-ayuda">Los alumnos deben aceptar los criterios de los tres parciales para consultar sus calificaciones.</p>
+            </div>
+        </div>
+        <div class="docente-aceptacion-grid">
+            <div class="docente-bloque">
+                <h3>Ya aceptaron ({{ $aceptaronCriterios->count() }})</h3>
+                @forelse ($aceptaronCriterios as $alumno)
+                    <ul class="docente-lista-alumnos">
+                        <li><i class="fas fa-circle-check"></i> {{ $alumno->nombreCompleto() }}</li>
+                    </ul>
+                @empty
+                    <p class="docente-ayuda">Ningún alumno ha aceptado todos los criterios todavía.</p>
+                @endforelse
+            </div>
+            <div class="docente-bloque">
+                <h3>Pendientes ({{ $pendientesAceptacion->count() }})</h3>
+                <ul class="docente-lista-alumnos">
+                    @foreach ($pendientesAceptacion as $alumno)
+                        <li><i class="fas fa-hourglass-half"></i> {{ $alumno->nombreCompleto() }}</li>
+                    @endforeach
+                </ul>
+            </div>
+        </div>
+    </section>
+@endif
+
 <section class="modulo-card" id="calificaciones">
     <div class="docente-cabecera">
         <div>
@@ -403,16 +434,13 @@
             opciones.forEach((opcion) => {
                 const check = opcion.querySelector('.criterio-check');
                 const porcentaje = opcion.querySelector('.criterio-porcentaje');
-                const fecha = opcion.querySelector('.criterio-fecha');
                 const activa = check.checked;
 
                 opcion.classList.toggle('seleccionado', activa);
                 porcentaje.disabled = ! activa;
-                fecha.disabled = ! activa;
 
                 if (! activa) {
                     porcentaje.value = '';
-                    fecha.value = '';
                     return;
                 }
 

@@ -233,6 +233,71 @@ class RecursamientosTest extends TestCase
             ->assertNotFound();
     }
 
+    public function test_filtro_todos_muestra_todos_los_estatus_en_una_sola_tabla(): void
+    {
+        $docente = User::where('username', 'docente.prueba')->firstOrFail();
+
+        $respuesta = $this->actingAs($docente)
+            ->get(route('docente.recursamientos.index', ['estatus' => 'todos']));
+
+        $html = $respuesta->getContent();
+
+        $respuesta->assertOk()
+            ->assertSee('Pendiente')
+            ->assertSee('Baja temporal')
+            ->assertSee('Historial de R')
+            ->assertSee('Semestre, alumno o grupo original');
+
+        $this->assertSame(1, substr_count($html, '<table'));
+        $this->assertSame(1, substr_count($html, 'Alumno R1 Demo'));
+        $this->assertSame(1, substr_count($html, 'Alumno R2 Demo'));
+        $this->assertStringContainsString('R1 (5.50)', $html);
+        $this->assertStringContainsString('R3 (5.20)', $html);
+    }
+
+    public function test_busqueda_de_recursamientos_por_semestre_alumno_y_grupo(): void
+    {
+        $docente = User::where('username', 'docente.prueba')->firstOrFail();
+
+        $this->actingAs($docente)
+            ->get(route('docente.recursamientos.index', ['estatus' => 'todos', 'q' => 'R1']))
+            ->assertOk()
+            ->assertSee('Alumno R1 Demo')
+            ->assertDontSee('Alumno R2 Demo');
+
+        $this->get(route('docente.recursamientos.index', ['estatus' => 'todos', 'q' => '2-A']))
+            ->assertOk()
+            ->assertSee('Alumno R2 Demo')
+            ->assertDontSee('Alumno R1 Demo');
+
+        $this->get(route('docente.recursamientos.index', ['estatus' => 'todos', 'q' => 'Segundo']))
+            ->assertOk()
+            ->assertSee('Alumno R2 Demo')
+            ->assertDontSee('Alumno R1 Demo');
+    }
+
+    public function test_modulo_r_muestra_el_grupo_original_del_alumno(): void
+    {
+        $docente = User::where('username', 'docente.prueba')->firstOrFail();
+        $recursamiento = Recursamiento::where('id_docente', $docente->docente->id_docente)
+            ->where('ronda', 2)
+            ->whereHas('alumno.usuario', fn ($q) => $q->where('username', 'alumno.r1'))
+            ->with('grupoOriginal.semestre')
+            ->firstOrFail();
+        $etiquetaGrupo = $recursamiento->grupoOriginal->etiqueta();
+
+        $this->actingAs($docente)
+            ->get(route('docente.recursamientos.index', ['estatus' => 'todos']))
+            ->assertOk()
+            ->assertSee($etiquetaGrupo);
+
+        $this->get(route('docente.recursamientos.show', $recursamiento))
+            ->assertOk()
+            ->assertSee('Grupo original: '.$etiquetaGrupo)
+            ->assertSee('Rondas anteriores:')
+            ->assertSee('R1 (5.50)');
+    }
+
     public function test_tutor_ve_kardex_y_recursamientos_de_sus_alumnos(): void
     {
         $tutor = User::where('username', 'tutor.prueba')->firstOrFail();

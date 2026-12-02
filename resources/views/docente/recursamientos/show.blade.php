@@ -28,7 +28,7 @@
             <div>
                 <span>Semestre</span>
                 <strong>{{ $recursamiento->semestre }}</strong>
-                <small>Grupo original: {{ $recursamiento->grupoOriginal?->nombre ?? '—' }}</small>
+                <small>Grupo original: {{ $recursamiento->grupoOriginal?->etiqueta() ?? '—' }}</small>
             </div>
             <div>
                 <span>Ronda</span>
@@ -63,13 +63,23 @@
             <div>
                 <span>Calificación final de {{ $recursamiento->etiquetaRonda() }}</span>
                 <strong>{{ number_format((float) $recursamiento->calificacion_final, 2) }}</strong>
-                <small>Estatus: {{ $recursamiento->estatus }} · {{ $recursamiento->fecha_examen?->format('d/m/Y') ?? '—' }}</small>
+                <small>Estatus: {{ $recursamiento->etiquetaEstatus() }} · {{ $recursamiento->fecha_examen?->format('d/m/Y') ?? '—' }}</small>
             </div>
         </div>
     @endif
 
     <div class="docente-bloque">
         <h3>Historial de rondas del alumno en esta materia</h3>
+        @if ($historial->count() > 1)
+            <p class="docente-ayuda">
+                Rondas anteriores:
+                @foreach ($historial as $item)
+                    @if ($item->id_recursamiento !== $recursamiento->id_recursamiento && $item->calificacion_final !== null)
+                        <span class="r-historial">{{ $item->etiquetaRonda() }} ({{ number_format($item->calificacion_final, 2) }})</span>
+                    @endif
+                @endforeach
+            </p>
+        @endif
         <div class="tabla-wrap">
             <table class="tabla-docente-grid">
                 <thead>
@@ -84,19 +94,11 @@
                 </thead>
                 <tbody>
                     @foreach ($historial as $item)
-                        @php
-                            $situacion = [
-                                'pendiente' => 'Pendiente',
-                                'aprobada' => 'Aprobada',
-                                'reprobada' => 'Reprobada',
-                                'baja_temporal' => 'Baja temporal',
-                            ][$item->estatus] ?? $item->estatus;
-                        @endphp
                         <tr>
                             <td><span class="kardex-estado kardex-estado--r{{ $item->ronda }}">{{ $item->etiquetaRonda() }}</span></td>
                             <td>{{ $item->materia?->nombre ?? '—' }}</td>
                             <td>{{ $item->semestre }}</td>
-                            <td>{{ $situacion }}</td>
+                            <td>{{ $item->etiquetaEstatus() }}</td>
                             <td>{{ $item->calificacion_final !== null ? number_format($item->calificacion_final, 2) : '—' }}</td>
                             <td>{{ $item->fecha_examen?->format('d/m/Y') ?? '—' }}</td>
                         </tr>

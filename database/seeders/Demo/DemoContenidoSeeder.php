@@ -431,6 +431,13 @@ class DemoContenidoSeeder extends Seeder
 
             $this->normalizarEvaluacion($idEvaluacion);
 
+            // La fecha de cada criterio es la de la evaluación final del parcial.
+            $evaluacionActual = DB::table('evaluaciones')->where('id_evaluacion', $idEvaluacion)->first();
+            $fechaEvaluacion = $evaluacionActual->fecha_examen ?: ($evaluacionActual->fecha_entrega_proyecto ?: null);
+            DB::table('criterios_evaluacion')
+                ->where('id_evaluacion', $idEvaluacion)
+                ->update(['fecha_entrega' => $fechaEvaluacion]);
+
             $criterios = [];
             foreach ($ponderaciones as $posicion => [$rubro, $porcentaje]) {
                 $criterio = DB::table('criterios_evaluacion')
@@ -455,7 +462,7 @@ class DemoContenidoSeeder extends Seeder
                         'nombre_rubro' => $rubro,
                         'tipo_evidencia' => $rubro,
                         'porcentaje' => $peso,
-                        'fecha_entrega' => $fechasEntrega[$indice] ?: null,
+                        'fecha_entrega' => $fechaEvaluacion,
                     ]);
                 }
 

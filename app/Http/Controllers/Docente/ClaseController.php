@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Docente;
 
 use App\Http\Controllers\Controller;
+use App\Models\AceptacionCriterio;
 use App\Models\Asistencia;
 use App\Models\Calificacion;
 use App\Models\Clase;
@@ -110,6 +111,28 @@ class ClaseController extends Controller
             ->get()
             ->keyBy('id_alumno');
 
+        $idsEvaluacion = $clase->evaluaciones->pluck('id_evaluacion');
+        $aceptacionesPorAlumno = AceptacionCriterio::query()
+            ->whereIn('id_evaluacion', $idsEvaluacion)
+            ->get()
+            ->groupBy('id_alumno')
+            ->map(fn ($aceptaciones) => $aceptaciones->pluck('id_evaluacion')->all());
+
+        $aceptaronCriterios = collect();
+        $pendientesAceptacion = collect();
+
+        // Sin evaluaciones publicadas no hay criterios que aceptar: no se muestra el aviso.
+        if ($idsEvaluacion->isNotEmpty()) {
+            foreach ($alumnos as $alumno) {
+                $aceptadas = $aceptacionesPorAlumno->get($alumno->id_alumno, []);
+                $aceptoTodo = $idsEvaluacion->every(
+                    fn ($idEvaluacion) => in_array($idEvaluacion, $aceptadas, true)
+                );
+
+                ($aceptoTodo ? $aceptaronCriterios : $pendientesAceptacion)->push($alumno);
+            }
+        }
+
         return view('docente.clases.show', [
             'titulo' => $clase->materia->nombre,
             'subtitulo' => $clase->grupo->etiqueta().' · '.$clase->materia->clave,
@@ -118,6 +141,8 @@ class ClaseController extends Controller
             'docente' => $docente,
             'clase' => $clase,
             'alumnos' => $alumnos,
+            'aceptaronCriterios' => $aceptaronCriterios,
+            'pendientesAceptacion' => $pendientesAceptacion,
             'asistencias' => $asistencias,
             'fechaAsistencia' => $fecha,
             'horarioSeleccionado' => $horarioSeleccionado,
@@ -277,6 +302,11 @@ class ClaseController extends Controller
         $clase = $this->clase($docente, $clase);
         $this->evaluacion($clase, $evaluacion);
 
+        // La fecha de cada criterio es la fecha de la evaluación final del
+        // parcial, configurada arriba; no se captura por evidencia.
+        $fechaEvaluacion = $evaluacion->fecha_examen?->toDateString()
+            ?? $evaluacion->fecha_entrega_proyecto?->toDateString();
+
         // Solo se consideran los criterios marcados en el banco; las filas sin
         // seleccionar se ignoran aunque el navegador envíe sus campos.
         $filas = collect($request->input('criterios', []))
@@ -285,7 +315,7 @@ class ClaseController extends Controller
                 'nombre_rubro' => $fila['nombre_rubro'] ?? $fila['tipo_evidencia'] ?? '',
                 'tipo_evidencia' => $fila['tipo_evidencia'] ?? '',
                 'porcentaje' => $fila['porcentaje'] ?? '',
-                'fecha_entrega' => FechaSegura::normalizar($fila['fecha_entrega'] ?? null),
+                'fecha_entrega' => $fechaEvaluacion,
             ])
             ->values()
             ->all();
@@ -296,14 +326,13 @@ class ClaseController extends Controller
             'criterios.*.nombre_rubro' => ['required', 'string', 'max:60'],
             'criterios.*.tipo_evidencia' => ['required', 'string', 'max:60', Rule::in(self::BANCO_EVIDENCIAS)],
             'criterios.*.porcentaje' => ['required', 'numeric', 'min:1', 'max:'.self::PORCENTAJE_MAXIMO_EVALUACION],
-            'criterios.*.fecha_entrega' => FechaSegura::reglas(false),
-        ], array_merge([
+        ], [
             'criterios.required' => 'Selecciona al menos un criterio del banco de evaluación.',
             'criterios.min' => 'Selecciona al menos un criterio del banco de evaluación.',
             'criterios.*.porcentaje.min' => 'Cada criterio debe tener un porcentaje mínimo de 1.',
             'criterios.*.porcentaje.max' => 'Ningún criterio puede superar el 100 %.',
             'criterios.*.tipo_evidencia.in' => 'Selecciona una evidencia del banco institucional.',
-        ], FechaSegura::mensajes('criterios.*.fecha_entrega')));
+        ]);
 
         $validator->after(function ($validator) use ($filas) {
             $total = collect($filas)->sum(fn ($fila) => (float) ($fila['porcentaje'] ?? 0));

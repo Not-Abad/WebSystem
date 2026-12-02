@@ -15,12 +15,5 @@
                    value="{{ old('criterios.'.$indice.'.porcentaje', $criterio?->porcentaje) }}"
                    min="1" max="100" step="0.01" placeholder="%" {{ $criterio ? '' : 'disabled' }}>
         </label>
-        <label>
-            Fecha de entrega
-            <input type="date" class="criterio-fecha"
-                   name="criterios[{{ $indice }}][fecha_entrega]"
-                   value="{{ old('criterios.'.$indice.'.fecha_entrega', $criterio?->fecha_entrega?->format('Y-m-d')) }}"
-                   min="2000-01-01" max="2100-12-31" {{ $criterio ? '' : 'disabled' }}>
-        </label>
     </div>
 </div>

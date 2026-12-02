@@ -1381,6 +1381,50 @@ body.modulo-body {
     color: #e6edf3;
 }
 
+.r-historial {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    color: #79b8ff;
+    display: inline-block;
+    font-size: .7rem;
+    margin: 1px 3px 1px 0;
+    padding: 2px 7px;
+    white-space: nowrap;
+}
+
+.docente-sin-historial {
+    color: #6e7681;
+    font-size: .75rem;
+}
+
+.docente-aceptacion-grid {
+    display: grid;
+    gap: 18px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.docente-lista-alumnos {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.docente-lista-alumnos li {
+    border-bottom: 1px solid #30363d;
+    color: #c9d1d9;
+    padding: 7px 0;
+}
+
+.docente-lista-alumnos li:last-child {
+    border-bottom: 0;
+}
+
+.docente-lista-alumnos i {
+    color: #79b8ff;
+    margin-right: 8px;
+}
+
 .tabla-docente-grid th small {
     color: #79b8ff;
     display: block;
@@ -1980,6 +2024,7 @@ body.modulo-body {
 .docente-filtros {
     align-items: center;
     display: flex;
+    flex-wrap: wrap;
     gap: 12px;
     margin-bottom: 18px;
 }
@@ -1992,6 +2037,7 @@ body.modulo-body {
     text-transform: uppercase;
 }
 
+.docente-filtros input[type="search"],
 .docente-filtros select,
 .docente-formulario input {
     background: #0d1117;
@@ -1999,6 +2045,10 @@ body.modulo-body {
     border-radius: 8px;
     color: #e6edf3;
     padding: 10px 12px;
+}
+
+.docente-filtros input[type="search"] {
+    min-width: 260px;
 }
 
 .docente-formulario {

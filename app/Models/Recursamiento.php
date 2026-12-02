@@ -70,6 +70,16 @@ class Recursamiento extends Model
         return 'R'.$this->ronda;
     }
 
+    public function etiquetaEstatus(): string
+    {
+        return [
+            self::PENDIENTE => 'Pendiente',
+            self::APROBADA => 'Aprobada',
+            self::REPROBADA => 'Reprobada',
+            self::BAJA_TEMPORAL => 'Baja temporal',
+        ][$this->estatus] ?? (string) $this->estatus;
+    }
+
     public function maximoPorcentaje(): int
     {
         return $this->ronda === 1

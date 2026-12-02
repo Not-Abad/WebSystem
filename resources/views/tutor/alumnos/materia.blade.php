@@ -28,20 +28,8 @@
             <strong>{{ $docente?->correo_institucional ?? '—' }}</strong>
         </div>
         <div>
-            <span>RFC</span>
-            <strong>{{ $docente?->rfc ?: '—' }}</strong>
-        </div>
-        <div>
             <span>Semestre</span>
             <strong>{{ $materia->semestre?->nombreCompleto() ?? $clase->grupo->semestre?->nombreCompleto() ?? '—' }}</strong>
-        </div>
-        <div>
-            <span>Plan de estudio</span>
-            <strong>{{ $materia->plan?->etiqueta() ?? 'Plan vigente' }}</strong>
-        </div>
-        <div>
-            <span>Tipo de materia</span>
-            <strong>{{ $materia->tipo_materia }} · {{ $materia->horas_semana }} h/semana</strong>
         </div>
         <div>
             <span>Horario</span>
@@ -125,6 +113,10 @@
                     <span>Calificación obtenida en el parcial</span>
                     <strong>{{ number_format($parcial['calificacion'], 2) }}</strong>
                 </div>
+            @elseif (! $parcial['aceptada'])
+                <p class="docente-ayuda">
+                    El alumno aún no aceptó los criterios de este parcial. Sus calificaciones estarán disponibles cuando los acepte.
+                </p>
             @endif
         </div>
     @empty
@@ -153,7 +145,7 @@
     @else
         <div class="docente-vacio">
             <i class="fas fa-hourglass-half"></i>
-            <strong>Pendiente de los tres parciales.</strong>
+            <strong>Pendiente de que el alumno acepte los criterios y de los tres parciales.</strong>
         </div>
     @endif
 </section>

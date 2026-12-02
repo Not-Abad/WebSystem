@@ -182,7 +182,7 @@ class GruposController extends Controller
                 },
             ],
             'cupo_maximo' => ['required', 'integer', 'min:1', 'max:100'],
-            'fecha_conclusion' => ['required', 'date_format:Y-m-d'],
+            'fecha_conclusion' => ['required', 'date_format:Y-m-d', 'after_or_equal:today'],
         ];
     }
 
@@ -223,6 +223,7 @@ class GruposController extends Controller
             'cupo_maximo.min' => 'El cupo debe ser al menos 1.',
             'fecha_conclusion.required' => 'Ingresa la fecha de vencimiento del grupo.',
             'fecha_conclusion.date_format' => 'La fecha de vencimiento debe tener el formato AAAA-MM-DD.',
+            'fecha_conclusion.after_or_equal' => 'La fecha de vencimiento debe ser hoy o posterior.',
         ];
     }
 }

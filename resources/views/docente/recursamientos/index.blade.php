@@ -10,17 +10,27 @@
     </div>
 
     <form method="GET" action="{{ route('docente.recursamientos.index') }}" class="docente-filtros">
+        <label for="q">Buscar</label>
+        <input type="search" id="q" name="q" value="{{ $busqueda }}" placeholder="Semestre, alumno o grupo original">
         <label for="estatus">Estatus</label>
-        <select id="estatus" name="estatus" onchange="this.form.submit()">
-            <option value="pendiente" @selected($estatus === 'pendiente')>Pendientes</option>
-            <option value="aprobada" @selected($estatus === 'aprobada')>Aprobadas</option>
-            <option value="reprobada" @selected($estatus === 'reprobada')>Reprobadas</option>
-            <option value="baja_temporal" @selected($estatus === 'baja_temporal')>Baja temporal</option>
-            <option value="" @selected($estatus === '')>Todos</option>
+        <select id="estatus" name="estatus">
+            <option value="{{ \App\Models\Recursamiento::PENDIENTE }}" @selected($estatus === \App\Models\Recursamiento::PENDIENTE)>Pendientes</option>
+            <option value="{{ \App\Models\Recursamiento::APROBADA }}" @selected($estatus === \App\Models\Recursamiento::APROBADA)>Aprobadas</option>
+            <option value="{{ \App\Models\Recursamiento::REPROBADA }}" @selected($estatus === \App\Models\Recursamiento::REPROBADA)>Reprobadas</option>
+            <option value="{{ \App\Models\Recursamiento::BAJA_TEMPORAL }}" @selected($estatus === \App\Models\Recursamiento::BAJA_TEMPORAL)>Baja temporal</option>
+            <option value="todos" @selected($estatus === '')>Todos</option>
         </select>
+        <button type="submit" class="btn-modulo btn-primario">
+            <i class="fas fa-magnifying-glass"></i> Buscar
+        </button>
     </form>
 
-    @forelse ($recursamientos as $recursamiento)
+    @if ($recursamientos->isEmpty())
+        <div class="docente-vacio">
+            <i class="fas fa-rotate-left"></i>
+            <strong>No hay recursamientos con estos filtros.</strong>
+        </div>
+    @else
         <div class="tabla-wrap">
             <table class="tabla-docente-grid">
                 <thead>
@@ -30,40 +40,52 @@
                         <th>Materia</th>
                         <th>Semestre</th>
                         <th>Grupo original</th>
+                        <th>Historial de R</th>
                         <th>Estatus</th>
                         <th>Calificación</th>
                         <th>Acción</th>
                     </tr>
                 </thead>
                 <tbody>
-                    <tr>
-                        <td><span class="kardex-estado kardex-estado--r{{ $recursamiento->ronda }}">{{ $recursamiento->etiquetaRonda() }}</span></td>
-                        <td>
-                            <strong>{{ $recursamiento->alumno?->nombreCompleto() ?? '—' }}</strong>
-                            <small>{{ $recursamiento->alumno?->usuario?->username }}</small>
-                        </td>
-                        <td>
-                            <strong>{{ $recursamiento->materia?->nombre ?? '—' }}</strong>
-                            <small>{{ $recursamiento->materia?->clave }}</small>
-                        </td>
-                        <td>{{ $recursamiento->semestre }}</td>
-                        <td>{{ $recursamiento->grupoOriginal?->nombre ?? '—' }}</td>
-                        <td>{{ $recursamiento->estatus }}</td>
-                        <td>{{ $recursamiento->calificacion_final !== null ? number_format($recursamiento->calificacion_final, 2) : '—' }}</td>
-                        <td>
-                            <a href="{{ route('docente.recursamientos.show', $recursamiento) }}" class="btn-modulo btn-secundario">
-                                <i class="fas fa-eye"></i> Ver
-                            </a>
-                        </td>
-                    </tr>
+                    @foreach ($recursamientos as $recursamiento)
+                        @php
+                            $historial = $historiales
+                                ->get($recursamiento->id_alumno.':'.$recursamiento->id_materia, collect())
+                                ->filter(fn ($item) => $item->ronda < $recursamiento->ronda);
+                        @endphp
+                        <tr>
+                            <td><span class="kardex-estado kardex-estado--r{{ $recursamiento->ronda }}">{{ $recursamiento->etiquetaRonda() }}</span></td>
+                            <td>
+                                <strong>{{ $recursamiento->alumno?->nombreCompleto() ?? '—' }}</strong>
+                                <small>{{ $recursamiento->alumno?->usuario?->username }}</small>
+                            </td>
+                            <td>
+                                <strong>{{ $recursamiento->materia?->nombre ?? '—' }}</strong>
+                                <small>{{ $recursamiento->materia?->clave }}</small>
+                            </td>
+                            <td>{{ $recursamiento->semestre }}</td>
+                            <td>{{ $recursamiento->grupoOriginal?->etiqueta() ?? '—' }}</td>
+                            <td>
+                                @forelse ($historial as $anterior)
+                                    <span class="r-historial">
+                                        {{ $anterior->etiquetaRonda() }} ({{ $anterior->calificacion_final !== null ? number_format($anterior->calificacion_final, 2) : '—' }})
+                                    </span>
+                                @empty
+                                    <span class="docente-sin-historial">Sin rondas previas</span>
+                                @endforelse
+                            </td>
+                            <td>{{ $recursamiento->etiquetaEstatus() }}</td>
+                            <td>{{ $recursamiento->calificacion_final !== null ? number_format($recursamiento->calificacion_final, 2) : '—' }}</td>
+                            <td>
+                                <a href="{{ route('docente.recursamientos.show', $recursamiento) }}" class="btn-modulo btn-secundario">
+                                    <i class="fas fa-eye"></i> Ver
+                                </a>
+                            </td>
+                        </tr>
+                    @endforeach
                 </tbody>
             </table>
         </div>
-    @empty
-        <div class="docente-vacio">
-            <i class="fas fa-rotate-left"></i>
-            <strong>No hay recursamientos con este estatus.</strong>
-        </div>
-    @endforelse
+    @endif
 </section>
 @endsection

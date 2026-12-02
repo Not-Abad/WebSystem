@@ -56,6 +56,7 @@ class PortalAlumnoTest extends TestCase
     {
         $usuario = User::where('username', 'alumno.prueba')->firstOrFail();
         $alumno = $usuario->alumno;
+        AceptacionCriterio::where('id_alumno', $alumno->id_alumno)->delete();
         $clase = Clase::where('id_grupo', $alumno->id_grupo)
             ->where('is_active', true)
             ->firstOrFail();

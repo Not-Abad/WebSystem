@@ -68,8 +68,8 @@
                     <label for="fecha_conclusion">Fecha de vencimiento del grupo <span style="color:#0066ff;">*</span></label>
                     <input type="date" id="fecha_conclusion" name="fecha_conclusion"
                            value="{{ old('fecha_conclusion', $grupo?->fecha_conclusion?->format('Y-m-d') ?? '') }}"
-                           required>
-                    <small>Obligatoria. Al llegar esta fecha el grupo se cierra automáticamente y se guarda el kardex de los alumnos.</small>
+                           min="{{ now()->toDateString() }}" required>
+                    <small>Obligatoria y no puede ser anterior a hoy. Al llegar esta fecha el grupo se cierra automáticamente y se guarda el kardex de los alumnos.</small>
                 </div>
             </div>
 

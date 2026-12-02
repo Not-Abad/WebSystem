@@ -31,6 +31,7 @@ class DemoDataSeeder extends Seeder
         $this->call(KardexDemoSeeder::class);
         $this->call(RecursamientosDemoSeeder::class);
         $this->call(AlumnoTutoresDemoSeeder::class);
+        $this->call(AceptacionesCriteriosDemoSeeder::class);
         $this->call(ArchivosSeeder::class);
     }
 }
