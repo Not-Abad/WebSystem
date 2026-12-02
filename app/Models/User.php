@@ -2,6 +2,12 @@
 
 namespace App\Models;
 
+/**
+ * Usuario autenticable del sistema.
+ *
+ * Centraliza credenciales, rol, estado activo y bloqueo temporal. Se
+ * relaciona con los perfiles Administrador, Docente, Alumno o Tutor.
+ */
 use Database\Factories\UserFactory;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;

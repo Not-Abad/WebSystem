@@ -1,5 +1,6 @@
 @extends('layouts.modulo')
 
+{-- Vista: resources/views/tutor/alumnos/kardex.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
 <section class="modulo-card">
     <div class="docente-cabecera">

@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * Gesti?n de grupos acad?micos.
+ *
+ * Crea y edita grupos por plan y semestre. Desde 5.? semestre exige ?rea
+ * proped?utica. La fecha de vencimiento es obligatoria y no puede ser pasada.
+ */
 use App\Http\Controllers\Controller;
 use App\Models\AreaPropedeutica;
 use App\Models\Grupo;

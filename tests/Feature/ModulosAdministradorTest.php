@@ -22,6 +22,18 @@ class ModulosAdministradorTest extends TestCase
         return User::where('username', 'admin.escolar')->firstOrFail();
     }
 
+    /**
+
+     * Caso de prueba: Panel de administrador enlaza los modulos implementados.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_panel_de_administrador_enlaza_los_modulos_implementados(): void
     {
         $this->actingAs($this->administrador())
@@ -41,6 +53,18 @@ class ModulosAdministradorTest extends TestCase
             ->assertSee('Acceder al módulo')
             ->assertDontSee('Próximamente');
     }
+
+    /**
+
+     * Caso de prueba: Modulos de administrador no muestran el pie de pagina.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_modulos_de_administrador_no_muestran_el_pie_de_pagina(): void
     {
@@ -68,6 +92,18 @@ class ModulosAdministradorTest extends TestCase
         }
     }
 
+    /**
+
+     * Caso de prueba: Otro rol no puede acceder a los modulos de administrador.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_otro_rol_no_puede_acceder_a_los_modulos_de_administrador(): void
     {
         $docente = User::where('username', 'docente.prueba')->firstOrFail();
@@ -84,6 +120,18 @@ class ModulosAdministradorTest extends TestCase
         $this->get(route('admin.horarios.index'))->assertForbidden();
         $this->get(route('admin.salones.index'))->assertForbidden();
     }
+
+    /**
+
+     * Caso de prueba: Administrador puede crear tutor y queda registrado en bitacora.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_administrador_puede_crear_tutor_y_queda_registrado_en_bitacora(): void
     {
@@ -115,6 +163,18 @@ class ModulosAdministradorTest extends TestCase
             'descripcion' => 'Alta de Tutor: Marta Jiménez (tutor.jimenez).',
         ]);
     }
+
+    /**
+
+     * Caso de prueba: Administrador puede crear alumno y darle baja definitiva.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_administrador_puede_crear_alumno_y_darle_baja_definitiva(): void
     {
@@ -178,6 +238,18 @@ class ModulosAdministradorTest extends TestCase
         ]);
     }
 
+    /**
+
+     * Caso de prueba: Formulario de alumnos incluye area propedeutica y apa.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_formulario_de_alumnos_incluye_area_propedeutica_y_apa(): void
     {
         $this->actingAs($this->administrador())
@@ -187,6 +259,18 @@ class ModulosAdministradorTest extends TestCase
             ->assertSee('campo-apa')
             ->assertSee('Actividad para escolar (APA)');
     }
+
+    /**
+
+     * Caso de prueba: Datos institucionales son opcionales en el alta de alumnos.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_datos_institucionales_son_opcionales_en_el_alta_de_alumnos(): void
     {
@@ -217,6 +301,18 @@ class ModulosAdministradorTest extends TestCase
             'id_estado_alumno' => \App\Models\EstadoAlumno::PREINSCRITO,
         ]);
     }
+
+    /**
+
+     * Caso de prueba: Datos institucionales se guardan cuando se capturan.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_datos_institucionales_se_guardan_cuando_se_capturan(): void
     {
@@ -249,6 +345,18 @@ class ModulosAdministradorTest extends TestCase
         ]);
     }
 
+    /**
+
+     * Caso de prueba: Grupo debe corresponder al semestre seleccionado.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_grupo_debe_corresponder_al_semestre_seleccionado(): void
     {
         $this->actingAs($this->administrador());
@@ -271,6 +379,18 @@ class ModulosAdministradorTest extends TestCase
             'password_confirmation' => 'Prueba123!',
         ])->assertSessionHasErrors('id_grupo');
     }
+
+    /**
+
+     * Caso de prueba: El portal acepta datetime local y rechaza anios mal formados.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_el_portal_acepta_datetime_local_y_rechaza_anios_mal_formados(): void
     {
@@ -299,6 +419,18 @@ class ModulosAdministradorTest extends TestCase
 
         $this->assertDatabaseMissing('noticias', ['titulo' => 'Noticia con fecha invalida']);
     }
+
+    /**
+
+     * Caso de prueba: Administrador puede gestionar el portal y las bajas logicas.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_administrador_puede_gestionar_el_portal_y_las_bajas_logicas(): void
     {
@@ -353,6 +485,18 @@ class ModulosAdministradorTest extends TestCase
         $this->assertDatabaseHas('bitacora_auditoria', ['tabla_afectada' => 'imagenes_galeria', 'accion' => 'ALTA']);
     }
 
+    /**
+
+     * Caso de prueba: Validaciones de formularios de administrador.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_validaciones_de_formularios_de_administrador(): void
     {
         $this->actingAs($this->administrador());
@@ -374,6 +518,18 @@ class ModulosAdministradorTest extends TestCase
             'is_active' => 1,
         ])->assertSessionHasErrors(['mes']);
     }
+
+    /**
+
+     * Caso de prueba: Panel de administrador ordena los modulos segun el flujo academico.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_panel_de_administrador_ordena_los_modulos_segun_el_flujo_academico(): void
     {
@@ -402,6 +558,18 @@ class ModulosAdministradorTest extends TestCase
             $posicionAnterior = $posicion;
         }
     }
+
+    /**
+
+     * Caso de prueba: Administrador puede crear docente con perfil academico.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_administrador_puede_crear_docente_con_perfil_academico(): void
     {
@@ -466,6 +634,18 @@ class ModulosAdministradorTest extends TestCase
         ]);
     }
 
+    /**
+
+     * Caso de prueba: Ficha institucional del docente se captura y se muestra.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_ficha_institucional_del_docente_se_captura_y_se_muestra(): void
     {
         $this->actingAs($this->administrador());
@@ -510,6 +690,18 @@ class ModulosAdministradorTest extends TestCase
             ->assertSee('CED-0100200');
     }
 
+    /**
+
+     * Caso de prueba: Docente requiere curp rfc licenciatura y tope de horas.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_docente_requiere_curp_rfc_licenciatura_y_tope_de_horas(): void
     {
         $this->actingAs($this->administrador())
@@ -537,6 +729,18 @@ class ModulosAdministradorTest extends TestCase
             'password_confirmation' => 'Prueba123!',
         ])->assertSessionHasErrors('horas_semanales');
     }
+
+    /**
+
+     * Caso de prueba: Admin puede dar de baja a un docente sin eliminar su perfil.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_admin_puede_dar_de_baja_a_un_docente_sin_eliminar_su_perfil(): void
     {

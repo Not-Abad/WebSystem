@@ -85,6 +85,14 @@ class KardexVencimientoTest extends TestCase
         return $clase;
     }
 
+    /**
+     * Escenario: el comando de vencimiento procesa un grupo cuya fecha de conclusión ya pasó.
+     * Preparación: grupo de 1.er semestre vencido ayer, un alumno inscrito y una clase con
+     * calificaciones en los tres parciales (8.0 final).
+     * Comprueba: se guarda la materia en kardex como cursada con 8.0, el alumno queda sin grupo,
+     * avanza a 2.° semestre en reinscripción y el grupo marca su vencimiento; además el kardex
+     * muestra la materia y ya no permite ver la clase del semestre anterior.
+     */
     public function test_vencer_grupo_guarda_kardex_y_fuerza_el_siguiente_semestre(): void
     {
         $grupo = Grupo::create([
@@ -123,6 +131,12 @@ class KardexVencimientoTest extends TestCase
         $this->get(route('alumno.materias.show', $clase))->assertNotFound();
     }
 
+    /**
+     * Escenario: un alumno de 6.° semestre con una materia pendiente intenta graduarse.
+     * Preparación: se cargan en kardex todas las materias del plan menos la primera (con 8).
+     * Comprueba: no puede graduarse mientras falte una materia; al registrarla cursada,
+     * el servicio lo gradúa y cambia su estado a GRADUADO.
+     */
     public function test_no_se_puede_graduar_sin_todas_las_materias_o_sin_el_sexto_semestre(): void
     {
         $alumno = $this->crearAlumno('alumno.incompleto', null, 6);
@@ -161,6 +175,12 @@ class KardexVencimientoTest extends TestCase
         $this->assertSame(EstadoAlumno::GRADUADO, (int) $alumno->fresh()->id_estado_alumno);
     }
 
+    /**
+     * Escenario: un alumno ya graduado consulta su kardex.
+     * Preparación: se registran todas las materias del plan con calificación 8 y se ejecuta
+     * la graduación mediante el servicio de kardex.
+     * Comprueba: la vista muestra solo el promedio final (8.00) y oculta las materias sin cursar.
+     */
     public function test_alumno_graduado_solo_ve_su_promedio_final(): void
     {
         $alumno = $this->crearAlumno('alumno.titulado', null, null);
@@ -187,6 +207,11 @@ class KardexVencimientoTest extends TestCase
             ->assertDontSee('Sin cursar');
     }
 
+    /**
+     * Escenario: un administrador edita un alumno sin plan completo e intenta marcarlo graduado.
+     * Preparación: alumno de 6.° semestre sin materias registradas en kardex, sesión de admin.
+     * Comprueba: la actualización falla en `id_estado_alumno` y el estado no cambia a GRADUADO.
+     */
     public function test_administrador_no_puede_marcar_graduado_sin_completar_el_plan(): void
     {
         $alumno = $this->crearAlumno('alumno.sinplan', null, 6);
@@ -206,6 +231,11 @@ class KardexVencimientoTest extends TestCase
         $this->assertNotSame(EstadoAlumno::GRADUADO, (int) $alumno->fresh()->id_estado_alumno);
     }
 
+    /**
+     * Escenario: alta de alumno eligiendo directamente el estado GRADUADO.
+     * Preparación: administrador autenticado y datos completos de un alumno nuevo.
+     * Comprueba: la validación rechaza el estado y el usuario no se crea en la base de datos.
+     */
     public function test_no_se_puede_crear_un_alumno_como_graduado(): void
     {
         $admin = User::where('username', 'admin.escolar')->firstOrFail();
@@ -225,6 +255,13 @@ class KardexVencimientoTest extends TestCase
         $this->assertDatabaseMissing('usuarios', ['username' => 'alumno.nuevo.graduado']);
     }
 
+    /**
+     * Escenario: captura de calificaciones por debajo del mínimo permitido por criterio.
+     * Preparación: evaluación del docente de prueba con calificaciones en 80 para todos y
+     * una calificación de 49 en el primer criterio de un alumno.
+     * Comprueba: el envío con 49 falla en la clave del criterio; con 50 se guarda correctamente
+     * y el porcentaje del criterio no se altera.
+     */
     public function test_el_docente_no_puede_capturar_menos_del_cincuenta_por_ciento_por_criterio(): void
     {
         $usuario = User::where('username', 'docente.prueba')->firstOrFail();

@@ -28,6 +28,11 @@ class GestorArchivosTest extends TestCase
         return User::where('username', 'admin.escolar')->firstOrFail();
     }
 
+    /**
+     * Escenario: el panel del administrador debe ofrecer acceso al gestor de archivos.
+     * Preparación: sesión iniciada como `admin.escolar`.
+     * Comprueba: el panel carga y muestra el enlace y el título "Gestor de archivos".
+     */
     public function test_panel_de_administrador_enlaza_el_gestor_de_archivos(): void
     {
         $this->actingAs($this->administrador())
@@ -37,6 +42,12 @@ class GestorArchivosTest extends TestCase
             ->assertSee('Gestor de archivos');
     }
 
+    /**
+     * Escenario: ciclo completo del gestor con un administrador autenticado.
+     * Preparación: disco `local` simulado; se crea la carpeta "Boletas 2026" y se sube un PDF.
+     * Comprueba: carpeta y archivo existen, la descarga responde 200, la eliminación borra el
+     * archivo y cada alta/baja queda registrada en la bitácora de auditoría.
+     */
     public function test_administrador_puede_crear_carpetas_subir_descargar_y_eliminar_archivos(): void
     {
         $this->actingAs($this->administrador());
@@ -77,6 +88,11 @@ class GestorArchivosTest extends TestCase
         ]);
     }
 
+    /**
+     * Escenario: se intenta crear una carpeta con `../` para salir del directorio base.
+     * Preparación: disco `local` simulado y sesión de administrador.
+     * Comprueba: la validación del nombre falla y no se crea la carpeta fuera de la raíz.
+     */
     public function test_no_se_pueden_crear_carpetas_con_ruta_traversal(): void
     {
         $this->actingAs($this->administrador())
@@ -89,6 +105,12 @@ class GestorArchivosTest extends TestCase
         $this->assertFalse(Storage::disk('local')->directoryExists('salir'));
     }
 
+    /**
+     * Escenario: el selector de archivos usado desde un formulario devuelve la función JS
+     * que llena el campo destino.
+     * Preparación: se coloca un PDF en `alumnos` dentro del disco simulado.
+     * Comprueba: la respuesta incluye `parent.seleccionarArchivo` y no renderiza el layout completo.
+     */
     public function test_selector_de_archivos_devuelve_la_funcion_para_llenar_el_campo(): void
     {
         Storage::disk('local')->put('alumnos/acta.pdf', 'contenido de prueba');
@@ -103,6 +125,11 @@ class GestorArchivosTest extends TestCase
             ->assertDontSee('site-footer');
     }
 
+    /**
+     * Escenario: un usuario con rol docente intenta abrir el gestor de archivos.
+     * Preparación: sesión iniciada como `docente.prueba`.
+     * Comprueba: el acceso se rechaza con 403.
+     */
     public function test_otro_rol_no_puede_acceder_al_gestor_de_archivos(): void
     {
         $docente = User::where('username', 'docente.prueba')->firstOrFail();

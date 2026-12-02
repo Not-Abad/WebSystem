@@ -1,3 +1,4 @@
+{-- Vista: resources/views/admin/docentes/_form.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @php
     $esEdicion = isset($docente);
     $valor = fn (string $campo, mixed $porDefecto = null): mixed => old($campo, $porDefecto);

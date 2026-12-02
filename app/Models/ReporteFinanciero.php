@@ -2,6 +2,12 @@
 
 namespace App\Models;
 
+/**
+ * Reporte financiero publicado en el portal.
+ *
+ * Contiene t?tulo, descripci?n, periodo y ruta del archivo descargable;
+ * solo los reportes activos se exponen p?blicamente.
+ */
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 

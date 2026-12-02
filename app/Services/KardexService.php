@@ -2,6 +2,12 @@
 
 namespace App\Services;
 
+/**
+ * Servicio de kardex y cierre acad?mico.
+ *
+ * Construye la ret?cula por plan, calcula promedios, cierra grupos
+ * vencidos y abre R1 cuando corresponde. Tambi?n determina graduaci?n.
+ */
 use App\Models\AceptacionCriterio;
 use App\Models\Alumno;
 use App\Models\Clase;

@@ -14,6 +14,18 @@ class PortalPublicoTest extends TestCase
 
     protected $seeder = DemoDataSeeder::class;
 
+    /**
+
+     * Caso de prueba: La portada muestra avisos documentos y cifras.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_la_portada_muestra_avisos_documentos_y_cifras(): void
     {
         $this->get(route('home'))
@@ -26,6 +38,18 @@ class PortalPublicoTest extends TestCase
             ->assertSee(route('avisos'))
             ->assertSee(route('documentos'));
     }
+
+    /**
+
+     * Caso de prueba: Los avisos se pueden buscar y consultar.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_los_avisos_se_pueden_buscar_y_consultar(): void
     {
@@ -45,6 +69,18 @@ class PortalPublicoTest extends TestCase
             ->assertSee($noticia->titulo);
     }
 
+    /**
+
+     * Caso de prueba: Un aviso inactivo no es publico.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_un_aviso_inactivo_no_es_publico(): void
     {
         $noticia = Noticia::where('is_active', false)->firstOrFail();
@@ -52,6 +88,18 @@ class PortalPublicoTest extends TestCase
         $this->get(route('avisos.show', $noticia))->assertNotFound();
         $this->get(route('avisos'))->assertDontSee($noticia->titulo);
     }
+
+    /**
+
+     * Caso de prueba: Los documentos se pueden filtrar y descargar.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_los_documentos_se_pueden_filtrar_y_descargar(): void
     {

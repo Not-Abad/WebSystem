@@ -31,6 +31,12 @@ final class BoletaService
     private const Romanos = [1 => 'I', 2 => 'II', 3 => 'III', 4 => 'IV', 5 => 'V', 6 => 'VI'];
 
     /**
+     * Llena la plantilla oficial y escribe el XLSX de la boleta en la ruta dada.
+     *
+     * Recibe la clase, la evaluación y un destino absoluto. Solo considera a
+     * los primeros 25 alumnos activos y escribe la calificación del parcial en
+     * la columna oficial elegida; las demás unidades quedan con "-".
+     *
      * @param  array<string, mixed>  $opciones
      */
     public function generar(Clase $clase, Evaluacion $evaluacion, string $destino, array $opciones = []): void
@@ -47,6 +53,7 @@ final class BoletaService
             throw new RuntimeException('No se encontró la plantilla oficial de la boleta.');
         }
 
+        // La plantilla oficial tiene espacio para 25 boletas como máximo.
         $alumnos = $clase->alumnosActivos()->take(self::MAX_ALUMNOS)->values();
         $criterios = $evaluacion->criterios()->orderBy('id_criterio')->get()->load('calificaciones');
         $parcial = (int) $evaluacion->parcial;
@@ -91,6 +98,8 @@ final class BoletaService
                 throw new RuntimeException('No se pudo generar el archivo de la boleta.');
             }
 
+            // Se copian todas las partes de la plantilla y solo se reemplazan
+            // las hojas que se editaron.
             for ($i = 0; $i < $lectura->numFiles; $i++) {
                 $nombre = $lectura->getNameIndex($i);
                 $escritura->addFromString($nombre, $partes[$nombre] ?? (string) $lectura->getFromIndex($i));
@@ -132,7 +141,14 @@ final class BoletaService
         return 'AO';
     }
 
-    /** @param  \Illuminate\Support\Collection<int, Alumno>  $alumnos */
+    /**
+     * Escribe los datos institucionales y del grupo en la cabecera de la hoja.
+     *
+     * Marca con "X" el parcial y el semestre correspondientes y limpia el
+     * resto de los marcadores.
+     *
+     * @param  array<string, mixed>  $opciones
+     */
     private function escribirEncabezado(
         DOMDocument $hoja,
         Clase $clase,
@@ -172,6 +188,11 @@ final class BoletaService
     }
 
     /**
+     * Escribe los datos de cada alumno y su calificación del parcial.
+     *
+     * La calificación se toma en escala 0–10 y, si el alumno aún no tiene
+     * completa la evaluación, se escribe "-".
+     *
      * @param  \Illuminate\Support\Collection<int, Alumno>  $alumnos
      * @param  \Illuminate\Support\Collection<int, \App\Models\CriterioEvaluacion>  $criterios
      */
@@ -197,6 +218,7 @@ final class BoletaService
         }
     }
 
+    /** Carga una hoja XML de la plantilla como DOMDocument editable. */
     private function documento(string $xml): DOMDocument
     {
         $dom = new DOMDocument('1.0', 'UTF-8');
@@ -207,6 +229,9 @@ final class BoletaService
         return $dom;
     }
 
+    /**
+     * Escribe un valor en una celda: texto en línea o número según el tipo.
+     */
     private function escribir(DOMDocument $dom, string $referencia, int|float|string $valor): void
     {
         $celda = $this->celda($dom, $referencia);

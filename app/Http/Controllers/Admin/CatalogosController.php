@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * Gesti?n de cat?logos acad?micos: planes de estudio y materias.
+ *
+ * Permite crear/editar planes y administrar materias por semestre,
+ * validando unicidad, tipo y relaciones con capacitaciones/?reas.
+ */
 use App\Http\Controllers\Controller;
 use App\Models\AreaPropedeutica;
 use App\Models\Capacitacion;

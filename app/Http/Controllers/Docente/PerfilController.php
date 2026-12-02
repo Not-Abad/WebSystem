@@ -9,13 +9,22 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Storage;
 
+/**
+ * Portal docente: consulta de la ficha institucional y actualización de la
+ * imagen de perfil del docente autenticado.
+ */
 class PerfilController extends Controller
 {
+    /** Docente dueño del usuario autenticado (404 si el vínculo no existe). */
     private function docenteAutenticado(): Docente
     {
         return Auth::user()->docente()->firstOrFail();
     }
 
+    /**
+     * Muestra la ficha institucional del docente con su capacitación, área y
+     * usuario, además de las iniciales usadas como respaldo de la foto.
+     */
     public function index()
     {
         $docente = $this->docenteAutenticado()->load(['capacitacion', 'area', 'usuario']);
@@ -30,6 +39,12 @@ class PerfilController extends Controller
         ]);
     }
 
+    /**
+     * Reemplaza la imagen de perfil del docente.
+     *
+     * Solo acepta JPG, PNG o WEBP de hasta 2 MB; al guardar la nueva imagen
+     * elimina la anterior del disco público si ya no se usa.
+     */
     public function actualizarFoto(Request $request)
     {
         $docente = $this->docenteAutenticado();
@@ -68,6 +83,8 @@ class PerfilController extends Controller
     }
 
     /**
+     * Iniciales del nombre (hasta dos letras) usadas como respaldo de la foto.
+     *
      * @return string
      */
     private function iniciales(string $nombre): string

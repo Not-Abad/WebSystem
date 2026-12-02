@@ -1,3 +1,4 @@
+{-- Vista: resources/views/docente/clases/_opciones-reinco.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @php
     $estatusActual = old('estatus', $evaluacion->estatus ?? config('reinco.estatus'));
     $formatoActual = old('formato_calificacion', $evaluacion->formato_calificacion ?? config('reinco.formato_calificacion'));

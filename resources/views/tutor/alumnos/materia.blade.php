@@ -1,5 +1,6 @@
 @extends('layouts.modulo')
 
+{-- Vista: resources/views/tutor/alumnos/materia.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
 @php
     $materia = $clase->materia;

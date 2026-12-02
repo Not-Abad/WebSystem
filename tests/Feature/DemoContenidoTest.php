@@ -18,6 +18,12 @@ class DemoContenidoTest extends TestCase
 
     protected $seeder = DemoDataSeeder::class;
 
+    /**
+     * Escenario: la demo debe dejar un grupo completo por cada semestre.
+     * Preparación: se recorren grupos fijos mapeados al semestre que representan.
+     * Comprueba: cada grupo pertenece al semestre esperado y su número de alumnos
+     * coincide exactamente con el cupo máximo (grupo lleno).
+     */
     public function test_cada_semestre_tiene_un_grupo_lleno_de_alumnos(): void
     {
         foreach ([7 => 1, 2 => 2, 3 => 3, 4 => 4, 11 => 5, 12 => 6] as $idGrupo => $semestre) {
@@ -28,6 +34,12 @@ class DemoContenidoTest extends TestCase
         }
     }
 
+    /**
+     * Escenario: la demo incluye docentes genéricos con ficha institucional completa.
+     * Preparación: se consultan los docentes con matrícula `DOC-DEMO-%` y las materias 33 a 38.
+     * Comprueba: existen 12 docentes y 6 materias, cada ficha tiene nombre, licenciatura,
+     * número SEP y cédula en mayúsculas, y el docente demo puede abrir su panel con horario.
+     */
     public function test_hay_docentes_genericos_con_ficha_institucional_completa(): void
     {
         $docentes = DB::table('docentes')->where('matricula_rfc', 'like', 'DOC-DEMO-%')->get();
@@ -48,6 +60,13 @@ class DemoContenidoTest extends TestCase
             ->assertSee('Mi horario');
     }
 
+    /**
+     * Escenario: el banco de criterios y las evaluaciones de la demo deben estar poblados.
+     * Preparación: se toma la primera clase activa de `docente.demo5` y se consultan los
+     * criterios disponibles en el controlador.
+     * Comprueba: la vista muestra el banco con sus opciones, el catálogo incluye los cinco
+     * criterios esperados y hay mínimos de evaluaciones, criterios y asistencias.
+     */
     public function test_banco_de_criterios_ofrece_opciones_multiples_y_evaluaciones_llenas(): void
     {
         $docente = User::where('username', 'docente.demo5')->firstOrFail();
@@ -73,6 +92,12 @@ class DemoContenidoTest extends TestCase
         $this->assertGreaterThanOrEqual(200, DB::table('asistencias')->count());
     }
 
+    /**
+     * Escenario: todo docente de la demo debe tener datos académicos suficientes.
+     * Preparación: se listan los usuarios con rol docente (id_rol = 3).
+     * Comprueba: hay al menos 23 docentes y cada uno cuenta con un mínimo de evaluaciones,
+     * criterios y calificaciones vinculados a sus clases.
+     */
     public function test_todos_los_docentes_tienen_evaluaciones_criterios_y_calificaciones(): void
     {
         $docentes = DB::table('docentes')
@@ -105,6 +130,11 @@ class DemoContenidoTest extends TestCase
         }
     }
 
+    /**
+     * Escenario: ningún grupo de la demo debe quedar vacío ni sin actividad académica.
+     * Preparación: se recorren todos los grupos contando alumnos, clases activas y calificaciones.
+     * Comprueba: cada grupo tiene al menos 15 alumnos, una clase activa y calificaciones registradas.
+     */
     public function test_no_hay_grupos_vacios_ni_grupos_sin_calificaciones(): void
     {
         foreach (DB::table('grupos')->pluck('id_grupo') as $idGrupo) {
@@ -125,6 +155,11 @@ class DemoContenidoTest extends TestCase
         }
     }
 
+    /**
+     * Escenario: una materia no debe tener dos docentes distintos en el mismo grupo.
+     * Preparación: se agrupan las clases activas por grupo y materia.
+     * Comprueba: no existe ningún par grupo/materia con más de un docente asignado.
+     */
     public function test_cada_materia_tiene_un_solo_docente_por_grupo(): void
     {
         $duplicados = DB::table('clases')
@@ -137,6 +172,11 @@ class DemoContenidoTest extends TestCase
         $this->assertCount(0, $duplicados, 'Hay materias con más de un docente en el mismo horario.');
     }
 
+    /**
+     * Escenario: la suma de criterios de cada evaluación no debe exceder el 100 %.
+     * Preparación: se recorren todas las evaluaciones sumando el porcentaje de sus criterios.
+     * Comprueba: ninguna evaluación supera el 100 % de ponderación.
+     */
     public function test_las_evaluaciones_de_la_demo_no_superan_el_cien_por_ciento(): void
     {
         foreach (DB::table('evaluaciones')->pluck('id_evaluacion') as $idEvaluacion) {
@@ -148,6 +188,13 @@ class DemoContenidoTest extends TestCase
         }
     }
 
+    /**
+     * Escenario: el docente de prueba debe servir para demostrar captura completa.
+     * Preparación: se recorren sus clases activas y se cuentan alumnos, calificados y
+     * fechas de asistencia.
+     * Comprueba: todos los alumnos están calificados, hay al menos 10 días de asistencia
+     * y ninguna fecha cae en fin de semana.
+     */
     public function test_docente_prueba_tiene_todos_los_alumnos_calificados_y_diez_dias_habiles(): void
     {
         $docente = User::where('username', 'docente.prueba')->firstOrFail()->docente;
@@ -177,6 +224,11 @@ class DemoContenidoTest extends TestCase
         }
     }
 
+    /**
+     * Escenario: los seeders de la demo deben ser idempotentes.
+     * Preparación: se cuentan registros de las tablas principales antes de volver a sembrar.
+     * Comprueba: tras ejecutar el seeder de nuevo, ningún conteo aumenta (no hay duplicados).
+     */
     public function test_los_seeders_pueden_ejecutarse_dos_veces_sin_duplicar_datos(): void
     {
         $tablas = [

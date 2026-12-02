@@ -22,6 +22,14 @@ use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Validation\Rule;
 
+/**
+ * Controlador del portal docente para operar una clase asignada.
+ *
+ * Agrupa el registro de asistencia, la configuración de evaluaciones y
+ * criterios ponderados, la captura de calificaciones y la exportación de
+ * formatos REINCO y boletas oficiales. Cada acción comprueba que la clase
+ * pertenezca al docente autenticado y que siga activa.
+ */
 class ClaseController extends Controller
 {
     /** Banco institucional de criterios seleccionables en cada evaluación. */
@@ -59,6 +67,10 @@ class ClaseController extends Controller
         Asistencia::JUSTIFICADA,
     ];
 
+    /**
+     * Docente vinculado al usuario autenticado.
+     * Rechaza con 403 cuando el perfil docente está inactivo.
+     */
     private function docente(): Docente
     {
         $docente = Auth::user()->docente()->firstOrFail();
@@ -67,6 +79,7 @@ class ClaseController extends Controller
         return $docente;
     }
 
+    /** Comprueba que la clase pertenezca al docente y siga activa (404 si no). */
     private function clase(Docente $docente, Clase $clase): Clase
     {
         abort_unless(
@@ -77,6 +90,7 @@ class ClaseController extends Controller
         return $clase;
     }
 
+    /** Comprueba que la evaluación pertenezca a la clase indicada (404 si no). */
     private function evaluacion(Clase $clase, Evaluacion $evaluacion): Evaluacion
     {
         abort_unless($evaluacion->id_clase === $clase->id_clase, 404);
@@ -84,6 +98,14 @@ class ClaseController extends Controller
         return $evaluacion;
     }
 
+    /**
+     * Consulta la ficha operativa de la clase: alumnos activos, asistencia de
+     * una fecha, evaluaciones con sus criterios y el estado de aceptación de
+     * los criterios por alumno.
+     *
+     * Recibe opcionalmente `horario` (horario seleccionado) y `fecha`; si la
+     * fecha falta se usa la del día.
+     */
     public function show(Request $request, Clase $clase)
     {
         $docente = $this->docente();
@@ -154,6 +176,13 @@ class ClaseController extends Controller
         ]);
     }
 
+    /**
+     * Registra o actualiza la asistencia del grupo en una fecha.
+     *
+     * Recibe la fecha en formato AAAA-MM-DD (no futura) y una lista de alumnos
+     * con su estatus (presente, falta, retardo o justificada). Cada registro se
+     * asocia al parcial cuya evaluación ya ocurrió en esa fecha.
+     */
     public function guardarAsistencia(Request $request, Clase $clase)
     {
         $docente = $this->docente();
@@ -209,6 +238,12 @@ class ClaseController extends Controller
         return back()->with('status', 'Asistencia guardada correctamente.');
     }
 
+    /**
+     * Configura las fechas de las tres evaluaciones parciales de la clase.
+     *
+     * Cada parcial elige su tipo (examen, proyecto o ambos) y solo conserva las
+     * fechas que corresponden a ese tipo. Los tres parciales deben ser distintos.
+     */
     public function guardarEvaluaciones(Request $request, Clase $clase)
     {
         $docente = $this->docente();
@@ -296,6 +331,13 @@ class ClaseController extends Controller
         return back()->with('status', 'Fechas de evaluación guardadas correctamente.');
     }
 
+    /**
+     * Reemplaza los criterios ponderados de una evaluación.
+     *
+     * Solo toma las filas marcadas del banco de evidencias. Cada criterio debe
+     * tener un porcentaje de 1 a 100 y la suma de todos no puede exceder 100 %;
+     * tampoco se permite repetir el mismo rubro dentro de la evaluación.
+     */
     public function guardarCriterios(Request $request, Clase $clase, Evaluacion $evaluacion)
     {
         $docente = $this->docente();
@@ -377,6 +419,13 @@ class ClaseController extends Controller
         return back()->with('status', 'Criterios de evaluación guardados correctamente.');
     }
 
+    /**
+     * Captura el porcentaje obtenido por cada alumno en cada criterio.
+     *
+     * Cada valor va de 0 a 100 y no puede ser menor a 50 % (mínimo por
+     * criterio). La nota del criterio se convierte a escala 0–10 y se pondera
+     * por su peso, requiriendo que la suma de ponderaciones no exceda 100 %.
+     */
     public function guardarCalificaciones(Request $request, Clase $clase, Evaluacion $evaluacion)
     {
         $docente = $this->docente();
@@ -448,6 +497,7 @@ class ClaseController extends Controller
         return back()->with('status', 'Calificaciones guardadas correctamente.');
     }
 
+    /** Lista los formatos REINCO que el docente autenticado generó y guardó. */
     public function exportaciones()
     {
         $docente = $this->docente();
@@ -466,6 +516,13 @@ class ClaseController extends Controller
         ]);
     }
 
+    /**
+     * Genera el formato REINCO de una evaluación y lo descarga o lo guarda.
+     *
+     * Recibe el destino (`descargar` o `guardar`) y opciones de presentación
+     * (estatus, formato de calificación, turno, periodo, CCT y plantel). Al
+     * guardarlo, registra la exportación en el gestor de archivos del docente.
+     */
     public function generarReinco(Request $request, Clase $clase, Evaluacion $evaluacion)
     {
         $docente = $this->docente();
@@ -486,6 +543,8 @@ class ClaseController extends Controller
             'formato_calificacion.in' => 'Selecciona un formato de calificación válido.',
         ])->validate();
 
+        // Las opciones vacías se descartan para aplicar los valores por defecto
+        // definidos en config/reinco.php.
         $opciones = array_filter(
             $request->only(['estatus', 'formato_calificacion', 'turno', 'periodo_escolar', 'cct', 'plantel']),
             fn ($valor) => $valor !== null && $valor !== ''
@@ -516,6 +575,7 @@ class ClaseController extends Controller
                     'periodo_escolar' => $opciones['periodo_escolar'] ?? null,
                     'cct' => $opciones['cct'] ?? $configuracion['cct'],
                     'plantel' => $opciones['plantel'] ?? $configuracion['plantel'],
+                    // El formato REINCO consta de cinco hojas.
                     'hojas' => 5,
                     'titulo' => 'REINCO '.$evaluacion->parcial.' · '.$clase->materia->nombre.' · '.$clase->grupo->etiqueta(),
                     'archivo_ruta' => $ruta,
@@ -600,6 +660,7 @@ class ClaseController extends Controller
         ]);
     }
 
+    /** Descarga un REINCO guardado, solo si pertenece al docente autenticado. */
     public function descargarReinco(ReincoExportacion $exportacion)
     {
         $docente = $this->docente();
@@ -630,6 +691,7 @@ class ClaseController extends Controller
         return null;
     }
 
+    /** Arma el nombre del archivo REINCO con materia, grupo, parcial y fecha. */
     private function nombreArchivo(Clase $clase, Evaluacion $evaluacion): string
     {
         $materia = \Illuminate\Support\Str::of($clase->materia->clave)

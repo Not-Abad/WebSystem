@@ -1,3 +1,4 @@
+{-- Vista: resources/views/admin/portal/_tabs.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @php
     $rutaActual = request()->route()?->getName() ?? '';
     $secciones = [

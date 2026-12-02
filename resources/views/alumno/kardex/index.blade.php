@@ -1,10 +1,12 @@
 @extends('layouts.modulo')
 
 @section('content')
+{{-- Kardex del alumno: muestra el plan de estudios y el avance por semestre. --}}
 <section class="modulo-card">
     <div class="docente-cabecera">
         <div>
             <h2>Mi kardex escolar</h2>
+            {{-- Plan de estudios al que pertenece el alumno. --}}
             <p class="docente-ayuda">Plan de estudios: {{ $alumno->plan?->etiqueta() ?? 'Plan no asignado' }}</p>
         </div>
         <a href="{{ route('alumno.materias.index') }}" class="btn-modulo btn-secundario">
@@ -12,6 +14,7 @@
         </a>
     </div>
 
+    {{-- Si el alumno ya está graduado se muestra el promedio final global en lugar del resumen. --}}
     @if ($graduado)
         <div class="alumno-calificacion-final">
             <i class="fas fa-graduation-cap"></i>
@@ -21,6 +24,7 @@
             </div>
         </div>
     @else
+        {{-- Resumen de conteos: materias cursadas, en curso, sin cursar y promedio acumulado. --}}
         <div class="kardex-resumen">
             <div class="kardex-tarjeta">
                 <span>Materias cursadas</span>
@@ -40,6 +44,7 @@
             </div>
         </div>
 
+        {{-- Se agrupan las materias del plan por semestre; cada semestre es un bloque con tabla. --}}
         @forelse ($reticula->groupBy('semestre') as $semestre => $materias)
             <div class="docente-bloque">
                 <h3>Semestre {{ $semestre }}</h3>
@@ -57,8 +62,10 @@
                         <tbody>
                             @foreach ($materias as $fila)
                                 @php
+                                    // Situación de la materia (cursada, en curso, recursamiento R1-R4, baja temporal o pendiente).
                                     $estado = $fila['estatus'];
                                     $etiqueta = $fila['etiqueta_estatus'];
+                                    // Icono por situación; las rondas R1-R4 comparten el icono de recursamiento.
                                     $icono = [
                                         'cursada' => 'fa-circle-check',
                                         'aprobada_r' => 'fa-circle-check',
@@ -100,6 +107,7 @@
             </div>
         @endforelse
 
+        {{-- Historial de recursamientos (R) del alumno: una fila por ronda con su calificación y fecha. --}}
         @if ($recursamientos->isNotEmpty())
             <div class="docente-bloque">
                 <h3>Historial de recursamientos (R)</h3>
@@ -118,6 +126,7 @@
                         <tbody>
                             @foreach ($recursamientos as $recursamiento)
                                 @php
+                                    // Traducción del estatus interno del recursamiento a texto legible.
                                     $situacion = [
                                         'pendiente' => 'Pendiente',
                                         'aprobada' => 'Aprobada',

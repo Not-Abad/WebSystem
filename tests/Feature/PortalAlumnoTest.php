@@ -19,6 +19,18 @@ class PortalAlumnoTest extends TestCase
 
     protected $seeder = DemoDataSeeder::class;
 
+    /**
+
+     * Caso de prueba: Mis datos muestra el expediente sin opcion de foto.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_mis_datos_muestra_el_expediente_sin_opcion_de_foto(): void
     {
 
@@ -33,6 +45,18 @@ class PortalAlumnoTest extends TestCase
             ->assertDontSee('Subir foto')
             ->assertDontSee('site-footer');
     }
+
+    /**
+
+     * Caso de prueba: Horario muestra las clases del grupo y enlaza al detalle.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_horario_muestra_las_clases_del_grupo_y_enlaza_al_detalle(): void
     {
@@ -51,6 +75,18 @@ class PortalAlumnoTest extends TestCase
             ->assertSee('Receso 20 minutos')
             ->assertDontSee('site-footer');
     }
+
+    /**
+
+     * Caso de prueba: Aceptar criterios solo una vez y calcular calificacion final.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_aceptar_criterios_solo_una_vez_y_calcular_calificacion_final(): void
     {
@@ -143,6 +179,18 @@ class PortalAlumnoTest extends TestCase
         $this->assertSame(3, AceptacionCriterio::where('id_alumno', $alumno->id_alumno)->count());
     }
 
+    /**
+
+     * Caso de prueba: Programa pdf se genera para la materia del alumno.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_programa_pdf_se_genera_para_la_materia_del_alumno(): void
     {
         $usuario = User::where('username', 'alumno.prueba')->firstOrFail();
@@ -157,6 +205,18 @@ class PortalAlumnoTest extends TestCase
             ->assertHeader('Content-Type', 'application/pdf')
             ->assertSee('%PDF');
     }
+
+    /**
+
+     * Caso de prueba: Alumno no puede consultar materia de otro grupo.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_alumno_no_puede_consultar_materia_de_otro_grupo(): void
     {

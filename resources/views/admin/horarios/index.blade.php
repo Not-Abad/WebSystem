@@ -1,7 +1,9 @@
 @extends('layouts.modulo')
 
 @section('content')
+    {{-- Vista de construcción del horario semanal de un grupo: plan, materias, docentes y salones. --}}
     @php
+        // Indica si ya se eligió un grupo; sin grupo no se puede editar el horario.
         $hayGrupo = (bool) $grupo;
     @endphp
 
@@ -13,6 +15,7 @@
         </div>
 
         <form method="GET" action="{{ route('admin.horarios.index') }}" class="filtros" id="formulario-horario">
+            {{-- Filtros: el plan filtra los grupos y el grupo detiene la carga de materias del semestre. --}}
             <div class="filtro">
                 <label for="id_plan">Plan de estudios</label>
                 <select id="id_plan" name="id_plan" onchange="document.getElementById('id_grupo').value=''; this.form.submit();">
@@ -41,6 +44,7 @@
         </form>
 
         @if ($hayGrupo)
+            {{-- Resumen del grupo elegido; los alumnos activos se usan como referencia. --}}
             <div class="detalle-lista" style="margin-top: 8px;">
                 <div class="detalle-item">
                     <span>Plan</span>
@@ -69,6 +73,7 @@
     </section>
 
     <div class="horario-layout">
+        {{-- Panel 1: materias del plan para el semestre y área del grupo. Cada una limita sus horas semanales. --}}
         <section class="modulo-card selector-panel {{ $hayGrupo ? '' : 'panel-bloqueado' }}">
             <div class="modulo-card-header">
                 <div>
@@ -98,6 +103,7 @@
             @endif
         </section>
 
+        {{-- Panel 2: docentes activos con su formación y carga actual frente al tope semanal. --}}
         <section class="modulo-card selector-panel panel-bloqueado" id="panel-docente">
             <div class="modulo-card-header">
                 <div>
@@ -128,6 +134,7 @@
             @endif
         </section>
 
+        {{-- Panel 3: salones activos; se habilita al elegir docente. --}}
         <section class="modulo-card selector-panel panel-bloqueado" id="panel-salon">
             <div class="modulo-card-header">
                 <div>
@@ -168,6 +175,7 @@
 
         <div class="tabla-wrap">
             <table class="tabla-horario" id="tabla-horario">
+                {{-- La tabla lista los bloques del día; los recesos se muestran como fila completa. --}}
                 <thead>
                     <tr>
                         <th>Hora</th>
@@ -179,6 +187,7 @@
                 <tbody>
                     @foreach ($bloques as $bloque)
                         @php
+                            // Rango horario abreviado a HH:MM para mostrar en la primera columna.
                             $rango = substr($bloque['inicio'], 0, 5).' a '.substr($bloque['fin'], 0, 5);
                         @endphp
                         @if ($bloque['tipo'] === 'receso')
@@ -206,6 +215,7 @@
 
 
         @if ($hayGrupo)
+            {{-- Al guardar se envían las celdas como campos ocultos generados por JavaScript. --}}
             <form method="POST" action="{{ route('admin.horarios.guardar') }}" id="formulario-guardar" style="margin-top: 22px;">
                 @csrf
                 <input type="hidden" name="id_plan" value="{{ $grupo->id_plan }}">
@@ -223,6 +233,7 @@
 
     <script>
         (function () {
+            // Datos enviados desde el controlador: grupo seleccionado, celdas ya asignadas y ocupaciones de docentes/salones.
             const hayGrupo = @json($hayGrupo);
             const asignaciones = @json($asignaciones);
             const ocupacionesDocentes = @json($ocupaciones_docentes);
@@ -265,6 +276,7 @@
             }
 
             function motivoBloqueo(celda) {
+                // Regla: una celda se bloquea si el docente o el salón ya tienen clase en ese día y hora.
                 const clave = claveCelda(celda.dataset.dia, celda.dataset.inicio, celda.dataset.fin);
 
                 if (seleccion.docente && celdasOcupadas(ocupacionesDocentes, seleccion.docente.dataset.id).includes(clave)) {
@@ -279,6 +291,7 @@
             }
 
             function actualizarDisponibilidadSelector() {
+                // Deshabilita docentes agotados, docentes distintos al ya asignado a la materia y salones sin cupo.
                 const total = document.querySelectorAll('.celda-horario').length;
                 const docenteAsignado = seleccion.materia
                     ? docenteDeMateria(seleccion.materia.dataset.id)
@@ -305,6 +318,7 @@
             }
 
             function actualizarContadores() {
+                // Cada materia muestra cuántas horas lleva usadas respecto a su máximo semanal.
                 document.querySelectorAll('.materia-item').forEach(function (item) {
                     const id = item.dataset.id;
                     const limite = Number(item.dataset.horas);
@@ -342,6 +356,7 @@
             }
 
             function renderCeldas() {
+                // Pinta las asignaciones actuales y marca como ocupadas las celdas bloqueadas por docente o salón.
                 document.querySelectorAll('.celda-horario').forEach(function (celda) {
                     const clave = claveCelda(celda.dataset.dia, celda.dataset.inicio, celda.dataset.fin);
                     const asignacion = asignaciones[clave];
@@ -373,6 +388,7 @@
             }
 
             function renderOcultos() {
+                // Sincroniza las celdas con los campos ocultos que se envían al guardar el horario.
                 if (!container) return;
                 container.innerHTML = '';
                 let indice = 0;
@@ -460,6 +476,7 @@
             }
 
             if (hayGrupo) {
+                // Se activan buscadores y eventos solo cuando existe un grupo cargado.
                 configurarBuscador('buscar-materia', '.materia-item');
                 configurarBuscador('buscar-docente', '.docente-item');
                 configurarBuscador('buscar-salon', '.salon-item');
@@ -536,6 +553,7 @@
                 });
 
                 document.querySelectorAll('.celda-horario').forEach(function (celda) {
+                    // Clic en la celda: quita la asignación o valida selección, cupo y límite de horas antes de asignar.
                     celda.addEventListener('click', function (evento) {
                         const clave = claveCelda(celda.dataset.dia, celda.dataset.inicio, celda.dataset.fin);
 
@@ -591,6 +609,5 @@
             actualizarContadores();
             renderCeldas();
             renderOcultos();
-        })();
     </script>
 @endsection

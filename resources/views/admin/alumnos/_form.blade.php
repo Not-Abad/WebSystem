@@ -1,4 +1,8 @@
+{{-- Formulario compartido por alta y edición de alumnos.
+     Los valores se precargan con old() para conservar la captura tras un error
+     de validación y, en edición, con los datos del modelo $alumno. --}}
 <div class="form-grid">
+    {{-- Datos escolares: semestre, grupo, estatus, plan, capacitación y promedio. --}}
     <div class="form-separador">Datos escolares</div>
 
     <div class="form-campo">
@@ -11,6 +15,8 @@
         </select>
     </div>
 
+    {{-- Grupos del catálogo; los atributos data-semestre y data-area permiten
+         que el script final oculte las opciones que no corresponden. --}}
     <div class="form-campo">
         <label for="id_grupo">Grupo</label>
         <select id="id_grupo" name="id_grupo">
@@ -22,6 +28,7 @@
         </select>
     </div>
 
+    {{-- Estatus escolar del alumno; en alta se propone PREINSCRITO por defecto. --}}
     <div class="form-campo">
         <label for="id_estado_alumno">Estatus escolar</label>
         <select id="id_estado_alumno" name="id_estado_alumno">
@@ -31,6 +38,7 @@
         </select>
     </div>
 
+    {{-- Plan de estudios al que pertenece el alumno (opcional en el alta). --}}
     <div class="form-campo">
         <label for="id_plan">Plan de estudios</label>
         <select id="id_plan" name="id_plan">
@@ -41,6 +49,7 @@
         </select>
     </div>
 
+    {{-- La capacitación es opcional y se guarda si el alumno la tiene asignada. --}}
     <div class="form-campo">
         <label for="id_capacitacion">Capacitación (opcional)</label>
         <select id="id_capacitacion" name="id_capacitacion">
@@ -51,12 +60,16 @@
         </select>
     </div>
 
+    {{-- Determina qué campos condicionales se muestran según el semestre:
+         área propedéutica y actividad APA solo aplican en ciertos semestres. --}}
     @php
+        // Semestre actual (0 si aún no se eligió).
         $semestreSeleccionado = (int) old('id_semestre', $alumno->id_semestre ?? 0);
         $mostrarArea = in_array($semestreSeleccionado, $semestresArea, true);
         $mostrarApa = in_array($semestreSeleccionado, $semestresApa, true);
     @endphp
 
+    {{-- Área propedéutica: visible solo si el semestre está en $semestresArea. --}}
     <div id="campo-area-propedeutica" class="form-campo" @if (! $mostrarArea) style="display: none;" @endif>
         <label for="id_area_propedeutica">Área propedéutica</label>
         <select id="id_area_propedeutica" name="id_area_propedeutica">
@@ -67,6 +80,7 @@
         </select>
     </div>
 
+    {{-- Actividad para escolar (APA): visible solo en los semestres configurados. --}}
     <div id="campo-apa" class="form-campo" @if (! $mostrarApa) style="display: none;" @endif>
         <label for="actividad_escolar_apa">Actividad para escolar (APA)</label>
         <input type="text" id="actividad_escolar_apa" name="actividad_escolar_apa"
@@ -74,11 +88,13 @@
                maxlength="120" placeholder="Ej. Deportes, arte, tecnología">
     </div>
 
+    {{-- Promedio general en escala de 0 a 10. --}}
     <div class="form-campo">
         <label for="promedio_general">Promedio general</label>
         <input type="number" id="promedio_general" name="promedio_general" value="{{ old('promedio_general', $alumno->promedio_general ?? '') }}" min="0" max="10" step="0.01">
     </div>
 
+    {{-- Datos personales: nombre y apellidos obligatorios; CURP y correo opcionales. --}}
     <div class="form-separador">Datos personales</div>
 
     <div class="form-campo">
@@ -106,6 +122,7 @@
         <input type="email" id="correo" name="correo" value="{{ old('correo', $alumno->correo ?? '') }}" maxlength="120">
     </div>
 
+    {{-- Rutas de documentos digitales (acta y boleta); no son obligatorias. --}}
     @include('components.ruta-archivo', [
         'id' => 'acta_nacimiento_ruta',
         'name' => 'acta_nacimiento_ruta',
@@ -124,6 +141,8 @@
         'requerido' => false,
     ])
 
+    {{-- Datos de acceso: usuario con patrón alfanumérico y contraseña de al menos 8 caracteres.
+         En edición la contraseña es opcional; en alta es obligatoria. --}}
     <div class="form-separador">Datos de acceso</div>
 
     <div class="form-campo">
@@ -141,6 +160,7 @@
         <input type="password" id="password_confirmation" name="password_confirmation" {{ isset($alumno) ? '' : 'required' }} minlength="8" autocomplete="new-password">
     </div>
 
+    {{-- Cuenta activa: solo en edición. Refleja la baja lógica del usuario del alumno. --}}
     @if (isset($alumno))
         <div class="form-campo" style="grid-column: 1 / -1;">
             <label class="form-campo-check">
@@ -151,6 +171,8 @@
     @endif
 </div>
 
+{{-- Lógica de apoyo en el navegador: filtra los grupos del semestre/área elegidos
+     y muestra u oculta los campos condicionales según la configuración del servidor. --}}
 <script>
     (function () {
         const semestre = document.getElementById('id_semestre');

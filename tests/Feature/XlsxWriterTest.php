@@ -8,6 +8,12 @@ use ZipArchive;
 
 class XlsxWriterTest extends TestCase
 {
+    /**
+     * Caso de prueba: Escribe numeros como valores numericos y configura impresion.
+     *
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+     * mediante aserciones HTTP, de base de datos o de salida.
+     */
     public function test_escribe_numeros_como_valores_numericos_y_configura_impresion(): void
     {
         $ruta = tempnam(sys_get_temp_dir(), 'xlsx_');
@@ -52,6 +58,18 @@ class XlsxWriterTest extends TestCase
             }
         }
     }
+
+    /**
+
+     * Caso de prueba: Toma la configuracion de pagina de la plantilla base si existe.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_toma_la_configuracion_de_pagina_de_la_plantilla_base_si_existe(): void
     {

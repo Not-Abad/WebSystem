@@ -8,6 +8,9 @@ use ZipArchive;
 /**
  * Escritor mínimo de archivos .xlsx (OOXML) sin dependencias externas.
  * Soporta varias hojas, celdas de texto/número, estilos básicos y celdas combinadas.
+ *
+ * Su responsabilidad es armar el paquete ZIP con los XML que exige Excel,
+ * opcionalmente reutilizando la configuración de impresión de una plantilla.
  */
 class XlsxWriter
 {
@@ -23,17 +26,34 @@ class XlsxWriter
     /** @var array<string, string> */
     private array $configuracionPlantilla = [];
 
+    /**
+     * Construye una celda de texto para una hoja.
+     *
+     * @param  string|null  $valor  Contenido; null se guarda como cadena vacía.
+     * @param  int  $estilo  Índice de estilo definido en styles().
+     * @return array<string, mixed>
+     */
     public static function texto(?string $valor, int $estilo = 0): array
     {
         return ['tipo' => 'texto', 'valor' => $valor ?? '', 'estilo' => $estilo];
     }
 
+    /**
+     * Construye una celda numérica para una hoja.
+     *
+     * @param  int|float|null  $valor  Número a escribir; null deja la celda vacía.
+     * @param  int  $estilo  Índice de estilo definido en styles().
+     * @return array<string, mixed>
+     */
     public static function numero(int|float|null $valor, int $estilo = 0): array
     {
         return ['tipo' => 'numero', 'valor' => $valor, 'estilo' => $estilo];
     }
 
     /**
+     * Agrega una hoja al libro y devuelve la instancia para encadenar llamadas.
+     *
+     * @param string $nombre Nombre visible de la hoja.
      * @param array<int, array<int, mixed>> $filas
      * @param array<int, string> $combinaciones Ej. ['A1:H1']
      * @param array<int, int> $anchos Ancho por columna, empezando en la A.
@@ -46,6 +66,7 @@ class XlsxWriter
         array $anchos = [],
         array $opciones = []
     ): self {
+        // Excel limita el nombre de hoja a 31 caracteres y prohíbe ciertos símbolos.
         $this->hojas[] = [
             'nombre' => mb_substr(preg_replace('/[\\\\\/*?:\[\]]/', '', $nombre) ?: 'Hoja', 0, 31),
             'filas' => $filas,
@@ -68,8 +89,17 @@ class XlsxWriter
         return $this;
     }
 
+    /**
+     * Escribe el libro completo en disco y devuelve su tamaño en bytes.
+     *
+     * @param  string  $rutaAbsoluta  Ruta destino del archivo .xlsx.
+     * @return int  Tamaño del archivo generado.
+     *
+     * @throws RuntimeException  Si no se puede crear el directorio o el ZIP.
+     */
     public function guardar(string $rutaAbsoluta): int
     {
+        // Se leen una sola vez los ajustes de impresión de la plantilla opcional.
         $this->configuracionPlantilla = $this->leerConfiguracionPlantilla();
 
         $directorio = dirname($rutaAbsoluta);
@@ -82,6 +112,7 @@ class XlsxWriter
             throw new RuntimeException('No se pudo crear el archivo XLSX.');
         }
 
+        // Estructura mínima del paquete OOXML que Excel espera encontrar.
         $zip->addFromString('[Content_Types].xml', $this->contentTypes());
         $zip->addFromString('_rels/.rels', $this->raizRels());
         $zip->addFromString('xl/workbook.xml', $this->workbook());
@@ -151,6 +182,10 @@ class XlsxWriter
             .'<Relationships xmlns="'.self::NS_PACKAGE_REL.'">'.$relaciones.'</Relationships>';
     }
 
+    /**
+     * Define fuentes, rellenos, bordes y formatos de celda.
+     * El orden de <cellXfs> importa: los índices son los que usan las celdas.
+     */
     private function styles(): string
     {
         $borde = '<left style="thin"><color rgb="FFB0B7C3"/></left>'
@@ -198,6 +233,8 @@ class XlsxWriter
     }
 
     /**
+     * Genera el XML de una hoja: filas, columnas, combinaciones e impresión.
+     *
      * @param array<string, mixed> $hoja
      */
     private function hojaXml(array $hoja): string
@@ -252,6 +289,7 @@ class XlsxWriter
             ? '<sheetPr><pageSetUpPr fitToPage="1"/></sheetPr>'
             : '';
 
+        // Si la plantilla define impresión, se respeta; si no, se arma con las opciones.
         $printOptions = $this->configuracionPlantilla['printOptions'] ?? null;
         if (! $printOptions && ! empty($impresion['centrar_horizontal'])) {
             $printOptions = '<printOptions horizontalCentered="1"/>';
@@ -304,7 +342,11 @@ class XlsxWriter
         return ' '.$nombre.'="'.(float) $valor.'"';
     }
 
-    /** @return array<string, string> */
+    /**
+     * Extrae de la primera hoja de la plantilla los nodos de impresión.
+     *
+     * @return array<string, string> XML de printOptions, pageMargins y pageSetup.
+     */
     private function leerConfiguracionPlantilla(): array
     {
         if (! $this->plantilla) {
@@ -332,6 +374,9 @@ class XlsxWriter
         return $configuracion;
     }
 
+    /**
+     * Serializa una celda; los valores escalares se convierten al tipo adecuado.
+     */
     private function celdaXml(string $referencia, mixed $celda): string
     {
         if (! is_array($celda)) {
@@ -354,6 +399,9 @@ class XlsxWriter
             .'</t></is></c>';
     }
 
+    /**
+     * Convierte un número de columna a su letra (1 = A, 27 = AA).
+     */
     private function columna(int $numero): string
     {
         $columna = '';

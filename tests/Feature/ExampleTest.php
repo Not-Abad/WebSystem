@@ -10,7 +10,9 @@ class ExampleTest extends TestCase
     use RefreshDatabase;
 
     /**
-     * A basic test example.
+     * Escenario: petición GET a la raíz de la aplicación.
+     * Preparación: base de datos limpia con migraciones.
+     * Comprueba: la página de inicio responde con estado 200.
      */
     public function test_the_application_returns_a_successful_response(): void
     {

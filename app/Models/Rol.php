@@ -4,6 +4,12 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
+/**
+ * Cat?logo de roles del sistema.
+ *
+ * Define los roles base (SuperUsuario, Administrador, Docente, Alumno,
+ * Tutor) usados por autorizaci?n y por el panel principal.
+ */
 class Rol extends Model
 {
     public const SUPERUSUARIO = 1;

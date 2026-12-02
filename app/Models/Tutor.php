@@ -2,6 +2,12 @@
 
 namespace App\Models;
 
+/**
+ * Perfil de tutor.
+ *
+ * Se vincula con usuarios de rol Tutor y con alumnos mediante la tabla
+ * pivote alumno_tutores, que es la fuente de verdad de la tutor?a.
+ */
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;

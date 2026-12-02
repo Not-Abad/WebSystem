@@ -14,12 +14,26 @@ use App\Support\CalificacionService;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 
+/**
+ * Seguimiento académico de los alumnos vinculados al tutor autenticado.
+ *
+ * Responsabilidad: listar y buscar a sus alumnos, mostrar su expediente, kardex
+ * y el detalle de cada materia. Toda consulta se limita a los alumnos con
+ * vinculación vigente con el tutor en sesión.
+ */
 class AlumnosController extends Controller
 {
+    /** El servicio de vinculación centraliza la regla tutor-alumno (pivote). */
     public function __construct(private readonly TutorVinculacionService $vinculacion)
     {
     }
 
+    /**
+     * Obtiene el tutor del usuario en sesión.
+     *
+     * Un usuario sin perfil de tutor no puede operar este módulo, por eso se
+     * responde 403 en lugar de continuar con valores nulos.
+     */
     private function tutorAutenticado(): Tutor
     {
         $tutor = Auth::user()?->tutor;
@@ -31,6 +45,11 @@ class AlumnosController extends Controller
         return $tutor;
     }
 
+    /**
+     * Verifica que el tutor tenga vinculado al alumno solicitado.
+     *
+     * Se responde 404 (no 403) para no revelar la existencia de alumnos ajenos.
+     */
     private function alumnoAutorizado(Alumno $alumno, Tutor $tutor): Alumno
     {
         abort_unless($this->vinculacion->estaVinculado($alumno, $tutor), 404);
@@ -38,12 +57,23 @@ class AlumnosController extends Controller
         return $alumno;
     }
 
+    /**
+     * Lista los alumnos vinculados al tutor, con búsqueda opcional.
+     *
+     * Recibe la petición con el parámetro "q". Busca por nombre, apellidos,
+     * correo o CURP y paginado de 20 en 20. Devuelve la vista del listado.
+     */
     public function index(Request $request)
     {
         $tutor = $this->tutorAutenticado();
         $busqueda = trim((string) $request->input('q', ''));
+
+        // Se escapan los comodines de LIKE para que el texto del usuario se trate
+        // como literal y no altere el patrón de búsqueda.
         $like = '%'.addcslashes($busqueda, '%_\\').'%';
 
+        // whereHas restringe el listado a los alumnos con vinculación real con el
+        // tutor, evitando exponer expedientes de otros.
         $alumnos = Alumno::whereHas('tutores', function ($query) use ($tutor) {
                 $query->where('tutores.id_tutor', $tutor->id_tutor);
             })
@@ -72,6 +102,12 @@ class AlumnosController extends Controller
         ]);
     }
 
+    /**
+     * Muestra el expediente básico del alumno y sus clases activas.
+     *
+     * Valida la vinculación antes de cargar nada. Devuelve la vista con el alumno
+     * y las clases vigentes de su grupo.
+     */
     public function show(Alumno $alumno)
     {
         $tutor = $this->tutorAutenticado();
@@ -100,6 +136,12 @@ class AlumnosController extends Controller
         ]);
     }
 
+    /**
+     * Muestra el kardex del alumno con su retícula y recursamientos.
+     *
+     * Usa KardexService para armar la retícula y el promedio final. Devuelve la
+     * vista del kardex con ambos datos.
+     */
     public function kardex(Alumno $alumno, KardexService $kardex)
     {
         $tutor = $this->tutorAutenticado();

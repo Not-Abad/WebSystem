@@ -21,6 +21,12 @@ class DocentePerfilTest extends TestCase
         return User::where('username', 'docente.historia')->firstOrFail();
     }
 
+    /**
+     * Escenario: un docente consulta su perfil institucional.
+     * Preparación: usuario `docente.historia` cargado por el seeder demo.
+     * Comprueba: la vista "Mis datos" muestra nombre, CURP, RFC, correo, número de SEP y
+     * cédula, invita a subir imagen de perfil y no expone el hash de contraseña.
+     */
     public function test_docente_ve_sus_datos_institucionales_completos(): void
     {
         $usuario = $this->docente();
@@ -40,6 +46,11 @@ class DocentePerfilTest extends TestCase
             ->assertDontSee('password_hash');
     }
 
+    /**
+     * Escenario: un docente sube una imagen de perfil y luego abre su panel.
+     * Preparación: disco `public` simulado y un PNG mínimo válido como archivo falso.
+     * Comprueba: la ruta se guarda en el docente y en el disco, y el panel muestra la foto.
+     */
     public function test_docente_puede_subir_imagen_de_perfil_y_se_muestra_en_el_panel(): void
     {
         Storage::fake('public');
@@ -65,6 +76,11 @@ class DocentePerfilTest extends TestCase
             ->assertSee('panel-avatar-foto');
     }
 
+    /**
+     * Escenario: un docente intenta subir un archivo que no es imagen.
+     * Preparación: disco `public` simulado y un archivo de texto falso.
+     * Comprueba: la validación de `foto_perfil` falla y el docente queda sin foto asignada.
+     */
     public function test_rechaza_archivos_que_no_son_imagenes(): void
     {
         Storage::fake('public');
@@ -80,6 +96,11 @@ class DocentePerfilTest extends TestCase
         $this->assertNull($usuario->docente()->firstOrFail()->foto_perfil_ruta);
     }
 
+    /**
+     * Escenario: un usuario con rol alumno intenta entrar al perfil docente.
+     * Preparación: usuario `alumno.prueba` del seeder demo.
+     * Comprueba: el acceso se rechaza con 403 por restricción de rol.
+     */
     public function test_otros_roles_no_pueden_consultar_mis_datos(): void
     {
         $alumno = User::where('username', 'alumno.prueba')->firstOrFail();

@@ -1,6 +1,8 @@
 @extends('layouts.modulo')
 
+{-- Vista: resources/views/admin/alumnos/create.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
+    {{-- Alta de alumno: el formulario se comparte con la edición. --}}
     <a href="{{ route('admin.alumnos.index') }}" class="btn-volver">
         <i class="fas fa-arrow-left"></i> Volver a alumnos
     </a>
@@ -14,6 +16,7 @@
 
         <form method="POST" action="{{ route('admin.alumnos.store') }}">
             @csrf
+            {{-- Envía el alta al controlador; el parcial _form contiene los campos comunes. --}}
             @include('admin.alumnos._form')
 
             <div class="form-acciones">

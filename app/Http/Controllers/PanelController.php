@@ -4,8 +4,15 @@ namespace App\Http\Controllers;
 
 use Illuminate\Support\Facades\Auth;
 
+/**
+ * Panel principal después del inicio de sesión.
+ *
+ * Muestra los módulos disponibles según el rol del usuario autenticado.
+ * Las tarjetas solo enlazan a rutas a las que el rol tiene acceso.
+ */
 class PanelController extends Controller
 {
+    /** Iconos Font Awesome asociados a cada rol. */
     private const ICONOS = [
         'SuperUsuario' => 'fa-shield-halved',
         'Administrador' => 'fa-user-gear',

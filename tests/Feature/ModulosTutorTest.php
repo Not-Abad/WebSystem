@@ -21,6 +21,18 @@ class ModulosTutorTest extends TestCase
 
     protected $seeder = DemoDataSeeder::class;
 
+    /**
+
+     * Caso de prueba: Panel de tutor enlaza el seguimiento de sus alumnos.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_panel_de_tutor_enlaza_el_seguimiento_de_sus_alumnos(): void
     {
         $tutor = User::where('username', 'tutor.prueba')->firstOrFail();
@@ -31,6 +43,18 @@ class ModulosTutorTest extends TestCase
             ->assertSee(route('tutor.alumnos.index'))
             ->assertSee('Seguimiento académico');
     }
+
+    /**
+
+     * Caso de prueba: Hay varios tutores de prueba con alumnos asignados.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_hay_varios_tutores_de_prueba_con_alumnos_asignados(): void
     {
@@ -43,6 +67,18 @@ class ModulosTutorTest extends TestCase
         $tutorDemo = User::where('username', 'tutor.demo001')->firstOrFail();
         $this->assertSame(2, (int) $tutorDemo->tutor->alumnos()->count());
     }
+
+    /**
+
+     * Caso de prueba: Tutor solo ve a los alumnos bajo su tutela.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_tutor_solo_ve_a_los_alumnos_bajo_su_tutela(): void
     {
@@ -57,6 +93,18 @@ class ModulosTutorTest extends TestCase
             ->assertDontSee('Ana Sofía')
             ->assertDontSee('site-footer');
     }
+
+    /**
+
+     * Caso de prueba: Tutor no puede consultar expedientes de otros tutores.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_tutor_no_puede_consultar_expedientes_de_otros_tutores(): void
     {
@@ -77,6 +125,18 @@ class ModulosTutorTest extends TestCase
             ->assertForbidden();
     }
 
+    /**
+
+     * Caso de prueba: Tutor ve sus datos personales sin opcion de foto.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_tutor_ve_sus_datos_personales_sin_opcion_de_foto(): void
     {
         $usuario = User::where('username', 'tutor.prueba')->firstOrFail();
@@ -94,6 +154,18 @@ class ModulosTutorTest extends TestCase
             ->assertDontSee('Subir foto')
             ->assertDontSee('site-footer');
     }
+
+    /**
+
+     * Caso de prueba: Tutor ve materias criterios y calificaciones del alumno.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_tutor_ve_materias_criterios_y_calificaciones_del_alumno(): void
     {
@@ -173,6 +245,18 @@ class ModulosTutorTest extends TestCase
             ->assertSee('Calificación obtenida en el parcial');
     }
 
+    /**
+
+     * Caso de prueba: Tutor no puede ver materias de otro alumno ni de otro grupo.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_tutor_no_puede_ver_materias_de_otro_alumno_ni_de_otro_grupo(): void
     {
         $usuario = User::where('username', 'tutor.prueba')->firstOrFail();
@@ -188,6 +272,18 @@ class ModulosTutorTest extends TestCase
         $this->get(route('tutor.alumnos.materia', [$alumnoPropio, $claseAjena]))
             ->assertNotFound();
     }
+
+    /**
+
+     * Caso de prueba: Administrador puede vincular y desasignar alumnos desde tutores.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_administrador_puede_vincular_y_desasignar_alumnos_desde_tutores(): void
     {
@@ -237,6 +333,18 @@ class ModulosTutorTest extends TestCase
         ]);
     }
 
+    /**
+
+     * Caso de prueba: Busqueda rapida de alumnos para vincular.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_busqueda_rapida_de_alumnos_para_vincular(): void
     {
         $admin = User::where('username', 'admin.escolar')->firstOrFail();
@@ -261,6 +369,18 @@ class ModulosTutorTest extends TestCase
             'id_tutor' => $tutor->id_tutor,
         ]);
     }
+
+    /**
+
+     * Caso de prueba: No se puede desasignar un alumno de otro tutor.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_no_se_puede_desasignar_un_alumno_de_otro_tutor(): void
     {

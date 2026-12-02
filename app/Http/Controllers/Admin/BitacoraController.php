@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * Consulta y exportaci?n de la bit?cora de auditor?a.
+ *
+ * Solo la usa el SuperUsuario. Permite filtrar eventos por tabla, acci?n,
+ * usuario, fechas y texto, y exportarlos a CSV.
+ */
 use App\Http\Controllers\Controller;
 use App\Models\BitacoraAuditoria;
 use App\Models\User;

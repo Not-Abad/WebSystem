@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * M?dulo de seguridad de accesos para SuperUsuario.
+ *
+ * Consulta cuentas, intentos fallidos y bloqueos temporales; permite
+ * desbloquear cuentas y revisar su estado de acceso.
+ */
 use App\Http\Controllers\Controller;
 use App\Models\BitacoraAuditoria;
 use App\Models\Rol;

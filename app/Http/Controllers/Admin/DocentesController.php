@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * CRUD de docentes desde el m?dulo de administrador.
+ *
+ * Administra el perfil acad?mico/laboral del docente y su cuenta de usuario,
+ * con validaciones de CURP/RFC/correo y registro en bit?cora.
+ */
 use App\Http\Controllers\Controller;
 use App\Models\AreaPropedeutica;
 use App\Models\Capacitacion;

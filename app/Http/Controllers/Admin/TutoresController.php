@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * Gesti?n de tutores y vinculaci?n con alumnos.
+ *
+ * Administra cuentas de tutor y la asignaci?n de alumnos. El l?mite de
+ * 3 tutores por alumno se valida en la capa de servicio/pivote.
+ */
 use App\Http\Controllers\Controller;
 use App\Models\Alumno;
 use App\Models\Rol;

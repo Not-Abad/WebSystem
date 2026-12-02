@@ -10,16 +10,31 @@ use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\Hash;
 use Illuminate\Validation\ValidationException;
 
+/**
+ * Controla el inicio y cierre de sesión.
+ *
+ * Valida credenciales, aplica bloqueo temporal por intentos fallidos y
+ * registra en bitácora los accesos y fallos relevantes.
+ */
 class LoginController extends Controller
 {
+    /** Número máximo de intentos fallidos antes de bloquear la cuenta. */
     private const MAX_INTENTOS = 5;
+    /** Minutos que dura el bloqueo temporal tras exceder los intentos. */
     private const MINUTOS_BLOQUEO = 15;
 
+    /** Muestra el formulario de inicio de sesión. */
     public function showLoginForm()
     {
         return view('auth.login');
     }
 
+    /**
+     * Autentica al usuario.
+     *
+     * Verifica bloqueo temporal, credenciales, cuenta activa y rol asignado.
+     * Si el acceso es válido, reinicia intentos fallidos y regenera la sesión.
+     */
     public function login(Request $request)
     {
         $credentials = $request->validate([
@@ -84,6 +99,7 @@ class LoginController extends Controller
             ->with('status', 'Bienvenido al portal institucional.');
     }
 
+    /** Cierra la sesión actual, invalida CSRF y redirige al login. */
     public function logout(Request $request)
     {
         Auth::logout();
@@ -95,6 +111,12 @@ class LoginController extends Controller
             ->with('status', 'Cerraste sesión correctamente.');
     }
 
+    /**
+     * Registra un intento fallido de autenticación.
+     *
+     * Si el usuario existe, incrementa el contador y aplica bloqueo temporal
+     * al alcanzar el máximo configurado. También deja rastro en bitácora.
+     */
     private function registrarFallo(?User $usuario): void
     {
         if (! $usuario) {

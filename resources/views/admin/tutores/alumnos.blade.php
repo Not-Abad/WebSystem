@@ -1,5 +1,6 @@
 @extends('layouts.modulo')
 
+{-- Vista: resources/views/admin/tutores/alumnos.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
     <a href="{{ route('admin.tutores.index') }}" class="btn-volver">
         <i class="fas fa-arrow-left"></i> Volver a tutores

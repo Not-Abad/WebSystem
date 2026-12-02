@@ -1,5 +1,6 @@
 @extends('layouts.modulo')
 
+{-- Vista: resources/views/admin/portal/noticias.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('hero-actions')
     <a href="{{ route('admin.portal.noticias.crear') }}" class="btn-modulo btn-primario">
         <i class="fas fa-plus"></i> Nueva noticia

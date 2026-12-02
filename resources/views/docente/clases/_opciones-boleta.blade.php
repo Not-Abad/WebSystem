@@ -1,3 +1,4 @@
+{-- Vista: resources/views/docente/clases/_opciones-boleta.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @php
     $columnaActual = old('columna', $columnaBoletaSugerida);
     $periodoActual = old('periodo_escolar', $periodoBoleta);

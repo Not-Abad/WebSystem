@@ -60,6 +60,13 @@ class BoletaOficialTest extends TestCase
         return [$clase, $evaluacion];
     }
 
+    /**
+     * Escenario: un docente exporta la boleta oficial de una evaluación ya capturada.
+     * Preparación: se crean las tres evaluaciones del parcial, sus criterios (70/30) y
+     * se califica a todos los alumnos activos (80 y 90).
+     * Comprueba: la respuesta es un XLSX válido con la hoja "BOLETA parcial", las fórmulas
+     * de concatenación y los valores esperados en la columna oficial (AA), el apellido y el periodo.
+     */
     public function test_la_boleta_se_exporta_con_las_calificaciones_del_parcial(): void
     {
         $docente = $this->usuario('docente.historia');
@@ -112,6 +119,11 @@ class BoletaOficialTest extends TestCase
         }
     }
 
+    /**
+     * Escenario: se solicita la boleta con una columna fuera del rango permitido.
+     * Preparación: evaluación con criterios y calificaciones capturadas.
+     * Comprueba: la validación rechaza la columna "ZZ" con error en el campo `columna`.
+     */
     public function test_la_columna_de_la_boleta_debe_ser_valida(): void
     {
         $docente = $this->usuario('docente.historia');
@@ -122,11 +134,18 @@ class BoletaOficialTest extends TestCase
             ->assertSessionHasErrors('columna');
     }
 
+    /**
+     * Escenario: un docente intenta exportar la boleta de una clase ajena.
+     * Preparación: se localiza una clase asignada a otro docente y se asegura una
+     * evaluación del parcial 1 para esa clase.
+     * Comprueba: la petición responde 404 porque el docente no es dueño de la clase.
+     */
     public function test_un_docente_no_puede_exportar_la_clase_de_otro(): void
     {
         $docente = $this->usuario('docente.historia');
         [$clase] = $this->prepararEvaluacion($docente);
 
+        // Se toma una clase de otro docente para intentar usarla sin permiso.
         $idDocente = $docente->docente()->firstOrFail()->id_docente;
         $otra = Clase::where('id_docente', '!=', $idDocente)->firstOrFail();
         $evaluacion = \App\Models\Evaluacion::firstOrCreate(

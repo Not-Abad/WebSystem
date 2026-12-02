@@ -1,5 +1,6 @@
 @extends('layouts.modulo')
 
+{-- Vista: resources/views/admin/catalogos/materia-form.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
     <a href="{{ route('admin.catalogos.materias.plan', $plan) }}" class="btn-volver">
         <i class="fas fa-arrow-left"></i> Volver a materias del plan

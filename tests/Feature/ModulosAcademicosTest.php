@@ -53,6 +53,13 @@ class ModulosAcademicosTest extends TestCase
         ]);
     }
 
+    /**
+     * Escenario: alta de un plan de estudios nuevo y de una materia en uno de sus semestres.
+     * Preparación: administrador autenticado; se crea el plan `DGB-2026` y una materia de
+     * 3.er semestre con 5 horas.
+     * Comprueba: ambos registros se guardan con sus atributos por defecto (tronco común en 0,
+     * sin capacitación ni área), la bitácora registra las altas y la materia se ve en su semestre.
+     */
     public function test_administrador_puede_dar_de_alta_un_plan_y_sus_materias_por_semestre(): void
     {
         $this->actingAs($this->administrador());
@@ -107,6 +114,12 @@ class ModulosAcademicosTest extends TestCase
             ->assertDontSee('site-footer');
     }
 
+    /**
+     * Escenario: alta de materia marcada como capacitación.
+     * Preparación: se intenta guardar sin `id_capacitacion` y después con la capacitación 1.
+     * Comprueba: sin capacitación la validación falla; con ella se crea la materia dejando
+     * el área propedéutica vacía.
+     */
     public function test_materia_de_tipo_capacitacion_requiere_capacitacion(): void
     {
         $this->actingAs($this->administrador());
@@ -141,6 +154,11 @@ class ModulosAcademicosTest extends TestCase
         ]);
     }
 
+    /**
+     * Escenario: alta de materia propedéutica para 5.° semestre.
+     * Preparación: se envía primero sin `id_area_propedeutica` y luego con el área 2.
+     * Comprueba: sin área la validación falla; con área se guarda como no tronco común.
+     */
     public function test_materia_de_quinto_semestre_requiere_area_o_ser_tronco_comun(): void
     {
         $this->actingAs($this->administrador());
@@ -171,6 +189,14 @@ class ModulosAcademicosTest extends TestCase
         ]);
     }
 
+    /**
+     * Escenario: alta de grupos por plan, semestre y área, sin periodo académico.
+     * Preparación: se crea un grupo de 3.er semestre y se prueban casos inválidos: nombre
+     * duplicado, fecha de conclusión faltante o pasada, y 5.° semestre sin área.
+     * Comprueba: el formulario exige fecha futura; los casos inválidos generan errores y no
+     * crean grupo; el grupo válido se guarda con auditoría, la etiqueta del área es correcta
+     * y la edición no muestra "Periodo académico".
+     */
     public function test_grupos_se_crean_por_plan_semestre_y_area_sin_periodo(): void
     {
         $this->actingAs($this->administrador());
@@ -256,6 +282,12 @@ class ModulosAcademicosTest extends TestCase
             ->assertDontSee('site-footer');
     }
 
+    /**
+     * Escenario: vista de horarios de un grupo de 3.er semestre.
+     * Preparación: administrador autenticado y consulta del plan 1 con el grupo 3.
+     * Comprueba: se listan solo las materias del semestre (no las de primer semestre), se
+     * muestran los recesos fijos de 20 y 10 minutos, la hora límite, celdas vacías y el salón.
+     */
     public function test_horario_muestra_materias_del_semestre_y_los_recesos_fijos(): void
     {
         $this->actingAs($this->administrador());
@@ -274,6 +306,12 @@ class ModulosAcademicosTest extends TestCase
             ->assertDontSee('site-footer');
     }
 
+    /**
+     * Escenario: selector de docentes dentro del horario.
+     * Preparación: consulta del horario del grupo 5.
+     * Comprueba: se muestra licenciatura, maestría, tope y carga actual del docente, sin
+     * exponer RFC ni CURP en la vista.
+     */
     public function test_selector_de_docentes_muestra_formacion_academica_y_carga(): void
     {
         $this->actingAs($this->administrador())
@@ -289,6 +327,11 @@ class ModulosAcademicosTest extends TestCase
             ->assertDontSee('site-footer');
     }
 
+    /**
+     * Escenario: un bloque ocupado en un grupo debe bloquear docente y salón en otro grupo.
+     * Preparación: se guarda una celda del lunes 15:00 en el grupo 3 y se abre el horario del grupo 9.
+     * Comprueba: el grupo 9 muestra esa celda como "Ocupado" y no expone el RFC del docente.
+     */
     public function test_horario_de_otro_grupo_bloquea_docente_y_salon_en_la_misma_hora(): void
     {
         $this->actingAs($this->administrador());
@@ -316,6 +359,13 @@ class ModulosAcademicosTest extends TestCase
             ->assertDontSee('site-footer');
     }
 
+    /**
+     * Escenario: la carga de un docente no debe exceder su tope semanal configurado.
+     * Preparación: se fija el tope del docente 2 en 1 hora y se intentan dos celdas; luego
+     * se sube el tope a 2 horas.
+     * Comprueba: con tope 1 el guardado falla en `celdas`; con tope 2 se guardan las dos
+     * celdas del grupo 1.
+     */
     public function test_horario_no_supera_el_tope_de_horas_semanales_del_docente(): void
     {
         $this->actingAs($this->administrador());
@@ -362,6 +412,13 @@ class ModulosAcademicosTest extends TestCase
         $this->assertSame(2, \App\Models\Horario::whereHas('clase', fn ($q) => $q->where('id_grupo', 1))->count());
     }
 
+    /**
+     * Escenario: guardar y después reemplazar una celda del horario.
+     * Preparación: se registra una celda del lunes con materia, docente y salón; luego se
+     * envía una nueva celda del martes para el mismo grupo.
+     * Comprueba: la primera celda crea horario y clase con sus datos, la vista los muestra;
+     * al guardar la segunda, la celda del lunes desaparece solo para ese grupo.
+     */
     public function test_horario_guarda_y_actualiza_celdas_con_materia_docente_y_salon(): void
     {
         $this->actingAs($this->administrador());
@@ -430,6 +487,11 @@ class ModulosAcademicosTest extends TestCase
             ->count());
     }
 
+    /**
+     * Escenario: una misma materia con dos docentes distintos en el horario del grupo.
+     * Preparación: dos celdas de LIT-203 en días distintos, con docentes 1 y 2.
+     * Comprueba: la validación rechaza el guardado con error en `celdas`.
+     */
     public function test_horario_no_permite_dos_docentes_para_la_misma_materia(): void
     {
         $this->actingAs($this->administrador());
@@ -460,6 +522,13 @@ class ModulosAcademicosTest extends TestCase
         ])->assertSessionHasErrors('celdas');
     }
 
+    /**
+     * Escenario: reglas de validación de una celda de horario.
+     * Preparación: celda base del lunes con docente 1 y salón 1; se prueba una materia de
+     * otro semestre, un guardado válido, el mismo bloque en otro grupo y sin cambiar el salón.
+     * Comprueba: materia de otro semestre falla en `id_materia`; la celda válida se guarda;
+     * el docente ya ocupado falla en `id_docente` y el salón ocupado falla en `id_salon`.
+     */
     public function test_horario_rechaza_materia_de_otro_semestre_docente_solapado_y_salon_ocupado(): void
     {
         $this->actingAs($this->administrador());
@@ -501,6 +570,14 @@ class ModulosAcademicosTest extends TestCase
         ])->assertSessionHasErrors('celdas.0.id_salon');
     }
 
+    /**
+     * Escenario: un grupo de área propedéutica (5.° semestre) solo puede usar materias de su
+     * área o de tronco común.
+     * Preparación: grupo 5 del área de Humanidades; se prueban una materia de otra área, una
+     * del área y una de tronco común.
+     * Comprueba: la vista lista Humanidades y tronco común pero no otra área; la materia ajena
+     * falla en `id_materia`, y las del área y tronco común se guardan.
+     */
     public function test_horario_de_area_solo_usa_materias_del_area_y_tronco_comun(): void
     {
         $this->actingAs($this->administrador());
@@ -545,6 +622,12 @@ class ModulosAcademicosTest extends TestCase
         ])->assertRedirect(route('admin.horarios.index', ['id_plan' => 1, 'id_grupo' => $grupo->id_grupo]));
     }
 
+    /**
+     * Escenario: una materia no puede ocupar más bloques que sus horas semanales.
+     * Preparación: se generan siete bloques del lunes para HUM-305 en el grupo 5.
+     * Comprueba: con siete bloques falla la validación; con seis se guarda y quedan seis
+     * registros de horario para el grupo.
+     */
     public function test_horario_no_supera_el_tope_de_horas_semana_de_la_materia(): void
     {
         $this->actingAs($this->administrador());
@@ -584,6 +667,12 @@ class ModulosAcademicosTest extends TestCase
         $this->assertSame(6, \App\Models\Horario::whereHas('clase', fn ($q) => $q->where('id_grupo', 5))->count());
     }
 
+    /**
+     * Escenario: un grupo sin alumnos puede usar un salón con capacidad menor a su cupo.
+     * Preparación: se inserta un grupo con cupo 45 y sin alumnos; se envía una celda en el
+     * salón 5, cuya capacidad (35) es menor al cupo.
+     * Comprueba: la vista indica que no hay alumnos activos y el horario se guarda sin error.
+     */
     public function test_salon_puede_tener_menos_capacidad_que_el_cupo_si_el_grupo_no_tiene_alumnos(): void
     {
         $this->actingAs($this->administrador());
@@ -630,6 +719,11 @@ class ModulosAcademicosTest extends TestCase
         ]);
     }
 
+    /**
+     * Escenario: la capacidad del salón sí se valida contra los alumnos activos del grupo.
+     * Preparación: se agregan dos alumnos al grupo 3 y se crea un salón con capacidad 1.
+     * Comprueba: el guardado falla en `id_salon` y la vista del horario informa los alumnos activos.
+     */
     public function test_salon_si_valida_capacidad_contra_los_alumnos_activos_del_grupo(): void
     {
         $this->actingAs($this->administrador());
@@ -665,6 +759,12 @@ class ModulosAcademicosTest extends TestCase
             ->assertSee('Alumnos activos');
     }
 
+    /**
+     * Escenario: ciclo de alta, edición y baja lógica de un salón.
+     * Preparación: administrador autenticado; se crea el salón `D-301` y luego se actualiza.
+     * Comprueba: el alta se guarda con auditoría, la edición cambia clave y capacidad, y la
+     * baja deja el salón con `is_active = 0` sin borrarlo.
+     */
     public function test_administrador_puede_gestionar_salones_y_se_registra_en_bitacora(): void
     {
         $this->actingAs($this->administrador());

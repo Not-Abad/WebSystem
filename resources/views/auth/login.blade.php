@@ -1,3 +1,5 @@
+{{-- Página de inicio de sesión: panel visual decorativo y formulario de credenciales. --}}
+{{-- No requiere datos del controlador; usa errores de validación y session('status'). --}}
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -35,11 +37,13 @@
         <section class="login-form-side">
             <div class="login-card">
 
+                {{-- Encabezado del formulario de acceso. --}}
                 <div class="login-card-header">
                     <h2>Iniciar sesión</h2>
                     <p>Ingresa tus credenciales para continuar.</p>
                 </div>
 
+                {{-- Errores de validación (por ejemplo, credenciales incorrectas). --}}
                 @if ($errors->any())
                     <div class="alerta alerta-error" role="alert">
                         <i class="fas fa-circle-exclamation"></i>

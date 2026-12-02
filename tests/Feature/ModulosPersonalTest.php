@@ -15,6 +15,18 @@ class ModulosPersonalTest extends TestCase
 
     protected $seeder = DemoDataSeeder::class;
 
+    /**
+
+     * Caso de prueba: Panel de superusuario enlaza los modulos ya implementados.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_panel_de_superusuario_enlaza_los_modulos_ya_implementados(): void
     {
         $super = User::where('username', 'superadmin')->firstOrFail();
@@ -28,6 +40,18 @@ class ModulosPersonalTest extends TestCase
             ->assertSee('Acceder al módulo')
             ->assertDontSee('Próximamente');
     }
+
+    /**
+
+     * Caso de prueba: Los modulos de superusuario no muestran el pie de pagina.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_los_modulos_de_superusuario_no_muestran_el_pie_de_pagina(): void
     {
@@ -50,6 +74,18 @@ class ModulosPersonalTest extends TestCase
             ->assertDontSee('Ubicación');
     }
 
+    /**
+
+     * Caso de prueba: Control de personal no mezcla tutores con docentes.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_control_de_personal_no_mezcla_tutores_con_docentes(): void
     {
         $super = User::where('username', 'superadmin')->firstOrFail();
@@ -67,6 +103,18 @@ class ModulosPersonalTest extends TestCase
         $this->assertStringNotContainsString('Tutores registrados', $contenido);
         $this->assertStringContainsString('docente.historia', $contenido);
     }
+
+    /**
+
+     * Caso de prueba: Formularios de personal incluyen el perfil docente.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_formularios_de_personal_incluyen_el_perfil_docente(): void
     {
@@ -96,6 +144,18 @@ class ModulosPersonalTest extends TestCase
             ->assertSee('Número de personal (SEP)')
             ->assertSee('Cédula profesional');
     }
+
+    /**
+
+     * Caso de prueba: Superusuario puede crear administrador y queda en bitacora.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_superusuario_puede_crear_administrador_y_queda_en_bitacora(): void
     {
@@ -136,6 +196,18 @@ class ModulosPersonalTest extends TestCase
             'descripcion' => 'Alta de Administrador: Prueba Apellido (admin.nuevo).',
         ]);
     }
+
+    /**
+
+     * Caso de prueba: Superusuario puede editar y dar de baja logica.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_superusuario_puede_editar_y_dar_de_baja_logica(): void
     {
@@ -187,6 +259,18 @@ class ModulosPersonalTest extends TestCase
         ]);
     }
 
+    /**
+
+     * Caso de prueba: Usuario con otro rol no puede acceder a los modulos.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_usuario_con_otro_rol_no_puede_acceder_a_los_modulos(): void
     {
         $docente = User::where('username', 'docente.prueba')->firstOrFail();
@@ -202,6 +286,18 @@ class ModulosPersonalTest extends TestCase
             ->assertForbidden();
     }
 
+    /**
+
+     * Caso de prueba: Bitacora se puede filtrar y exportar.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_bitacora_se_puede_filtrar_y_exportar(): void
     {
         $super = User::where('username', 'superadmin')->firstOrFail();
@@ -216,6 +312,18 @@ class ModulosPersonalTest extends TestCase
             ->assertOk()
             ->assertHeader('Content-Type', 'text/csv; charset=UTF-8');
     }
+
+    /**
+
+     * Caso de prueba: No se acepta un usuario con intento de inyeccion.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_no_se_acepta_un_usuario_con_intento_de_inyeccion(): void
     {
@@ -238,6 +346,18 @@ class ModulosPersonalTest extends TestCase
 
         $this->assertDatabaseMissing('usuarios', ['username' => $usuarioMalicioso]);
     }
+
+    /**
+
+     * Caso de prueba: Seguridad puede desbloquear y reiniciar intentos.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_seguridad_puede_desbloquear_y_reiniciar_intentos(): void
     {
@@ -287,6 +407,18 @@ class ModulosPersonalTest extends TestCase
         ]);
     }
 
+    /**
+
+     * Caso de prueba: Seguridad puede suspender y activar cuenta.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_seguridad_puede_suspender_y_activar_cuenta(): void
     {
         $super = User::where('username', 'superadmin')->firstOrFail();
@@ -329,6 +461,18 @@ class ModulosPersonalTest extends TestCase
             'id_registro_afectado' => $usuario->id_usuario,
         ]);
     }
+
+    /**
+
+     * Caso de prueba: Seguridad no permite modificar la propia cuenta.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_seguridad_no_permite_modificar_la_propia_cuenta(): void
     {

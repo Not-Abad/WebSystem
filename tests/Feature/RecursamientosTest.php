@@ -108,6 +108,18 @@ class RecursamientosTest extends TestCase
         ]);
     }
 
+    /**
+
+     * Caso de prueba: Vencer grupo con promedio menor a seis abre r1.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_vencer_grupo_con_promedio_menor_a_seis_abre_r1(): void
     {
         $grupo = Grupo::create([
@@ -143,6 +155,18 @@ class RecursamientosTest extends TestCase
         $this->assertSame(EstadoAlumno::REINSCRIPCION, (int) $alumno->id_estado_alumno);
     }
 
+    /**
+
+     * Caso de prueba: R1 se aprueba con seis y el kardex queda aprobado.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_r1_se_aprueba_con_seis_y_el_kardex_queda_aprobado(): void
     {
         $alumno = $this->crearAlumno('alumno.r1.aprobado');
@@ -161,6 +185,18 @@ class RecursamientosTest extends TestCase
         ]);
         $this->assertSame(0, Recursamiento::where('id_alumno', $alumno->id_alumno)->where('ronda', 2)->count());
     }
+
+    /**
+
+     * Caso de prueba: R1 reprobado pasa a r2 y r2 tiene tope de ochenta.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_r1_reprobado_pasa_a_r2_y_r2_tiene_tope_de_ochenta(): void
     {
@@ -190,6 +226,18 @@ class RecursamientosTest extends TestCase
         $this->assertSame(8.0, $r2->calificacion_final);
     }
 
+    /**
+
+     * Caso de prueba: Reprobar r4 da de baja temporal al alumno.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_reprobar_r4_da_de_baja_temporal_al_alumno(): void
     {
         $alumno = $this->crearAlumno('alumno.r4.reprobado');
@@ -207,6 +255,18 @@ class RecursamientosTest extends TestCase
         $this->assertSame(EstadoAlumno::BAJA_TEMPORAL, (int) $alumno->id_estado_alumno);
         $this->assertFalse((bool) $alumno->usuario->is_active);
     }
+
+    /**
+
+     * Caso de prueba: Docente ve sus r y no puede calificar otro.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_docente_ve_sus_r_y_no_puede_calificar_otro(): void
     {
@@ -233,6 +293,18 @@ class RecursamientosTest extends TestCase
             ->assertNotFound();
     }
 
+    /**
+
+     * Caso de prueba: Filtro todos muestra todos los estatus en una sola tabla.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_filtro_todos_muestra_todos_los_estatus_en_una_sola_tabla(): void
     {
         $docente = User::where('username', 'docente.prueba')->firstOrFail();
@@ -255,6 +327,18 @@ class RecursamientosTest extends TestCase
         $this->assertStringContainsString('R3 (5.20)', $html);
     }
 
+    /**
+
+     * Caso de prueba: Busqueda de recursamientos por semestre alumno y grupo.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_busqueda_de_recursamientos_por_semestre_alumno_y_grupo(): void
     {
         $docente = User::where('username', 'docente.prueba')->firstOrFail();
@@ -275,6 +359,18 @@ class RecursamientosTest extends TestCase
             ->assertSee('Alumno R2 Demo')
             ->assertDontSee('Alumno R1 Demo');
     }
+
+    /**
+
+     * Caso de prueba: Modulo r muestra el grupo original del alumno.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_modulo_r_muestra_el_grupo_original_del_alumno(): void
     {
@@ -298,6 +394,18 @@ class RecursamientosTest extends TestCase
             ->assertSee('R1 (5.50)');
     }
 
+    /**
+
+     * Caso de prueba: Tutor ve kardex y recursamientos de sus alumnos.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_tutor_ve_kardex_y_recursamientos_de_sus_alumnos(): void
     {
         $tutor = User::where('username', 'tutor.prueba')->firstOrFail();
@@ -316,6 +424,18 @@ class RecursamientosTest extends TestCase
             ->get(route('tutor.alumnos.kardex', $alumno))
             ->assertNotFound();
     }
+
+    /**
+
+     * Caso de prueba: Un alumno no puede tener mas de tres tutores.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_un_alumno_no_puede_tener_mas_de_tres_tutores(): void
     {
@@ -339,6 +459,18 @@ class RecursamientosTest extends TestCase
         $this->assertSame(3, $alumno->tutores()->count());
         $this->assertSame(AlumnoTutor::MAXIMO_TUTORES_POR_ALUMNO, 3);
     }
+
+    /**
+
+     * Caso de prueba: Administrador no puede reinscribir alumno con r pendiente.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_administrador_no_puede_reinscribir_alumno_con_r_pendiente(): void
     {

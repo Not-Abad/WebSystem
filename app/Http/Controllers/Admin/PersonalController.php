@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * Control de personal para SuperUsuario.
+ *
+ * Alta, edici?n, baja/suspensi?n y reactivaci?n de cuentas de
+ * administradores y docentes, con bit?cora de auditor?a.
+ */
 use App\Http\Controllers\Controller;
 use App\Models\Administrador;
 use App\Models\AreaPropedeutica;

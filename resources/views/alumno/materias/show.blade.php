@@ -1,7 +1,9 @@
 @extends('layouts.modulo')
 
+{-- Vista: resources/views/alumno/materias/show.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
 @php
+    // Datos base de la clase, el docente y la materia para el encabezado y el detalle.
     $materia = $clase->materia;
     $docente = $clase->docente;
     $nombreDocente = $clase->docenteNombre() ?: 'Docente por asignar';
@@ -17,6 +19,7 @@
         </a>
     </div>
 
+    {{-- Ficha general: docente, correo, semestre, plan, tipo y descarga del programa. --}}
     <div class="docente-detalle">
         <div>
             <span>Docente</span>
@@ -48,6 +51,7 @@
         </div>
     </div>
 
+    {{-- Descripción, objetivo y horarios publicados de la materia. --}}
     <div class="alumno-descripcion">
         <h3><i class="fas fa-align-left"></i> Descripción de la materia</h3>
         <p>{{ $materia->descripcion ?: 'La materia no tiene una descripción registrada.' }}</p>
@@ -75,8 +79,10 @@
         </div>
     </div>
 
+    {{-- Criterios y calificaciones por parcial; solo se muestran notas si el alumno aceptó los criterios. --}}
     @forelse ($parciales as $parcial)
         @php
+            // Evaluación del parcial y su lista de criterios publicados por el docente.
             $evaluacion = $parcial['evaluacion'];
             $criterios = $parcial['criterios'];
         @endphp

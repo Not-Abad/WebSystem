@@ -2,6 +2,12 @@
 
 namespace App\Services;
 
+/**
+ * Servicio del ciclo de recursamientos R1-R4.
+ *
+ * Abre la primera ronda, registra calificaciones, aplica topes por ronda,
+ * crea la siguiente ronda o marca baja temporal en R4 reprobado.
+ */
 use App\Models\Alumno;
 use App\Models\EstadoAlumno;
 use App\Models\KardexMateria;

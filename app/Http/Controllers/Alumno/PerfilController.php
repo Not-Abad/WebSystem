@@ -7,8 +7,19 @@ use App\Models\Alumno;
 use App\Models\EstadoAlumno;
 use Illuminate\Support\Facades\Auth;
 
+/**
+ * Perfil ("Mis datos") del alumno autenticado.
+ *
+ * Responsabilidad: cargar el expediente del alumno y sus relaciones escolares
+ * (grupo, plan, semestre, tutor) para mostrarlos en modo solo lectura.
+ */
 class PerfilController extends Controller
 {
+    /**
+     * Obtiene el alumno del usuario en sesión y valida que el expediente siga activo.
+     *
+     * Se niega el acceso a la baja definitiva porque el expediente ya está cerrado.
+     */
     private function alumno(): Alumno
     {
         $alumno = Auth::user()->alumno()->firstOrFail();
@@ -17,6 +28,12 @@ class PerfilController extends Controller
         return $alumno;
     }
 
+    /**
+     * Muestra los datos personales y escolares del alumno.
+     *
+     * Precarga las relaciones que pinta la vista y calcula las iniciales para el
+     * avatar. Devuelve la vista del perfil del alumno.
+     */
     public function index()
     {
         $alumno = $this->alumno()->load([
@@ -41,6 +58,11 @@ class PerfilController extends Controller
         ]);
     }
 
+    /**
+     * Construye las iniciales del nombre para el avatar.
+     *
+     * Toma las dos primeras palabras no vacías y usa solo su primera letra.
+     */
     private function iniciales(string $nombre): string
     {
         return collect(preg_split('/\s+/', trim($nombre)) ?: [])

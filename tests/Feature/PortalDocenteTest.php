@@ -41,6 +41,18 @@ class PortalDocenteTest extends TestCase
         return $clase;
     }
 
+    /**
+
+     * Caso de prueba: Las fechas guardadas dependen del tipo de evaluacion.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_las_fechas_guardadas_dependen_del_tipo_de_evaluacion(): void
     {
         $clase = Clase::findOrFail(1);
@@ -69,6 +81,18 @@ class PortalDocenteTest extends TestCase
         $this->assertSame('2027-03-10', $evaluaciones[3]->fecha_entrega_proyecto);
     }
 
+    /**
+
+     * Caso de prueba: El tipo de evaluacion exige solo su fecha correspondiente.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_el_tipo_de_evaluacion_exige_solo_su_fecha_correspondiente(): void
     {
         $clase = Clase::findOrFail(1);
@@ -85,6 +109,18 @@ class PortalDocenteTest extends TestCase
                 'evaluaciones.1.fecha_entrega_proyecto',
             ]);
     }
+
+    /**
+
+     * Caso de prueba: Rechaza fechas con anio de cinco digitos.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_rechaza_fechas_con_anio_de_cinco_digitos(): void
     {
@@ -103,6 +139,18 @@ class PortalDocenteTest extends TestCase
         $this->assertSame($antes, DB::table('evaluaciones')->where('id_clase', $clase->id_clase)->count());
         $this->assertDatabaseMissing('evaluaciones', ['fecha_examen' => '20026-11-28']);
     }
+
+    /**
+
+     * Caso de prueba: El formulario muestra solo las fechas del tipo seleccionado.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_el_formulario_muestra_solo_las_fechas_del_tipo_seleccionado(): void
     {
@@ -128,6 +176,18 @@ class PortalDocenteTest extends TestCase
         $this->assertStringContainsString('name="evaluaciones[0][fecha_examen]"', $html);
     }
 
+    /**
+
+     * Caso de prueba: Panel del docente enlaza sus modulos reales.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_panel_del_docente_enlaza_sus_modulos_reales(): void
     {
         $this->actingAs($this->usuario('docente.historia'))
@@ -141,6 +201,18 @@ class PortalDocenteTest extends TestCase
             ->assertDontSee('site-footer');
     }
 
+    /**
+
+     * Caso de prueba: Horario del docente solo muestra sus materias.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_horario_del_docente_solo_muestra_sus_materias(): void
     {
         $this->actingAs($this->usuario('docente.historia'))
@@ -152,6 +224,18 @@ class PortalDocenteTest extends TestCase
             ->assertSee('Viernes')
             ->assertDontSee('site-footer');
     }
+
+    /**
+
+     * Caso de prueba: La clase muestra materia grupo alumnos y bloque elegido.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_la_clase_muestra_materia_grupo_alumnos_y_bloque_elegido(): void
     {
@@ -167,6 +251,18 @@ class PortalDocenteTest extends TestCase
             ->assertDontSee('site-footer');
     }
 
+    /**
+
+     * Caso de prueba: Otro docente no puede consultar la clase.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_otro_docente_no_puede_consultar_la_clase(): void
     {
         $clase = Clase::findOrFail(1);
@@ -175,6 +271,18 @@ class PortalDocenteTest extends TestCase
             ->get(route('docente.clases.show', $clase))
             ->assertNotFound();
     }
+
+    /**
+
+     * Caso de prueba: Registra la asistencia diaria del alumno de esa hora y materia.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_registra_la_asistencia_diaria_del_alumno_de_esa_hora_y_materia(): void
     {
@@ -207,6 +315,18 @@ class PortalDocenteTest extends TestCase
         ]);
     }
 
+    /**
+
+     * Caso de prueba: No se puede registrar asistencia de un alumno ajeno al grupo.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_no_se_puede_registrar_asistencia_de_un_alumno_ajeno_al_grupo(): void
     {
         $clase = Clase::findOrFail(1);
@@ -223,6 +343,18 @@ class PortalDocenteTest extends TestCase
 
         $this->assertDatabaseMissing('asistencias', ['id_clase' => 1, 'id_alumno' => 2]);
     }
+
+    /**
+
+     * Caso de prueba: Criterios son multiples y no pueden superar cien.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_criterios_son_multiples_y_no_pueden_superar_cien(): void
     {
@@ -277,6 +409,18 @@ class PortalDocenteTest extends TestCase
         ])->assertSessionHasErrors('criterios');
     }
 
+    /**
+
+     * Caso de prueba: El banco de criterios no pide fecha por evidencia.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_el_banco_de_criterios_no_pide_fecha_por_evidencia(): void
     {
         $docente = $this->usuario('docente.historia');
@@ -290,6 +434,18 @@ class PortalDocenteTest extends TestCase
             ->assertSee('Fecha de examen')
             ->assertSee('Fecha de entrega de proyecto');
     }
+
+    /**
+
+     * Caso de prueba: Docente ve quienes aceptaron y quienes no los criterios.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_docente_ve_quienes_aceptaron_y_quienes_no_los_criterios(): void
     {
@@ -338,6 +494,18 @@ class PortalDocenteTest extends TestCase
             ->assertOk()
             ->assertDontSee('Aceptación de criterios de evaluación');
     }
+
+    /**
+
+     * Caso de prueba: Calificaciones se calculan y el alumno puede consultarlas.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_calificaciones_se_calculan_y_el_alumno_puede_consultarlas(): void
     {
@@ -396,6 +564,18 @@ class PortalDocenteTest extends TestCase
             ->assertSee('8.30')
             ->assertDontSee('site-footer');
     }
+
+    /**
+
+     * Caso de prueba: Genera reinco excel y lo guarda en el gestor de archivos.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_genera_reinco_excel_y_lo_guarda_en_el_gestor_de_archivos(): void
     {
@@ -468,6 +648,18 @@ class PortalDocenteTest extends TestCase
         $this->get(route('docente.reinco.descargar', $exportacion))->assertOk();
     }
 
+    /**
+
+     * Caso de prueba: Dto reinco separa evaluacion de presentacion.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_dto_reinco_separa_evaluacion_de_presentacion(): void
     {
         $docente = $this->usuario('docente.historia');
@@ -501,6 +693,18 @@ class PortalDocenteTest extends TestCase
         $this->assertArrayHasKey('general', $datos->alumnos->first()->asistenciasPorParcial);
     }
 
+    /**
+
+     * Caso de prueba: Las opciones reinco aparecen una sola vez por evaluacion.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
+
     public function test_las_opciones_reinco_aparecen_una_sola_vez_por_evaluacion(): void
     {
         $docente = $this->usuario('docente.historia');
@@ -527,6 +731,18 @@ class PortalDocenteTest extends TestCase
         $this->assertSame(3, substr_count($html, 'name="formato_calificacion"'));
         $this->assertSame(6, substr_count($html, 'name="destino"'));
     }
+
+    /**
+
+     * Caso de prueba: Roles ajenos no pueden entrar al portal docente.
+
+     *
+
+     * Prepara el escenario necesario y verifica el comportamiento esperado
+
+     * mediante aserciones HTTP, de base de datos o de salida.
+
+     */
 
     public function test_roles_ajenos_no_pueden_entrar_al_portal_docente(): void
     {

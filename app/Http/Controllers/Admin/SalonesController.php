@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * Cat?logo de salones.
+ *
+ * Permite registrar espacios f?sicos con clave, capacidad y ubicaci?n;
+ * usa baja l?gica mediante is_active para conservar historial.
+ */
 use App\Http\Controllers\Controller;
 use App\Models\Salon;
 use App\Services\BitacoraService;

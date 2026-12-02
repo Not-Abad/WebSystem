@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * Administraci?n del contenido del portal p?blico.
+ *
+ * Gestiona noticias, documentos, galer?a y reportes financieros visibles
+ * en el sitio institucional, con validaci?n de fechas seguras.
+ */
 use App\Http\Controllers\Controller;
 use App\Models\Documento;
 use App\Models\ImagenGaleria;

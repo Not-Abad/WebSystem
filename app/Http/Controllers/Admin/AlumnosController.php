@@ -23,10 +23,24 @@ use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Validator;
 use Illuminate\Validation\Rule;
 
+/**
+ * Administración de expedientes de alumnos.
+ *
+ * Gestiona altas, ediciones, bajas definitivas y búsquedas de alumnos,
+ * sincronizando su cuenta de usuario, grupo, semestre y estatus escolar.
+ * Aplica reglas de avance académico, recursamientos pendientes y tutorías.
+ */
 class AlumnosController extends Controller
 {
+    /**
+     * Lista los alumnos con búsqueda por texto y filtros de estado y semestre.
+     *
+     * @param  Request  $request  Parámetros q, id_estado_alumno e id_semestre.
+     * @return \Illuminate\View\View
+     */
     public function index(Request $request)
     {
+        // Se escapan los comodines de LIKE para que la búsqueda sea literal.
         $busqueda = trim((string) $request->input('q', ''));
         $like = '%'.addcslashes($busqueda, '%_\\').'%';
 
@@ -59,6 +73,11 @@ class AlumnosController extends Controller
         ], $this->catalogos()));
     }
 
+    /**
+     * Muestra el formulario de alta de un alumno nuevo.
+     *
+     * @return \Illuminate\View\View
+     */
     public function create()
     {
         return view('admin.alumnos.create', array_merge([
@@ -69,12 +88,19 @@ class AlumnosController extends Controller
         ], $this->catalogos()));
     }
 
+    /**
+     * Crea la cuenta de usuario y el expediente del alumno en una transacción.
+     *
+     * @param  Request  $request  Datos del formulario de alumno.
+     * @return \Illuminate\Http\RedirectResponse
+     */
     public function store(Request $request)
     {
         Validator::make($request->all(), $this->rules($request), $this->mensajes())->validate();
 
         $datos = $this->datosAlumno($request);
 
+        // La cuenta y el perfil deben crearse juntos: si algo falla, no queda usuario huérfano.
         DB::transaction(function () use ($request, $datos) {
             $usuario = User::create([
                 'id_rol' => Rol::ALUMNO,
@@ -100,6 +126,12 @@ class AlumnosController extends Controller
             ->with('status', 'Alumno creado correctamente.');
     }
 
+    /**
+     * Muestra el formulario de edición del expediente y su cuenta.
+     *
+     * @param  Alumno  $alumno  Alumno resuelto por ruta.
+     * @return \Illuminate\View\View
+     */
     public function edit(Alumno $alumno)
     {
         $alumno->load('usuario');
@@ -114,12 +146,20 @@ class AlumnosController extends Controller
         ], $this->catalogos()));
     }
 
+    /**
+     * Actualiza la cuenta y el expediente del alumno aplicando las reglas de avance.
+     *
+     * @param  Request  $request  Datos del formulario.
+     * @param  Alumno  $alumno  Alumno a actualizar.
+     * @return \Illuminate\Http\RedirectResponse
+     */
     public function update(Request $request, Alumno $alumno)
     {
         $usuario = $alumno->usuario;
 
         Validator::make($request->all(), $this->rules($request, $usuario, $alumno), $this->mensajes())->validate();
 
+        // Protección para que el administrador no se suspenda a sí mismo.
         if ($usuario->id_usuario === Auth::id() && ! $request->boolean('is_active')) {
             return back()->withErrors(['is_active' => 'No puedes desactivar tu propia cuenta.'])->withInput();
         }
@@ -135,6 +175,8 @@ class AlumnosController extends Controller
             $datos['id_estado_alumno'] = EstadoAlumno::ACTIVO;
         }
 
+        // Al graduar se congela el promedio final y se liberan grupo y semestre,
+        // pero solo si el kardex ya cumple los requisitos de egreso.
         if ((int) ($datos['id_estado_alumno'] ?? 0) === EstadoAlumno::GRADUADO) {
             $kardex = app(KardexService::class);
             if ($kardex->puedeGraduarse($alumno)) {
@@ -170,6 +212,12 @@ class AlumnosController extends Controller
             ->with('status', 'Alumno actualizado correctamente.');
     }
 
+    /**
+     * Aplica la baja definitiva: desactiva la cuenta y cambia el estado del alumno.
+     *
+     * @param  Alumno  $alumno  Alumno a dar de baja.
+     * @return \Illuminate\Http\RedirectResponse
+     */
     public function destroy(Alumno $alumno)
     {
         $usuario = $alumno->usuario;
@@ -196,6 +244,9 @@ class AlumnosController extends Controller
             ->with('status', "Baja definitiva aplicada a alumno {$alumno->nombre} {$alumno->apellido_paterno}.");
     }
 
+    /**
+     * Obtiene el número de semestre a partir del id enviado en la petición.
+     */
     private function numeroSemestre(Request $request): ?int
     {
         $idSemestre = $request->input('id_semestre');
@@ -207,6 +258,9 @@ class AlumnosController extends Controller
         return Semestre::whereKey((int) $idSemestre)->value('numero_semestre');
     }
 
+    /**
+     * Verifica que el grupo exista y corresponda al semestre, plan y área del alumno.
+     */
     private function grupoEsValido(Request $request, ?Alumno $alumno = null): bool
     {
         $idGrupo = $request->input('id_grupo');
@@ -277,6 +331,9 @@ class AlumnosController extends Controller
         return $numeroSemestre === app(KardexService::class)->semestreSiguiente($alumno);
     }
 
+    /**
+     * Indica si el alumno tiene recursamientos sin resolver.
+     */
     private function tieneRecursamientoPendiente(Alumno $alumno): bool
     {
         return $alumno->recursamientos()

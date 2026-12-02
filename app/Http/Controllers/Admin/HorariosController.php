@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * Asignaci?n de horarios por grupo.
+ *
+ * Construye la cuadr?cula lunes-viernes con bloques fijos y recesos,
+ * validando solapamientos de sal?n, docente y grupo.
+ */
 use App\Http\Controllers\Controller;
 use App\Models\Alumno;
 use App\Models\Clase;

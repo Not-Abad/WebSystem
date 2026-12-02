@@ -2,6 +2,12 @@
 
 namespace App\Models;
 
+/**
+ * Registro de exportaciones REINCO generadas por docentes.
+ *
+ * Guarda metadatos del archivo generado (clase, evaluaci?n, formato,
+ * ruta y usuario) para trazabilidad y descargas posteriores.
+ */
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 

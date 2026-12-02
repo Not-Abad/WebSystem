@@ -2,6 +2,12 @@
 
 namespace App\Http\Controllers\Admin;
 
+/**
+ * Gestor de archivos del administrador/superusuario.
+ *
+ * Permite listar, crear carpetas, subir, descargar, eliminar y renombrar
+ * archivos dentro de storage/app, con rutas saneadas para evitar traversal.
+ */
 use App\Http\Controllers\Controller;
 use App\Services\BitacoraService;
 use Illuminate\Http\Request;

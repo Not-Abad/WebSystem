@@ -1,3 +1,6 @@
+{{-- Layout mínimo para el gestor de archivos (picker). --}}
+{{-- Se usa dentro del iframe del modal, por eso no incluye menú ni footer. --}}
+{{-- Datos esperados: $titulo (opcional) y el contenido de la sección 'content'. --}}
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -12,12 +15,14 @@
     <link rel="stylesheet" href="{{ asset('css/modulo.css') }}">
 </head>
 <body class="archivos-picker-body">
+    {{-- Mensaje de éxito tras subir o crear un archivo desde el picker. --}}
     @if (session('status'))
         <div class="modulo-alerta modulo-alerta-ok" role="status">
             <i class="fas fa-circle-check"></i> {{ session('status') }}
         </div>
     @endif
 
+    {{-- Errores de validación del formulario de subida. --}}
     @if ($errors->any())
         <div class="modulo-alerta modulo-alerta-error" role="alert">
             <ul>
@@ -28,6 +33,7 @@
         </div>
     @endif
 
+    {{-- Contenido del picker (migas, subida y listado de archivos). --}}
     @yield('content')
 </body>
 </html>

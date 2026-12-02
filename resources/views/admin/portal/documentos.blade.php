@@ -1,5 +1,6 @@
 @extends('layouts.modulo')
 
+{-- Vista: resources/views/admin/portal/documentos.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('hero-actions')
     <a href="{{ route('admin.portal.documentos.crear') }}" class="btn-modulo btn-primario">
         <i class="fas fa-plus"></i> Nuevo documento

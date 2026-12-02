@@ -2,6 +2,12 @@
 
 namespace App\Services;
 
+/**
+ * Servicio de vinculaci?n tutor-alumno.
+ *
+ * Usa la tabla pivote alumno_tutores como fuente de verdad y hace cumplir
+ * el m?ximo de 3 tutores por alumno al asignar/desasignar.
+ */
 use App\Models\Alumno;
 use App\Models\AlumnoTutor;
 use App\Models\Tutor;

@@ -1,3 +1,4 @@
+{-- Vista: resources/views/docente/clases/_fila-criterio.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 <div class="criterio-opcion {{ $criterio ? 'seleccionado' : '' }}" data-criterio-opcion>
     <label class="criterio-seleccion">
         <input type="checkbox" class="criterio-check"
