@@ -166,6 +166,7 @@ Route::middleware(['auth', 'role:SuperUsuario,Administrador'])
         Route::get('/horarios', [HorariosController::class, 'index'])->name('horarios.index');
         Route::post('/horarios/guardar', [HorariosController::class, 'guardar'])->name('horarios.guardar');
         Route::post('/horarios/plantilla', [HorariosController::class, 'guardarPlantilla'])->name('horarios.plantilla');
+        Route::post('/horarios/plantillas/{plantilla}/aplicar', [HorariosController::class, 'cargarPlantilla'])->name('horarios.plantilla.aplicar');
     });
 
 Route::middleware(['auth', 'role:Docente'])

@@ -8,9 +8,11 @@ use App\Models\Alumno;
 use App\Models\Docente;
 use App\Models\EstadoAlumno;
 use App\Models\Grupo;
+use App\Models\Horario;
 use App\Models\Materia;
 use App\Models\Periodo;
 use App\Models\PlanEstudio;
+use App\Models\PlantillaHorario;
 use App\Models\Rol;
 use App\Models\Salon;
 use App\Models\Semestre;
@@ -29,6 +31,20 @@ class ModulosAcademicosTest extends TestCase
     private function administrador(): User
     {
         return User::where('username', 'admin.escolar')->firstOrFail();
+    }
+
+    /**
+     * Declara en el catalogo que un docente puede impartir una materia.
+     * Los docentes base 1 y 2 se reservan para las pruebas de horarios, por lo
+     * que no siempre aparecen en las clases demo; este helper mantiene el
+     * escenario de prueba coherente con la validacion estricta del catalogo.
+     */
+    private function calificarDocente(int $idDocente, Materia $materia): void
+    {
+        DB::table('materia_docente')->insertOrIgnore([
+            'id_materia' => $materia->id_materia,
+            'id_docente' => $idDocente,
+        ]);
     }
 
     private function crearAlumnoEnGrupo(int $idGrupo, string $sufijo): Alumno
@@ -469,6 +485,7 @@ class ModulosAcademicosTest extends TestCase
         $this->actingAs($this->administrador());
 
         $materia = Materia::where('clave', 'LIT-203')->firstOrFail();
+        $this->calificarDocente(1, $materia);
 
         $this->post(route('admin.horarios.guardar'), [
             'id_plan' => 1,
@@ -507,6 +524,8 @@ class ModulosAcademicosTest extends TestCase
 
         $lengua = Materia::where('clave', 'LEN-101')->firstOrFail();
         $matematicas = Materia::where('clave', 'MAT-101')->firstOrFail();
+        $this->calificarDocente($docente->id_docente, $lengua);
+        $this->calificarDocente($docente->id_docente, $matematicas);
 
         $celdas = [
             [
@@ -556,6 +575,7 @@ class ModulosAcademicosTest extends TestCase
         $this->actingAs($this->administrador());
 
         $materia = Materia::where('clave', 'LIT-203')->firstOrFail();
+        $this->calificarDocente(1, $materia);
 
         $this->post(route('admin.horarios.guardar'), [
             'id_plan' => 1,
@@ -629,6 +649,8 @@ class ModulosAcademicosTest extends TestCase
         $this->actingAs($this->administrador());
 
         $materia = Materia::where('clave', 'LIT-203')->firstOrFail();
+        $this->calificarDocente(1, $materia);
+        $this->calificarDocente(2, $materia);
 
         $this->post(route('admin.horarios.guardar'), [
             'id_plan' => 1,
@@ -667,6 +689,8 @@ class ModulosAcademicosTest extends TestCase
 
         $materiaSemestreUno = Materia::where('clave', 'LEN-101')->firstOrFail();
         $materiaSemestreTres = Materia::where('clave', 'LIT-203')->firstOrFail();
+        $this->calificarDocente(1, $materiaSemestreTres);
+        $this->calificarDocente(2, $materiaSemestreTres);
 
         $celda = [
             'dia' => 'Lunes',
@@ -718,6 +742,8 @@ class ModulosAcademicosTest extends TestCase
         $materiaArea = Materia::where('clave', 'HUM-305')->firstOrFail();
         $materiaOtraArea = Materia::where('clave', 'FMT-305')->firstOrFail();
         $materiaTronco = Materia::where('clave', 'LEN-305')->firstOrFail();
+        $this->calificarDocente(1, $materiaArea);
+        $this->calificarDocente(1, $materiaTronco);
 
         $this->get(route('admin.horarios.index', ['id_plan' => 1, 'id_grupo' => $grupo->id_grupo]))
             ->assertOk()
@@ -765,6 +791,7 @@ class ModulosAcademicosTest extends TestCase
         $this->actingAs($this->administrador());
 
         $materia = Materia::where('clave', 'HUM-305')->firstOrFail();
+        $this->calificarDocente(1, $materia);
         $bloques = [
             ['15:00:00', '15:50:00'],
             ['15:50:00', '16:40:00'],
@@ -825,6 +852,7 @@ class ModulosAcademicosTest extends TestCase
         $this->assertGreaterThan(35, $grupo->cupo_maximo);
 
         $materia = Materia::where('clave', 'LIT-203')->firstOrFail();
+        $this->calificarDocente(1, $materia);
 
         $this->get(route('admin.horarios.index', ['id_plan' => 1, 'id_grupo' => $grupo->id_grupo]))
             ->assertOk()
@@ -872,6 +900,7 @@ class ModulosAcademicosTest extends TestCase
         ]);
 
         $materia = Materia::where('clave', 'LIT-203')->firstOrFail();
+        $this->calificarDocente(1, $materia);
 
         $this->post(route('admin.horarios.guardar'), [
             'id_plan' => 1,
@@ -942,6 +971,185 @@ class ModulosAcademicosTest extends TestCase
         $this->assertDatabaseHas('salones', [
             'id_salon' => $salon->id_salon,
             'is_active' => 0,
+        ]);
+    }
+
+    /**
+     * Escenario: el modulo de horarios solo ofrece los grupos del periodo habilitado.
+     * Preparacion: se habilita Agosto-Enero y se consulta la vista sin grupo.
+     * Comprueba: se listan grupos de 1.º y 3.º, pero no los de 2.º y 4.º.
+     */
+    public function test_horarios_solo_lista_grupos_del_periodo_habilitado(): void
+    {
+        $this->actingAs($this->administrador());
+
+        $agosto = Periodo::where('temporada', 'AGO_ENE')->firstOrFail();
+        $this->post(route('admin.grupos.periodo.habilitar', $agosto));
+
+        $this->get(route('admin.horarios.index', ['id_plan' => 1]))
+            ->assertOk()
+            ->assertSee('Periodo habilitado:')
+            ->assertSee($agosto->nombre)
+            ->assertSee(Grupo::findOrFail(1)->etiqueta())
+            ->assertSee(Grupo::findOrFail(3)->etiqueta())
+            ->assertDontSee(Grupo::findOrFail(2)->etiqueta())
+            ->assertDontSee(Grupo::findOrFail(4)->etiqueta())
+            ->assertDontSee('site-footer');
+    }
+
+    /**
+     * Escenario: sin periodo habilitado no debe haber grupos para horario.
+     * Preparacion: se consulta el modulo con el estado inicial de la demo.
+     * Comprueba: se muestra el aviso de periodo y no aparece ningun grupo.
+     */
+    public function test_horarios_sin_periodo_habilitado_avisa_y_no_lista_grupos(): void
+    {
+        $this->actingAs($this->administrador());
+
+        $this->get(route('admin.horarios.index'))
+            ->assertOk()
+            ->assertSee('No hay un periodo académico habilitado')
+            ->assertDontSee(Grupo::findOrFail(1)->etiqueta());
+    }
+
+    /**
+     * Escenario: no se puede entrar ni guardar el horario de un grupo de otro periodo.
+     * Preparacion: se habilita Febrero-Julio y se intenta usar el grupo 3 de 3.er semestre.
+     * Comprueba: la consulta redirige y el guardado falla en `id_grupo`.
+     */
+    public function test_horarios_rechaza_grupo_fuera_del_periodo_habilitado(): void
+    {
+        $this->actingAs($this->administrador());
+
+        $febrero = Periodo::where('temporada', 'FEB_JUL')->firstOrFail();
+        $this->post(route('admin.grupos.periodo.habilitar', $febrero));
+
+        $this->get(route('admin.horarios.index', ['id_plan' => 1, 'id_grupo' => 3]))
+            ->assertRedirect(route('admin.horarios.index', ['id_plan' => 1]))
+            ->assertSessionHasErrors('id_grupo');
+
+        $materia = Materia::where('clave', 'LIT-203')->firstOrFail();
+        $this->calificarDocente(5, $materia);
+
+        $this->post(route('admin.horarios.guardar'), [
+            'id_plan' => 1,
+            'id_grupo' => 3,
+            'celdas' => [[
+                'dia' => 'Lunes',
+                'inicio' => '15:00:00',
+                'fin' => '15:50:00',
+                'id_materia' => $materia->id_materia,
+                'id_docente' => 5,
+                'id_salon' => 1,
+            ]],
+        ])->assertSessionHasErrors('id_grupo');
+    }
+
+    /**
+     * Escenario: un docente ajeno al catalogo de la materia no puede impartirla.
+     * Preparacion: docente 2 no esta asignado a LIT-203 en la demo.
+     * Comprueba: el guardado falla en `celdas.0.id_docente`.
+     */
+    public function test_horario_rechaza_docente_que_no_esta_en_el_catalogo_de_la_materia(): void
+    {
+        $this->actingAs($this->administrador());
+
+        $materia = Materia::where('clave', 'LIT-203')->firstOrFail();
+
+        $this->post(route('admin.horarios.guardar'), [
+            'id_plan' => 1,
+            'id_grupo' => 3,
+            'celdas' => [[
+                'dia' => 'Lunes',
+                'inicio' => '15:00:00',
+                'fin' => '15:50:00',
+                'id_materia' => $materia->id_materia,
+                'id_docente' => 2,
+                'id_salon' => 1,
+            ]],
+        ])->assertSessionHasErrors('celdas.0.id_docente');
+    }
+
+    /**
+     * Escenario: una materia sin docentes en el catalogo no se puede programar.
+     * Preparacion: se eliminan las asignaciones de LIT-203 y se intenta guardar.
+     * Comprueba: el guardado falla en `celdas.0.id_docente`.
+     */
+    public function test_horario_rechaza_materia_sin_docentes_en_el_catalogo(): void
+    {
+        $this->actingAs($this->administrador());
+
+        $materia = Materia::where('clave', 'LIT-203')->firstOrFail();
+        DB::table('materia_docente')->where('id_materia', $materia->id_materia)->delete();
+
+        $this->post(route('admin.horarios.guardar'), [
+            'id_plan' => 1,
+            'id_grupo' => 3,
+            'celdas' => [[
+                'dia' => 'Lunes',
+                'inicio' => '15:00:00',
+                'fin' => '15:50:00',
+                'id_materia' => $materia->id_materia,
+                'id_docente' => 5,
+                'id_salon' => 1,
+            ]],
+        ])->assertSessionHasErrors('celdas.0.id_docente');
+    }
+
+    /**
+     * Escenario: ver y cargar una plantilla guardada desde el modulo de horarios.
+     * Preparacion: se crea una plantilla compatible con el grupo 3 y se abre su horario.
+     * Comprueba: la plantilla aparece en la vista y al cargarla reemplaza el horario del grupo.
+     */
+    public function test_horarios_muestra_plantillas_guardadas_y_permite_cargarlas(): void
+    {
+        $this->actingAs($this->administrador());
+
+        $agosto = Periodo::where('temporada', 'AGO_ENE')->firstOrFail();
+        $this->post(route('admin.grupos.periodo.habilitar', $agosto));
+
+        $grupo = Grupo::findOrFail(3);
+        $materia = Materia::where('clave', 'LIT-203')->firstOrFail();
+        $this->calificarDocente(1, $materia);
+
+        $plantilla = PlantillaHorario::create([
+            'nombre' => 'Plantilla de prueba LIT',
+            'id_plan' => $grupo->id_plan,
+            'id_semestre' => $grupo->id_semestre,
+            'id_area_propedeutica' => $grupo->id_area_propedeutica,
+            'celdas_json' => [[
+                'dia' => 'Lunes',
+                'inicio' => '15:00:00',
+                'fin' => '15:50:00',
+                'id_materia' => $materia->id_materia,
+                'id_docente' => 1,
+                'id_salon' => 1,
+            ]],
+        ]);
+
+        $this->get(route('admin.horarios.index', ['id_plan' => $grupo->id_plan, 'id_grupo' => $grupo->id_grupo]))
+            ->assertOk()
+            ->assertSee('Plantillas guardadas')
+            ->assertSee('Plantilla de prueba LIT')
+            ->assertSee('Cargar en este grupo')
+            ->assertSee(route('admin.horarios.plantilla.aplicar', $plantilla->id_plantilla_horario));
+
+        $this->post(route('admin.horarios.plantilla.aplicar', $plantilla), [
+            'id_grupo' => $grupo->id_grupo,
+        ])->assertRedirect(route('admin.horarios.index', [
+            'id_plan' => $grupo->id_plan,
+            'id_grupo' => $grupo->id_grupo,
+        ]))->assertSessionHas('status');
+
+        $this->assertSame(
+            1,
+            Horario::whereHas('clase', fn ($query) => $query->where('id_grupo', $grupo->id_grupo))->count()
+        );
+        $this->assertDatabaseHas('clases', [
+            'id_grupo' => $grupo->id_grupo,
+            'id_materia' => $materia->id_materia,
+            'id_docente' => 1,
+            'is_active' => 1,
         ]);
     }
 }

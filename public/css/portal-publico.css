@@ -315,8 +315,27 @@
 
 .portal-paginacion {
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
     justify-content: center;
     margin-top: 32px;
+}
+
+.portal-paginacion .paginacion-resumen {
+    color: #8b949e;
+    font-size: .78rem;
+    margin: 0;
+}
+
+.portal-paginacion .paginacion-resumen strong {
+    color: #c9d1d9;
+}
+
+.portal-paginacion a[aria-disabled="true"],
+.portal-paginacion span[aria-disabled="true"] {
+    opacity: .45;
+    cursor: not-allowed;
 }
 
 .portal-paginacion nav {

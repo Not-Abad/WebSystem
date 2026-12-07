@@ -8,6 +8,7 @@ use App\Models\User;
 use App\Support\HorariosPortal;
 use Database\Seeders\Demo\DemoDataSeeder;
 use Illuminate\Foundation\Testing\RefreshDatabase;
+use Illuminate\Support\Facades\DB;
 use Tests\TestCase;
 
 class HorarioTrabajoDocenteTest extends TestCase
@@ -92,6 +93,10 @@ class HorarioTrabajoDocenteTest extends TestCase
         );
 
         $materia = Materia::where('clave', 'LIT-203')->firstOrFail();
+        DB::table('materia_docente')->insertOrIgnore([
+            'id_materia' => $materia->id_materia,
+            'id_docente' => $docente->id_docente,
+        ]);
 
         $this->post(route('admin.horarios.guardar'), [
             'id_plan' => 1,

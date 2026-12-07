@@ -12,14 +12,13 @@ namespace App\Http\Controllers\Admin;
  */
 use App\Http\Controllers\Controller;
 use App\Models\AreaPropedeutica;
-use App\Models\Clase;
 use App\Models\Grupo;
-use App\Models\Horario;
 use App\Models\Periodo;
 use App\Models\PlanEstudio;
 use App\Models\PlantillaHorario;
 use App\Models\Semestre;
 use App\Services\BitacoraService;
+use App\Services\PlantillaHorarioService;
 use Illuminate\Http\Request;
 use Illuminate\Support\Collection;
 use Illuminate\Support\Facades\DB;
@@ -31,6 +30,10 @@ class GruposController extends Controller
 
     /** Letras de los cuatro grupos por especialidad de 5.º y 6.º. */
     private const LETRAS_ESPECIALIDAD = ['A', 'B', 'C', 'D'];
+
+    public function __construct(private readonly PlantillaHorarioService $plantillas)
+    {
+    }
 
     public function index(Request $request)
     {
@@ -254,12 +257,12 @@ class GruposController extends Controller
                 ->withErrors(['plantilla' => 'No hay una plantilla de horario guardada para este plan, semestre y especialidad.']);
         }
 
-        $this->aplicarPlantilla($grupo->fresh(['semestre', 'area', 'plan']), $plantilla);
+        $aplicadas = $this->plantillas->aplicar($grupo->fresh(['semestre', 'area', 'plan']), $plantilla);
 
         BitacoraService::registrar(
             'horarios',
             'EDICION',
-            "Horario precargado del grupo {$grupo->etiqueta()} con la plantilla {$plantilla->nombre}.",
+            "Horario precargado del grupo {$grupo->etiqueta()} con la plantilla {$plantilla->nombre} ({$aplicadas} bloques).",
             $grupo->id_grupo
         );
 
@@ -357,96 +360,5 @@ class GruposController extends Controller
             ->update([
                 'fecha_conclusion' => $periodo->fecha_fin->format('Y-m-d'),
             ]);
-    }
-
-    /**
-     * Reemplaza el horario del grupo con las celdas de una plantilla, omitiendo
-     * celdas inválidas o que se empalman con otros grupos.
-     */
-    private function aplicarPlantilla(Grupo $grupo, PlantillaHorario $plantilla): void
-    {
-        $celdas = $plantilla->celdas();
-        if (empty($celdas)) {
-            return;
-        }
-
-        $clasesAnteriores = Clase::where('id_grupo', $grupo->id_grupo)->get();
-        if ($clasesAnteriores->isNotEmpty()) {
-            $ids = $clasesAnteriores->pluck('id_clase')->all();
-            Horario::whereIn('id_clase', $ids)->delete();
-            $clasesAnteriores->each(function (Clase $clase) {
-                if (DB::table('criterios_evaluacion')->where('id_clase', $clase->id_clase)->exists()) {
-                    $clase->update(['is_active' => false]);
-                } else {
-                    $clase->delete();
-                }
-            });
-        }
-
-        $materiasValidas = DB::table('materias')
-            ->where('id_plan', $grupo->id_plan)
-            ->where('id_semestre', $grupo->id_semestre)
-            ->where('is_active', true)
-            ->pluck('id_materia')
-            ->map(fn ($id) => (int) $id)
-            ->all();
-
-        foreach ($celdas as $celda) {
-            $idMateria = (int) ($celda['id_materia'] ?? 0);
-            $idDocente = (int) ($celda['id_docente'] ?? 0);
-            $idSalon = (int) ($celda['id_salon'] ?? 0);
-            $dia = $celda['dia'] ?? null;
-            $inicio = $celda['inicio'] ?? null;
-            $fin = $celda['fin'] ?? null;
-            if (! $idMateria || ! $idDocente || ! $idSalon || ! $dia || ! $inicio || ! $fin) {
-                continue;
-            }
-            if (! in_array($idMateria, $materiasValidas, true)) {
-                continue;
-            }
-
-            $docenteOk = DB::table('docentes')->where('id_docente', $idDocente)->where('is_active', true)->exists();
-            $salonOk = DB::table('salones')->where('id_salon', $idSalon)->where('is_active', true)->exists();
-            if (! $docenteOk || ! $salonOk) {
-                continue;
-            }
-
-            $docenteOcupado = DB::table('horarios')
-                ->join('clases', 'clases.id_clase', '=', 'horarios.id_clase')
-                ->where('clases.id_docente', $idDocente)
-                ->where('clases.id_grupo', '!=', $grupo->id_grupo)
-                ->where('clases.is_active', true)
-                ->where('horarios.dia_semana', $dia)
-                ->where('horarios.hora_inicio', $inicio)
-                ->exists();
-            $salonOcupado = DB::table('horarios')
-                ->join('clases', 'clases.id_clase', '=', 'horarios.id_clase')
-                ->where('horarios.id_salon', $idSalon)
-                ->where('clases.id_grupo', '!=', $grupo->id_grupo)
-                ->where('clases.is_active', true)
-                ->where('horarios.dia_semana', $dia)
-                ->where('horarios.hora_inicio', $inicio)
-                ->exists();
-            if ($docenteOcupado || $salonOcupado) {
-                continue;
-            }
-
-            $clase = Clase::firstOrCreate([
-                'id_materia' => $idMateria,
-                'id_docente' => $idDocente,
-                'id_grupo' => $grupo->id_grupo,
-            ], ['is_active' => true]);
-            if (! $clase->is_active) {
-                $clase->update(['is_active' => true]);
-            }
-
-            Horario::create([
-                'id_clase' => $clase->id_clase,
-                'dia_semana' => $dia,
-                'hora_inicio' => $inicio,
-                'hora_fin' => $fin,
-                'id_salon' => $idSalon,
-            ]);
-        }
     }
 }

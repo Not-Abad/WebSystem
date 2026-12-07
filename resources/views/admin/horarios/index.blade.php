@@ -43,6 +43,25 @@
             </div>
         </form>
 
+        @if (! $periodo)
+            <div class="modulo-alerta modulo-alerta-error" role="alert" style="margin-top: 10px;">
+                <i class="fas fa-circle-exclamation"></i>
+                No hay un periodo académico habilitado. Habilita uno en
+                <a href="{{ route('admin.grupos.index') }}">Grupos y clases</a>
+                para que aparezcan sus grupos.
+            </div>
+        @else
+            <p class="periodo-nota" style="margin-top: 10px;">
+                <i class="fas fa-circle-info"></i>
+                <span>
+                    Periodo habilitado: <strong>{{ $periodo->nombre }}</strong>.
+                    Solo se listan los grupos de
+                    {{ collect($periodo->numerosSemestre())->map(fn ($numero) => $numero.'º')->join(', ', ' y ') }}
+                    semestre.
+                </span>
+            </p>
+        @endif
+
         @if ($hayGrupo)
             {{-- Resumen del grupo elegido; los alumnos activos se usan como referencia. --}}
             <div class="detalle-lista" style="margin-top: 8px;">
@@ -234,6 +253,96 @@
         @endif
     </section>
 
+    {{-- Plantillas guardadas: se pueden revisar y cargar en el grupo seleccionado. --}}
+    <section class="modulo-card">
+        <div class="modulo-card-header">
+            <div>
+                <h2><i class="fas fa-bookmark"></i> Plantillas guardadas</h2>
+                <p>
+                    @if ($grupo)
+                        Plantillas del plan, semestre y especialidad del grupo seleccionado.
+                    @else
+                        Selecciona un grupo para filtrar sus plantillas y poder cargarlas.
+                    @endif
+                </p>
+            </div>
+        </div>
+
+        @if (empty($plantillas))
+            <p class="vacio">Todavía no hay plantillas guardadas para este plan.</p>
+        @else
+            <div class="plantillas-lista">
+                @foreach ($plantillas as $plantilla)
+                    <details class="plantilla-item">
+                        <summary>
+                            <span>
+                                <strong>{{ $plantilla['nombre'] }}</strong>
+                                <small class="plantilla-meta">
+                                    Plan {{ $plantilla['plan'] }}
+                                    · Semestre {{ $plantilla['semestre'] ?? '—' }}
+                                    · {{ $plantilla['area'] }}
+                                    · {{ $plantilla['celdas_count'] }} bloque(s)
+                                    · Actualizada {{ $plantilla['actualizada'] }}
+                                </small>
+                            </span>
+                            <span class="estado {{ $plantilla['compatible'] ? 'estado-activo' : 'estado-inactivo' }}">
+                                <i class="fas {{ $plantilla['compatible'] ? 'fa-circle-check' : 'fa-circle-minus' }}"></i>
+                                {{ $plantilla['compatible'] ? 'Compatible' : 'No compatible' }}
+                            </span>
+                        </summary>
+
+                        <div class="tabla-wrap" style="margin-top: 10px;">
+                            <table class="tabla-modulo">
+                                <thead>
+                                    <tr>
+                                        <th>Día</th>
+                                        <th>Horario</th>
+                                        <th>Materia</th>
+                                        <th>Docente</th>
+                                        <th>Salón</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    @forelse ($plantilla['celdas'] as $celda)
+                                        <tr>
+                                            <td>{{ $celda['dia'] }}</td>
+                                            <td>{{ $celda['horario'] }}</td>
+                                            <td>{{ $celda['materia'] }}</td>
+                                            <td>{{ $celda['docente'] }}</td>
+                                            <td>{{ $celda['salon'] }}</td>
+                                        </tr>
+                                    @empty
+                                        <tr>
+                                            <td colspan="5" class="vacio">La plantilla no tiene celdas válidas.</td>
+                                        </tr>
+                                    @endforelse
+                                </tbody>
+                            </table>
+                        </div>
+
+                        @if ($hayGrupo)
+                            @if ($plantilla['compatible'])
+                                <form method="POST"
+                                      action="{{ route('admin.horarios.plantilla.aplicar', $plantilla['id']) }}"
+                                      style="margin-top: 10px;">
+                                    @csrf
+                                    <input type="hidden" name="id_grupo" value="{{ $grupo->id_grupo }}">
+                                    <button type="submit" class="btn-modulo btn-primario">
+                                        <i class="fas fa-upload"></i> Cargar en este grupo
+                                    </button>
+                                </form>
+                            @else
+                                <p class="texto-sutil" style="margin-top: 10px;">
+                                    La plantilla no coincide con el plan, semestre o especialidad del grupo.
+                                </p>
+                            @endif
+                        @endif
+                    </details>
+                @endforeach
+            </div>
+        @endif
+    </section>
+
     <script>
         (function () {
             // Datos enviados desde el controlador: grupo seleccionado, celdas ya asignadas y ocupaciones de docentes/salones.
@@ -308,11 +417,11 @@
                 const docenteAsignado = seleccion.materia
                     ? docenteDeMateria(seleccion.materia.dataset.id)
                     : null;
-                const permitidos = seleccion.materia ? docentesPermitidosParaMateria(seleccion.materia.dataset.id) : null;
+                const permitidos = seleccion.materia ? docentesPermitidosParaMateria(seleccion.materia.dataset.id) : [];
 
                 document.querySelectorAll('.docente-item').forEach(function (item) {
                     const id = Number(item.dataset.id);
-                    const permitido = !permitidos || permitidos.includes(id);
+                    const permitido = permitidos.includes(id);
                     const agotado = celdasOcupadas(ocupacionesDocentes, item.dataset.id).length >= total;
                     const otroDocente = docenteAsignado !== null && id !== docenteAsignado;
                     item.style.display = permitido ? '' : 'none';
@@ -320,7 +429,9 @@
                     item.disabled = !permitido || agotado || otroDocente;
                     item.classList.toggle('selector-agotado', permitido && (agotado || otroDocente));
                     if (!permitido) {
-                        item.title = 'Este docente no estǭ asignado a la materia seleccionada.';
+                        item.title = permitidos.length === 0
+                            ? 'Esta materia no tiene docentes calificados en el catalogo del plan de estudios.'
+                            : 'Este docente no esta asignado a la materia seleccionada.';
                     } else if (otroDocente) {
                         item.title = 'Esta materia ya tiene un docente asignado en este horario.';
                     } else if (agotado) {
@@ -450,26 +561,27 @@
             }
 
             function docentesPermitidosParaMateria(idMateria) {
+                // Solo los docentes asignados a la materia en el catalogo del plan.
+                // Una lista vacia significa que la materia no tiene docentes y no se puede asignar.
                 const lista = docentesPorMateria[String(idMateria)] || docentesPorMateria[idMateria];
-                if (Array.isArray(lista) && lista.length > 0) {
-                    return lista.map(function (id) { return Number(id); });
-                }
-                return null; // null = sin restricciǭn (compatibilidad)
+                return Array.isArray(lista) ? lista.map(function (id) { return Number(id); }) : [];
             }
 
             function habilitarDocentes() {
                 if (buscadorDocente) buscadorDocente.disabled = false;
                 panelDocente.classList.remove('panel-bloqueado');
-                const permitidos = seleccion.materia ? docentesPermitidosParaMateria(seleccion.materia.dataset.id) : null;
+                const permitidos = seleccion.materia ? docentesPermitidosParaMateria(seleccion.materia.dataset.id) : [];
                 document.querySelectorAll('.docente-item').forEach(function (item) {
                     const id = Number(item.dataset.id);
-                    const permitido = !permitidos || permitidos.includes(id);
+                    const permitido = permitidos.includes(id);
                     item.disabled = !permitido;
                     item.classList.toggle('selector-oculto', !permitido);
                     item.style.display = permitido ? '' : 'none';
                     if (!permitido) {
                         item.classList.remove('seleccion-activo');
-                        item.title = 'Este docente no estǭ asignado a la materia seleccionada.';
+                        item.title = permitidos.length === 0
+                            ? 'Esta materia no tiene docentes calificados en el catalogo del plan de estudios.'
+                            : 'Este docente no esta asignado a la materia seleccionada.';
                     }
                 });
                 if (seleccion.docente && seleccion.docente.style.display === 'none') {
@@ -545,11 +657,11 @@
                         bloquearSalones();
 
                         const permitidos = docentesPermitidosParaMateria(item.dataset.id);
-                        const hayDocentesPermitidos = !permitidos || permitidos.some(function(id){
+                        const hayDocentesPermitidos = permitidos.some(function(id){
                             const el = document.querySelector('.docente-item[data-id="' + id + '"]');
                             return !!el;
                         });
-                        if (permitidos && !hayDocentesPermitidos) {
+                        if (permitidos.length === 0 || !hayDocentesPermitidos) {
                             actualizarResumen();
                             resumen.innerHTML += '<span class="resumen-alerta">Esta materia no tiene docentes calificados asignados en el catálogo. Asigna docentes en Catálogos > Materias.</span>';
                         }

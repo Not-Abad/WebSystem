@@ -489,35 +489,72 @@ body.modulo-body {
 .paginacion {
     margin-top: 22px;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
 }
 
-.paginacion nav,
-.paginacion .pagination {
-    display: flex;
-    gap: 6px;
-    flex-wrap: wrap;
-    justify-content: center;
+.paginacion-resumen {
+    margin: 0;
+    color: #8b949e;
+    font-size: .78rem;
 }
 
-.paginacion .page-link {
-    background: #0d1117;
-    border: 1px solid #30363d;
+.paginacion-resumen strong {
     color: #c9d1d9;
-    border-radius: 5px;
-    padding: 7px 12px;
+    font-weight: 600;
+}
+
+.paginacion-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.paginacion-enlace {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-width: 36px;
+    min-height: 34px;
+    padding: 6px 12px;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    background: #0d1117;
+    color: #c9d1d9;
     font-size: .8rem;
+    font-weight: 600;
+    line-height: 1;
     text-decoration: none;
+    transition: border-color .15s ease, color .15s ease, background .15s ease;
 }
 
-.paginacion .page-item.active .page-link,
-.paginacion .page-link:hover {
+a.paginacion-enlace:hover {
     border-color: #0066ff;
-    color: #0066ff;
+    background: rgba(0, 102, 255, .12);
+    color: #58a6ff;
 }
 
-.paginacion .page-item.disabled .page-link {
+.paginacion-activo {
+    border-color: #0066ff;
+    background: #0066ff;
+    color: #fff;
+}
+
+.paginacion-deshabilitado {
     opacity: .45;
+    cursor: not-allowed;
+}
+
+.paginacion-puntos {
+    min-width: auto;
+    padding: 6px 4px;
+    border-color: transparent;
+    background: transparent;
+    color: #8b949e;
 }
 
 .portal-tabs {
@@ -2834,6 +2871,39 @@ body.modulo-body {
     line-height: 1.5;
     padding: 11px 14px;
     margin: 0 0 20px;
+}
+
+.plantillas-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.plantilla-item {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    padding: 14px 16px;
+}
+
+.plantilla-item > summary {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    cursor: pointer;
+    list-style: none;
+}
+
+.plantilla-item > summary::-webkit-details-marker {
+    display: none;
+}
+
+.plantilla-meta {
+    display: block;
+    margin-top: 4px;
+    color: #8b949e;
+    font-size: .78rem;
 }
 
 .semestres-grid {

@@ -16,9 +16,12 @@ use App\Models\EstadoAlumno;
 use App\Models\Grupo;
 use App\Models\Horario;
 use App\Models\Materia;
+use App\Models\Periodo;
 use App\Models\PlanEstudio;
+use App\Models\PlantillaHorario;
 use App\Models\Salon;
 use App\Services\BitacoraService;
+use App\Services\PlantillaHorarioService;
 use App\Support\HorariosPortal;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
@@ -31,24 +34,40 @@ class HorariosController extends Controller
 
     private const BLOQUES = HorariosPortal::BLOQUES;
 
+    public function __construct(private readonly PlantillaHorarioService $plantillas)
+    {
+    }
+
     public function index(Request $request)
     {
         $filtros = $request->only(['id_plan', 'id_grupo']);
+        $periodo = Periodo::where('habilitado', true)->first();
 
         $planes = PlanEstudio::orderBy('clave')->pluck('nombre', 'id_plan');
 
-        $grupos = Grupo::with(['semestre', 'area'])
-            ->when($filtros['id_plan'] ?? null, fn ($query, $id) => $query->where('id_plan', $id))
-            ->orderBy('id_semestre')
-            ->orderBy('nombre')
-            ->get()
-            ->mapWithKeys(fn (Grupo $grupo) => [
-                $grupo->id_grupo => $grupo->etiqueta(),
-            ]);
+        $grupos = collect();
+        if ($periodo) {
+            // Solo los grupos de los semestres que pertenecen al periodo habilitado.
+            $grupos = Grupo::with(['semestre', 'area'])
+                ->when($filtros['id_plan'] ?? null, fn ($query, $id) => $query->where('id_plan', $id))
+                ->whereHas('semestre', fn ($query) => $query->whereIn('numero_semestre', $periodo->numerosSemestre()))
+                ->orderBy('id_semestre')
+                ->orderBy('nombre')
+                ->get()
+                ->mapWithKeys(fn (Grupo $grupo) => [
+                    $grupo->id_grupo => $grupo->etiqueta(),
+                ]);
+        }
 
         $grupo = null;
         if (! empty($filtros['id_grupo'])) {
             $grupo = Grupo::with(['plan', 'semestre', 'area'])->find($filtros['id_grupo']);
+
+            if ($grupo && $periodo && ! $periodo->contieneSemestre($grupo->semestre)) {
+                return redirect()
+                    ->route('admin.horarios.index', array_filter(['id_plan' => $filtros['id_plan'] ?? null]))
+                    ->withErrors(['id_grupo' => 'El grupo no pertenece a los semestres del periodo habilitado.']);
+            }
         }
 
         $materias = collect();
@@ -119,6 +138,7 @@ class HorariosController extends Controller
             'subtitulo' => 'Elige materia, docente y salón; luego haz clic en la celda correspondiente.',
             'icono' => 'fa-calendar-day',
             'etiqueta' => 'Administrador',
+            'periodo' => $periodo,
             'planes' => $planes,
             'grupos' => $grupos,
             'grupo' => $grupo,
@@ -132,6 +152,7 @@ class HorariosController extends Controller
             'alumnos_grupo' => $alumnosGrupo,
             'ocupaciones_docentes' => $ocupacionesDocentes,
             'ocupaciones_salones' => $ocupacionesSalones,
+            'plantillas' => $this->plantillasParaMostrar($grupo, $filtros['id_plan'] ?? null),
             'dias' => self::DIAS,
             'bloques' => self::BLOQUES,
             'filtros' => $filtros,
@@ -173,6 +194,14 @@ class HorariosController extends Controller
         $validator->after(function ($validator) use ($request, $grupo, $inicios, $fines) {
             if (! $grupo) {
                 return;
+            }
+
+            $periodo = Periodo::where('habilitado', true)->first();
+            if ($periodo && ! $periodo->contieneSemestre($grupo->semestre)) {
+                $validator->errors()->add(
+                    'id_grupo',
+                    'El grupo no pertenece a los semestres del periodo habilitado.'
+                );
             }
 
             $alumnosGrupo = $this->alumnosDelGrupo($grupo);
@@ -259,9 +288,21 @@ class HorariosController extends Controller
                 }
 
                 if ($idDocente && $idMateria) {
-                    $calificados = $docentesCalificadosPorMateria->get((int) $idMateria, $docentesCalificadosPorMateria->get((string) $idMateria, []));
-                    if (! empty($calificados) && ! in_array((int) $idDocente, $calificados, true)) {
-                        $validator->errors()->add("celdas.{$index}.id_docente", 'El docente seleccionado no está calificado para esta materia.');
+                    $calificados = $docentesCalificadosPorMateria->get(
+                        (int) $idMateria,
+                        $docentesCalificadosPorMateria->get((string) $idMateria, [])
+                    );
+
+                    if (empty($calificados)) {
+                        $validator->errors()->add(
+                            "celdas.{$index}.id_docente",
+                            'La materia seleccionada no tiene docentes calificados en el catálogo del plan de estudios.'
+                        );
+                    } elseif (! in_array((int) $idDocente, $calificados, true)) {
+                        $validator->errors()->add(
+                            "celdas.{$index}.id_docente",
+                            'El docente seleccionado no está calificado para esta materia.'
+                        );
                     }
                 }
 
@@ -451,7 +492,7 @@ class HorariosController extends Controller
     {
         $grupo = Grupo::with(['semestre', 'plan', 'area'])->find($request->input('id_grupo'));
         if (! $grupo) {
-            return back()->withErrors(['id_grupo' => 'Selecciona un grupo vǭlido.']);
+            return back()->withErrors(['id_grupo' => 'Selecciona un grupo válido.']);
         }
 
         $celdas = is_array($request->input('celdas')) ? array_values($request->input('celdas')) : [];
@@ -499,6 +540,117 @@ class HorariosController extends Controller
             'id_plan' => $grupo->id_plan,
             'id_grupo' => $grupo->id_grupo,
         ])->with('status', 'Plantilla de horario guardada. Podrás precargarla al habilitar grupos.');
+    }
+
+    /**
+     * Carga una plantilla guardada en el grupo seleccionado.
+     */
+    public function cargarPlantilla(Request $request, PlantillaHorario $plantilla)
+    {
+        $datos = $request->validate([
+            'id_grupo' => ['required', 'exists:grupos,id_grupo'],
+        ], [
+            'id_grupo.required' => 'Selecciona el grupo donde se cargará la plantilla.',
+            'id_grupo.exists' => 'El grupo seleccionado no es válido.',
+        ]);
+
+        $grupo = Grupo::with(['semestre', 'plan', 'area'])->findOrFail($datos['id_grupo']);
+        $periodo = Periodo::where('habilitado', true)->first();
+
+        if ($periodo && ! $periodo->contieneSemestre($grupo->semestre)) {
+            return redirect()
+                ->route('admin.horarios.index', ['id_plan' => $grupo->id_plan, 'id_grupo' => $grupo->id_grupo])
+                ->withErrors(['plantilla' => 'El grupo no pertenece a los semestres del periodo habilitado.']);
+        }
+
+        if ((int) $plantilla->id_plan !== (int) $grupo->id_plan
+            || (int) $plantilla->id_semestre !== (int) $grupo->id_semestre
+            || (int) ($plantilla->id_area_propedeutica ?? 0) !== (int) ($grupo->id_area_propedeutica ?? 0)) {
+            return redirect()
+                ->route('admin.horarios.index', ['id_plan' => $grupo->id_plan, 'id_grupo' => $grupo->id_grupo])
+                ->withErrors(['plantilla' => 'La plantilla no corresponde al plan, semestre y especialidad del grupo.']);
+        }
+
+        $aplicadas = $this->plantillas->aplicar($grupo, $plantilla);
+
+        BitacoraService::registrar(
+            'horarios',
+            'EDICION',
+            "Plantilla {$plantilla->nombre} cargada en el grupo {$grupo->etiqueta()} ({$aplicadas} bloques).",
+            $grupo->id_grupo
+        );
+
+        return redirect()->route('admin.horarios.index', [
+            'id_plan' => $grupo->id_plan,
+            'id_grupo' => $grupo->id_grupo,
+        ])->with('status', "Plantilla cargada: {$aplicadas} bloque(s) aplicados al grupo.");
+    }
+
+    /**
+     * Plantillas visibles para el plan/semestre del grupo seleccionado.
+     *
+     * @return array<int, array<string, mixed>>
+     */
+    private function plantillasParaMostrar(?Grupo $grupo, mixed $idPlan): array
+    {
+        $consulta = PlantillaHorario::with(['plan', 'semestre', 'area']);
+
+        if ($grupo) {
+            $consulta->where('id_plan', $grupo->id_plan)
+                ->where('id_semestre', $grupo->id_semestre);
+        } elseif ($idPlan) {
+            $consulta->where('id_plan', $idPlan);
+        }
+
+        $plantillas = $consulta->orderByDesc('updated_at')->limit(50)->get();
+        if ($plantillas->isEmpty()) {
+            return [];
+        }
+
+        $celdas = $plantillas->flatMap(fn (PlantillaHorario $plantilla) => $plantilla->celdas());
+
+        $materias = Materia::whereIn(
+            'id_materia',
+            $celdas->pluck('id_materia')->filter()->map(fn ($id) => (int) $id)->unique()->all()
+        )->pluck('nombre', 'id_materia');
+
+        $docentes = Docente::whereIn(
+            'id_docente',
+            $celdas->pluck('id_docente')->filter()->map(fn ($id) => (int) $id)->unique()->all()
+        )->get()->mapWithKeys(fn (Docente $docente) => [$docente->id_docente => $docente->nombreCompleto()]);
+
+        $salones = Salon::whereIn(
+            'id_salon',
+            $celdas->pluck('id_salon')->filter()->map(fn ($id) => (int) $id)->unique()->all()
+        )->pluck('clave', 'id_salon');
+
+        return $plantillas->map(function (PlantillaHorario $plantilla) use ($grupo, $materias, $docentes, $salones) {
+            $compatible = $grupo
+                && (int) $plantilla->id_plan === (int) $grupo->id_plan
+                && (int) $plantilla->id_semestre === (int) $grupo->id_semestre
+                && (int) ($plantilla->id_area_propedeutica ?? 0) === (int) ($grupo->id_area_propedeutica ?? 0);
+
+            $celdas = collect($plantilla->celdas())->map(fn (array $celda) => [
+                'dia' => ($celda['dia'] ?? null) === 'Miercoles' ? 'Miércoles' : ($celda['dia'] ?? '—'),
+                'horario' => substr((string) ($celda['inicio'] ?? ''), 0, 5)
+                    .' a '.substr((string) ($celda['fin'] ?? ''), 0, 5),
+                'materia' => $materias[(int) ($celda['id_materia'] ?? 0)] ?? 'Materia no disponible',
+                'docente' => $docentes[(int) ($celda['id_docente'] ?? 0)] ?? 'Docente no disponible',
+                'salon' => $salones[(int) ($celda['id_salon'] ?? 0)] ?? 'Salón no disponible',
+            ])->all();
+
+            return [
+                'id' => $plantilla->id_plantilla_horario,
+                'nombre' => $plantilla->nombre,
+                'plan' => $plantilla->plan?->clave ?? '—',
+                'semestre' => $plantilla->semestre?->numero_semestre,
+                'area' => $plantilla->area?->nombre ?? 'Tronco común',
+                'celdas_count' => count($celdas),
+                'actualizada' => $plantilla->updated_at?->format('d/m/Y H:i') ?? '—',
+                'compatible' => (bool) $compatible,
+                'celdas' => $celdas,
+            ];
+        })->values()->all();
     }
 
     private function materiasDisponibles(Grupo $grupo)
