@@ -565,6 +565,57 @@ class PortalDocenteTest extends TestCase
             ->assertDontSee('site-footer');
     }
 
+    public function test_al_guardar_las_tres_evaluaciones_con_promedio_menor_a_seis_se_abre_r1_automaticamente(): void
+    {
+        $docente = $this->usuario('docente.historia');
+        $clase = $this->configurarEvaluaciones($docente);
+        $alumnos = $clase->alumnosActivos();
+
+        foreach ([1, 2, 3] as $parcial) {
+            $evaluacion = $clase->evaluaciones()->where('parcial', $parcial)->firstOrFail();
+
+            $this->actingAs($docente)
+                ->post(route('docente.clases.criterios', [$clase, $evaluacion]), [
+                    'criterios' => [
+                        ['seleccionado' => 1, 'nombre_rubro' => 'Examen', 'tipo_evidencia' => 'Examen', 'porcentaje' => 70, 'fecha_entrega' => ''],
+                        ['seleccionado' => 1, 'nombre_rubro' => 'Proyecto', 'tipo_evidencia' => 'Proyecto', 'porcentaje' => 30, 'fecha_entrega' => ''],
+                    ],
+                ])->assertRedirect();
+
+            $criterios = $evaluacion->criterios()->orderBy('id_criterio')->get();
+            $calificaciones = [];
+            foreach ($alumnos as $alumno) {
+                $reprobado = $alumno->id_alumno === 1;
+                $calificaciones[$alumno->id_alumno] = [
+                    $criterios[0]->id_criterio => $reprobado ? 50 : 80,
+                    $criterios[1]->id_criterio => $reprobado ? 50 : 80,
+                ];
+            }
+
+            $response = $this->post(route('docente.clases.calificaciones', [$clase, $evaluacion]), [
+                'calificaciones' => $calificaciones,
+            ])->assertRedirect();
+
+            if ($parcial === 3) {
+                $response->assertSessionHas('status');
+                $this->assertStringContainsString('R1 automáticamente', session('status'));
+            }
+        }
+
+        $this->assertDatabaseHas('kardex_materias', [
+            'id_alumno' => 1,
+            'id_materia' => $clase->id_materia,
+            'estatus' => 'r1',
+        ]);
+        $this->assertDatabaseHas('recursamientos', [
+            'id_alumno' => 1,
+            'id_materia' => $clase->id_materia,
+            'ronda' => 1,
+            'estatus' => \App\Models\Recursamiento::PENDIENTE,
+            'id_docente' => $docente->docente->id_docente,
+        ]);
+    }
+
     /**
 
      * Caso de prueba: Genera reinco excel y lo guarda en el gestor de archivos.

@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
 /**
@@ -97,6 +98,18 @@ class Docente extends Model
     public function clases(): HasMany
     {
         return $this->hasMany(Clase::class, 'id_docente', 'id_docente');
+    }
+
+    /** Materias del catálogo que este docente puede impartir. */
+    public function materiasCalificadas(): BelongsToMany
+    {
+        return $this->belongsToMany(Materia::class, 'materia_docente', 'id_docente', 'id_materia');
+    }
+
+    /** Bloques del horario de trabajo semanal del docente. */
+    public function horarioTrabajo(): HasMany
+    {
+        return $this->hasMany(HorarioTrabajoDocente::class, 'id_docente', 'id_docente');
     }
 
     /** Exportaciones de REINCO generadas por el docente. */

@@ -394,8 +394,12 @@ body.modulo-body {
 
 .form-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
+}
+
+.form-grid .form-campo {
+    margin-bottom: 0;
 }
 
 .form-campo {
@@ -570,6 +574,351 @@ body.modulo-body {
 
 .form-campo-ancho {
     grid-column: 1 / -1;
+}
+
+/* ── Selector de docentes calificados (catálogo de materias) ─────────────── */
+.selector-docentes-ayuda {
+    margin-bottom: 10px !important;
+}
+
+.selector-docentes {
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    background: #0d1117;
+    overflow: hidden;
+}
+
+.selector-docentes-barra {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+    border-bottom: 1px solid #21262d;
+    background: #0f141b;
+}
+
+.selector-docentes-buscar,
+.selector-docentes-filtro {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.selector-docentes-buscar {
+    flex: 1 1 260px;
+}
+
+.selector-docentes-filtro {
+    flex: 0 1 230px;
+}
+
+.selector-docentes-buscar i,
+.selector-docentes-filtro i {
+    position: absolute;
+    left: 12px;
+    color: #6e7681;
+    font-size: .82rem;
+    pointer-events: none;
+}
+
+.selector-docentes .selector-docentes-buscar input,
+.selector-docentes .selector-docentes-filtro select {
+    width: 100%;
+    margin: 0;
+    padding-left: 34px;
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    color: #e6edf3;
+    font-size: .84rem;
+}
+
+.selector-docentes .selector-docentes-buscar input::placeholder {
+    color: #6e7681;
+}
+
+.selector-docentes-cuerpo {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 290px;
+    gap: 14px;
+    padding: 14px;
+}
+
+.selector-docentes-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 340px;
+    overflow-y: auto;
+    padding-right: 4px;
+}
+
+.selector-docentes .docente-opcion {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    background: #11161d;
+    cursor: pointer;
+    transition: border-color .18s ease, background .18s ease, transform .18s ease;
+}
+
+.selector-docentes .docente-opcion:hover {
+    border-color: #3d4a5c;
+    background: #131a23;
+}
+
+.selector-docentes .docente-opcion.seleccionado {
+    border-color: rgba(63, 185, 80, .55);
+    background: rgba(63, 185, 80, .08);
+}
+
+.selector-docentes .docente-opcion:has(input:focus-visible) {
+    outline: 2px solid #58a6ff;
+    outline-offset: 1px;
+}
+
+.selector-docentes .docente-opcion input[type="checkbox"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.docente-opcion-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 1px solid #32404f;
+    background: #1b2430;
+    color: #9fb4d9;
+    font-size: .8rem;
+    font-weight: 700;
+    overflow: hidden;
+}
+
+.docente-opcion-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.docente-opcion-datos {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.docente-opcion-datos strong {
+    color: #e6edf3;
+    font-size: .85rem;
+    font-weight: 700;
+    line-height: 1.3;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.docente-opcion-datos small {
+    color: #8b949e;
+    font-size: .74rem;
+}
+
+.docente-opcion-check {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    border: 1px solid #3d4a5c;
+    background: #0d1117;
+    color: transparent;
+    font-size: .62rem;
+    transition: all .18s ease;
+}
+
+.selector-docentes .docente-opcion.seleccionado .docente-opcion-check {
+    border-color: #3fb950;
+    background: #238636;
+    color: #ffffff;
+}
+
+.selector-docentes-vacio {
+    margin: 0;
+    padding: 26px 12px;
+    text-align: center;
+    color: #8b949e;
+    font-size: .84rem;
+}
+
+.selector-docentes-vacio i {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+    color: #4b5b70;
+}
+
+.selector-docentes-preview {
+    border: 1px solid #21262d;
+    border-radius: 10px;
+    background: #0f141b;
+    padding: 16px;
+    align-self: start;
+}
+
+.preview-vacio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 180px;
+    text-align: center;
+    color: #6e7681;
+}
+
+.preview-vacio i {
+    font-size: 1.8rem;
+    color: #394452;
+}
+
+.preview-vacio p {
+    margin: 0;
+    font-size: .8rem;
+    line-height: 1.4;
+}
+
+.preview-cabecera {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #21262d;
+}
+
+.preview-avatar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    border: 1px solid #32404f;
+    background: #1b2430;
+    color: #9fb4d9;
+    font-size: .92rem;
+    font-weight: 700;
+    overflow: hidden;
+}
+
+.preview-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.preview-cabecera strong {
+    display: block;
+    color: #e6edf3;
+    font-size: .9rem;
+    line-height: 1.3;
+}
+
+.preview-cabecera small {
+    display: block;
+    margin-top: 2px;
+    color: #7ee787;
+    font-size: .72rem;
+    font-weight: 600;
+}
+
+.preview-grados {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin: 0;
+}
+
+.preview-grados dt {
+    color: #6e7681;
+    font-size: .68rem;
+    font-weight: 700;
+    letter-spacing: .4px;
+    text-transform: uppercase;
+}
+
+.preview-grados dd {
+    margin: 2px 0 0 0;
+    color: #c9d1d9;
+    font-size: .8rem;
+    line-height: 1.35;
+}
+
+.preview-grados .preview-sin-formacion {
+    color: #8b949e;
+    font-style: italic;
+}
+
+.preview-correo {
+    margin: 12px 0 0 0;
+    padding-top: 10px;
+    border-top: 1px solid #21262d;
+    color: #8b949e;
+    font-size: .74rem;
+    word-break: break-word;
+}
+
+.selector-docentes-pie {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 14px;
+    border-top: 1px solid #21262d;
+    background: #0b0f14;
+    color: #8b949e;
+    font-size: .78rem;
+}
+
+.selector-docentes-pie strong {
+    color: #e6edf3;
+}
+
+.selector-docentes-pie i {
+    color: #58a6ff;
+    margin-right: 4px;
+}
+
+@media (max-width: 900px) {
+    .selector-docentes-cuerpo {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .selector-docentes-preview {
+        order: -1;
+    }
+
+    .preview-vacio {
+        min-height: 90px;
+    }
 }
 
 .ruta-campo {
@@ -1032,6 +1381,315 @@ body.modulo-body {
     color: #484f58;
 }
 
+/* ── Horario de trabajo del docente ─────────────────────────────────────── */
+.horario-trabajo-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.horario-trabajo-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.horario-trabajo-header > div {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.horario-trabajo-resumen {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #2d3748;
+    background: rgba(255, 255, 255, .03);
+}
+
+.horario-trabajo-resumen-numero {
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #e6edf3;
+    line-height: 1;
+}
+
+.horario-trabajo-resumen-texto {
+    font-size: .8rem;
+    color: #8b949e;
+    font-weight: 600;
+}
+
+.horario-trabajo-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 12px 14px;
+    border-radius: 10px;
+    border: 1px solid #2d3748;
+    background: rgba(0, 0, 0, .18);
+}
+
+.horario-trabajo-toolbar-label {
+    color: #8b949e;
+    font-size: .82rem;
+    font-weight: 600;
+    margin-right: 4px;
+}
+
+.horario-trabajo-toolbar-label i {
+    color: #0066ff;
+    margin-right: 6px;
+}
+
+.btn-horario-accion {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 1px solid #3d4a5c;
+    background: #161b22;
+    color: #c9d1d9;
+    font-size: .8rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.btn-horario-accion:hover {
+    border-color: #0066ff;
+    color: #ffffff;
+    background: rgba(0, 102, 255, .12);
+    transform: translateY(-1px);
+}
+
+.btn-horario-accion i {
+    color: #58a6ff;
+}
+
+.horario-trabajo-tabla-wrap {
+    margin-top: 0;
+}
+
+.tabla-horario-trabajo th {
+    vertical-align: middle;
+}
+
+.tabla-horario-trabajo .col-hora {
+    min-width: 150px;
+}
+
+.btn-toggle-columna,
+.btn-toggle-fila {
+    width: 100%;
+    border: 1px solid transparent;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+    border-radius: 8px;
+    padding: 6px 8px;
+    transition: all .2s ease;
+}
+
+.btn-toggle-columna {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    color: #e6edf3;
+    font-weight: 700;
+}
+
+.btn-toggle-columna small,
+.btn-toggle-fila small {
+    font-size: .65rem;
+    font-weight: 600;
+    color: #7d8da3;
+    text-transform: lowercase;
+}
+
+.btn-toggle-columna:hover,
+.btn-toggle-fila:hover {
+    background: rgba(0, 102, 255, .12);
+    border-color: rgba(0, 102, 255, .35);
+}
+
+.btn-toggle-fila {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    color: #e6edf3;
+}
+
+.hora-rango {
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+}
+
+.hora-receso {
+    text-align: center;
+    color: #b08968;
+}
+
+.fila-receso-trabajo td {
+    background: rgba(64, 48, 24, 0.35);
+}
+
+.receso-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 12px;
+    border-radius: 999px;
+    background: rgba(255, 193, 7, .08);
+    color: #e8c06a;
+    font-weight: 600;
+}
+
+.celda-horario-trabajo {
+    padding: 6px !important;
+    text-align: center;
+    transition: background .2s ease, border-color .2s ease, box-shadow .2s ease;
+    min-width: 112px;
+}
+
+.celda-horario-trabajo .horario-check {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 52px;
+    width: 100%;
+    padding: 4px;
+    margin: 0;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    transition: color .2s ease;
+}
+
+.celda-horario-trabajo .horario-check input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.celda-horario-trabajo .horario-check input:focus-visible ~ .horario-check-ui {
+    outline: 2px solid #58a6ff;
+    outline-offset: 2px;
+    border-radius: 4px;
+}
+
+.celda-horario-trabajo .horario-check-ui {
+    width: auto;
+    height: auto;
+    border: 0;
+    background: transparent;
+    color: #3d4a5c;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: .9rem;
+    line-height: 1;
+    transition: color .2s ease;
+}
+
+.celda-horario-trabajo .horario-check-texto {
+    color: #6e7681;
+    font-size: .72rem;
+    font-weight: 600;
+    line-height: 1.2;
+}
+
+.celda-horario-trabajo:not(.seleccionada) .horario-check-ui {
+    opacity: 0;
+}
+
+.celda-horario-trabajo.seleccionada .horario-check-ui {
+    color: #3fb950;
+}
+
+.celda-horario-trabajo.seleccionada .horario-check-texto {
+    color: #7ee787;
+}
+
+.celda-horario-trabajo:hover {
+    background: rgba(0, 102, 255, .05);
+    border-radius: 8px;
+}
+
+.horario-trabajo-ayuda {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    color: #8b949e;
+    line-height: 1.5;
+}
+
+.horario-trabajo-ayuda i {
+    color: #58a6ff;
+    margin-top: 2px;
+}
+
+/* ── Horario laboral en modo lectura (portal docente) ───────────────────── */
+.perfil-horario-trabajo {
+    margin-top: 22px;
+}
+
+.perfil-horario-trabajo .perfil-nota {
+    margin: 4px 0 14px;
+}
+
+.perfil-horario-resumen {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 14px;
+    padding: 6px 10px;
+    border-radius: 8px;
+    border: 1px solid #2d3748;
+    background: rgba(255, 255, 255, .03);
+}
+
+.perfil-horario-resumen strong {
+    font-size: 1.05rem;
+    color: #e6edf3;
+}
+
+.perfil-horario-resumen span {
+    color: #8b949e;
+    font-size: .82rem;
+    font-weight: 600;
+}
+
+.tabla-horario-lectura .horario-check {
+    cursor: default;
+}
+
+.tabla-horario-lectura .celda-horario-trabajo:hover {
+    background: transparent;
+}
+
+.horario-check-vacio {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 52px;
+    width: 100%;
+    color: #3d4a5c;
+    font-size: 1rem;
+}
+
 .celda-quitar {
     margin-top: 5px;
     background: transparent;
@@ -1058,6 +1716,10 @@ body.modulo-body {
 }
 
 @media (max-width: 640px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
     .archivos-acciones {
         grid-template-columns: 1fr;
     }
@@ -2060,4 +2722,217 @@ body.modulo-body {
 
 .docente-formulario input {
     max-width: 220px;
+}
+
+/* ==========================================================================
+   Grupos por periodo: tarjetas de periodo, semestre y grupos precargados
+   ========================================================================== */
+.periodos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 22px;
+}
+
+.periodo-card {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.periodo-card-activo {
+    border-color: rgba(0, 102, 255, .65);
+    box-shadow: 0 0 0 1px rgba(0, 102, 255, .25), 0 10px 26px rgba(0, 102, 255, .12);
+}
+
+.periodo-card-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.periodo-card-header h3 {
+    color: #e6edf3;
+    font-size: 1.22rem;
+    margin: 10px 0 4px;
+}
+
+.periodo-card-header p {
+    color: #8b949e;
+    font-size: .82rem;
+    margin: 0;
+}
+
+.periodo-icono {
+    color: #0066ff;
+    font-size: 1.6rem;
+    opacity: .8;
+}
+
+.periodo-form-fechas {
+    border-top: 1px solid #21262d;
+    border-bottom: 1px solid #21262d;
+    padding: 14px 0;
+}
+
+.periodo-fechas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.periodo-fechas .form-campo {
+    margin-bottom: 12px;
+}
+
+.btn-fechas {
+    padding: 8px 14px;
+    font-size: .8rem;
+}
+
+.periodo-aviso {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: rgba(255, 159, 67, .12);
+    border: 1px solid rgba(255, 159, 67, .38);
+    border-left: 4px solid #ff9f43;
+    border-radius: 6px;
+    color: #ffb366;
+    font-size: .8rem;
+    line-height: 1.5;
+    padding: 11px 13px;
+}
+
+.periodo-aviso i {
+    margin-top: 2px;
+}
+
+.periodo-acciones {
+    margin-top: auto;
+}
+
+.periodo-acciones .btn-modulo {
+    width: 100%;
+    justify-content: center;
+}
+
+.periodo-nota {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    background: rgba(0, 102, 255, .08);
+    border: 1px solid rgba(0, 102, 255, .25);
+    border-radius: 6px;
+    color: #9fc3ff;
+    font-size: .82rem;
+    line-height: 1.5;
+    padding: 11px 14px;
+    margin: 0 0 20px;
+}
+
+.semestres-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 18px;
+}
+
+.semestre-card {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.semestre-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #0066ff;
+    font-size: 1.25rem;
+}
+
+.semestre-numero {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: rgba(0, 102, 255, .14);
+    border: 1px solid rgba(0, 102, 255, .35);
+    color: #6ea8ff;
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+.semestre-card h3 {
+    color: #e6edf3;
+    font-size: 1.05rem;
+    margin: 0;
+}
+
+.semestre-plan span {
+    display: block;
+    color: #8b949e;
+    font-size: .7rem;
+    text-transform: uppercase;
+    letter-spacing: .4px;
+    margin-bottom: 3px;
+}
+
+.semestre-plan strong {
+    color: #c9d1d9;
+    font-size: .84rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.semestre-metricas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    border-top: 1px solid #21262d;
+    border-bottom: 1px solid #21262d;
+    padding: 12px 0;
+}
+
+.semestre-metricas span {
+    display: block;
+    color: #8b949e;
+    font-size: .66rem;
+    text-transform: uppercase;
+    letter-spacing: .3px;
+    margin-bottom: 3px;
+}
+
+.semestre-metricas strong {
+    color: #e6edf3;
+    font-size: 1rem;
+}
+
+.semestre-card .btn-modulo {
+    justify-content: center;
+}
+
+.form-plan-semestre .filtros {
+    margin-bottom: 12px;
+}
+
+@media (max-width: 640px) {
+    .periodo-fechas {
+        grid-template-columns: 1fr;
+    }
+
+    .semestre-metricas {
+        grid-template-columns: 1fr;
+    }
 }

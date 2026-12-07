@@ -11,6 +11,7 @@ namespace App\Http\Controllers\Admin;
 use App\Http\Controllers\Controller;
 use App\Models\AreaPropedeutica;
 use App\Models\Capacitacion;
+use App\Models\Docente;
 use App\Models\Materia;
 use App\Models\PlanEstudio;
 use App\Models\Semestre;
@@ -154,6 +155,7 @@ class CatalogosController extends Controller
             'etiqueta' => 'Catálogos',
             'plan' => $plan,
             'materia' => null,
+            'docentesSeleccionados' => [],
         ], $this->catalogos()));
     }
 
@@ -178,13 +180,16 @@ class CatalogosController extends Controller
 
     public function editMateria(Materia $materia)
     {
+        $materia->load('docentes');
+
         return view('admin.catalogos.materia-form', array_merge([
             'titulo' => 'Editar materia',
             'subtitulo' => "Materia del plan {$materia->plan?->clave}.",
             'icono' => 'fa-pen',
-            'etiqueta' => 'Catálogos',
+            'etiqueta' => 'Catalogos',
             'plan' => $materia->plan,
             'materia' => $materia,
+            'docentesSeleccionados' => $materia->docentes->pluck('id_docente')->map(fn($id)=>(int)$id)->all(),
         ], $this->catalogos()));
     }
 
@@ -280,6 +285,14 @@ class CatalogosController extends Controller
             'is_active' => $request->boolean('is_active', true),
         ])->save();
 
+        $idsDocentes = collect($request->input('docentes_calificados', []))
+            ->filter(fn ($id) => is_numeric($id))
+            ->map(fn ($id) => (int) $id)
+            ->unique()
+            ->values()
+            ->all();
+        $materia->docentes()->sync($idsDocentes);
+
         return $materia;
     }
 
@@ -337,7 +350,74 @@ class CatalogosController extends Controller
                 'exists:areas_propedeuticas,id_area_propedeutica',
             ],
             'is_active' => ['boolean'],
+            'docentes_calificados' => ['nullable', 'array'],
+            'docentes_calificados.*' => ['integer', 'distinct', Rule::exists('docentes', 'id_docente')->where('is_active', true)],
         ];
+    }
+
+    /**
+     * Docentes activos con su formación académica para el selector de materias.
+     *
+     * @return array<int, array<string, mixed>>
+     */
+    private function docentesDetalle(): array
+    {
+        return Docente::where('is_active', true)
+            ->orderBy('apellido_paterno')
+            ->orderBy('apellido_materno')
+            ->orderBy('nombre')
+            ->get([
+                'id_docente',
+                'nombre',
+                'apellido_paterno',
+                'apellido_materno',
+                'licenciatura',
+                'especialidad',
+                'maestria',
+                'doctorado',
+                'correo_institucional',
+                'foto_perfil_ruta',
+            ])
+            ->map(function (Docente $docente) {
+                $grados = array_filter([
+                    'Licenciatura' => $docente->licenciatura,
+                    'Especialidad' => $docente->especialidad,
+                    'Maestría' => $docente->maestria,
+                    'Doctorado' => $docente->doctorado,
+                ], fn ($valor) => filled($valor));
+
+                $nivel = match (true) {
+                    filled($docente->doctorado) => 'Doctorado',
+                    filled($docente->maestria) => 'Maestría',
+                    filled($docente->especialidad) => 'Especialidad',
+                    filled($docente->licenciatura) => 'Licenciatura',
+                    default => 'Sin formación registrada',
+                };
+
+                $nombre = $docente->nombreCompleto();
+                $iniciales = collect(preg_split('/\s+/', trim($nombre)))
+                    ->filter()
+                    ->take(2)
+                    ->map(fn ($parte) => mb_strtoupper(mb_substr($parte, 0, 1)))
+                    ->implode('');
+
+                return [
+                    'id' => (int) $docente->id_docente,
+                    'nombre' => $nombre,
+                    'licenciatura' => $docente->licenciatura,
+                    'especialidad' => $docente->especialidad,
+                    'maestria' => $docente->maestria,
+                    'doctorado' => $docente->doctorado,
+                    'correo' => $docente->correo_institucional,
+                    'foto' => $docente->fotoPerfilUrl(),
+                    'iniciales' => $iniciales !== '' ? $iniciales : '?',
+                    'nivel' => $nivel,
+                    'grados' => $grados,
+                    'busqueda' => mb_strtolower($nombre.' '.implode(' ', $grados).' '.$docente->correo_institucional),
+                ];
+            })
+            ->values()
+            ->all();
     }
 
     /**
@@ -351,6 +431,14 @@ class CatalogosController extends Controller
             'capacitaciones' => Capacitacion::orderBy('nombre')->pluck('nombre', 'id_capacitacion'),
             'areas' => AreaPropedeutica::orderBy('nombre')->pluck('nombre', 'id_area_propedeutica'),
             'tipos' => self::TIPOS_MATERIA,
+            'docentes' => Docente::where('is_active', true)
+                ->orderBy('apellido_paterno')
+                ->orderBy('apellido_materno')
+                ->orderBy('nombre')
+                ->get(['id_docente', 'nombre', 'apellido_paterno', 'apellido_materno'])
+                ->mapWithKeys(fn (Docente $d) => [$d->id_docente => $d->nombreCompleto()])
+                ->all(),
+            'docentesDetalle' => $this->docentesDetalle(),
         ];
     }
 

@@ -49,6 +49,34 @@ class CatalogosBaseSeeder extends Seeder
             ['id_semestre' => 6, 'numero_semestre' => 6, 'nombre' => 'Sexto Semestre'],
         ]);
 
+        // Dos periodos institucionales: solo uno se habilita desde el módulo de grupos.
+        $ahora = now();
+        $anio = (int) $ahora->format('Y');
+        $mes = (int) $ahora->format('n');
+        $inicioAgosto = $mes >= 8 ? $anio : $anio - 1;
+        $inicioFebrero = $inicioAgosto + 1;
+
+        DB::table('periodos_academicos')->insertOrIgnore([
+            [
+                'id_periodo' => 1,
+                'clave' => 'AGO-ENE-'.$inicioAgosto,
+                'nombre' => 'Agosto-Enero '.$inicioAgosto.'-'.$inicioFebrero,
+                'temporada' => 'AGO_ENE',
+                'fecha_inicio' => $inicioAgosto.'-08-17',
+                'fecha_fin' => $inicioAgosto.'-12-18',
+                'habilitado' => false,
+            ],
+            [
+                'id_periodo' => 2,
+                'clave' => 'FEB-JUL-'.$inicioFebrero,
+                'nombre' => 'Febrero-Julio '.$inicioFebrero,
+                'temporada' => 'FEB_JUL',
+                'fecha_inicio' => $inicioFebrero.'-02-01',
+                'fecha_fin' => $inicioFebrero.'-06-30',
+                'habilitado' => false,
+            ],
+        ]);
+
         DB::table('capacitaciones')->insertOrIgnore([
             ['id_capacitacion' => 1, 'nombre' => 'Informática', 'is_active' => 1],
             ['id_capacitacion' => 2, 'nombre' => 'Turismo', 'is_active' => 1],

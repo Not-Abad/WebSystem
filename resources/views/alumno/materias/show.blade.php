@@ -1,6 +1,5 @@
 @extends('layouts.modulo')
 
-{-- Vista: resources/views/alumno/materias/show.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
 @php
     // Datos base de la clase, el docente y la materia para el encabezado y el detalle.

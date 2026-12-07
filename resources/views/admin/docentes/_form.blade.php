@@ -1,7 +1,13 @@
-{-- Vista: resources/views/admin/docentes/_form.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @php
     $esEdicion = isset($docente);
     $valor = fn (string $campo, mixed $porDefecto = null): mixed => old($campo, $porDefecto);
+
+    $bloquesSeleccionados = old('horario_trabajo');
+    if ($bloquesSeleccionados === null) {
+        $bloquesSeleccionados = isset($docente)
+            ? $docente->horarioTrabajo->map(fn ($bloque) => $bloque->clave())->all()
+            : [];
+    }
 @endphp
 
 <form method="POST" action="{{ $action }}">
@@ -109,11 +115,7 @@
 
         <div class="form-separador">Carga horaria y formación académica</div>
 
-        <div class="form-campo">
-            <label for="horas_semanales">Horas semanales</label>
-            <input type="number" id="horas_semanales" name="horas_semanales" value="{{ $valor('horas_semanales', $docente->horas_semanales ?? 35) }}" required min="1" max="35">
-            <small>Tope máximo de bloques de 50 minutos asignables por semana.</small>
-        </div>
+        @include('admin.partials.horario_trabajo', ['bloquesSeleccionados' => $bloquesSeleccionados])
 
         <div class="form-campo">
             <label for="licenciatura">Licenciatura</label>

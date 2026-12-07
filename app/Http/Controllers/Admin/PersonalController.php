@@ -17,6 +17,7 @@ use App\Models\PuestoAdministrativo;
 use App\Models\Rol;
 use App\Models\User;
 use App\Services\BitacoraService;
+use App\Support\HorariosPortal;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Auth;
 use Illuminate\Support\Facades\DB;
@@ -104,7 +105,11 @@ class PersonalController extends Controller
         Validator::make($request->all(), $this->rules($tipo), $this->mensajes())
             ->validate();
 
-        DB::transaction(function () use ($request, $tipo) {
+        $bloques = $tipo === 'Docente'
+            ? HorariosPortal::normalizarBloques((array) $request->input('horario_trabajo', []))
+            : [];
+
+        DB::transaction(function () use ($request, $tipo, $bloques) {
             $usuario = User::create([
                 'id_rol' => $tipo === 'Administrador' ? Rol::ADMINISTRADOR : Rol::DOCENTE,
                 'username' => $request->input('username'),
@@ -113,7 +118,7 @@ class PersonalController extends Controller
                 'is_active' => true,
             ]);
 
-            $datosPerfil = $this->datosPerfil($request, $tipo, true);
+            $datosPerfil = $this->datosPerfil($request, $tipo, true, count($bloques));
             $datosPerfil['id_usuario'] = $usuario->id_usuario;
 
             if ($tipo === 'Administrador') {
@@ -121,6 +126,7 @@ class PersonalController extends Controller
                 $perfil = Administrador::create($datosPerfil);
             } else {
                 $perfil = Docente::create($datosPerfil);
+                $perfil->horarioTrabajo()->createMany($bloques);
             }
 
             BitacoraService::registrar(
@@ -145,6 +151,10 @@ class PersonalController extends Controller
     {
         [$tipo, $perfil] = $this->perfilDeUsuario($usuario);
 
+        if ($perfil instanceof Docente) {
+            $perfil->load('horarioTrabajo');
+        }
+
         return view('admin.personal.edit', array_merge([
             'titulo' => 'Editar personal',
             'subtitulo' => "Actualización de la cuenta y el perfil de {$tipo}.",
@@ -167,7 +177,11 @@ class PersonalController extends Controller
             return back()->withErrors(['is_active' => 'No puedes desactivar tu propia cuenta.'])->withInput();
         }
 
-        DB::transaction(function () use ($request, $usuario, $perfil, $tipo) {
+        $bloques = $tipo === 'Docente'
+            ? HorariosPortal::normalizarBloques((array) $request->input('horario_trabajo', []))
+            : [];
+
+        DB::transaction(function () use ($request, $usuario, $perfil, $tipo, $bloques) {
             $datosUsuario = [
                 'username' => $request->input('username'),
                 'is_active' => $request->boolean('is_active'),
@@ -180,13 +194,18 @@ class PersonalController extends Controller
 
             $usuario->update($datosUsuario);
 
-            $datosPerfil = $this->datosPerfil($request, $tipo, $request->boolean('is_active'));
+            $datosPerfil = $this->datosPerfil($request, $tipo, $request->boolean('is_active'), count($bloques));
 
             if ($tipo === 'Administrador') {
                 $datosPerfil['id_puesto'] = $request->input('id_puesto');
             }
 
             $perfil->update($datosPerfil);
+
+            if ($perfil instanceof Docente) {
+                $perfil->horarioTrabajo()->delete();
+                $perfil->horarioTrabajo()->createMany($bloques);
+            }
 
             BitacoraService::registrar(
                 'usuarios',
@@ -261,7 +280,7 @@ class PersonalController extends Controller
     /**
      * @return array<string, mixed>
      */
-    private function datosPerfil(Request $request, string $tipo, bool $activo): array
+    private function datosPerfil(Request $request, string $tipo, bool $activo, int $horasSemanales = 0): array
     {
         $datos = [
             'nombre' => trim((string) $request->input('nombre')),
@@ -283,7 +302,7 @@ class PersonalController extends Controller
             'curp' => mb_strtoupper(trim((string) $request->input('curp'))),
             'rfc' => $rfc,
             'matricula_rfc' => $rfc,
-            'horas_semanales' => (int) $request->input('horas_semanales'),
+            'horas_semanales' => $horasSemanales,
             'licenciatura' => trim((string) $request->input('licenciatura')),
             'especialidad' => trim((string) $request->input('especialidad')) ?: null,
             'maestria' => trim((string) $request->input('maestria')) ?: null,
@@ -343,7 +362,8 @@ class PersonalController extends Controller
         } else {
             $rules['curp'] = ['required', 'string', 'size:18', 'regex:/^[A-Z0-9]{18}$/i', $curpRule];
             $rules['rfc'] = ['required', 'string', 'max:20', 'regex:/^[A-Z0-9&.\-\s]{12,20}$/i', $rfcRule];
-            $rules['horas_semanales'] = ['required', 'integer', 'min:1', 'max:35'];
+            $rules['horario_trabajo'] = ['required', 'array', 'min:1'];
+            $rules['horario_trabajo.*'] = ['distinct', Rule::in(HorariosPortal::clavesClase())];
             $rules['licenciatura'] = ['required', 'string', 'max:120'];
             $rules['especialidad'] = ['nullable', 'string', 'max:120'];
             $rules['maestria'] = ['nullable', 'string', 'max:120'];
@@ -378,8 +398,11 @@ class PersonalController extends Controller
             'curp.unique' => 'Esa CURP ya está registrada.',
             'rfc.required' => 'Ingresa el RFC del docente.',
             'rfc.unique' => 'Ese RFC ya está registrado.',
-            'horas_semanales.required' => 'Ingresa el tope de horas semanales.',
-            'horas_semanales.max' => 'El horario permite hasta 35 bloques por semana.',
+            'horario_trabajo.required' => 'Selecciona al menos un bloque del horario de trabajo.',
+            'horario_trabajo.array' => 'El horario de trabajo enviado no es válido.',
+            'horario_trabajo.min' => 'Selecciona al menos un bloque del horario de trabajo.',
+            'horario_trabajo.*.distinct' => 'Hay bloques repetidos en el horario de trabajo.',
+            'horario_trabajo.*.in' => 'Hay un bloque del horario de trabajo que no es válido.',
             'licenciatura.required' => 'Ingresa la licenciatura del docente.',
             'correo_institucional.required' => 'Ingresa el correo institucional.',
             'correo_institucional.email' => 'Ingresa un correo válido.',

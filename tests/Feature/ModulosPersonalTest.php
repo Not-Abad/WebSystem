@@ -125,7 +125,7 @@ class ModulosPersonalTest extends TestCase
             ->get(route('admin.personal.create'))
             ->assertOk()
             ->assertSee('curp')
-            ->assertSee('horas_semanales')
+            ->assertSee('horario_trabajo')
             ->assertSee('licenciatura')
             ->assertSee('numero_personal_sep')
             ->assertSee('contacto')
@@ -140,7 +140,7 @@ class ModulosPersonalTest extends TestCase
             ->assertOk()
             ->assertSee('Maestría')
             ->assertSee('Doctorado')
-            ->assertSee('35')
+            ->assertSee('Horario de trabajo semanal')
             ->assertSee('Número de personal (SEP)')
             ->assertSee('Cédula profesional');
     }

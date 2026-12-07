@@ -1,7 +1,15 @@
 @extends('layouts.modulo')
 
-{-- Vista: resources/views/admin/personal/edit.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
+    @php
+        $bloquesSeleccionados = old('horario_trabajo');
+        if ($bloquesSeleccionados === null) {
+            $bloquesSeleccionados = $tipo === 'Docente'
+                ? $perfil->horarioTrabajo->map(fn ($bloque) => $bloque->clave())->all()
+                : [];
+        }
+    @endphp
+
     <a href="{{ route('admin.personal.index') }}" class="btn-volver">
         <i class="fas fa-arrow-left"></i> Volver al control de personal
     </a>
@@ -53,11 +61,7 @@
                         <input type="text" id="rfc" name="rfc" value="{{ old('rfc', $perfil->rfc) }}" required maxlength="20" style="text-transform:uppercase;" autocomplete="off">
                     </div>
 
-                    <div class="form-campo">
-                        <label for="horas_semanales">Horas semanales</label>
-                        <input type="number" id="horas_semanales" name="horas_semanales" value="{{ old('horas_semanales', $perfil->horas_semanales) }}" required min="1" max="35">
-                        <small>Tope máximo de bloques asignables por semana.</small>
-                    </div>
+                    @include('admin.partials.horario_trabajo', ['bloquesSeleccionados' => $bloquesSeleccionados])
 
                     <div class="form-campo">
                         <label for="licenciatura">Licenciatura</label>

@@ -28,6 +28,7 @@ class DemoDataSeeder extends Seeder
         $this->call(EvaluacionesCompletasSeeder::class);
         $this->call(GruposCompletosSeeder::class);
         (new HorariosCompletosSeeder())->unificarDocentePorMateria();
+        $this->call(HorariosTrabajoDocenteSeeder::class);
         $this->call(KardexDemoSeeder::class);
         $this->call(RecursamientosDemoSeeder::class);
         $this->call(AlumnoTutoresDemoSeeder::class);

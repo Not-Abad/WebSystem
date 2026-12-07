@@ -10,7 +10,9 @@ use App\Models\Clase;
 use App\Models\CriterioEvaluacion;
 use App\Models\Docente;
 use App\Models\Evaluacion;
+use App\Models\KardexMateria;
 use App\Models\ReincoExportacion;
+use App\Services\RecursamientoService;
 use App\Services\BitacoraService;
 use App\Services\BoletaService;
 use App\Support\CalificacionService;
@@ -487,6 +489,14 @@ class ClaseController extends Controller
             }
         });
 
+        $recursamientosAbiertos = $this->abrirRecursamientosAutomaticos($clase->fresh([
+            'grupo.semestre',
+            'materia',
+            'evaluaciones' => fn ($q) => $q->orderBy('parcial'),
+            'evaluaciones.criterios' => fn ($q) => $q->orderBy('id_criterio'),
+            'evaluaciones.criterios.calificaciones',
+        ]));
+
         BitacoraService::registrar(
             'calificaciones',
             'EDICION',
@@ -494,7 +504,98 @@ class ClaseController extends Controller
             $clase->id_clase
         );
 
-        return back()->with('status', 'Calificaciones guardadas correctamente.');
+        $mensaje = 'Calificaciones guardadas correctamente.';
+        if ($recursamientosAbiertos > 0) {
+            $mensaje .= ' '.$recursamientosAbiertos.' alumno(s) con promedio final menor a 6 fueron enviados a R1 automáticamente.';
+        }
+
+        return back()->with('status', $mensaje);
+    }
+
+    /**
+     * Abre R1 automáticamente cuando un alumno ya tiene las 3 evaluaciones
+     * capturadas y su calificación final de la clase es menor a 6.
+     *
+     * Se ejecuta al guardar calificaciones para no esperar al cierre del grupo.
+     * No duplica R1 si ya existe o si la materia ya quedó aprobada.
+     */
+    private function abrirRecursamientosAutomaticos(Clase $clase): int
+    {
+        $grupo = $clase->grupo;
+        $materia = $clase->materia;
+        if (! $grupo || ! $materia) {
+            return 0;
+        }
+
+        $numeroSemestre = (int) ($grupo->semestre?->numero_semestre ?? 0);
+        $alumnos = $clase->alumnosActivos();
+        $abiertos = 0;
+        $servicio = app(RecursamientoService::class);
+
+        foreach ($alumnos as $alumno) {
+            $parciales = $clase->evaluaciones->map(function (Evaluacion $evaluacion) use ($alumno) {
+                $calificaciones = $evaluacion->criterios->flatMap->calificaciones
+                    ->where('id_alumno', $alumno->id_alumno)
+                    ->values();
+                $criterios = $evaluacion->criterios->map(function ($criterio) use ($calificaciones) {
+                    $copia = clone $criterio;
+                    $copia->setRelation(
+                        'calificaciones',
+                        $calificaciones->where('id_criterio', $criterio->id_criterio)->values()
+                    );
+                    return $copia;
+                });
+
+                return CalificacionService::calificacionParcial($criterios, $alumno);
+            });
+
+            $final = CalificacionService::calificacionFinal($parciales, false);
+            if ($final === null || $final >= \App\Models\Recursamiento::CALIFICACION_MINIMA_APROBATORIA) {
+                continue;
+            }
+
+            $kardex = KardexMateria::firstOrCreate(
+                [
+                    'id_alumno' => $alumno->id_alumno,
+                    'id_materia' => $materia->id_materia,
+                ],
+                [
+                    'id_plan' => $grupo->id_plan ?: $alumno->id_plan,
+                    'semestre' => $numeroSemestre,
+                    'estatus' => KardexMateria::CURSADA,
+                    'calificacion_final' => $final,
+                    'fecha_finalizacion' => now()->toDateString(),
+                    'id_grupo' => $grupo->id_grupo,
+                ]
+            );
+
+            // Si ya está aprobada (>=6) o ya está en flujo de recursamiento, no abrir R1.
+            $enFlujoR = in_array($kardex->estatus, [
+                KardexMateria::R1, KardexMateria::R2, KardexMateria::R3, KardexMateria::R4,
+                KardexMateria::APROBADA_R, KardexMateria::BAJA_TEMPORAL,
+            ], true);
+            $aprobada = $kardex->calificacion_final !== null
+                && (float) $kardex->calificacion_final >= \App\Models\Recursamiento::CALIFICACION_MINIMA_APROBATORIA
+                && ! $enFlujoR;
+            if ($enFlujoR || $aprobada) {
+                continue;
+            }
+
+            if ($kardex->calificacion_final === null || $kardex->estatus === KardexMateria::CURSADA) {
+                $kardex->update([
+                    'id_plan' => $kardex->id_plan ?: ($grupo->id_plan ?: $alumno->id_plan),
+                    'semestre' => $kardex->semestre ?: $numeroSemestre,
+                    'calificacion_final' => $final,
+                    'fecha_finalizacion' => $kardex->fecha_finalizacion ?: now()->toDateString(),
+                    'id_grupo' => $kardex->id_grupo ?: $grupo->id_grupo,
+                ]);
+            }
+
+            $servicio->abrirPrimeraRonda($kardex->fresh(), (int) $clase->id_docente);
+            $abiertos++;
+        }
+
+        return $abiertos;
     }
 
     /** Lista los formatos REINCO que el docente autenticado generó y guardó. */

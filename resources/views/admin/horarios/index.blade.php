@@ -221,9 +221,12 @@
                 <input type="hidden" name="id_plan" value="{{ $grupo->id_plan }}">
                 <input type="hidden" name="id_grupo" value="{{ $grupo->id_grupo }}">
                 <div id="celdas-container"></div>
-                <div class="form-acciones">
+                <div class="form-acciones" style="flex-wrap:wrap;gap:10px;">
                     <button type="submit" class="btn-modulo btn-primario">
                         <i class="fas fa-floppy-disk"></i> Guardar horario
+                    </button>
+                    <button type="submit" class="btn-modulo btn-secundario" formaction="{{ route('admin.horarios.plantilla') }}" formmethod="POST">
+                        <i class="fas fa-bookmark"></i> Guardar como plantilla para precargar
                     </button>
                     <a href="{{ route('admin.grupos.index') }}" class="btn-modulo btn-secundario">Volver a grupos</a>
                 </div>
@@ -238,6 +241,8 @@
             const asignaciones = @json($asignaciones);
             const ocupacionesDocentes = @json($ocupaciones_docentes);
             const ocupacionesSalones = @json($ocupaciones_salones);
+            const disponibilidadDocentes = @json($disponibilidad_docentes ?? []);
+            const docentesPorMateria = @json($docentesPorMateria ?? []);
             const container = document.getElementById('celdas-container');
             const resumen = document.getElementById('horario-resumen');
             const panelDocente = document.getElementById('panel-docente');
@@ -279,6 +284,13 @@
                 // Regla: una celda se bloquea si el docente o el salón ya tienen clase en ese día y hora.
                 const clave = claveCelda(celda.dataset.dia, celda.dataset.inicio, celda.dataset.fin);
 
+                if (seleccion.docente) {
+                    const disponibles = disponibilidadDocentes[String(seleccion.docente.dataset.id)] || [];
+                    if (Array.isArray(disponibles) && disponibles.length > 0 && !disponibles.includes(clave)) {
+                        return 'El docente no tiene disponibilidad en ese día y hora según su horario de trabajo.';
+                    }
+                }
+
                 if (seleccion.docente && celdasOcupadas(ocupacionesDocentes, seleccion.docente.dataset.id).includes(clave)) {
                     return 'El docente ya tiene clase en ese día y hora en otro horario.';
                 }
@@ -296,15 +308,23 @@
                 const docenteAsignado = seleccion.materia
                     ? docenteDeMateria(seleccion.materia.dataset.id)
                     : null;
+                const permitidos = seleccion.materia ? docentesPermitidosParaMateria(seleccion.materia.dataset.id) : null;
 
                 document.querySelectorAll('.docente-item').forEach(function (item) {
                     const id = Number(item.dataset.id);
+                    const permitido = !permitidos || permitidos.includes(id);
                     const agotado = celdasOcupadas(ocupacionesDocentes, item.dataset.id).length >= total;
                     const otroDocente = docenteAsignado !== null && id !== docenteAsignado;
-                    item.disabled = agotado || otroDocente;
-                    item.classList.toggle('selector-agotado', agotado || otroDocente);
-                    if (otroDocente) {
+                    item.style.display = permitido ? '' : 'none';
+                    item.classList.toggle('selector-oculto', !permitido);
+                    item.disabled = !permitido || agotado || otroDocente;
+                    item.classList.toggle('selector-agotado', permitido && (agotado || otroDocente));
+                    if (!permitido) {
+                        item.title = 'Este docente no estǭ asignado a la materia seleccionada.';
+                    } else if (otroDocente) {
                         item.title = 'Esta materia ya tiene un docente asignado en este horario.';
+                    } else if (agotado) {
+                        item.title = 'Este docente ya no tiene bloques disponibles.';
                     } else {
                         item.title = '';
                     }
@@ -423,17 +443,38 @@
                 buscador.addEventListener('input', function () {
                     const texto = buscador.value.toLowerCase().trim();
                     document.querySelectorAll(selector).forEach(function (item) {
-                        item.hidden = !item.textContent.toLowerCase().includes(texto);
+                        const ocultoPorFiltro = item.classList.contains('selector-oculto');
+                        item.hidden = ocultoPorFiltro || !item.textContent.toLowerCase().includes(texto);
                     });
                 });
+            }
+
+            function docentesPermitidosParaMateria(idMateria) {
+                const lista = docentesPorMateria[String(idMateria)] || docentesPorMateria[idMateria];
+                if (Array.isArray(lista) && lista.length > 0) {
+                    return lista.map(function (id) { return Number(id); });
+                }
+                return null; // null = sin restricciǭn (compatibilidad)
             }
 
             function habilitarDocentes() {
                 if (buscadorDocente) buscadorDocente.disabled = false;
                 panelDocente.classList.remove('panel-bloqueado');
+                const permitidos = seleccion.materia ? docentesPermitidosParaMateria(seleccion.materia.dataset.id) : null;
                 document.querySelectorAll('.docente-item').forEach(function (item) {
-                    item.disabled = false;
+                    const id = Number(item.dataset.id);
+                    const permitido = !permitidos || permitidos.includes(id);
+                    item.disabled = !permitido;
+                    item.classList.toggle('selector-oculto', !permitido);
+                    item.style.display = permitido ? '' : 'none';
+                    if (!permitido) {
+                        item.classList.remove('seleccion-activo');
+                        item.title = 'Este docente no estǭ asignado a la materia seleccionada.';
+                    }
                 });
+                if (seleccion.docente && seleccion.docente.style.display === 'none') {
+                    seleccion.docente = null;
+                }
                 actualizarDisponibilidadSelector();
             }
 
@@ -502,6 +543,16 @@
                         });
                         habilitarDocentes();
                         bloquearSalones();
+
+                        const permitidos = docentesPermitidosParaMateria(item.dataset.id);
+                        const hayDocentesPermitidos = !permitidos || permitidos.some(function(id){
+                            const el = document.querySelector('.docente-item[data-id="' + id + '"]');
+                            return !!el;
+                        });
+                        if (permitidos && !hayDocentesPermitidos) {
+                            actualizarResumen();
+                            resumen.innerHTML += '<span class="resumen-alerta">Esta materia no tiene docentes calificados asignados en el catálogo. Asigna docentes en Catálogos > Materias.</span>';
+                        }
 
                         const idDocenteAsignado = docenteDeMateria(item.dataset.id);
                         if (idDocenteAsignado !== null) {
@@ -609,5 +660,6 @@
             actualizarContadores();
             renderCeldas();
             renderOcultos();
+        })();
     </script>
 @endsection

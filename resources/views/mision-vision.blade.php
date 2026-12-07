@@ -28,14 +28,12 @@
 
     <main style="max-width: 900px; margin: 50px auto; padding: 0 20px; display: flex; flex-direction: column; gap: 30px;">
         
-        <!-- Introducción -->
         <section style="background: #161b22; padding: 35px; border-radius: 10px; border: 1px solid #30363d; box-shadow: 0 8px 24px rgba(0,0,0,0.15);">
             <p style="color: #c9d1d9; line-height: 1.7; font-size: 1.05rem; margin: 0;">
                 Para comprender el impacto de la Escuela de Bachilleres Lic. Antonio María de Rivera en la sociedad xalapeña, es indispensable analizar los pilares filosóficos que guían su labor diaria. Aunque la escuela se rige por los lineamientos generales de la Dirección General de Bachillerato (DGB), ha sabido adaptar su Misión y Visión para reflejar su identidad única, su cercanía con la Universidad Veracruzana y su compromiso con la juventud veracruzana.
             </p>
         </section>
 
-        <!-- Misión -->
         <section style="background: #161b22; padding: 35px; border-radius: 10px; border: 1px solid #30363d; box-shadow: 0 8px 24px rgba(0,0,0,0.15);">
             <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px; border-bottom: 2px solid #30363d; padding-bottom: 12px;">
                 <i class="fas fa-bullseye" style="color: #0066ff; font-size: 1.5rem;"></i>
@@ -52,7 +50,6 @@
             </ul>
         </section>
 
-        <!-- Visión -->
         <section style="background: #161b22; padding: 35px; border-radius: 10px; border: 1px solid #30363d; box-shadow: 0 8px 24px rgba(0,0,0,0.15);">
             <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px; border-bottom: 2px solid #30363d; padding-bottom: 12px;">
                 <i class="fas fa-eye" style="color: #0066ff; font-size: 1.5rem;"></i>

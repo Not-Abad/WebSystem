@@ -1,136 +1,117 @@
 @extends('layouts.modulo')
 
-@section('hero-actions')
-    <a href="{{ route('admin.grupos.create') }}" class="btn-modulo btn-primario">
-        <i class="fas fa-plus"></i> Nuevo grupo
-    </a>
-@endsection
-
 @section('content')
     <section class="modulo-card">
         <div class="modulo-card-header">
             <div>
-                <h2><i class="fas fa-magnifying-glass"></i> Buscar grupos</h2>
+                <h2><i class="fas fa-calendar-days"></i> Periodos académicos</h2>
+                <p>Solo un periodo puede estar habilitado. Al habilitar uno, el otro se desactiva automáticamente.</p>
             </div>
+            @if ($periodoHabilitado)
+                <span class="estado estado-activo">
+                    <i class="fas fa-lock-open"></i> Periodo activo: {{ $periodoHabilitado->nombre }}
+                </span>
+            @else
+                <span class="estado estado-inactivo">
+                    <i class="fas fa-lock"></i> Ningún periodo habilitado
+                </span>
+            @endif
         </div>
 
-        <form method="GET" action="{{ route('admin.grupos.index') }}" class="filtros">
-            <div class="filtro">
-                <label for="q">Búsqueda</label>
-                <input type="search" id="q" name="q" value="{{ $busqueda }}" placeholder="Grupo, plan, semestre o área">
-            </div>
-
-            <div class="filtro">
-                <label for="id_plan">Plan</label>
-                <select id="id_plan" name="id_plan">
-                    <option value="">Todos</option>
-                    @foreach ($planes as $id => $nombre)
-                        <option value="{{ $id }}" @selected(($filtros['id_plan'] ?? '') == $id)>{{ $nombre }}</option>
-                    @endforeach
-                </select>
-            </div>
-
-            <div class="filtro">
-                <label for="id_semestre">Semestre</label>
-                <select id="id_semestre" name="id_semestre">
-                    <option value="">Todos</option>
-                    @foreach ($semestres as $id => $nombre)
-                        <option value="{{ $id }}" @selected(($filtros['id_semestre'] ?? '') == $id)>{{ $nombre }}</option>
-                    @endforeach
-                </select>
-            </div>
-
-            <div class="filtro">
-                <label for="id_area_propedeutica">Área propedéutica</label>
-                <select id="id_area_propedeutica" name="id_area_propedeutica">
-                    <option value="">Todas</option>
-                    @foreach ($areas as $id => $nombre)
-                        <option value="{{ $id }}" @selected(($filtros['id_area_propedeutica'] ?? '') == $id)>{{ $nombre }}</option>
-                    @endforeach
-                </select>
-            </div>
-
-            <div class="filtro">
-                <button type="submit" class="btn-modulo btn-primario" style="width: 100%;">
-                    <i class="fas fa-filter"></i> Filtrar
-                </button>
-            </div>
-        </form>
-    </section>
-
-    <section class="modulo-card">
-        <div class="modulo-card-header">
-            <div>
-                <h2><i class="fas fa-layer-group"></i> Grupos registrados</h2>
-                <p>{{ $grupos->total() }} registro(s)</p>
-            </div>
-        </div>
-
-        <div class="tabla-wrap">
-            <table class="tabla-modulo">
-                <thead>
-                    <tr>
-                        <th>Grupo</th>
-                        <th>Plan</th>
-                        <th>Semestre</th>
-                        <th>Área propedéutica</th>
-                        <th>Cupo</th>
-                        <th>Vencimiento</th>
-                        <th>Alumnos</th>
-                        <th>Clases</th>
-                        <th>Acciones</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    @forelse ($grupos as $grupo)
-                        <tr>
-                            <td><strong>{{ $grupo->area ? $grupo->nombre.' de '.$grupo->area->nombre : $grupo->nombre }}</strong></td>
-                            <td class="texto-sutil">{{ $grupo->plan?->clave ?? '—' }}</td>
-                            <td>{{ $grupo->semestre?->numero_semestre ?? '—' }}</td>
-                            <td class="texto-sutil">{{ $grupo->area?->nombre ?? 'No aplica' }}</td>
-                            <td>{{ $grupo->cupo_maximo }}</td>
-                            <td>
-                                <span class="estado {{ $grupo->vencimiento_procesado_at ? 'estado-inactivo' : ($grupo->fecha_conclusion?->isPast() ? 'estado-alerta' : 'estado-activo') }}">
-                                    {{ $grupo->fecha_conclusion?->format('d/m/Y') ?? '—' }}
-                                    @if ($grupo->vencimiento_procesado_at)
-                                        · Cerrado
-                                    @elseif ($grupo->fecha_conclusion?->isPast())
-                                        · Por vencer
-                                    @endif
+        @if ($periodos->isEmpty())
+            <p class="vacio">No hay periodos registrados. Ejecuta las migraciones para cargar Agosto-Enero y Febrero-Julio.</p>
+        @else
+            <div class="periodos-grid">
+                @foreach ($periodos as $periodo)
+                    @php
+                        $otro = $periodos->firstWhere('id_periodo', '!=', $periodo->id_periodo);
+                        $aviso = $periodo->avisoFechaInicio();
+                    @endphp
+                    <article class="periodo-card {{ $periodo->habilitado ? 'periodo-card-activo' : '' }}">
+                        <header class="periodo-card-header">
+                            <div>
+                                <span class="estado {{ $periodo->habilitado ? 'estado-activo' : 'estado-inactivo' }}">
+                                    {{ $periodo->habilitado ? 'Habilitado' : 'Disponible' }}
                                 </span>
-                            </td>
-                            <td>{{ $grupo->alumnos_count }}</td>
-                            <td>{{ $grupo->clases_count }}</td>
-                            <td>
-                                <div class="acciones">
-                                    <a href="{{ route('admin.horarios.index', ['id_plan' => $grupo->id_plan, 'id_grupo' => $grupo->id_grupo]) }}">
-                                        <i class="fas fa-calendar-day"></i> Horario
-                                    </a>
-                                    <a href="{{ route('admin.grupos.edit', $grupo) }}">
-                                        <i class="fas fa-pen"></i> Editar
-                                    </a>
-                                    @if ($grupo->alumnos_count === 0 && $grupo->clases_count === 0)
-                                        <form method="POST" action="{{ route('admin.grupos.destroy', $grupo) }}"
-                                              onsubmit="return confirm('¿Eliminar el grupo {{ $grupo->nombre }}?');">
-                                            @csrf
-                                            @method('DELETE')
-                                            <button type="submit"><i class="fas fa-trash"></i> Eliminar</button>
-                                        </form>
-                                    @endif
-                                </div>
-                            </td>
-                        </tr>
-                    @empty
-                        <tr>
-                            <td colspan="9" class="vacio">No hay grupos que coincidan con los filtros.</td>
-                        </tr>
-                    @endforelse
-                </tbody>
-            </table>
-        </div>
+                                <h3>{{ $periodo->nombre }}</h3>
+                                <p>{{ $periodo->etiquetaTemporada() }}</p>
+                            </div>
+                            <i class="fas fa-calendar-alt periodo-icono"></i>
+                        </header>
 
-        @if ($grupos->hasPages())
-            <div class="paginacion">{{ $grupos->links() }}</div>
+                        <form method="POST" action="{{ route('admin.grupos.periodo.actualizar', $periodo) }}" class="periodo-form-fechas">
+                            @csrf
+                            @method('PUT')
+
+                            <div class="periodo-fechas">
+                                <div class="form-campo">
+                                    <label for="fecha_inicio_{{ $periodo->id_periodo }}">Inicio</label>
+                                    <input type="date" id="fecha_inicio_{{ $periodo->id_periodo }}" name="fecha_inicio"
+                                           value="{{ old('fecha_inicio', $periodo->fecha_inicio->format('Y-m-d')) }}" required>
+                                </div>
+                                <div class="form-campo">
+                                    <label for="fecha_fin_{{ $periodo->id_periodo }}">Fin</label>
+                                    <input type="date" id="fecha_fin_{{ $periodo->id_periodo }}" name="fecha_fin"
+                                           value="{{ old('fecha_fin', $periodo->fecha_fin->format('Y-m-d')) }}" required>
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn-modulo btn-secundario btn-fechas">
+                                <i class="fas fa-floppy-disk"></i> Guardar fechas
+                            </button>
+                        </form>
+
+                        @if ($aviso)
+                            <div class="periodo-aviso">
+                                <i class="fas fa-triangle-exclamation"></i>
+                                <span>{{ $aviso }}</span>
+                            </div>
+                        @endif
+
+                        <div class="periodo-acciones">
+                            @if ($periodo->habilitado)
+                                <a href="{{ route('admin.grupos.periodo', $periodo) }}" class="btn-modulo btn-primario">
+                                    <i class="fas fa-door-open"></i> Entrar al periodo
+                                </a>
+                            @else
+                                <form method="POST" action="{{ route('admin.grupos.periodo.habilitar', $periodo) }}"
+                                      class="form-habilitar-periodo"
+                                      data-nombre="{{ $periodo->nombre }}"
+                                      data-otro="{{ $otro?->nombre ?? 'el otro periodo' }}"
+                                      data-aviso="{{ $aviso }}">
+                                    @csrf
+                                    <button type="submit" class="btn-modulo btn-primario">
+                                        <i class="fas fa-toggle-on"></i> Habilitar periodo
+                                    </button>
+                                </form>
+                            @endif
+                        </div>
+                    </article>
+                @endforeach
+            </div>
         @endif
     </section>
+
+    <script>
+        (function () {
+            document.querySelectorAll('.form-habilitar-periodo').forEach(function (formulario) {
+                formulario.addEventListener('submit', function (evento) {
+                    const nombre = formulario.dataset.nombre || 'este periodo';
+                    const otro = formulario.dataset.otro || 'el otro periodo';
+                    const aviso = formulario.dataset.aviso;
+
+                    let mensaje = '¿Habilitar el periodo "' + nombre + '"?';
+                    if (aviso) {
+                        mensaje += '\n\n' + aviso;
+                    } else {
+                        mensaje += '\n\nAl habilitarlo se deshabilitará el periodo "' + otro + '".';
+                    }
+
+                    if (!window.confirm(mensaje)) {
+                        evento.preventDefault();
+                    }
+                });
+            });
+        })();
+    </script>
 @endsection

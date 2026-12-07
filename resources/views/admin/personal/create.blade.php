@@ -1,6 +1,5 @@
 @extends('layouts.modulo')
 
-{-- Vista: resources/views/admin/personal/create.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
     <a href="{{ route('admin.personal.index') }}" class="btn-volver">
         <i class="fas fa-arrow-left"></i> Volver al control de personal
@@ -75,11 +74,7 @@
                         <input type="text" id="rfc" name="rfc" value="{{ old('rfc') }}" required maxlength="20" style="text-transform:uppercase;" autocomplete="off">
                     </div>
 
-                    <div class="form-campo">
-                        <label for="horas_semanales">Horas semanales</label>
-                        <input type="number" id="horas_semanales" name="horas_semanales" value="{{ old('horas_semanales', 35) }}" required min="1" max="35">
-                        <small>Tope máximo de bloques asignables por semana.</small>
-                    </div>
+                    @include('admin.partials.horario_trabajo', ['bloquesSeleccionados' => old('horario_trabajo', [])])
 
                     <div class="form-campo">
                         <label for="licenciatura">Licenciatura</label>
@@ -205,7 +200,8 @@
             function alternar() {
                 Object.entries(secciones).forEach(([clave, seccion]) => {
                     const activa = clave === tipo.value;
-                    seccion.style.display = activa ? 'block' : 'none';
+                    // display:contents permite que los campos sigan el grid horizontal del formulario padre.
+                    seccion.style.display = activa ? 'contents' : 'none';
                     seccion.querySelectorAll('input, select, textarea').forEach(campo => {
                         campo.disabled = !activa;
                     });

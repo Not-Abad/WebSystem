@@ -28,7 +28,6 @@
 
     <main style="max-width: 900px; margin: 50px auto; padding: 0 20px; display: flex; flex-direction: column; gap: 30px;">
         
-        <!-- Fundación -->
         <section style="background: #161b22; padding: 35px; border-radius: 10px; border: 1px solid #30363d; box-shadow: 0 8px 24px rgba(0,0,0,0.15);">
             <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px; border-bottom: 2px solid #30363d; padding-bottom: 12px;">
                 <i class="fas fa-landmark" style="color: #0066ff; font-size: 1.5rem;"></i>
@@ -73,7 +72,6 @@
             </ul>
         </section>
 
-        <!-- Turno Vespertino -->
         <section style="background: #161b22; padding: 35px; border-radius: 10px; border: 1px solid #30363d; box-shadow: 0 8px 24px rgba(0,0,0,0.15);">
             <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 15px; border-bottom: 2px solid #30363d; padding-bottom: 12px;">
                 <i class="fas fa-moon" style="color: #0066ff; font-size: 1.5rem;"></i>

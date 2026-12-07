@@ -9,12 +9,15 @@ use App\Models\Docente;
 use App\Models\EstadoAlumno;
 use App\Models\Grupo;
 use App\Models\Materia;
+use App\Models\Periodo;
 use App\Models\PlanEstudio;
 use App\Models\Rol;
 use App\Models\Salon;
+use App\Models\Semestre;
 use App\Models\User;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\DB;
+use Illuminate\Support\Facades\Route;
 use Tests\TestCase;
 
 class ModulosAcademicosTest extends TestCase
@@ -115,6 +118,44 @@ class ModulosAcademicosTest extends TestCase
     }
 
     /**
+     * Escenario: el administrador abre el formulario de una materia.
+     * Preparación: plan de estudios y un docente activo del seeder demo.
+     * Comprueba: el selector de docentes muestra buscador, filtro por formación y la
+     * vista previa del perfil académico; al guardar, el docente queda vinculado a la materia.
+     */
+    public function test_formulario_de_materia_permite_buscar_docentes_y_guarda_los_calificados(): void
+    {
+        $this->actingAs($this->administrador());
+
+        $plan = PlanEstudio::firstOrFail();
+        $docente = Docente::where('is_active', true)->firstOrFail();
+
+        $this->get(route('admin.catalogos.materias.crear', $plan))
+            ->assertOk()
+            ->assertSee('data-selector-docentes', false)
+            ->assertSee('Buscar por nombre, correo o formación')
+            ->assertSee('Filtrar por formación académica', false)
+            ->assertSee('Selecciona un docente para ver su perfil académico.')
+            ->assertSee($docente->nombreCompleto());
+
+        $this->post(route('admin.catalogos.materias.guardar', $plan), [
+            'id_semestre' => 3,
+            'clave' => 'DOC-CAL',
+            'nombre' => 'Materia con docentes calificados',
+            'tipo_materia' => 'Basica',
+            'horas_semana' => 4,
+            'docentes_calificados' => [$docente->id_docente],
+        ])->assertRedirect(route('admin.catalogos.materias.plan', $plan));
+
+        $materia = Materia::where('clave', 'DOC-CAL')->firstOrFail();
+
+        $this->assertDatabaseHas('materia_docente', [
+            'id_materia' => $materia->id_materia,
+            'id_docente' => $docente->id_docente,
+        ]);
+    }
+
+    /**
      * Escenario: alta de materia marcada como capacitación.
      * Preparación: se intenta guardar sin `id_capacitacion` y después con la capacitación 1.
      * Comprueba: sin capacitación la validación falla; con ella se crea la materia dejando
@@ -190,96 +231,187 @@ class ModulosAcademicosTest extends TestCase
     }
 
     /**
-     * Escenario: alta de grupos por plan, semestre y área, sin periodo académico.
-     * Preparación: se crea un grupo de 3.er semestre y se prueban casos inválidos: nombre
-     * duplicado, fecha de conclusión faltante o pasada, y 5.° semestre sin área.
-     * Comprueba: el formulario exige fecha futura; los casos inválidos generan errores y no
-     * crean grupo; el grupo válido se guarda con auditoría, la etiqueta del área es correcta
-     * y la edición no muestra "Periodo académico".
+     * Escenario: dos periodos institucionales y habilitación excluyente.
+     * Preparación: se consultan los periodos sembrados, se habilitan uno por uno y se
+     * aleja la fecha de inicio de un periodo para provocar el aviso.
+     * Comprueba: existen dos periodos, solo uno queda habilitado, el aviso por fecha
+     * lejana se muestra y el enlace de grupo ya no ofrece eliminación.
      */
-    public function test_grupos_se_crean_por_plan_semestre_y_area_sin_periodo(): void
+    public function test_dos_periodos_solo_uno_habilitado_y_aviso_por_fecha_lejana(): void
     {
         $this->actingAs($this->administrador());
 
-        $this->get(route('admin.grupos.create'))
+        $agosto = Periodo::where('temporada', 'AGO_ENE')->firstOrFail();
+        $febrero = Periodo::where('temporada', 'FEB_JUL')->firstOrFail();
+
+        $this->get(route('admin.grupos.index'))
             ->assertOk()
-            ->assertSee('Fecha de vencimiento del grupo')
-            ->assertSee('Obligatoria y no puede ser anterior a hoy');
+            ->assertSee($agosto->nombre)
+            ->assertSee($febrero->nombre)
+            ->assertSee('Solo un periodo puede estar habilitado')
+            ->assertSee('Habilitar periodo')
+            ->assertDontSee('site-footer');
 
-        $this->post(route('admin.grupos.store'), [
-            'id_plan' => 1,
-            'id_semestre' => 3,
-            'nombre' => '3-C',
-            'cupo_maximo' => 30,
-            'fecha_conclusion' => '2027-06-30',
-        ])->assertRedirect(route('admin.grupos.index'));
+        $this->post(route('admin.grupos.periodo.habilitar', $agosto))
+            ->assertRedirect(route('admin.grupos.periodo', $agosto));
 
-        $grupo = Grupo::where('nombre', '3-C')->firstOrFail();
+        $this->assertTrue($agosto->fresh()->habilitado);
+        $this->assertFalse($febrero->fresh()->habilitado);
+
+        $this->post(route('admin.grupos.periodo.habilitar', $febrero))
+            ->assertRedirect(route('admin.grupos.periodo', $febrero));
+
+        $this->assertFalse($agosto->fresh()->habilitado);
+        $this->assertTrue($febrero->fresh()->habilitado);
+
+        $agosto->update(['fecha_inicio' => now()->addDays(90)->toDateString()]);
+
+        $this->get(route('admin.grupos.index'))
+            ->assertOk()
+            ->assertSee('La fecha de inicio está lejos de hoy')
+            ->assertSee('se deshabilitará el otro periodo');
+    }
+
+    /**
+     * Escenario: acceso restringido al periodo habilitado y semestres correctos.
+     * Preparación: se intenta entrar al periodo Febrero-Julio sin habilitarlo y luego se
+     * habilita Agosto-Enero.
+     * Comprueba: el periodo no habilitado redirige con error, el habilitado muestra sus
+     * semestres (1.º, 3.º y 5.º) y rechaza semestres ajenos.
+     */
+    public function test_solo_se_entra_al_periodo_habilitado_y_muestra_sus_semestres(): void
+    {
+        $this->actingAs($this->administrador());
+
+        $agosto = Periodo::where('temporada', 'AGO_ENE')->firstOrFail();
+        $febrero = Periodo::where('temporada', 'FEB_JUL')->firstOrFail();
+
+        $this->get(route('admin.grupos.periodo', $febrero))
+            ->assertRedirect(route('admin.grupos.index'))
+            ->assertSessionHasErrors('periodo');
+
+        $this->post(route('admin.grupos.periodo.habilitar', $agosto));
+
+        $this->get(route('admin.grupos.periodo', $agosto))
+            ->assertOk()
+            ->assertSee('Primer Semestre')
+            ->assertSee('Tercer Semestre')
+            ->assertSee('Quinto Semestre')
+            ->assertDontSee('Segundo Semestre')
+            ->assertDontSee('Cuarto Semestre')
+            ->assertDontSee('Sexto Semestre')
+            ->assertSee('Inspeccionar semestre');
+
+        $semestrePar = Semestre::where('numero_semestre', 2)->firstOrFail();
+
+        $this->get(route('admin.grupos.semestre', [$agosto, $semestrePar]))
+            ->assertRedirect(route('admin.grupos.periodo', $agosto))
+            ->assertSessionHasErrors('semestre');
+    }
+
+    /**
+     * Escenario: precarga de grupos G-N y plan compartido por semestre.
+     * Preparación: se habilita Agosto-Enero, se inspecciona 1.er semestre y se cambia el
+     * plan del semestre a un segundo plan.
+     * Comprueba: se crean los ocho grupos G-N, el plan se aplica a todos y la fecha de
+     * vencimiento se hereda del periodo.
+     */
+    public function test_semestre_precarga_grupos_g_a_n_y_comparte_el_plan(): void
+    {
+        $this->actingAs($this->administrador());
+
+        $agosto = Periodo::where('temporada', 'AGO_ENE')->firstOrFail();
+        $this->post(route('admin.grupos.periodo.habilitar', $agosto));
+
+        $semestre = Semestre::where('numero_semestre', 1)->firstOrFail();
+
+        $this->get(route('admin.grupos.semestre', [$agosto, $semestre]))
+            ->assertOk()
+            ->assertSee('<strong>G</strong>', false)
+            ->assertSee('<strong>N</strong>', false)
+            ->assertSee('Grupos precargados')
+            ->assertDontSee('site-footer');
+
+        foreach (range('G', 'N') as $letra) {
+            $this->assertDatabaseHas('grupos', [
+                'id_semestre' => $semestre->id_semestre,
+                'nombre' => $letra,
+                'id_area_propedeutica' => null,
+            ]);
+        }
+
+        $segundoPlan = PlanEstudio::create([
+            'clave' => 'DGB-2026',
+            'nombre' => 'Plan de Estudios Bachillerato General 2026',
+            'anio_inicio' => 2026,
+            'is_active' => 1,
+        ]);
+
+        $this->put(route('admin.grupos.semestre.plan', [$agosto, $semestre]), [
+            'id_plan' => $segundoPlan->id_plan,
+        ])->assertRedirect(route('admin.grupos.semestre', [$agosto, $semestre]));
+
+        $this->assertSame(
+            $segundoPlan->id_plan,
+            (int) Grupo::where('id_semestre', $semestre->id_semestre)->min('id_plan')
+        );
+        $this->assertSame(
+            $segundoPlan->id_plan,
+            (int) Grupo::where('id_semestre', $semestre->id_semestre)->max('id_plan')
+        );
 
         $this->assertDatabaseHas('grupos', [
-            'id_grupo' => $grupo->id_grupo,
-            'id_plan' => 1,
-            'id_semestre' => 3,
-            'id_area_propedeutica' => null,
-            'cupo_maximo' => 30,
-            'fecha_conclusion' => '2027-06-30',
+            'id_semestre' => $semestre->id_semestre,
+            'nombre' => 'G',
+            'fecha_conclusion' => $agosto->fecha_fin->format('Y-m-d'),
         ]);
+
         $this->assertDatabaseHas('bitacora_auditoria', [
             'tabla_afectada' => 'grupos',
-            'accion' => 'ALTA',
-            'id_registro_afectado' => $grupo->id_grupo,
+            'accion' => 'EDICION',
+            'id_registro_afectado' => $semestre->id_semestre,
         ]);
+    }
 
-        $this->post(route('admin.grupos.store'), [
-            'id_plan' => 1,
-            'id_semestre' => 3,
-            'nombre' => '3-C',
-            'cupo_maximo' => 30,
-            'fecha_conclusion' => '2027-06-30',
-        ])->assertSessionHasErrors('nombre');
+    /**
+     * Escenario: grupos de especialidad 5.º y 6.º.
+     * Preparación: se habilita Agosto-Enero y se inspecciona 5.º semestre.
+     * Comprueba: se crean cuatro grupos por cada especialidad con nomenclatura
+     * 5A-Físico-Matemático y se enlaza el horario de cada grupo.
+     */
+    public function test_quinto_semestre_precarga_cuatro_grupos_por_especialidad_y_enlaza_horario(): void
+    {
+        $this->actingAs($this->administrador());
 
-        $this->post(route('admin.grupos.store'), [
-            'id_plan' => 1,
-            'id_semestre' => 2,
-            'nombre' => '2-D',
-            'cupo_maximo' => 30,
-        ])->assertSessionHasErrors('fecha_conclusion');
-        $this->assertDatabaseMissing('grupos', ['nombre' => '2-D']);
+        $agosto = Periodo::where('temporada', 'AGO_ENE')->firstOrFail();
+        $this->post(route('admin.grupos.periodo.habilitar', $agosto));
 
-        $this->post(route('admin.grupos.store'), [
-            'id_plan' => 1,
-            'id_semestre' => 2,
-            'nombre' => '2-F',
-            'cupo_maximo' => 30,
-            'fecha_conclusion' => now()->subDay()->toDateString(),
-        ])->assertSessionHasErrors('fecha_conclusion');
-        $this->assertDatabaseMissing('grupos', ['nombre' => '2-F']);
+        $semestre = Semestre::where('numero_semestre', 5)->firstOrFail();
 
-        $this->post(route('admin.grupos.store'), [
-            'id_plan' => 1,
-            'id_semestre' => 5,
-            'nombre' => 'C',
-            'cupo_maximo' => 30,
-            'fecha_conclusion' => '2027-06-30',
-        ])->assertSessionHasErrors('id_area_propedeutica');
-
-        $this->post(route('admin.grupos.store'), [
-            'id_plan' => 1,
-            'id_semestre' => 5,
-            'id_area_propedeutica' => 2,
-            'nombre' => 'C',
-            'cupo_maximo' => 30,
-            'fecha_conclusion' => '2027-06-30',
-        ])->assertRedirect(route('admin.grupos.index'));
-
-        $grupoArea = Grupo::where('nombre', 'C')->firstOrFail();
-        $this->assertSame('C de Humanidades', $grupoArea->etiqueta());
-
-        $this->get(route('admin.grupos.edit', $grupo))
+        $this->get(route('admin.grupos.semestre', [$agosto, $semestre]))
             ->assertOk()
-            ->assertSee('3-C')
-            ->assertDontSee('Periodo académico')
-            ->assertDontSee('site-footer');
+            ->assertSee('5A-Físico-Matemático')
+            ->assertSee('5D-Físico-Matemático')
+            ->assertSee('Crear / cargar / guardar horario')
+            ->assertDontSee('Quitar')
+            ->assertDontSee('Eliminar grupo');
+
+        $this->assertSame(
+            20,
+            Grupo::where('id_semestre', $semestre->id_semestre)
+                ->where('nombre', 'like', '5%')
+                ->count()
+        );
+
+        $grupo = Grupo::where('id_semestre', $semestre->id_semestre)
+            ->where('nombre', '5A')
+            ->where('id_area_propedeutica', 1)
+            ->firstOrFail();
+
+        $this->get(route('admin.grupos.semestre', [$agosto, $semestre]))
+            ->assertSee(route('admin.horarios.index', ['id_plan' => $grupo->id_plan, 'id_grupo' => $grupo->id_grupo]));
+
+        $this->assertFalse(Route::has('admin.grupos.destroy'));
     }
 
     /**

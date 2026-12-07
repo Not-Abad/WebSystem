@@ -21,7 +21,6 @@
 
     <div class="login-shell">
 
-        <!-- Panel de acceso: solo identidad del portal y lluvia de puntos -->
         <aside class="login-visual">
             <canvas id="login-particles"></canvas>
 
@@ -33,7 +32,6 @@
             </div>
         </aside>
 
-        <!-- Formulario -->
         <section class="login-form-side">
             <div class="login-card">
 

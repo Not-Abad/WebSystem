@@ -1,6 +1,5 @@
 @extends('layouts.modulo')
 
-{-- Vista: resources/views/admin/alumnos/edit.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
     {{-- Edición de alumno: reutiliza el formulario compartido con el alta. --}}
     <a href="{{ route('admin.alumnos.index') }}" class="btn-volver">

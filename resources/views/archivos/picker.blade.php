@@ -1,6 +1,5 @@
 @extends('layouts.archivo')
 
-{-- Vista: resources/views/archivos/picker.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
     <div class="archivos-picker">
         <header class="archivos-picker-head">

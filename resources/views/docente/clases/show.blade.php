@@ -1,6 +1,5 @@
 @extends('layouts.modulo')
 
-{-- Vista: resources/views/docente/clases/show.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
 @php
     $nombreAlumno = fn ($alumno) => trim($alumno->apellido_paterno.' '.$alumno->apellido_materno.' '.$alumno->nombre);

@@ -496,6 +496,7 @@ class AlumnosController extends Controller
                 ->map(fn (Grupo $grupo) => [
                     'id' => $grupo->id_grupo,
                     'id_semestre' => $grupo->id_semestre,
+                    'id_plan' => $grupo->id_plan,
                     'id_area' => $grupo->id_area_propedeutica,
                     'etiqueta' => $grupo->etiqueta(),
                 ])

@@ -3,233 +3,450 @@
 namespace App\Http\Controllers\Admin;
 
 /**
- * Gesti?n de grupos acad?micos.
+ * Gestion de grupos academicos por periodo.
  *
- * Crea y edita grupos por plan y semestre. Desde 5.? semestre exige ?rea
- * proped?utica. La fecha de vencimiento es obligatoria y no puede ser pasada.
+ * Existen dos periodos institucionales y solo uno puede estar habilitado. Al
+ * entrar al periodo habilitado se listan sus semestres; al inspeccionar un
+ * semestre se precargan los grupos base (G-N o 5A-5D por especialidad), se
+ * define el plan compartido y se da acceso a crear/cargar/guardar el horario.
  */
 use App\Http\Controllers\Controller;
 use App\Models\AreaPropedeutica;
+use App\Models\Clase;
 use App\Models\Grupo;
+use App\Models\Horario;
+use App\Models\Periodo;
 use App\Models\PlanEstudio;
+use App\Models\PlantillaHorario;
 use App\Models\Semestre;
 use App\Services\BitacoraService;
-use Closure;
 use Illuminate\Http\Request;
-use Illuminate\Support\Facades\Validator;
-use Illuminate\Validation\Rule;
+use Illuminate\Support\Collection;
+use Illuminate\Support\Facades\DB;
 
 class GruposController extends Controller
 {
+    /** Letras de los grupos base de 1.º a 4.º semestre. */
+    private const LETRAS_BASE = ['G', 'H', 'I', 'J', 'K', 'L', 'M', 'N'];
+
+    /** Letras de los cuatro grupos por especialidad de 5.º y 6.º. */
+    private const LETRAS_ESPECIALIDAD = ['A', 'B', 'C', 'D'];
+
     public function index(Request $request)
     {
-        $busqueda = trim((string) $request->input('q', ''));
-        $like = '%'.addcslashes($busqueda, '%_\\').'%';
+        $periodos = Periodo::orderBy('fecha_inicio')->get();
+        $periodoHabilitado = $periodos->firstWhere('habilitado', true);
 
-        $grupos = Grupo::with(['plan', 'area', 'semestre'])
-            ->withCount(['alumnos', 'clases'])
-            ->when($busqueda !== '', function ($query) use ($like) {
-                $query->where(function ($query) use ($like) {
-                    $query->where('nombre', 'like', $like)
-                        ->orWhereHas('plan', fn ($q) => $q->where('clave', 'like', $like)->orWhere('nombre', 'like', $like))
-                        ->orWhereHas('area', fn ($q) => $q->where('nombre', 'like', $like))
-                        ->orWhereHas('semestre', fn ($q) => $q->where('nombre', 'like', $like));
-                });
-            })
-            ->when($request->input('id_plan'), fn ($query, $id) => $query->where('id_plan', $id))
-            ->when($request->input('id_semestre'), fn ($query, $id) => $query->where('id_semestre', $id))
-            ->when($request->input('id_area_propedeutica'), fn ($query, $id) => $query->where('id_area_propedeutica', $id))
-            ->orderBy('id_semestre')
-            ->orderBy('nombre')
-            ->paginate(20)
-            ->withQueryString();
-
-        return view('admin.grupos.index', array_merge([
+        return view('admin.grupos.index', [
             'titulo' => 'Grupos y clases',
-            'subtitulo' => 'Crea grupos por plan y semestre; desde 5º semestre se organizan por área propedéutica.',
+            'subtitulo' => 'Elige el periodo académico. Solo puede estar habilitado uno a la vez.',
             'icono' => 'fa-layer-group',
             'etiqueta' => 'Administrador',
+            'periodos' => $periodos,
+            'periodoHabilitado' => $periodoHabilitado,
+        ]);
+    }
+
+    public function actualizarPeriodo(Request $request, Periodo $periodo)
+    {
+        $datos = $request->validate([
+            'fecha_inicio' => ['required', 'date_format:Y-m-d'],
+            'fecha_fin' => ['required', 'date_format:Y-m-d', 'after:fecha_inicio'],
+        ], [
+            'fecha_inicio.required' => 'Ingresa la fecha de inicio del periodo.',
+            'fecha_inicio.date_format' => 'La fecha de inicio debe tener el formato AAAA-MM-DD.',
+            'fecha_fin.required' => 'Ingresa la fecha de fin del periodo.',
+            'fecha_fin.date_format' => 'La fecha de fin debe tener el formato AAAA-MM-DD.',
+            'fecha_fin.after' => 'La fecha de fin debe ser posterior a la fecha de inicio.',
+        ]);
+
+        DB::transaction(function () use ($periodo, $datos) {
+            $periodo->update($datos);
+
+            // Los grupos no capturan vencimiento propio: heredan el fin del periodo.
+            $this->actualizarVencimientoGrupos($periodo);
+
+            BitacoraService::registrar(
+                'periodos_academicos',
+                'EDICION',
+                "Fechas del periodo {$periodo->nombre}: {$periodo->fecha_inicio->format('d/m/Y')} al {$periodo->fecha_fin->format('d/m/Y')}.",
+                $periodo->id_periodo
+            );
+        });
+
+        return redirect()->route('admin.grupos.index')
+            ->with('status', 'Fechas del periodo actualizadas correctamente.');
+    }
+
+    public function habilitarPeriodo(Periodo $periodo)
+    {
+        DB::transaction(function () use ($periodo) {
+            // Solo un periodo puede estar habilitado: habilitar este desactiva el otro.
+            Periodo::where('id_periodo', '!=', $periodo->id_periodo)->update(['habilitado' => false]);
+            $periodo->update(['habilitado' => true]);
+
+            $this->actualizarVencimientoGrupos($periodo);
+
+            BitacoraService::registrar(
+                'periodos_academicos',
+                'EDICION',
+                "Habilitación del periodo {$periodo->nombre}; los demás periodos quedaron deshabilitados.",
+                $periodo->id_periodo
+            );
+        });
+
+        return redirect()->route('admin.grupos.periodo', $periodo)
+            ->with('status', "Periodo {$periodo->nombre} habilitado. Ya puedes entrar a sus semestres.");
+    }
+
+    public function show(Periodo $periodo)
+    {
+        if (! $periodo->habilitado) {
+            return redirect()->route('admin.grupos.index')
+                ->withErrors(['periodo' => 'Solo se puede entrar al periodo habilitado. Habilita este periodo primero.']);
+        }
+
+        $semestres = $periodo->semestres()->map(function (Semestre $semestre) {
+            $definiciones = $this->definicionesColeccion($semestre);
+            $grupos = Grupo::with('plan')
+                ->where('id_semestre', $semestre->id_semestre)
+                ->get()
+                ->filter(fn (Grupo $grupo) => $this->esGrupoBase($grupo, $definiciones));
+            $planes = $grupos->pluck('id_plan')->filter()->unique();
+
+            return [
+                'semestre' => $semestre,
+                'grupos' => $grupos->count(),
+                'plan' => $planes->isEmpty()
+                    ? null
+                    : ($planes->count() === 1 ? $grupos->first()->plan?->nombre : 'Varios planes'),
+                'con_horario' => $grupos->filter(fn (Grupo $grupo) => $grupo->clases()->where('is_active', true)->exists())->count(),
+                'precargados' => $definiciones->count(),
+            ];
+        });
+
+        return view('admin.grupos.periodo', [
+            'titulo' => $periodo->nombre,
+            'subtitulo' => 'Semestres del periodo habilitado. Inspecciona uno para ver y administrar sus grupos.',
+            'icono' => 'fa-calendar-days',
+            'etiqueta' => 'Grupos y clases',
+            'periodo' => $periodo,
+            'semestres' => $semestres,
+        ]);
+    }
+
+    public function semestre(Periodo $periodo, Semestre $semestre)
+    {
+        if (! $periodo->habilitado) {
+            return redirect()->route('admin.grupos.index')
+                ->withErrors(['periodo' => 'Solo se puede entrar al periodo habilitado.']);
+        }
+
+        if (! $periodo->contieneSemestre($semestre)) {
+            return redirect()->route('admin.grupos.periodo', $periodo)
+                ->withErrors(['semestre' => 'Ese semestre no pertenece al periodo seleccionado.']);
+        }
+
+        $this->precargarGruposBase($periodo, $semestre);
+
+        $definiciones = $this->definicionesColeccion($semestre);
+        $grupos = Grupo::with(['plan', 'area', 'semestre'])
+            ->withCount(['alumnos', 'clases'])
+            ->where('id_semestre', $semestre->id_semestre)
+            ->get()
+            ->filter(fn (Grupo $grupo) => $this->esGrupoBase($grupo, $definiciones))
+            ->sortBy(fn (Grupo $grupo) => sprintf('%05d-%s', $grupo->id_area_propedeutica ?? 0, $grupo->nombre))
+            ->values();
+
+        $planCompartido = $grupos->pluck('id_plan')->filter()->unique();
+        $idPlanCompartido = $planCompartido->count() === 1 ? (int) $planCompartido->first() : null;
+
+        $plantillas = $idPlanCompartido
+            ? PlantillaHorario::where('id_plan', $idPlanCompartido)
+                ->where('id_semestre', $semestre->id_semestre)
+                ->get()
+            : collect();
+
+        $plantillasPorGrupo = $grupos->mapWithKeys(function (Grupo $grupo) use ($plantillas) {
+            $disponible = $plantillas->contains(fn (PlantillaHorario $plantilla) => (int) ($plantilla->id_area_propedeutica ?? 0) === (int) ($grupo->id_area_propedeutica ?? 0));
+
+            return [$grupo->id_grupo => $disponible];
+        });
+
+        return view('admin.grupos.semestre', [
+            'titulo' => $semestre->nombreCompleto(),
+            'subtitulo' => 'Los grupos precargados no se eliminan ni se renombran: solo se define el plan del semestre y su horario.',
+            'icono' => 'fa-users-rectangle',
+            'etiqueta' => 'Grupos y clases',
+            'periodo' => $periodo,
+            'semestre' => $semestre,
             'grupos' => $grupos,
-            'busqueda' => $busqueda,
-            'filtros' => $request->only(['q', 'id_plan', 'id_semestre', 'id_area_propedeutica']),
-        ], $this->catalogos()));
+            'planes' => PlanEstudio::where('is_active', true)->orderBy('clave')->pluck('nombre', 'id_plan'),
+            'idPlanCompartido' => $idPlanCompartido,
+            'plantillasPorGrupo' => $plantillasPorGrupo,
+        ]);
     }
 
-    public function create()
+    public function actualizarPlanSemestre(Request $request, Periodo $periodo, Semestre $semestre)
     {
-        return view('admin.grupos.form', array_merge([
-            'titulo' => 'Nuevo grupo',
-            'subtitulo' => 'El plan define las materias disponibles, el área se requiere desde 5º semestre y el vencimiento es obligatorio.',
-            'icono' => 'fa-plus',
-            'etiqueta' => 'Grupos y clases',
-            'grupo' => null,
-        ], $this->catalogos()));
+        if (! $periodo->habilitado) {
+            return redirect()->route('admin.grupos.index')
+                ->withErrors(['periodo' => 'Solo se puede entrar al periodo habilitado.']);
+        }
+
+        if (! $periodo->contieneSemestre($semestre)) {
+            return redirect()->route('admin.grupos.periodo', $periodo)
+                ->withErrors(['semestre' => 'Ese semestre no pertenece al periodo seleccionado.']);
+        }
+
+        $datos = $request->validate([
+            'id_plan' => ['required', 'exists:planes_estudio,id_plan'],
+        ], [
+            'id_plan.required' => 'Selecciona el plan de estudios del semestre.',
+            'id_plan.exists' => 'El plan de estudios seleccionado no es válido.',
+        ]);
+
+        DB::transaction(function () use ($periodo, $semestre, $datos) {
+            // Todos los grupos del semestre comparten el mismo plan.
+            $this->precargarGruposBase($periodo, $semestre, (int) $datos['id_plan']);
+
+            Grupo::where('id_semestre', $semestre->id_semestre)->update([
+                'id_plan' => (int) $datos['id_plan'],
+                'fecha_conclusion' => $periodo->fecha_fin->format('Y-m-d'),
+                'habilitado' => true,
+            ]);
+
+            $plan = PlanEstudio::find($datos['id_plan']);
+
+            BitacoraService::registrar(
+                'grupos',
+                'EDICION',
+                "Plan del semestre {$semestre->numero_semestre} actualizado a {$plan?->clave} para todos sus grupos.",
+                $semestre->id_semestre
+            );
+        });
+
+        return redirect()->route('admin.grupos.semestre', [$periodo, $semestre])
+            ->with('status', 'Plan de estudios aplicado a todos los grupos del semestre.');
     }
 
-    public function store(Request $request)
+    public function precargarPlantilla(Periodo $periodo, Semestre $semestre, Grupo $grupo)
     {
-        Validator::make($request->all(), $this->reglas($request), $this->mensajes())->validate();
+        if (! $periodo->habilitado || ! $periodo->contieneSemestre($semestre)) {
+            return redirect()->route('admin.grupos.index')
+                ->withErrors(['periodo' => 'Solo se puede trabajar en el periodo habilitado.']);
+        }
 
-        $grupo = Grupo::create($this->datos($request));
+        if ((int) $grupo->id_semestre !== (int) $semestre->id_semestre) {
+            return redirect()->route('admin.grupos.semestre', [$periodo, $semestre])
+                ->withErrors(['grupo' => 'El grupo no pertenece al semestre seleccionado.']);
+        }
+
+        $plantilla = PlantillaHorario::where('id_plan', $grupo->id_plan)
+            ->where('id_semestre', $semestre->id_semestre)
+            ->when($grupo->id_area_propedeutica, fn ($query) => $query->where('id_area_propedeutica', $grupo->id_area_propedeutica))
+            ->when(! $grupo->id_area_propedeutica, fn ($query) => $query->whereNull('id_area_propedeutica'))
+            ->orderByDesc('updated_at')
+            ->first();
+
+        if (! $plantilla) {
+            return redirect()->route('admin.grupos.semestre', [$periodo, $semestre])
+                ->withErrors(['plantilla' => 'No hay una plantilla de horario guardada para este plan, semestre y especialidad.']);
+        }
+
+        $this->aplicarPlantilla($grupo->fresh(['semestre', 'area', 'plan']), $plantilla);
 
         BitacoraService::registrar(
-            'grupos',
-            'ALTA',
-            "Alta de grupo: {$grupo->etiqueta()} · plan {$grupo->plan?->clave}.",
-            $grupo->id_grupo
-        );
-
-        return redirect()->route('admin.grupos.index')
-            ->with('status', 'Grupo creado correctamente. Ya puedes asignarle horario.');
-    }
-
-    public function edit(Grupo $grupo)
-    {
-        return view('admin.grupos.form', array_merge([
-            'titulo' => 'Editar grupo',
-            'subtitulo' => "Actualización del grupo {$grupo->nombre}.",
-            'icono' => 'fa-pen',
-            'etiqueta' => 'Grupos y clases',
-            'grupo' => $grupo,
-        ], $this->catalogos()));
-    }
-
-    public function update(Request $request, Grupo $grupo)
-    {
-        Validator::make($request->all(), $this->reglas($request, $grupo), $this->mensajes())->validate();
-
-        $grupo->update($this->datos($request));
-
-        BitacoraService::registrar(
-            'grupos',
+            'horarios',
             'EDICION',
-            "Edición de grupo: {$grupo->etiqueta()}.",
+            "Horario precargado del grupo {$grupo->etiqueta()} con la plantilla {$plantilla->nombre}.",
             $grupo->id_grupo
         );
 
-        return redirect()->route('admin.grupos.index')
-            ->with('status', 'Grupo actualizado correctamente.');
+        return redirect()->route('admin.grupos.semestre', [$periodo, $semestre])
+            ->with('status', "Horario precargado en el grupo {$grupo->etiqueta()}. Puedes editarlo o guardarlo desde Horarios.");
     }
 
-    public function destroy(Grupo $grupo)
+    /**
+     * @return Collection<int, array{nombre: string, id_area_propedeutica: int|null}>
+     */
+    private function definicionesColeccion(Semestre $semestre): Collection
     {
-        if ($grupo->alumnos()->exists() || $grupo->clases()->exists()) {
-            return back()->withErrors([
-                'grupo' => 'No se puede eliminar un grupo con alumnos o clases asignadas.',
+        return collect($this->definicionesGrupo($semestre));
+    }
+
+    /**
+     * Indica si el grupo corresponde a uno de los grupos base precargados.
+     *
+     * @param  Collection<int, array{nombre: string, id_area_propedeutica: int|null}>  $definiciones
+     */
+    private function esGrupoBase(Grupo $grupo, Collection $definiciones): bool
+    {
+        return $definiciones->contains(fn (array $definicion) => $definicion['nombre'] === $grupo->nombre
+            && (int) ($definicion['id_area_propedeutica'] ?? 0) === (int) ($grupo->id_area_propedeutica ?? 0));
+    }
+
+    /**
+     * Definiciones de los grupos base que debe tener un semestre.
+     *
+     * @return array<int, array{nombre: string, id_area_propedeutica: int|null}>
+     */
+    private function definicionesGrupo(Semestre $semestre): array
+    {
+        $numero = (int) $semestre->numero_semestre;
+
+        if (in_array($numero, [5, 6], true)) {
+            $definiciones = [];
+            foreach (AreaPropedeutica::where('is_active', true)->orderBy('id_area_propedeutica')->get() as $area) {
+                foreach (self::LETRAS_ESPECIALIDAD as $letra) {
+                    $definiciones[] = [
+                        'nombre' => $numero.$letra,
+                        'id_area_propedeutica' => (int) $area->id_area_propedeutica,
+                    ];
+                }
+            }
+
+            return $definiciones;
+        }
+
+        return array_map(fn (string $letra) => [
+            'nombre' => $letra,
+            'id_area_propedeutica' => null,
+        ], self::LETRAS_BASE);
+    }
+
+    /**
+     * Crea (sin duplicar) los grupos base del semestre y les asigna el plan y
+     * el vencimiento heredado del periodo.
+     */
+    private function precargarGruposBase(Periodo $periodo, Semestre $semestre, ?int $idPlan = null): void
+    {
+        $idPlan = $idPlan
+            ?: (int) Grupo::where('id_semestre', $semestre->id_semestre)->whereNotNull('id_plan')->orderBy('id_grupo')->value('id_plan')
+            ?: (int) PlanEstudio::where('is_active', true)->orderBy('id_plan')->value('id_plan');
+
+        if (! $idPlan) {
+            return;
+        }
+
+        foreach ($this->definicionesGrupo($semestre) as $definicion) {
+            $grupo = Grupo::firstOrNew([
+                'id_semestre' => $semestre->id_semestre,
+                'id_area_propedeutica' => $definicion['id_area_propedeutica'],
+                'nombre' => $definicion['nombre'],
+            ]);
+
+            $grupo->fill([
+                'id_plan' => $idPlan,
+                'cupo_maximo' => $grupo->cupo_maximo ?: 45,
+                'fecha_conclusion' => $periodo->fecha_fin->format('Y-m-d'),
+                'habilitado' => true,
+            ]);
+
+            $grupo->save();
+        }
+    }
+
+    private function actualizarVencimientoGrupos(Periodo $periodo): void
+    {
+        $idsSemestre = Semestre::whereIn('numero_semestre', $periodo->numerosSemestre())
+            ->pluck('id_semestre');
+
+        Grupo::whereIn('id_semestre', $idsSemestre)
+            ->whereNull('vencimiento_procesado_at')
+            ->update([
+                'fecha_conclusion' => $periodo->fecha_fin->format('Y-m-d'),
+            ]);
+    }
+
+    /**
+     * Reemplaza el horario del grupo con las celdas de una plantilla, omitiendo
+     * celdas inválidas o que se empalman con otros grupos.
+     */
+    private function aplicarPlantilla(Grupo $grupo, PlantillaHorario $plantilla): void
+    {
+        $celdas = $plantilla->celdas();
+        if (empty($celdas)) {
+            return;
+        }
+
+        $clasesAnteriores = Clase::where('id_grupo', $grupo->id_grupo)->get();
+        if ($clasesAnteriores->isNotEmpty()) {
+            $ids = $clasesAnteriores->pluck('id_clase')->all();
+            Horario::whereIn('id_clase', $ids)->delete();
+            $clasesAnteriores->each(function (Clase $clase) {
+                if (DB::table('criterios_evaluacion')->where('id_clase', $clase->id_clase)->exists()) {
+                    $clase->update(['is_active' => false]);
+                } else {
+                    $clase->delete();
+                }
+            });
+        }
+
+        $materiasValidas = DB::table('materias')
+            ->where('id_plan', $grupo->id_plan)
+            ->where('id_semestre', $grupo->id_semestre)
+            ->where('is_active', true)
+            ->pluck('id_materia')
+            ->map(fn ($id) => (int) $id)
+            ->all();
+
+        foreach ($celdas as $celda) {
+            $idMateria = (int) ($celda['id_materia'] ?? 0);
+            $idDocente = (int) ($celda['id_docente'] ?? 0);
+            $idSalon = (int) ($celda['id_salon'] ?? 0);
+            $dia = $celda['dia'] ?? null;
+            $inicio = $celda['inicio'] ?? null;
+            $fin = $celda['fin'] ?? null;
+            if (! $idMateria || ! $idDocente || ! $idSalon || ! $dia || ! $inicio || ! $fin) {
+                continue;
+            }
+            if (! in_array($idMateria, $materiasValidas, true)) {
+                continue;
+            }
+
+            $docenteOk = DB::table('docentes')->where('id_docente', $idDocente)->where('is_active', true)->exists();
+            $salonOk = DB::table('salones')->where('id_salon', $idSalon)->where('is_active', true)->exists();
+            if (! $docenteOk || ! $salonOk) {
+                continue;
+            }
+
+            $docenteOcupado = DB::table('horarios')
+                ->join('clases', 'clases.id_clase', '=', 'horarios.id_clase')
+                ->where('clases.id_docente', $idDocente)
+                ->where('clases.id_grupo', '!=', $grupo->id_grupo)
+                ->where('clases.is_active', true)
+                ->where('horarios.dia_semana', $dia)
+                ->where('horarios.hora_inicio', $inicio)
+                ->exists();
+            $salonOcupado = DB::table('horarios')
+                ->join('clases', 'clases.id_clase', '=', 'horarios.id_clase')
+                ->where('horarios.id_salon', $idSalon)
+                ->where('clases.id_grupo', '!=', $grupo->id_grupo)
+                ->where('clases.is_active', true)
+                ->where('horarios.dia_semana', $dia)
+                ->where('horarios.hora_inicio', $inicio)
+                ->exists();
+            if ($docenteOcupado || $salonOcupado) {
+                continue;
+            }
+
+            $clase = Clase::firstOrCreate([
+                'id_materia' => $idMateria,
+                'id_docente' => $idDocente,
+                'id_grupo' => $grupo->id_grupo,
+            ], ['is_active' => true]);
+            if (! $clase->is_active) {
+                $clase->update(['is_active' => true]);
+            }
+
+            Horario::create([
+                'id_clase' => $clase->id_clase,
+                'dia_semana' => $dia,
+                'hora_inicio' => $inicio,
+                'hora_fin' => $fin,
+                'id_salon' => $idSalon,
             ]);
         }
-
-        $descripcion = "Eliminación de grupo: {$grupo->etiqueta()}.";
-        $id = $grupo->id_grupo;
-        $grupo->delete();
-
-        BitacoraService::registrar('grupos', 'BAJA', $descripcion, $id);
-
-        return redirect()->route('admin.grupos.index')
-            ->with('status', 'Grupo eliminado correctamente.');
-    }
-
-    /**
-     * @return array<string, int|string|null>
-     */
-    private function datos(Request $request): array
-    {
-        $numeroSemestre = $this->numeroSemestre($request);
-
-        return [
-            'id_plan' => (int) $request->input('id_plan'),
-            'id_semestre' => (int) $request->input('id_semestre'),
-            'id_area_propedeutica' => in_array($numeroSemestre, [5, 6], true)
-                ? ($request->input('id_area_propedeutica') ?: null)
-                : null,
-            'nombre' => strtoupper(trim((string) $request->input('nombre'))),
-            'cupo_maximo' => (int) $request->input('cupo_maximo'),
-            'fecha_conclusion' => $request->input('fecha_conclusion'),
-        ];
-    }
-
-    /**
-     * @return array<string, array<int, mixed>>
-     */
-    private function reglas(Request $request, ?Grupo $grupo = null): array
-    {
-        $numeroSemestre = $this->numeroSemestre($request);
-        $requiereArea = in_array($numeroSemestre, [5, 6], true);
-        $areaEfectiva = $requiereArea ? ($request->input('id_area_propedeutica') ?: null) : null;
-
-        return [
-            'id_plan' => ['required', 'exists:planes_estudio,id_plan'],
-            'id_semestre' => ['required', 'exists:semestres,id_semestre'],
-            'id_area_propedeutica' => [
-                'nullable',
-                Rule::requiredIf($requiereArea),
-                'exists:areas_propedeuticas,id_area_propedeutica',
-            ],
-            'nombre' => [
-                'required', 'string', 'max:15', 'regex:/^[A-Za-z0-9\-]+$/',
-                function (string $attribute, mixed $value, Closure $fail) use ($request, $grupo, $areaEfectiva) {
-                    $query = Grupo::where('id_plan', $request->input('id_plan'))
-                        ->where('id_semestre', $request->input('id_semestre'))
-                        ->where('nombre', strtoupper(trim((string) $value)));
-
-                    if ($areaEfectiva) {
-                        $query->where('id_area_propedeutica', $areaEfectiva);
-                    } else {
-                        $query->whereNull('id_area_propedeutica');
-                    }
-
-                    if ($grupo) {
-                        $query->where('id_grupo', '!=', $grupo->id_grupo);
-                    }
-
-                    if ($query->exists()) {
-                        $fail('Ya existe un grupo con ese nombre para el plan, semestre y área seleccionados.');
-                    }
-                },
-            ],
-            'cupo_maximo' => ['required', 'integer', 'min:1', 'max:100'],
-            'fecha_conclusion' => ['required', 'date_format:Y-m-d', 'after_or_equal:today'],
-        ];
-    }
-
-    private function numeroSemestre(Request $request): ?int
-    {
-        if (! is_numeric($request->input('id_semestre'))) {
-            return null;
-        }
-
-        return Semestre::whereKey((int) $request->input('id_semestre'))->value('numero_semestre');
-    }
-
-    /**
-     * @return array<string, \Illuminate\Support\Collection|array<int, int>>
-     */
-    private function catalogos(): array
-    {
-        return [
-            'planes' => PlanEstudio::orderBy('clave')->pluck('nombre', 'id_plan'),
-            'semestres' => Semestre::orderBy('numero_semestre')->pluck('nombre', 'id_semestre'),
-            'areas' => AreaPropedeutica::where('is_active', true)->orderBy('nombre')->pluck('nombre', 'id_area_propedeutica'),
-            'semestresArea' => Semestre::whereIn('numero_semestre', [5, 6])->pluck('id_semestre')->all(),
-        ];
-    }
-
-    /**
-     * @return array<string, string>
-     */
-    private function mensajes(): array
-    {
-        return [
-            'id_plan.required' => 'Selecciona el plan de estudios.',
-            'id_semestre.required' => 'Selecciona el semestre.',
-            'id_area_propedeutica.required' => 'Selecciona el área propedéutica desde 5to semestre.',
-            'nombre.required' => 'Ingresa el nombre del grupo.',
-            'nombre.regex' => 'El nombre solo puede contener letras, números y guiones.',
-            'cupo_maximo.required' => 'Ingresa el cupo máximo.',
-            'cupo_maximo.min' => 'El cupo debe ser al menos 1.',
-            'fecha_conclusion.required' => 'Ingresa la fecha de vencimiento del grupo.',
-            'fecha_conclusion.date_format' => 'La fecha de vencimiento debe tener el formato AAAA-MM-DD.',
-            'fecha_conclusion.after_or_equal' => 'La fecha de vencimiento debe ser hoy o posterior.',
-        ];
     }
 }

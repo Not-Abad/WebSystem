@@ -19,6 +19,7 @@ use App\Models\Materia;
 use App\Models\PlanEstudio;
 use App\Models\Salon;
 use App\Services\BitacoraService;
+use App\Support\HorariosPortal;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Validator;
@@ -26,19 +27,9 @@ use Illuminate\Validation\Rule;
 
 class HorariosController extends Controller
 {
-    private const DIAS = ['Lunes', 'Martes', 'Miercoles', 'Jueves', 'Viernes'];
+    private const DIAS = HorariosPortal::DIAS;
 
-    private const BLOQUES = [
-        ['inicio' => '15:00:00', 'fin' => '15:50:00', 'tipo' => 'clase'],
-        ['inicio' => '15:50:00', 'fin' => '16:40:00', 'tipo' => 'clase'],
-        ['inicio' => '16:40:00', 'fin' => '17:30:00', 'tipo' => 'clase'],
-        ['inicio' => '17:30:00', 'fin' => '17:50:00', 'tipo' => 'receso', 'etiqueta' => 'Receso 20 minutos'],
-        ['inicio' => '17:50:00', 'fin' => '18:40:00', 'tipo' => 'clase'],
-        ['inicio' => '18:40:00', 'fin' => '19:30:00', 'tipo' => 'clase'],
-        ['inicio' => '19:30:00', 'fin' => '19:40:00', 'tipo' => 'receso', 'etiqueta' => 'Receso 10 minutos'],
-        ['inicio' => '19:40:00', 'fin' => '20:30:00', 'tipo' => 'clase'],
-        ['inicio' => '20:30:00', 'fin' => '21:20:00', 'tipo' => 'clase'],
-    ];
+    private const BLOQUES = HorariosPortal::BLOQUES;
 
     public function index(Request $request)
     {
@@ -67,6 +58,7 @@ class HorariosController extends Controller
         }
 
         $docentes = Docente::where('is_active', true)
+            ->with(['materiasCalificadas:id_materia'])
             ->orderBy('apellido_paterno')
             ->orderBy('nombre')
             ->get([
@@ -79,8 +71,32 @@ class HorariosController extends Controller
                 'formacion' => $this->formacionDocente($docente),
                 'horas_semanales' => $docente->horas_semanales,
                 'carga' => $this->cargaDocente($docente->id_docente),
+                'materias' => $docente->materiasCalificadas->pluck('id_materia')->map(fn ($id) => (int) $id)->values()->all(),
             ])
             ->values();
+
+        $disponibilidadDocentes = $docentes->isEmpty()
+            ? []
+            : DB::table('horarios_trabajo_docente')
+                ->whereIn('id_docente', $docentes->pluck('id')->all())
+                ->get(['id_docente', 'dia_semana', 'hora_inicio', 'hora_fin'])
+                ->groupBy('id_docente')
+                ->map(fn ($filas) => $filas->map(fn ($fila) => HorariosPortal::claveCelda(
+                    $fila->dia_semana,
+                    substr((string) $fila->hora_inicio, 0, 8),
+                    substr((string) $fila->hora_fin, 0, 8)
+                ))->values()->all())
+                ->all();
+
+        $docentesPorMateria = $materias->isNotEmpty()
+            ? DB::table('materia_docente')
+                ->whereIn('id_materia', $materias->pluck('id_materia')->all())
+                ->select('id_materia', 'id_docente')
+                ->get()
+                ->groupBy('id_materia')
+                ->map(fn ($rows) => $rows->pluck('id_docente')->map(fn ($id) => (int) $id)->values()->all())
+                ->all()
+            : [];
 
         $salones = Salon::where('is_active', true)
             ->orderBy('clave')
@@ -108,6 +124,8 @@ class HorariosController extends Controller
             'grupo' => $grupo,
             'materias' => $materias,
             'docentes' => $docentes,
+            'docentesPorMateria' => $docentesPorMateria,
+            'disponibilidad_docentes' => $disponibilidadDocentes,
             'salones' => $salones,
             'asignaciones' => $asignaciones,
             'cantidades' => $cantidades,
@@ -178,6 +196,33 @@ class HorariosController extends Controller
             $clavesDocentesEnviadas = [];
             $clavesSalonesEnviadas = [];
 
+            $materiasIds = collect($celdas)->pluck('id_materia')->filter()->map(fn($id)=>(int)$id)->unique()->values()->all();
+            $docentesCalificadosPorMateria = empty($materiasIds)
+                ? collect()
+                : DB::table('materia_docente')->whereIn('id_materia', $materiasIds)->get()
+                    ->groupBy('id_materia')
+                    ->map(fn($rows) => $rows->pluck('id_docente')->map(fn($id)=>(int)$id)->unique()->values()->all());
+
+            $docentesIds = collect($celdas)
+                ->pluck('id_docente')
+                ->filter()
+                ->map(fn ($id) => (int) $id)
+                ->unique()
+                ->values()
+                ->all();
+
+            $disponibilidadPorDocente = empty($docentesIds)
+                ? collect()
+                : DB::table('horarios_trabajo_docente')
+                    ->whereIn('id_docente', $docentesIds)
+                    ->get(['id_docente', 'dia_semana', 'hora_inicio', 'hora_fin'])
+                    ->groupBy('id_docente')
+                    ->map(fn ($filas) => $filas->map(fn ($fila) => HorariosPortal::claveCelda(
+                        $fila->dia_semana,
+                        substr((string) $fila->hora_inicio, 0, 8),
+                        substr((string) $fila->hora_fin, 0, 8)
+                    ))->unique()->values()->all());
+
             foreach ($celdas as $index => $celda) {
                 $inicio = $celda['inicio'] ?? null;
                 $fin = $celda['fin'] ?? null;
@@ -197,6 +242,27 @@ class HorariosController extends Controller
                 $idDocente = $celda['id_docente'] ?? null;
                 if ($idDocente && ! Docente::whereKey($idDocente)->where('is_active', true)->exists()) {
                     $validator->errors()->add("celdas.{$index}.id_docente", 'El docente seleccionado no está activo.');
+                }
+
+                if ($idDocente && ($celda['dia'] ?? null) && $inicio) {
+                    $disponibles = $disponibilidadPorDocente->get(
+                        (int) $idDocente,
+                        $disponibilidadPorDocente->get((string) $idDocente, [])
+                    );
+
+                    if (! empty($disponibles) && ! in_array($claves[$index], $disponibles, true)) {
+                        $validator->errors()->add(
+                            "celdas.{$index}.id_docente",
+                            'El docente no tiene ese bloque dentro de su horario de trabajo.'
+                        );
+                    }
+                }
+
+                if ($idDocente && $idMateria) {
+                    $calificados = $docentesCalificadosPorMateria->get((int) $idMateria, $docentesCalificadosPorMateria->get((string) $idMateria, []));
+                    if (! empty($calificados) && ! in_array((int) $idDocente, $calificados, true)) {
+                        $validator->errors()->add("celdas.{$index}.id_docente", 'El docente seleccionado no está calificado para esta materia.');
+                    }
                 }
 
                 if ($idDocente && ($celda['dia'] ?? null) && $inicio) {
@@ -379,6 +445,60 @@ class HorariosController extends Controller
             'id_plan' => $grupo->id_plan,
             'id_grupo' => $grupo->id_grupo,
         ])->with('status', 'Horario guardado correctamente.');
+    }
+
+    public function guardarPlantilla(Request $request)
+    {
+        $grupo = Grupo::with(['semestre', 'plan', 'area'])->find($request->input('id_grupo'));
+        if (! $grupo) {
+            return back()->withErrors(['id_grupo' => 'Selecciona un grupo vǭlido.']);
+        }
+
+        $celdas = is_array($request->input('celdas')) ? array_values($request->input('celdas')) : [];
+        if (empty($celdas)) {
+            return back()->withErrors(['celdas' => 'No hay celdas para guardar como plantilla. Asigna el horario primero.']);
+        }
+
+        $nombre = trim((string) $request->input('nombre_plantilla', ''));
+        if ($nombre === '') {
+            $nombre = 'Plantilla '.($grupo->plan?->clave ?? 'plan').' - '.($grupo->semestre?->nombre ?? 'semestre').($grupo->area ? ' - '.$grupo->area->nombre : '');
+        }
+
+        $payload = collect($celdas)->map(function ($celda) {
+            return [
+                'dia' => $celda['dia'] ?? null,
+                'inicio' => $celda['inicio'] ?? null,
+                'fin' => $celda['fin'] ?? null,
+                'id_materia' => isset($celda['id_materia']) ? (int) $celda['id_materia'] : null,
+                'id_docente' => isset($celda['id_docente']) ? (int) $celda['id_docente'] : null,
+                'id_salon' => isset($celda['id_salon']) ? (int) $celda['id_salon'] : null,
+            ];
+        })->filter(fn ($c) => $c['dia'] && $c['inicio'] && $c['fin'] && $c['id_materia'] && $c['id_docente'] && $c['id_salon'])->values()->all();
+
+        $plantilla = \App\Models\PlantillaHorario::updateOrCreate(
+            [
+                'id_plan' => $grupo->id_plan,
+                'id_semestre' => $grupo->id_semestre,
+                'id_area_propedeutica' => $grupo->id_area_propedeutica,
+                'nombre' => $nombre,
+            ],
+            [
+                'celdas_json' => $payload,
+                'creado_por' => auth()->id(),
+            ]
+        );
+
+        BitacoraService::registrar(
+            'plantillas_horario',
+            'EDICION',
+            'Plantilla de horario guardada: '.$plantilla->nombre.' ('.count($payload).' celdas).',
+            $plantilla->id_plantilla_horario
+        );
+
+        return redirect()->route('admin.horarios.index', [
+            'id_plan' => $grupo->id_plan,
+            'id_grupo' => $grupo->id_grupo,
+        ])->with('status', 'Plantilla de horario guardada. Podrás precargarla al habilitar grupos.');
     }
 
     private function materiasDisponibles(Grupo $grupo)

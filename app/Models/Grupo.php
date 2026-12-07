@@ -9,8 +9,8 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 /**
  * Grupo escolar de un plan de estudios.
  *
- * Agrupa alumnos y clases; puede tener área propedéutica, cupo máximo y una
- * fecha de conclusión que se procesa automáticamente al vencer.
+ * Agrupa alumnos y clases; puede tener area propedeutica, cupo maximo y una
+ * fecha de conclusion que se procesa automaticamente al vencer.
  */
 class Grupo extends Model
 {
@@ -25,17 +25,19 @@ class Grupo extends Model
         'nombre',
         'cupo_maximo',
         'fecha_conclusion',
+        'habilitado',
         'vencimiento_procesado_at',
     ];
 
     protected $casts = [
         'cupo_maximo' => 'integer',
+        'habilitado' => 'boolean',
         'fecha_conclusion' => 'date:Y-m-d',
-        // Marca de cuándo se ejecutó el proceso automático de vencimiento del grupo.
+        // Marca de cuando se ejecuto el proceso automatico de vencimiento del grupo.
         'vencimiento_procesado_at' => 'datetime',
     ];
 
-    /** Área propedéutica del grupo, si aplica. */
+    /** Area propedeutica del grupo, si aplica. */
     public function area(): BelongsTo
     {
         return $this->belongsTo(AreaPropedeutica::class, 'id_area_propedeutica', 'id_area_propedeutica');
@@ -53,25 +55,59 @@ class Grupo extends Model
         return $this->belongsTo(PlanEstudio::class, 'id_plan', 'id_plan');
     }
 
-    /** Clases que se imparten en el grupo. */
+    /** Clases asignadas al grupo. */
     public function clases(): HasMany
     {
         return $this->hasMany(Clase::class, 'id_grupo', 'id_grupo');
     }
 
-    /** Alumnos asignados al grupo. */
+    /** Alumnos inscritos en el grupo. */
     public function alumnos(): HasMany
     {
         return $this->hasMany(Alumno::class, 'id_grupo', 'id_grupo');
     }
 
-    /** Etiqueta legible del grupo con su área o semestre. */
+    /**
+     * Etiqueta legible del grupo (nombre y, si aplica, area propedeutica).
+     */
     public function etiqueta(): string
     {
-        if ($this->area) {
-            return $this->nombre.' de '.$this->area->nombre;
+        $nombre = (string) $this->nombre;
+        if ($this->relationLoaded('area') ? $this->area : $this->area()->exists()) {
+            $area = $this->relationLoaded('area') ? $this->area?->nombre : $this->area()->value('nombre');
+
+            return $nombre.' de '.$area;
         }
 
-        return $this->nombre.' · '.($this->semestre?->numero_semestre ?? 'Sin semestre');
+        $semestre = $this->relationLoaded('semestre')
+            ? $this->semestre?->numero_semestre
+            : $this->semestre()->value('numero_semestre');
+
+        return $nombre.' - '.($semestre ? $semestre.'o. semestre' : 'Sin semestre');
+    }
+
+    /**
+     * Temporada academica derivada del semestre (regla institucional).
+     */
+    public function temporada(): ?string
+    {
+        $numero = $this->relationLoaded('semestre')
+            ? $this->semestre?->numero_semestre
+            : $this->semestre()->value('numero_semestre');
+
+        if (! $numero) {
+            return null;
+        }
+
+        return ((int) $numero % 2) === 1 ? 'AGO_ENE' : 'FEB_JUL';
+    }
+
+    public static function etiquetaTemporada(?string $temporada): string
+    {
+        return match ($temporada) {
+            'AGO_ENE' => 'Agosto-Enero (1.o, 3.o, 5.o)',
+            'FEB_JUL' => 'Febrero-Julio (2.o, 4.o, 6.o)',
+            default => 'Sin temporada',
+        };
     }
 }

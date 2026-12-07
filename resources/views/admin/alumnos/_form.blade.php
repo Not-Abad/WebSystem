@@ -22,7 +22,7 @@
         <select id="id_grupo" name="id_grupo">
             <option value="">Sin asignar</option>
             @foreach ($grupos as $grupo)
-                <option value="{{ $grupo['id'] }}" data-semestre="{{ $grupo['id_semestre'] }}" data-area="{{ $grupo['id_area'] ?? '' }}"
+                <option value="{{ $grupo['id'] }}" data-semestre="{{ $grupo['id_semestre'] }}" data-plan="{{ $grupo['id_plan'] ?? '' }}" data-area="{{ $grupo['id_area'] ?? '' }}"
                         @selected(old('id_grupo', $alumno->id_grupo ?? '') == $grupo['id'])>{{ $grupo['etiqueta'] }}</option>
             @endforeach
         </select>
@@ -112,34 +112,39 @@
         <input type="text" id="apellido_materno" name="apellido_materno" value="{{ old('apellido_materno', $alumno->apellido_materno ?? '') }}" maxlength="60">
     </div>
 
-    <div class="form-campo">
-        <label for="curp">CURP</label>
-        <input type="text" id="curp" name="curp" value="{{ old('curp', $alumno->curp ?? '') }}" maxlength="18" placeholder="ABCD123456HABCDF12">
-    </div>
+    <details class="form-campo-ancho" style="border:1px solid #dbe3ef;border-radius:10px;padding:10px 14px;background:#fafcff;">
+        <summary style="cursor:pointer;font-weight:700;color:#334155;">Datos opcionales (CURP, correo y documentos) — puedes completarlos después</summary>
+        <div class="form-grid" style="margin-top:12px;">
+            <div class="form-campo">
+                <label for="curp">CURP</label>
+                <input type="text" id="curp" name="curp" value="{{ old('curp', $alumno->curp ?? '') }}" maxlength="18" placeholder="ABCD123456HABCDF12">
+            </div>
 
-    <div class="form-campo">
-        <label for="correo">Correo</label>
-        <input type="email" id="correo" name="correo" value="{{ old('correo', $alumno->correo ?? '') }}" maxlength="120">
-    </div>
+            <div class="form-campo">
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" value="{{ old('correo', $alumno->correo ?? '') }}" maxlength="120">
+            </div>
 
-    {{-- Rutas de documentos digitales (acta y boleta); no son obligatorias. --}}
-    @include('components.ruta-archivo', [
-        'id' => 'acta_nacimiento_ruta',
-        'name' => 'acta_nacimiento_ruta',
-        'etiqueta' => 'Ruta del acta de nacimiento',
-        'valor' => old('acta_nacimiento_ruta', $alumno->acta_nacimiento_ruta ?? ''),
-        'placeholder' => 'alumnos/acta-01.pdf',
-        'requerido' => false,
-    ])
+            {{-- Rutas de documentos digitales (acta y boleta); no son obligatorias. --}}
+            @include('components.ruta-archivo', [
+                'id' => 'acta_nacimiento_ruta',
+                'name' => 'acta_nacimiento_ruta',
+                'etiqueta' => 'Ruta del acta de nacimiento',
+                'valor' => old('acta_nacimiento_ruta', $alumno->acta_nacimiento_ruta ?? ''),
+                'placeholder' => 'alumnos/acta-01.pdf',
+                'requerido' => false,
+            ])
 
-    @include('components.ruta-archivo', [
-        'id' => 'boleta_secundaria_ruta',
-        'name' => 'boleta_secundaria_ruta',
-        'etiqueta' => 'Ruta de la boleta de secundaria',
-        'valor' => old('boleta_secundaria_ruta', $alumno->boleta_secundaria_ruta ?? ''),
-        'placeholder' => 'alumnos/boleta-01.pdf',
-        'requerido' => false,
-    ])
+            @include('components.ruta-archivo', [
+                'id' => 'boleta_secundaria_ruta',
+                'name' => 'boleta_secundaria_ruta',
+                'etiqueta' => 'Ruta de la boleta de secundaria',
+                'valor' => old('boleta_secundaria_ruta', $alumno->boleta_secundaria_ruta ?? ''),
+                'placeholder' => 'alumnos/boleta-01.pdf',
+                'requerido' => false,
+            ])
+        </div>
+    </details>
 
     {{-- Datos de acceso: usuario con patrón alfanumérico y contraseña de al menos 8 caracteres.
          En edición la contraseña es opcional; en alta es obligatoria. --}}
@@ -221,8 +226,32 @@
             alternarCamposSemestre();
         }
 
+        function aplicarGrupo() {
+            const opcion = grupo.options[grupo.selectedIndex];
+            if (!opcion || !opcion.value) return;
+            const plan = document.getElementById('id_plan');
+            if (opcion.dataset.semestre) {
+                semestre.value = opcion.dataset.semestre;
+            }
+            if (plan && opcion.dataset.plan) {
+                plan.value = opcion.dataset.plan;
+            }
+            alternarCamposSemestre();
+            filtrarGrupos();
+            // restaurar selección de grupo tras filtrar
+            grupo.value = opcion.value;
+            // si el grupo trae área, aplicarla
+            if (selectArea && opcion.dataset.area) {
+                selectArea.value = opcion.dataset.area;
+            }
+        }
+
         semestre.addEventListener('change', alCambiarSemestre);
         selectArea.addEventListener('change', filtrarGrupos);
+        grupo.addEventListener('change', aplicarGrupo);
         alCambiarSemestre();
+        if (grupo.value) {
+            aplicarGrupo();
+        }
     })();
 </script>

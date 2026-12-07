@@ -7,6 +7,7 @@ use Database\Seeders\Demo\DemoDataSeeder;
 use App\Models\Alumno;
 use App\Models\Docente;
 use App\Models\User;
+use App\Support\HorariosPortal;
 use Illuminate\Foundation\Testing\RefreshDatabase;
 use Illuminate\Support\Facades\Hash;
 use Tests\TestCase;
@@ -581,7 +582,7 @@ class ModulosAdministradorTest extends TestCase
                 'curp' => 'VAZL910402MDFRRS05',
                 'rfc' => 'VAZL910402GH5',
                 'correo_institucional' => 'rosa.vazquez@eba-amr.edu.mx',
-                'horas_semanales' => 24,
+                'horario_trabajo' => array_slice(HorariosPortal::clavesClase(), 0, 24),
                 'licenciatura' => 'Licenciatura en Física',
                 'especialidad' => '',
                 'maestria' => 'Maestría en Enseñanza de las Ciencias',
@@ -631,6 +632,15 @@ class ModulosAdministradorTest extends TestCase
         $this->assertDatabaseHas('bitacora_auditoria', [
             'tabla_afectada' => 'docentes',
             'accion' => 'ALTA',
+        ]);
+
+        $docente = Docente::where('id_usuario', $usuario->id_usuario)->firstOrFail();
+        $this->assertSame(24, $docente->horarioTrabajo()->count());
+        $this->assertDatabaseHas('horarios_trabajo_docente', [
+            'id_docente' => $docente->id_docente,
+            'dia_semana' => 'Lunes',
+            'hora_inicio' => '15:00:00',
+            'hora_fin' => '15:50:00',
         ]);
     }
 
@@ -702,7 +712,7 @@ class ModulosAdministradorTest extends TestCase
 
      */
 
-    public function test_docente_requiere_curp_rfc_licenciatura_y_tope_de_horas(): void
+    public function test_docente_requiere_curp_rfc_licenciatura_y_horario_de_trabajo(): void
     {
         $this->actingAs($this->administrador())
             ->post(route('admin.docentes.store'), [
@@ -710,7 +720,7 @@ class ModulosAdministradorTest extends TestCase
             ])->assertSessionHasErrors([
                 'curp',
                 'rfc',
-                'horas_semanales',
+                'horario_trabajo',
                 'licenciatura',
                 'username',
                 'password',
@@ -722,12 +732,12 @@ class ModulosAdministradorTest extends TestCase
             'curp' => 'TOPE900101HDFRRS06',
             'rfc' => 'TOPE900101IJ6',
             'correo_institucional' => 'tope.excedido@eba-amr.edu.mx',
-            'horas_semanales' => 40,
+            'horario_trabajo' => ['Domingo|15:00:00|15:50:00'],
             'licenciatura' => 'Licenciatura en Química',
             'username' => 'docente.tope',
             'password' => 'Prueba123!',
             'password_confirmation' => 'Prueba123!',
-        ])->assertSessionHasErrors('horas_semanales');
+        ])->assertSessionHasErrors('horario_trabajo.0');
     }
 
     /**

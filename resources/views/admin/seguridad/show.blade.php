@@ -1,6 +1,5 @@
 @extends('layouts.modulo')
 
-{-- Vista: resources/views/admin/seguridad/show.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
     <a href="{{ route('admin.seguridad.index') }}" class="btn-volver">
         <i class="fas fa-arrow-left"></i> Volver a seguridad de accesos

@@ -4,6 +4,7 @@ namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
+use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 
 /**
@@ -68,6 +69,12 @@ class Materia extends Model
     public function clases(): HasMany
     {
         return $this->hasMany(Clase::class, 'id_materia', 'id_materia');
+    }
+
+    /** Docentes calificados/asignados para impartir esta materia. */
+    public function docentes(): BelongsToMany
+    {
+        return $this->belongsToMany(Docente::class, 'materia_docente', 'id_materia', 'id_docente');
     }
 
     /** Etiqueta legible de la materia (clave y nombre). */

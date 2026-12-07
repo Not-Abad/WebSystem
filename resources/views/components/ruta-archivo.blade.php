@@ -1,4 +1,3 @@
-{-- Vista: resources/views/components/ruta-archivo.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 <div class="form-campo {{ $clase ?? '' }}">
     <label for="{{ $id }}">{{ $etiqueta }}</label>
     <div class="ruta-campo">

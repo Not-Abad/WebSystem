@@ -1,4 +1,3 @@
-{-- Vista: resources/views/admin/catalogos/_tabs.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @php
     $rutaActual = request()->route()?->getName() ?? '';
     $urlMaterias = isset($plan) && $plan

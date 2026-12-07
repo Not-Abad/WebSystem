@@ -1,6 +1,5 @@
 @extends('layouts.modulo')
 
-{-- Vista: resources/views/admin/catalogos/materias.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('hero-actions')
     @if ($plan)
         <a href="{{ route('admin.catalogos.materias.crear', $plan) }}" class="btn-modulo btn-primario">

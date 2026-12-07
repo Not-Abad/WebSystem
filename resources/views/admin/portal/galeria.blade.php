@@ -1,6 +1,5 @@
 @extends('layouts.modulo')
 
-{-- Vista: resources/views/admin/portal/galeria.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('hero-actions')
     <a href="{{ route('admin.portal.galeria.crear') }}" class="btn-modulo btn-primario">
         <i class="fas fa-plus"></i> Nueva imagen

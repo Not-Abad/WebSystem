@@ -102,5 +102,7 @@
             @endforeach
         </div>
     </div>
+
+    @include('docente.perfil._horario_trabajo', ['docente' => $docente])
 </section>
 @endsection

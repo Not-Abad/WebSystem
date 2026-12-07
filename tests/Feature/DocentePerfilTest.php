@@ -43,7 +43,33 @@ class DocentePerfilTest extends TestCase
             ->assertSee($docente->numero_personal_sep)
             ->assertSee($docente->cedula_profesional)
             ->assertSee('Imagen de perfil')
+            ->assertSee('Horario laboral')
+            ->assertSee('bloques disponibles')
             ->assertDontSee('password_hash');
+    }
+
+    /**
+     * Escenario: el docente consulta su horario laboral en "Mis datos".
+     * Preparación: docente con bloques de trabajo cargados por el seeder demo.
+     * Comprueba: se muestran sus bloques disponibles como texto de solo lectura y
+     * el conteo coincide con los bloques registrados.
+     */
+    public function test_mis_datos_muestran_el_horario_laboral_del_docente(): void
+    {
+        $usuario = $this->docente();
+        $docente = $usuario->docente()->firstOrFail();
+        $total = $docente->horarioTrabajo()->count();
+
+        $this->assertGreaterThan(0, $total);
+
+        $this->actingAs($usuario)
+            ->get(route('docente.perfil.index'))
+            ->assertOk()
+            ->assertSee('Horario laboral')
+            ->assertSee((string) $total)
+            ->assertSee('de 35 bloques disponibles')
+            ->assertSee('Disponible')
+            ->assertDontSee('name="horario_trabajo[]"', false);
     }
 
     /**

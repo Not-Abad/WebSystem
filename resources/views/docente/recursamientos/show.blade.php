@@ -1,6 +1,5 @@
 @extends('layouts.modulo')
 
-{-- Vista: resources/views/docente/recursamientos/show.blade.php. Muestra la interfaz de este m?dulo y sus datos asociados. --}
 @section('content')
 <section class="modulo-card">
     <div class="docente-cabecera">

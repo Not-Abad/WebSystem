@@ -15,6 +15,7 @@ use App\Models\Docente;
 use App\Models\Rol;
 use App\Models\User;
 use App\Services\BitacoraService;
+use App\Support\HorariosPortal;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Validator;
@@ -80,7 +81,9 @@ class DocentesController extends Controller
     {
         Validator::make($request->all(), $this->rules(), $this->mensajes())->validate();
 
-        DB::transaction(function () use ($request) {
+        $bloques = HorariosPortal::normalizarBloques((array) $request->input('horario_trabajo', []));
+
+        DB::transaction(function () use ($request, $bloques) {
             $usuario = User::create([
                 'id_rol' => Rol::DOCENTE,
                 'username' => $request->input('username'),
@@ -90,9 +93,11 @@ class DocentesController extends Controller
             ]);
 
             $docente = Docente::create(array_merge(
-                $this->datosPerfil($request, true),
+                $this->datosPerfil($request, true, count($bloques)),
                 ['id_usuario' => $usuario->id_usuario]
             ));
+
+            $docente->horarioTrabajo()->createMany($bloques);
 
             BitacoraService::registrar(
                 'docentes',
@@ -117,6 +122,8 @@ class DocentesController extends Controller
             abort(404);
         }
 
+        $docente->load('horarioTrabajo');
+
         return view('admin.docentes.edit', array_merge([
             'titulo' => 'Editar docente',
             'subtitulo' => 'Actualización del perfil profesional y de la cuenta de acceso.',
@@ -136,7 +143,9 @@ class DocentesController extends Controller
 
         Validator::make($request->all(), $this->rules($docente, $usuario), $this->mensajes())->validate();
 
-        DB::transaction(function () use ($request, $docente, $usuario) {
+        $bloques = HorariosPortal::normalizarBloques((array) $request->input('horario_trabajo', []));
+
+        DB::transaction(function () use ($request, $docente, $usuario, $bloques) {
             $datosUsuario = [
                 'username' => $request->input('username'),
                 'is_active' => $request->boolean('is_active'),
@@ -148,7 +157,10 @@ class DocentesController extends Controller
             }
 
             $usuario->update($datosUsuario);
-            $docente->update($this->datosPerfil($request, $request->boolean('is_active')));
+            $docente->update($this->datosPerfil($request, $request->boolean('is_active'), count($bloques)));
+
+            $docente->horarioTrabajo()->delete();
+            $docente->horarioTrabajo()->createMany($bloques);
 
             BitacoraService::registrar(
                 'docentes',
@@ -198,7 +210,7 @@ class DocentesController extends Controller
     /**
      * @return array<string, string>
      */
-    private function datosPerfil(Request $request, bool $activo): array
+    private function datosPerfil(Request $request, bool $activo, int $horasSemanales = 0): array
     {
         $rfc = mb_strtoupper(trim((string) $request->input('rfc')));
 
@@ -211,7 +223,7 @@ class DocentesController extends Controller
             // Se mantiene sincronizado con el campo histórico del esquema.
             'matricula_rfc' => $rfc,
             'correo_institucional' => mb_strtolower(trim((string) $request->input('correo_institucional'))),
-            'horas_semanales' => (int) $request->input('horas_semanales'),
+            'horas_semanales' => $horasSemanales,
             'licenciatura' => trim((string) $request->input('licenciatura')),
             'especialidad' => trim((string) $request->input('especialidad')) ?: null,
             'maestria' => trim((string) $request->input('maestria')) ?: null,
@@ -257,7 +269,8 @@ class DocentesController extends Controller
             'curp' => ['required', 'string', 'size:18', 'regex:/^[A-Z0-9]{18}$/i', $curpRule],
             'rfc' => ['required', 'string', 'max:20', 'regex:/^[A-Z0-9&.\-\s]{12,20}$/i', $rfcRule],
             'correo_institucional' => ['required', 'email', 'max:120', $correoRule],
-            'horas_semanales' => ['required', 'integer', 'min:1', 'max:35'],
+            'horario_trabajo' => ['required', 'array', 'min:1'],
+            'horario_trabajo.*' => ['distinct', Rule::in(HorariosPortal::clavesClase())],
             'licenciatura' => ['required', 'string', 'max:120'],
             'especialidad' => ['nullable', 'string', 'max:120'],
             'maestria' => ['nullable', 'string', 'max:120'],
@@ -298,9 +311,11 @@ class DocentesController extends Controller
             'correo_institucional.required' => 'Ingresa el correo institucional.',
             'correo_institucional.email' => 'Ingresa un correo válido.',
             'correo_institucional.unique' => 'Ese correo ya está registrado.',
-            'horas_semanales.required' => 'Ingresa el tope de horas semanales.',
-            'horas_semanales.min' => 'El tope debe ser al menos 1 hora.',
-            'horas_semanales.max' => 'El horario permite hasta 35 bloques por semana.',
+            'horario_trabajo.required' => 'Selecciona al menos un bloque del horario de trabajo.',
+            'horario_trabajo.array' => 'El horario de trabajo enviado no es válido.',
+            'horario_trabajo.min' => 'Selecciona al menos un bloque del horario de trabajo.',
+            'horario_trabajo.*.distinct' => 'Hay bloques repetidos en el horario de trabajo.',
+            'horario_trabajo.*.in' => 'Hay un bloque del horario de trabajo que no es válido.',
             'licenciatura.required' => 'Ingresa la licenciatura del docente.',
             'numero_personal_sep.max' => 'El número de personal SEP no puede superar 30 caracteres.',
             'contacto.max' => 'El contacto no puede superar 60 caracteres.',

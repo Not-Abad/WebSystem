@@ -145,13 +145,14 @@ Route::middleware(['auth', 'role:SuperUsuario,Administrador'])
         Route::put('/catalogos/{plan}', [CatalogosController::class, 'update'])->name('catalogos.update');
         Route::delete('/catalogos/{plan}', [CatalogosController::class, 'destroy'])->name('catalogos.destroy');
 
-        // Grupos y clases
+        // Grupos y clases: dos periodos, semestres y grupos precargados.
         Route::get('/grupos', [GruposController::class, 'index'])->name('grupos.index');
-        Route::get('/grupos/crear', [GruposController::class, 'create'])->name('grupos.create');
-        Route::post('/grupos', [GruposController::class, 'store'])->name('grupos.store');
-        Route::get('/grupos/{grupo}/editar', [GruposController::class, 'edit'])->name('grupos.edit');
-        Route::put('/grupos/{grupo}', [GruposController::class, 'update'])->name('grupos.update');
-        Route::delete('/grupos/{grupo}', [GruposController::class, 'destroy'])->name('grupos.destroy');
+        Route::put('/grupos/periodos/{periodo}', [GruposController::class, 'actualizarPeriodo'])->name('grupos.periodo.actualizar');
+        Route::post('/grupos/periodos/{periodo}/habilitar', [GruposController::class, 'habilitarPeriodo'])->name('grupos.periodo.habilitar');
+        Route::get('/grupos/periodos/{periodo}', [GruposController::class, 'show'])->name('grupos.periodo');
+        Route::get('/grupos/periodos/{periodo}/semestres/{semestre}', [GruposController::class, 'semestre'])->name('grupos.semestre');
+        Route::put('/grupos/periodos/{periodo}/semestres/{semestre}/plan', [GruposController::class, 'actualizarPlanSemestre'])->name('grupos.semestre.plan');
+        Route::post('/grupos/periodos/{periodo}/semestres/{semestre}/grupos/{grupo}/plantilla', [GruposController::class, 'precargarPlantilla'])->name('grupos.grupo.plantilla');
 
         // Salones
         Route::get('/salones', [SalonesController::class, 'index'])->name('salones.index');
@@ -164,6 +165,7 @@ Route::middleware(['auth', 'role:SuperUsuario,Administrador'])
         // Horarios
         Route::get('/horarios', [HorariosController::class, 'index'])->name('horarios.index');
         Route::post('/horarios/guardar', [HorariosController::class, 'guardar'])->name('horarios.guardar');
+        Route::post('/horarios/plantilla', [HorariosController::class, 'guardarPlantilla'])->name('horarios.plantilla');
     });
 
 Route::middleware(['auth', 'role:Docente'])

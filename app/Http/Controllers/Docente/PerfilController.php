@@ -27,7 +27,7 @@ class PerfilController extends Controller
      */
     public function index()
     {
-        $docente = $this->docenteAutenticado()->load(['capacitacion', 'area', 'usuario']);
+        $docente = $this->docenteAutenticado()->load(['capacitacion', 'area', 'usuario', 'horarioTrabajo']);
 
         return view('docente.perfil.index', [
             'titulo' => 'Mis datos',
