@@ -1,0 +1,71 @@
+﻿id_seccion,tipo,semestre,actividad,id_docente,docente,salon,inscritos
+APA-FUT-S2,APA,2,Fútbol,DOC-093,Hugo Herrera Báez,Cancha de Fútbol,27
+APA-BAS-S2,APA,2,Basquetbol,DOC-094,Ximena Lara Cortés,Cancha de Basquetbol,27
+APA-VOL-S2,APA,2,Voleibol,DOC-095,Daniel Acosta Tapia,Cancha de Voleibol,26
+APA-AJE-S2,APA,2,Entrenamiento de Ajedrez,DOC-096,Isabella Trujillo Tapia,Sala de Ajedrez,26
+APA-PIN-S2,APA,2,Taller de Pintura,DOC-097,Camila Gutiérrez Montiel,Taller de Pintura,26
+APA-DIB-S2,APA,2,Taller de Dibujo,DOC-098,Joaquín Galván Ortiz,Taller de Dibujo,26
+APA-PTX-S2,APA,2,Taller de Pintura Textil,DOC-099,Ismael Barradas Cházaro,Taller de Pintura Textil,26
+APA-MES-S2,APA,2,Taller de Montajes Escenográficos,DOC-100,Fernando Contreras Peña,Taller de Montajes Escenográficos,26
+APA-FUT-S3,APA,3,Fútbol,DOC-093,Hugo Herrera Báez,Cancha de Fútbol,27
+APA-BAS-S3,APA,3,Basquetbol,DOC-094,Ximena Lara Cortés,Cancha de Basquetbol,27
+APA-VOL-S3,APA,3,Voleibol,DOC-095,Daniel Acosta Tapia,Cancha de Voleibol,26
+APA-AJE-S3,APA,3,Entrenamiento de Ajedrez,DOC-096,Isabella Trujillo Tapia,Sala de Ajedrez,26
+APA-PIN-S3,APA,3,Taller de Pintura,DOC-097,Camila Gutiérrez Montiel,Taller de Pintura,26
+APA-DIB-S3,APA,3,Taller de Dibujo,DOC-098,Joaquín Galván Ortiz,Taller de Dibujo,26
+APA-PTX-S3,APA,3,Taller de Pintura Textil,DOC-099,Ismael Barradas Cházaro,Taller de Pintura Textil,26
+APA-MES-S3,APA,3,Taller de Montajes Escenográficos,DOC-100,Fernando Contreras Peña,Taller de Montajes Escenográficos,26
+CAPA-ADM-S4,CAPA,4,Administración,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,12
+CAPA-AIN-S4,CAPA,4,Asistencia Infantil,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,12
+CAPA-COM-S4,CAPA,4,Comunicación,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,12
+CAPA-CON-S4,CAPA,4,Contabilidad,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,12
+CAPA-DCO-S4,CAPA,4,Desarrollo Comunitario,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,12
+CAPA-DAC-S4,CAPA,4,Dibujo Arquitectónico y de Construcción,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,12
+CAPA-DGR-S4,CAPA,4,Diseño Gráfico,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,12
+CAPA-ELE-S4,CAPA,4,Electrónica,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,12
+CAPA-HSC-S4,CAPA,4,Higiene y Salud Comunitaria,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,12
+CAPA-ITI-S4,CAPA,4,Interpretación y Traducción del idioma Inglés,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,12
+CAPA-IEO-S4,CAPA,4,Intervención en la Educación Obligatoria,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,12
+CAPA-LCL-S4,CAPA,4,Laboratorista Clínico,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,12
+CAPA-LQU-S4,CAPA,4,Laboratorista Químico,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,11
+CAPA-MDE-S4,CAPA,4,Mecánica Dental,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,11
+CAPA-PSO-S4,CAPA,4,Promoción Social,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,11
+CAPA-TIC-S4,CAPA,4,Tecnologías de la Información y la Comunicación,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,11
+CAPA-TAD-S4,CAPA,4,Tramitación Aduanal,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,11
+CAPA-TUR-S4,CAPA,4,Turismo,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,11
+CAPA-ADM-S5,CAPA,5,Administración,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-AIN-S5,CAPA,5,Asistencia Infantil,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-COM-S5,CAPA,5,Comunicación,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-CON-S5,CAPA,5,Contabilidad,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-DCO-S5,CAPA,5,Desarrollo Comunitario,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DAC-S5,CAPA,5,Dibujo Arquitectónico y de Construcción,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DGR-S5,CAPA,5,Diseño Gráfico,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-ELE-S5,CAPA,5,Electrónica,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-HSC-S5,CAPA,5,Higiene y Salud Comunitaria,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-ITI-S5,CAPA,5,Interpretación y Traducción del idioma Inglés,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-IEO-S5,CAPA,5,Intervención en la Educación Obligatoria,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-LCL-S5,CAPA,5,Laboratorista Clínico,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LQU-S5,CAPA,5,Laboratorista Químico,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-MDE-S5,CAPA,5,Mecánica Dental,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-PSO-S5,CAPA,5,Promoción Social,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-TIC-S5,CAPA,5,Tecnologías de la Información y la Comunicación,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TAD-S5,CAPA,5,Tramitación Aduanal,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TUR-S5,CAPA,5,Turismo,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-ADM-S6,CAPA,6,Administración,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-AIN-S6,CAPA,6,Asistencia Infantil,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-COM-S6,CAPA,6,Comunicación,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-CON-S6,CAPA,6,Contabilidad,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-DCO-S6,CAPA,6,Desarrollo Comunitario,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DAC-S6,CAPA,6,Dibujo Arquitectónico y de Construcción,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DGR-S6,CAPA,6,Diseño Gráfico,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-ELE-S6,CAPA,6,Electrónica,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-HSC-S6,CAPA,6,Higiene y Salud Comunitaria,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-ITI-S6,CAPA,6,Interpretación y Traducción del idioma Inglés,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-IEO-S6,CAPA,6,Intervención en la Educación Obligatoria,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-LCL-S6,CAPA,6,Laboratorista Clínico,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LQU-S6,CAPA,6,Laboratorista Químico,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-MDE-S6,CAPA,6,Mecánica Dental,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-PSO-S6,CAPA,6,Promoción Social,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-TIC-S6,CAPA,6,Tecnologías de la Información y la Comunicación,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TAD-S6,CAPA,6,Tramitación Aduanal,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TUR-S6,CAPA,6,Turismo,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26

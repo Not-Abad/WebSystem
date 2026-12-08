@@ -39,20 +39,25 @@
                             <i class="fas fa-calendar-alt periodo-icono"></i>
                         </header>
 
+                        @php
+                            $rango = $periodo->rangoFechasPermitido((int) now()->format('Y'));
+                        @endphp
                         <form method="POST" action="{{ route('admin.grupos.periodo.actualizar', $periodo) }}" class="periodo-form-fechas">
                             @csrf
                             @method('PUT')
 
                             <div class="periodo-fechas">
                                 <div class="form-campo">
-                                    <label for="fecha_inicio_{{ $periodo->id_periodo }}">Inicio</label>
+                                    <label for="fecha_inicio_{{ $periodo->id_periodo }}">Inicio ({{ $rango['mes_inicio'] === 8 ? 'agosto' : 'febrero' }} {{ $rango['anio_inicio'] }})</label>
                                     <input type="date" id="fecha_inicio_{{ $periodo->id_periodo }}" name="fecha_inicio"
-                                           value="{{ old('fecha_inicio', $periodo->fecha_inicio->format('Y-m-d')) }}" required>
+                                           value="{{ old('fecha_inicio', $periodo->fecha_inicio->format('Y-m-d')) }}"
+                                           min="{{ $rango['inicio_min'] }}" max="{{ $rango['inicio_max'] }}" required>
                                 </div>
                                 <div class="form-campo">
-                                    <label for="fecha_fin_{{ $periodo->id_periodo }}">Fin</label>
+                                    <label for="fecha_fin_{{ $periodo->id_periodo }}">Fin ({{ $rango['mes_fin'] === 1 ? 'enero' : 'julio' }} {{ $rango['anio_fin'] }})</label>
                                     <input type="date" id="fecha_fin_{{ $periodo->id_periodo }}" name="fecha_fin"
-                                           value="{{ old('fecha_fin', $periodo->fecha_fin->format('Y-m-d')) }}" required>
+                                           value="{{ old('fecha_fin', $periodo->fecha_fin->format('Y-m-d')) }}"
+                                           min="{{ $rango['fin_min'] }}" max="{{ $rango['fin_max'] }}" required>
                                 </div>
                             </div>
 

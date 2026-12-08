@@ -1,0 +1,10 @@
+﻿num_hora,hora_inicio,hora_fin,tipo
+1,15:00,15:50,Clase
+2,15:50,16:40,Clase
+3,16:40,17:30,Clase
+,17:30,17:50,Receso
+4,17:50,18:40,Clase
+5,18:40,19:30,Clase
+,19:30,19:40,Receso
+6,19:40,20:30,Clase
+7,20:30,21:20,Clase

@@ -1,0 +1,2187 @@
+﻿id_docente,docente,dia,hora_inicio,hora_fin,grupo_o_seccion,materia_o_actividad,salon
+DOC-001,Alejandro Gutiérrez Gutiérrez,Lunes,16:40,17:30,4D,Matemáticas IV,B-204
+DOC-001,Alejandro Gutiérrez Gutiérrez,Lunes,17:50,18:40,4D,Matemáticas IV,B-204
+DOC-001,Alejandro Gutiérrez Gutiérrez,Martes,15:00,15:50,2F,Matemáticas II,A-206
+DOC-001,Alejandro Gutiérrez Gutiérrez,Martes,15:50,16:40,2F,Matemáticas II,A-206
+DOC-001,Alejandro Gutiérrez Gutiérrez,Martes,19:40,20:30,1A,Matemáticas I,A-101
+DOC-001,Alejandro Gutiérrez Gutiérrez,Martes,20:30,21:20,1A,Matemáticas I,A-101
+DOC-001,Alejandro Gutiérrez Gutiérrez,Miércoles,15:00,15:50,4D,Matemáticas IV,B-204
+DOC-001,Alejandro Gutiérrez Gutiérrez,Miércoles,17:50,18:40,1A,Matemáticas I,A-101
+DOC-001,Alejandro Gutiérrez Gutiérrez,Miércoles,18:40,19:30,1A,Matemáticas I,A-101
+DOC-001,Alejandro Gutiérrez Gutiérrez,Miércoles,20:30,21:20,2F,Matemáticas II,A-206
+DOC-001,Alejandro Gutiérrez Gutiérrez,Jueves,15:50,16:40,1A,Matemáticas I,A-101
+DOC-001,Alejandro Gutiérrez Gutiérrez,Jueves,16:40,17:30,1A,Matemáticas I,A-101
+DOC-001,Alejandro Gutiérrez Gutiérrez,Jueves,18:40,19:30,4D,Matemáticas IV,B-204
+DOC-001,Alejandro Gutiérrez Gutiérrez,Jueves,19:40,20:30,2F,Matemáticas II,A-206
+DOC-001,Alejandro Gutiérrez Gutiérrez,Jueves,20:30,21:20,2F,Matemáticas II,A-206
+DOC-001,Alejandro Gutiérrez Gutiérrez,Viernes,15:50,16:40,4D,Matemáticas IV,B-204
+DOC-001,Alejandro Gutiérrez Gutiérrez,Viernes,17:50,18:40,2F,Matemáticas II,A-206
+DOC-001,Alejandro Gutiérrez Gutiérrez,Viernes,20:30,21:20,4D,Matemáticas IV,B-204
+DOC-002,Jorge Zepeda Uscanga,Lunes,18:40,19:30,2G,Matemáticas II,A-207
+DOC-002,Jorge Zepeda Uscanga,Lunes,19:40,20:30,2G,Matemáticas II,A-207
+DOC-002,Jorge Zepeda Uscanga,Martes,15:00,15:50,2G,Matemáticas II,A-207
+DOC-002,Jorge Zepeda Uscanga,Martes,15:50,16:40,2G,Matemáticas II,A-207
+DOC-002,Jorge Zepeda Uscanga,Martes,16:40,17:30,1B,Matemáticas I,A-102
+DOC-002,Jorge Zepeda Uscanga,Martes,17:50,18:40,1B,Matemáticas I,A-102
+DOC-002,Jorge Zepeda Uscanga,Martes,19:40,20:30,4E,Matemáticas IV,B-205
+DOC-002,Jorge Zepeda Uscanga,Martes,20:30,21:20,4E,Matemáticas IV,B-205
+DOC-002,Jorge Zepeda Uscanga,Miércoles,18:40,19:30,1B,Matemáticas I,A-102
+DOC-002,Jorge Zepeda Uscanga,Miércoles,19:40,20:30,1B,Matemáticas I,A-102
+DOC-002,Jorge Zepeda Uscanga,Jueves,15:00,15:50,4E,Matemáticas IV,B-205
+DOC-002,Jorge Zepeda Uscanga,Jueves,15:50,16:40,4E,Matemáticas IV,B-205
+DOC-002,Jorge Zepeda Uscanga,Jueves,19:40,20:30,2G,Matemáticas II,A-207
+DOC-002,Jorge Zepeda Uscanga,Jueves,20:30,21:20,1B,Matemáticas I,A-102
+DOC-002,Jorge Zepeda Uscanga,Viernes,15:00,15:50,2G,Matemáticas II,A-207
+DOC-002,Jorge Zepeda Uscanga,Viernes,16:40,17:30,4E,Matemáticas IV,B-205
+DOC-002,Jorge Zepeda Uscanga,Viernes,17:50,18:40,4E,Matemáticas IV,B-205
+DOC-002,Jorge Zepeda Uscanga,Viernes,19:40,20:30,1B,Matemáticas I,A-102
+DOC-003,Arturo Rivera Díaz,Lunes,15:00,15:50,4F,Matemáticas IV,B-206
+DOC-003,Arturo Rivera Díaz,Lunes,19:40,20:30,3A,Matemáticas III,B-101
+DOC-003,Arturo Rivera Díaz,Lunes,20:30,21:20,3A,Matemáticas III,B-101
+DOC-003,Arturo Rivera Díaz,Martes,15:00,15:50,1C,Matemáticas I,A-103
+DOC-003,Arturo Rivera Díaz,Martes,15:50,16:40,1C,Matemáticas I,A-103
+DOC-003,Arturo Rivera Díaz,Miércoles,15:00,15:50,1C,Matemáticas I,A-103
+DOC-003,Arturo Rivera Díaz,Miércoles,15:50,16:40,1C,Matemáticas I,A-103
+DOC-003,Arturo Rivera Díaz,Miércoles,16:40,17:30,3A,Matemáticas III,B-101
+DOC-003,Arturo Rivera Díaz,Miércoles,17:50,18:40,3A,Matemáticas III,B-101
+DOC-003,Arturo Rivera Díaz,Miércoles,18:40,19:30,4F,Matemáticas IV,B-206
+DOC-003,Arturo Rivera Díaz,Jueves,15:00,15:50,4F,Matemáticas IV,B-206
+DOC-003,Arturo Rivera Díaz,Jueves,15:50,16:40,4F,Matemáticas IV,B-206
+DOC-003,Arturo Rivera Díaz,Jueves,19:40,20:30,1C,Matemáticas I,A-103
+DOC-003,Arturo Rivera Díaz,Jueves,20:30,21:20,1C,Matemáticas I,A-103
+DOC-003,Arturo Rivera Díaz,Viernes,15:00,15:50,3A,Matemáticas III,B-101
+DOC-003,Arturo Rivera Díaz,Viernes,16:40,17:30,4F,Matemáticas IV,B-206
+DOC-003,Arturo Rivera Díaz,Viernes,17:50,18:40,4F,Matemáticas IV,B-206
+DOC-003,Arturo Rivera Díaz,Viernes,20:30,21:20,3A,Matemáticas III,B-101
+DOC-004,Diana Pacheco Díaz,Lunes,16:40,17:30,4G,Matemáticas IV,B-207
+DOC-004,Diana Pacheco Díaz,Lunes,17:50,18:40,4G,Matemáticas IV,B-207
+DOC-004,Diana Pacheco Díaz,Martes,15:00,15:50,1D,Matemáticas I,A-104
+DOC-004,Diana Pacheco Díaz,Martes,15:50,16:40,1D,Matemáticas I,A-104
+DOC-004,Diana Pacheco Díaz,Martes,18:40,19:30,3B,Matemáticas III,B-102
+DOC-004,Diana Pacheco Díaz,Martes,19:40,20:30,3B,Matemáticas III,B-102
+DOC-004,Diana Pacheco Díaz,Miércoles,15:00,15:50,4G,Matemáticas IV,B-207
+DOC-004,Diana Pacheco Díaz,Miércoles,15:50,16:40,4G,Matemáticas IV,B-207
+DOC-004,Diana Pacheco Díaz,Miércoles,18:40,19:30,3B,Matemáticas III,B-102
+DOC-004,Diana Pacheco Díaz,Miércoles,19:40,20:30,3B,Matemáticas III,B-102
+DOC-004,Diana Pacheco Díaz,Miércoles,20:30,21:20,1D,Matemáticas I,A-104
+DOC-004,Diana Pacheco Díaz,Jueves,16:40,17:30,1D,Matemáticas I,A-104
+DOC-004,Diana Pacheco Díaz,Jueves,17:50,18:40,4G,Matemáticas IV,B-207
+DOC-004,Diana Pacheco Díaz,Jueves,20:30,21:20,4G,Matemáticas IV,B-207
+DOC-004,Diana Pacheco Díaz,Viernes,15:00,15:50,1D,Matemáticas I,A-104
+DOC-004,Diana Pacheco Díaz,Viernes,16:40,17:30,3B,Matemáticas III,B-102
+DOC-004,Diana Pacheco Díaz,Viernes,18:40,19:30,1D,Matemáticas I,A-104
+DOC-004,Diana Pacheco Díaz,Viernes,19:40,20:30,3B,Matemáticas III,B-102
+DOC-005,Cristian Franco Morales,Lunes,15:00,15:50,1E,Matemáticas I,A-105
+DOC-005,Cristian Franco Morales,Lunes,15:50,16:40,1E,Matemáticas I,A-105
+DOC-005,Cristian Franco Morales,Lunes,16:40,17:30,5FM1,Cálculo Diferencial,C-109
+DOC-005,Cristian Franco Morales,Lunes,17:50,18:40,5FM1,Cálculo Diferencial,C-109
+DOC-005,Cristian Franco Morales,Lunes,18:40,19:30,3C,Matemáticas III,B-103
+DOC-005,Cristian Franco Morales,Lunes,19:40,20:30,3C,Matemáticas III,B-103
+DOC-005,Cristian Franco Morales,Martes,15:00,15:50,1E,Matemáticas I,A-105
+DOC-005,Cristian Franco Morales,Martes,15:50,16:40,1E,Matemáticas I,A-105
+DOC-005,Cristian Franco Morales,Martes,17:50,18:40,6FM1,Cálculo Integral,D-109
+DOC-005,Cristian Franco Morales,Martes,18:40,19:30,6FM1,Cálculo Integral,D-109
+DOC-005,Cristian Franco Morales,Martes,20:30,21:20,3C,Matemáticas III,B-103
+DOC-005,Cristian Franco Morales,Miércoles,16:40,17:30,5FM1,Cálculo Diferencial,C-109
+DOC-005,Cristian Franco Morales,Miércoles,17:50,18:40,3C,Matemáticas III,B-103
+DOC-005,Cristian Franco Morales,Jueves,15:00,15:50,6FM1,Cálculo Integral,D-109
+DOC-005,Cristian Franco Morales,Jueves,16:40,17:30,1E,Matemáticas I,A-105
+DOC-005,Cristian Franco Morales,Jueves,17:50,18:40,5FM1,Cálculo Diferencial,C-109
+DOC-005,Cristian Franco Morales,Viernes,15:00,15:50,1E,Matemáticas I,A-105
+DOC-005,Cristian Franco Morales,Viernes,15:50,16:40,3C,Matemáticas III,B-103
+DOC-005,Cristian Franco Morales,Viernes,16:40,17:30,3C,Matemáticas III,B-103
+DOC-005,Cristian Franco Morales,Viernes,17:50,18:40,5FM1,Cálculo Diferencial,C-109
+DOC-005,Cristian Franco Morales,Viernes,18:40,19:30,6FM1,Cálculo Integral,D-109
+DOC-005,Cristian Franco Morales,Viernes,20:30,21:20,6FM1,Cálculo Integral,D-109
+DOC-006,Sergio Santiago Reyes,Lunes,15:00,15:50,3D,Matemáticas III,B-104
+DOC-006,Sergio Santiago Reyes,Lunes,15:50,16:40,3D,Matemáticas III,B-104
+DOC-006,Sergio Santiago Reyes,Lunes,16:40,17:30,5FM2,Cálculo Diferencial,C-110
+DOC-006,Sergio Santiago Reyes,Lunes,17:50,18:40,5FM2,Cálculo Diferencial,C-110
+DOC-006,Sergio Santiago Reyes,Lunes,19:40,20:30,6FM2,Cálculo Integral,D-110
+DOC-006,Sergio Santiago Reyes,Lunes,20:30,21:20,6FM2,Cálculo Integral,D-110
+DOC-006,Sergio Santiago Reyes,Martes,15:50,16:40,3D,Matemáticas III,B-104
+DOC-006,Sergio Santiago Reyes,Martes,16:40,17:30,3D,Matemáticas III,B-104
+DOC-006,Sergio Santiago Reyes,Martes,18:40,19:30,1F,Matemáticas I,A-106
+DOC-006,Sergio Santiago Reyes,Martes,19:40,20:30,1F,Matemáticas I,A-106
+DOC-006,Sergio Santiago Reyes,Miércoles,16:40,17:30,1F,Matemáticas I,A-106
+DOC-006,Sergio Santiago Reyes,Miércoles,17:50,18:40,6FM2,Cálculo Integral,D-110
+DOC-006,Sergio Santiago Reyes,Miércoles,18:40,19:30,5FM2,Cálculo Diferencial,C-110
+DOC-006,Sergio Santiago Reyes,Jueves,15:00,15:50,3D,Matemáticas III,B-104
+DOC-006,Sergio Santiago Reyes,Jueves,15:50,16:40,1F,Matemáticas I,A-106
+DOC-006,Sergio Santiago Reyes,Jueves,17:50,18:40,6FM2,Cálculo Integral,D-110
+DOC-006,Sergio Santiago Reyes,Jueves,18:40,19:30,6FM2,Cálculo Integral,D-110
+DOC-006,Sergio Santiago Reyes,Viernes,15:00,15:50,1F,Matemáticas I,A-106
+DOC-006,Sergio Santiago Reyes,Viernes,15:50,16:40,1F,Matemáticas I,A-106
+DOC-006,Sergio Santiago Reyes,Viernes,16:40,17:30,5FM2,Cálculo Diferencial,C-110
+DOC-006,Sergio Santiago Reyes,Viernes,19:40,20:30,5FM2,Cálculo Diferencial,C-110
+DOC-006,Sergio Santiago Reyes,Viernes,20:30,21:20,3D,Matemáticas III,B-104
+DOC-007,Fernando Flores Barradas,Lunes,15:00,15:50,3E,Matemáticas III,B-105
+DOC-007,Fernando Flores Barradas,Lunes,15:50,16:40,3E,Matemáticas III,B-105
+DOC-007,Fernando Flores Barradas,Lunes,16:40,17:30,1G,Matemáticas I,A-107
+DOC-007,Fernando Flores Barradas,Lunes,17:50,18:40,5FM3,Cálculo Diferencial,C-111
+DOC-007,Fernando Flores Barradas,Lunes,18:40,19:30,5FM3,Cálculo Diferencial,C-111
+DOC-007,Fernando Flores Barradas,Martes,15:00,15:50,1G,Matemáticas I,A-107
+DOC-007,Fernando Flores Barradas,Martes,15:50,16:40,1G,Matemáticas I,A-107
+DOC-007,Fernando Flores Barradas,Martes,17:50,18:40,6FM3,Cálculo Integral,D-111
+DOC-007,Fernando Flores Barradas,Martes,18:40,19:30,6FM3,Cálculo Integral,D-111
+DOC-007,Fernando Flores Barradas,Miércoles,15:00,15:50,1G,Matemáticas I,A-107
+DOC-007,Fernando Flores Barradas,Miércoles,15:50,16:40,1G,Matemáticas I,A-107
+DOC-007,Fernando Flores Barradas,Miércoles,17:50,18:40,3E,Matemáticas III,B-105
+DOC-007,Fernando Flores Barradas,Miércoles,18:40,19:30,3E,Matemáticas III,B-105
+DOC-007,Fernando Flores Barradas,Miércoles,20:30,21:20,5FM3,Cálculo Diferencial,C-111
+DOC-007,Fernando Flores Barradas,Jueves,15:00,15:50,6FM3,Cálculo Integral,D-111
+DOC-007,Fernando Flores Barradas,Jueves,17:50,18:40,5FM3,Cálculo Diferencial,C-111
+DOC-007,Fernando Flores Barradas,Jueves,18:40,19:30,1G,Matemáticas I,A-107
+DOC-007,Fernando Flores Barradas,Viernes,15:00,15:50,3E,Matemáticas III,B-105
+DOC-007,Fernando Flores Barradas,Viernes,15:50,16:40,6FM3,Cálculo Integral,D-111
+DOC-007,Fernando Flores Barradas,Viernes,17:50,18:40,6FM3,Cálculo Integral,D-111
+DOC-007,Fernando Flores Barradas,Viernes,19:40,20:30,5FM3,Cálculo Diferencial,C-111
+DOC-007,Fernando Flores Barradas,Viernes,20:30,21:20,3E,Matemáticas III,B-105
+DOC-008,Fátima Ibáñez Navarro,Lunes,15:00,15:50,2A,Matemáticas II,A-201
+DOC-008,Fátima Ibáñez Navarro,Lunes,15:50,16:40,2A,Matemáticas II,A-201
+DOC-008,Fátima Ibáñez Navarro,Lunes,16:40,17:30,5FM4,Cálculo Diferencial,C-112
+DOC-008,Fátima Ibáñez Navarro,Lunes,17:50,18:40,5FM4,Cálculo Diferencial,C-112
+DOC-008,Fátima Ibáñez Navarro,Lunes,18:40,19:30,3F,Matemáticas III,B-106
+DOC-008,Fátima Ibáñez Navarro,Lunes,19:40,20:30,3F,Matemáticas III,B-106
+DOC-008,Fátima Ibáñez Navarro,Martes,16:40,17:30,6FM4,Cálculo Integral,D-112
+DOC-008,Fátima Ibáñez Navarro,Martes,17:50,18:40,6FM4,Cálculo Integral,D-112
+DOC-008,Fátima Ibáñez Navarro,Martes,18:40,19:30,2A,Matemáticas II,A-201
+DOC-008,Fátima Ibáñez Navarro,Martes,19:40,20:30,2A,Matemáticas II,A-201
+DOC-008,Fátima Ibáñez Navarro,Martes,20:30,21:20,3F,Matemáticas III,B-106
+DOC-008,Fátima Ibáñez Navarro,Miércoles,17:50,18:40,6FM4,Cálculo Integral,D-112
+DOC-008,Fátima Ibáñez Navarro,Miércoles,18:40,19:30,5FM4,Cálculo Diferencial,C-112
+DOC-008,Fátima Ibáñez Navarro,Miércoles,19:40,20:30,5FM4,Cálculo Diferencial,C-112
+DOC-008,Fátima Ibáñez Navarro,Jueves,15:00,15:50,2A,Matemáticas II,A-201
+DOC-008,Fátima Ibáñez Navarro,Jueves,16:40,17:30,3F,Matemáticas III,B-106
+DOC-008,Fátima Ibáñez Navarro,Jueves,17:50,18:40,3F,Matemáticas III,B-106
+DOC-008,Fátima Ibáñez Navarro,Viernes,15:00,15:50,6FM4,Cálculo Integral,D-112
+DOC-008,Fátima Ibáñez Navarro,Viernes,15:50,16:40,6FM4,Cálculo Integral,D-112
+DOC-008,Fátima Ibáñez Navarro,Viernes,16:40,17:30,2A,Matemáticas II,A-201
+DOC-008,Fátima Ibáñez Navarro,Viernes,18:40,19:30,5FM4,Cálculo Diferencial,C-112
+DOC-008,Fátima Ibáñez Navarro,Viernes,19:40,20:30,3F,Matemáticas III,B-106
+DOC-009,Axel Escobar Espinosa,Lunes,15:00,15:50,2B,Matemáticas II,A-202
+DOC-009,Axel Escobar Espinosa,Lunes,15:50,16:40,2B,Matemáticas II,A-202
+DOC-009,Axel Escobar Espinosa,Lunes,16:40,17:30,3G,Matemáticas III,B-107
+DOC-009,Axel Escobar Espinosa,Lunes,17:50,18:40,3G,Matemáticas III,B-107
+DOC-009,Axel Escobar Espinosa,Lunes,19:40,20:30,5FM1,Probabilidad y Estadística I,C-109
+DOC-009,Axel Escobar Espinosa,Lunes,20:30,21:20,5FM1,Probabilidad y Estadística I,C-109
+DOC-009,Axel Escobar Espinosa,Martes,15:00,15:50,6FM1,Probabilidad y Estadística II,D-109
+DOC-009,Axel Escobar Espinosa,Martes,15:50,16:40,6FM1,Probabilidad y Estadística II,D-109
+DOC-009,Axel Escobar Espinosa,Martes,18:40,19:30,3G,Matemáticas III,B-107
+DOC-009,Axel Escobar Espinosa,Martes,19:40,20:30,2B,Matemáticas II,A-202
+DOC-009,Axel Escobar Espinosa,Martes,20:30,21:20,2B,Matemáticas II,A-202
+DOC-009,Axel Escobar Espinosa,Miércoles,18:40,19:30,3G,Matemáticas III,B-107
+DOC-009,Axel Escobar Espinosa,Miércoles,19:40,20:30,5FM1,Probabilidad y Estadística I,C-109
+DOC-009,Axel Escobar Espinosa,Miércoles,20:30,21:20,5FM1,Probabilidad y Estadística I,C-109
+DOC-009,Axel Escobar Espinosa,Jueves,16:40,17:30,3G,Matemáticas III,B-107
+DOC-009,Axel Escobar Espinosa,Jueves,17:50,18:40,6FM1,Probabilidad y Estadística II,D-109
+DOC-009,Axel Escobar Espinosa,Jueves,18:40,19:30,2B,Matemáticas II,A-202
+DOC-009,Axel Escobar Espinosa,Jueves,19:40,20:30,2B,Matemáticas II,A-202
+DOC-009,Axel Escobar Espinosa,Viernes,15:00,15:50,6FM1,Probabilidad y Estadística II,D-109
+DOC-009,Axel Escobar Espinosa,Viernes,16:40,17:30,3G,Matemáticas III,B-107
+DOC-009,Axel Escobar Espinosa,Viernes,19:40,20:30,6FM1,Probabilidad y Estadística II,D-109
+DOC-009,Axel Escobar Espinosa,Viernes,20:30,21:20,5FM1,Probabilidad y Estadística I,C-109
+DOC-010,Gustavo Mora Domínguez,Lunes,15:00,15:50,2C,Matemáticas II,A-203
+DOC-010,Gustavo Mora Domínguez,Lunes,15:50,16:40,2C,Matemáticas II,A-203
+DOC-010,Gustavo Mora Domínguez,Lunes,16:40,17:30,4A,Matemáticas IV,B-201
+DOC-010,Gustavo Mora Domínguez,Lunes,17:50,18:40,6FM2,Probabilidad y Estadística II,D-110
+DOC-010,Gustavo Mora Domínguez,Lunes,18:40,19:30,5FM2,Probabilidad y Estadística I,C-110
+DOC-010,Gustavo Mora Domínguez,Lunes,19:40,20:30,5FM2,Probabilidad y Estadística I,C-110
+DOC-010,Gustavo Mora Domínguez,Martes,15:00,15:50,4A,Matemáticas IV,B-201
+DOC-010,Gustavo Mora Domínguez,Martes,15:50,16:40,4A,Matemáticas IV,B-201
+DOC-010,Gustavo Mora Domínguez,Martes,19:40,20:30,5FM2,Probabilidad y Estadística I,C-110
+DOC-010,Gustavo Mora Domínguez,Martes,20:30,21:20,6FM2,Probabilidad y Estadística II,D-110
+DOC-010,Gustavo Mora Domínguez,Miércoles,15:00,15:50,2C,Matemáticas II,A-203
+DOC-010,Gustavo Mora Domínguez,Miércoles,15:50,16:40,2C,Matemáticas II,A-203
+DOC-010,Gustavo Mora Domínguez,Miércoles,19:40,20:30,6FM2,Probabilidad y Estadística II,D-110
+DOC-010,Gustavo Mora Domínguez,Miércoles,20:30,21:20,6FM2,Probabilidad y Estadística II,D-110
+DOC-010,Gustavo Mora Domínguez,Jueves,15:00,15:50,4A,Matemáticas IV,B-201
+DOC-010,Gustavo Mora Domínguez,Jueves,16:40,17:30,2C,Matemáticas II,A-203
+DOC-010,Gustavo Mora Domínguez,Jueves,19:40,20:30,5FM2,Probabilidad y Estadística I,C-110
+DOC-010,Gustavo Mora Domínguez,Viernes,15:00,15:50,4A,Matemáticas IV,B-201
+DOC-010,Gustavo Mora Domínguez,Viernes,15:50,16:40,4A,Matemáticas IV,B-201
+DOC-010,Gustavo Mora Domínguez,Viernes,17:50,18:40,6FM2,Probabilidad y Estadística II,D-110
+DOC-010,Gustavo Mora Domínguez,Viernes,18:40,19:30,2C,Matemáticas II,A-203
+DOC-010,Gustavo Mora Domínguez,Viernes,20:30,21:20,5FM2,Probabilidad y Estadística I,C-110
+DOC-011,Valeria Peña Bautista,Lunes,15:00,15:50,4B,Matemáticas IV,B-202
+DOC-011,Valeria Peña Bautista,Lunes,15:50,16:40,5FM3,Probabilidad y Estadística I,C-111
+DOC-011,Valeria Peña Bautista,Lunes,16:40,17:30,5FM3,Probabilidad y Estadística I,C-111
+DOC-011,Valeria Peña Bautista,Lunes,17:50,18:40,2D,Matemáticas II,A-204
+DOC-011,Valeria Peña Bautista,Lunes,18:40,19:30,2D,Matemáticas II,A-204
+DOC-011,Valeria Peña Bautista,Martes,15:00,15:50,4B,Matemáticas IV,B-202
+DOC-011,Valeria Peña Bautista,Martes,15:50,16:40,4B,Matemáticas IV,B-202
+DOC-011,Valeria Peña Bautista,Martes,17:50,18:40,2D,Matemáticas II,A-204
+DOC-011,Valeria Peña Bautista,Martes,18:40,19:30,2D,Matemáticas II,A-204
+DOC-011,Valeria Peña Bautista,Martes,20:30,21:20,6FM3,Probabilidad y Estadística II,D-111
+DOC-011,Valeria Peña Bautista,Miércoles,16:40,17:30,4B,Matemáticas IV,B-202
+DOC-011,Valeria Peña Bautista,Miércoles,17:50,18:40,4B,Matemáticas IV,B-202
+DOC-011,Valeria Peña Bautista,Miércoles,18:40,19:30,5FM3,Probabilidad y Estadística I,C-111
+DOC-011,Valeria Peña Bautista,Miércoles,20:30,21:20,6FM3,Probabilidad y Estadística II,D-111
+DOC-011,Valeria Peña Bautista,Jueves,15:50,16:40,6FM3,Probabilidad y Estadística II,D-111
+DOC-011,Valeria Peña Bautista,Jueves,17:50,18:40,2D,Matemáticas II,A-204
+DOC-011,Valeria Peña Bautista,Jueves,19:40,20:30,4B,Matemáticas IV,B-202
+DOC-011,Valeria Peña Bautista,Viernes,15:00,15:50,5FM3,Probabilidad y Estadística I,C-111
+DOC-011,Valeria Peña Bautista,Viernes,15:50,16:40,5FM3,Probabilidad y Estadística I,C-111
+DOC-011,Valeria Peña Bautista,Viernes,16:40,17:30,6FM3,Probabilidad y Estadística II,D-111
+DOC-011,Valeria Peña Bautista,Viernes,17:50,18:40,2D,Matemáticas II,A-204
+DOC-011,Valeria Peña Bautista,Viernes,20:30,21:20,6FM3,Probabilidad y Estadística II,D-111
+DOC-012,Eduardo Aguirre Rodríguez,Lunes,15:00,15:50,4C,Matemáticas IV,B-203
+DOC-012,Eduardo Aguirre Rodríguez,Lunes,15:50,16:40,2E,Matemáticas II,A-205
+DOC-012,Eduardo Aguirre Rodríguez,Lunes,16:40,17:30,2E,Matemáticas II,A-205
+DOC-012,Eduardo Aguirre Rodríguez,Lunes,18:40,19:30,5FM4,Probabilidad y Estadística I,C-112
+DOC-012,Eduardo Aguirre Rodríguez,Lunes,19:40,20:30,5FM4,Probabilidad y Estadística I,C-112
+DOC-012,Eduardo Aguirre Rodríguez,Martes,15:00,15:50,2E,Matemáticas II,A-205
+DOC-012,Eduardo Aguirre Rodríguez,Martes,15:50,16:40,2E,Matemáticas II,A-205
+DOC-012,Eduardo Aguirre Rodríguez,Martes,18:40,19:30,6FM4,Probabilidad y Estadística II,D-112
+DOC-012,Eduardo Aguirre Rodríguez,Martes,19:40,20:30,4C,Matemáticas IV,B-203
+DOC-012,Eduardo Aguirre Rodríguez,Martes,20:30,21:20,4C,Matemáticas IV,B-203
+DOC-012,Eduardo Aguirre Rodríguez,Miércoles,16:40,17:30,5FM4,Probabilidad y Estadística I,C-112
+DOC-012,Eduardo Aguirre Rodríguez,Miércoles,17:50,18:40,5FM4,Probabilidad y Estadística I,C-112
+DOC-012,Eduardo Aguirre Rodríguez,Miércoles,18:40,19:30,6FM4,Probabilidad y Estadística II,D-112
+DOC-012,Eduardo Aguirre Rodríguez,Miércoles,19:40,20:30,6FM4,Probabilidad y Estadística II,D-112
+DOC-012,Eduardo Aguirre Rodríguez,Jueves,15:00,15:50,2E,Matemáticas II,A-205
+DOC-012,Eduardo Aguirre Rodríguez,Jueves,17:50,18:40,6FM4,Probabilidad y Estadística II,D-112
+DOC-012,Eduardo Aguirre Rodríguez,Jueves,18:40,19:30,6FM4,Probabilidad y Estadística II,D-112
+DOC-012,Eduardo Aguirre Rodríguez,Jueves,19:40,20:30,4C,Matemáticas IV,B-203
+DOC-012,Eduardo Aguirre Rodríguez,Viernes,15:50,16:40,4C,Matemáticas IV,B-203
+DOC-012,Eduardo Aguirre Rodríguez,Viernes,16:40,17:30,4C,Matemáticas IV,B-203
+DOC-012,Eduardo Aguirre Rodríguez,Viernes,18:40,19:30,2E,Matemáticas II,A-205
+DOC-012,Eduardo Aguirre Rodríguez,Viernes,20:30,21:20,5FM4,Probabilidad y Estadística I,C-112
+DOC-013,Samuel Rojas Tlapa,Lunes,16:40,17:30,5HCS1,Temas Selectos de Filosofía I,C-105
+DOC-013,Samuel Rojas Tlapa,Lunes,17:50,18:40,2F,Ética II,A-206
+DOC-013,Samuel Rojas Tlapa,Lunes,18:40,19:30,2F,Ética II,A-206
+DOC-013,Samuel Rojas Tlapa,Martes,15:00,15:50,6FM2,Filosofía,D-110
+DOC-013,Samuel Rojas Tlapa,Martes,15:50,16:40,6FM2,Filosofía,D-110
+DOC-013,Samuel Rojas Tlapa,Martes,18:40,19:30,2F,Ética II,A-206
+DOC-013,Samuel Rojas Tlapa,Martes,19:40,20:30,5HCS1,Temas Selectos de Filosofía I,C-105
+DOC-013,Samuel Rojas Tlapa,Martes,20:30,21:20,5HCS1,Temas Selectos de Filosofía I,C-105
+DOC-013,Samuel Rojas Tlapa,Miércoles,16:40,17:30,2F,Ética II,A-206
+DOC-013,Samuel Rojas Tlapa,Miércoles,17:50,18:40,6HCS4,Temas Selectos de Filosofía II,D-108
+DOC-013,Samuel Rojas Tlapa,Miércoles,18:40,19:30,6HCS4,Temas Selectos de Filosofía II,D-108
+DOC-013,Samuel Rojas Tlapa,Jueves,15:00,15:50,6HCS4,Temas Selectos de Filosofía II,D-108
+DOC-013,Samuel Rojas Tlapa,Jueves,16:40,17:30,6HCS4,Filosofía,D-108
+DOC-013,Samuel Rojas Tlapa,Jueves,17:50,18:40,6HCS4,Filosofía,D-108
+DOC-013,Samuel Rojas Tlapa,Jueves,19:40,20:30,6FM2,Filosofía,D-110
+DOC-013,Samuel Rojas Tlapa,Viernes,15:00,15:50,5HCS1,Temas Selectos de Filosofía I,C-105
+DOC-013,Samuel Rojas Tlapa,Viernes,15:50,16:40,6HCS4,Temas Selectos de Filosofía II,D-108
+DOC-013,Samuel Rojas Tlapa,Viernes,16:40,17:30,6HCS4,Temas Selectos de Filosofía II,D-108
+DOC-013,Samuel Rojas Tlapa,Viernes,18:40,19:30,6HCS4,Filosofía,D-108
+DOC-013,Samuel Rojas Tlapa,Viernes,20:30,21:20,5HCS1,Temas Selectos de Filosofía I,C-105
+DOC-014,Zoe Soto Cervantes,Lunes,17:50,18:40,1G,Ética I,A-107
+DOC-014,Zoe Soto Cervantes,Lunes,18:40,19:30,6QB1,Filosofía,D-113
+DOC-014,Zoe Soto Cervantes,Lunes,19:40,20:30,6QB1,Filosofía,D-113
+DOC-014,Zoe Soto Cervantes,Lunes,20:30,21:20,5HCS2,Temas Selectos de Filosofía I,C-106
+DOC-014,Zoe Soto Cervantes,Martes,16:40,17:30,2G,Ética II,A-207
+DOC-014,Zoe Soto Cervantes,Martes,17:50,18:40,2G,Ética II,A-207
+DOC-014,Zoe Soto Cervantes,Martes,18:40,19:30,5HCS2,Temas Selectos de Filosofía I,C-106
+DOC-014,Zoe Soto Cervantes,Martes,20:30,21:20,1G,Ética I,A-107
+DOC-014,Zoe Soto Cervantes,Miércoles,16:40,17:30,1G,Ética I,A-107
+DOC-014,Zoe Soto Cervantes,Miércoles,17:50,18:40,5HCS2,Temas Selectos de Filosofía I,C-106
+DOC-014,Zoe Soto Cervantes,Miércoles,18:40,19:30,5HCS2,Temas Selectos de Filosofía I,C-106
+DOC-014,Zoe Soto Cervantes,Miércoles,19:40,20:30,1A,Ética I,A-101
+DOC-014,Zoe Soto Cervantes,Miércoles,20:30,21:20,1A,Ética I,A-101
+DOC-014,Zoe Soto Cervantes,Jueves,17:50,18:40,2G,Ética II,A-207
+DOC-014,Zoe Soto Cervantes,Jueves,18:40,19:30,2G,Ética II,A-207
+DOC-014,Zoe Soto Cervantes,Jueves,20:30,21:20,1A,Ética I,A-101
+DOC-014,Zoe Soto Cervantes,Viernes,15:50,16:40,6QB1,Filosofía,D-113
+DOC-014,Zoe Soto Cervantes,Viernes,16:40,17:30,1G,Ética I,A-107
+DOC-014,Zoe Soto Cervantes,Viernes,18:40,19:30,1A,Ética I,A-101
+DOC-014,Zoe Soto Cervantes,Viernes,19:40,20:30,5HCS2,Temas Selectos de Filosofía I,C-106
+DOC-015,Gustavo González Espinosa,Lunes,15:00,15:50,5HCS3,Temas Selectos de Filosofía I,C-107
+DOC-015,Gustavo González Espinosa,Lunes,15:50,16:40,5HCS3,Temas Selectos de Filosofía I,C-107
+DOC-015,Gustavo González Espinosa,Lunes,16:40,17:30,1B,Ética I,A-102
+DOC-015,Gustavo González Espinosa,Lunes,17:50,18:40,1B,Ética I,A-102
+DOC-015,Gustavo González Espinosa,Lunes,19:40,20:30,6QB2,Filosofía,D-114
+DOC-015,Gustavo González Espinosa,Lunes,20:30,21:20,6QB2,Filosofía,D-114
+DOC-015,Gustavo González Espinosa,Martes,16:40,17:30,2A,Ética II,A-201
+DOC-015,Gustavo González Espinosa,Martes,17:50,18:40,2A,Ética II,A-201
+DOC-015,Gustavo González Espinosa,Martes,19:40,20:30,6FM3,Filosofía,D-111
+DOC-015,Gustavo González Espinosa,Martes,20:30,21:20,1B,Ética I,A-102
+DOC-015,Gustavo González Espinosa,Miércoles,16:40,17:30,5HCS3,Temas Selectos de Filosofía I,C-107
+DOC-015,Gustavo González Espinosa,Miércoles,17:50,18:40,1B,Ética I,A-102
+DOC-015,Gustavo González Espinosa,Miércoles,19:40,20:30,6EA1,Filosofía,D-101
+DOC-015,Gustavo González Espinosa,Miércoles,20:30,21:20,6EA1,Filosofía,D-101
+DOC-015,Gustavo González Espinosa,Jueves,16:40,17:30,2A,Ética II,A-201
+DOC-015,Gustavo González Espinosa,Jueves,17:50,18:40,2A,Ética II,A-201
+DOC-015,Gustavo González Espinosa,Jueves,18:40,19:30,6FM3,Filosofía,D-111
+DOC-015,Gustavo González Espinosa,Jueves,20:30,21:20,5HCS3,Temas Selectos de Filosofía I,C-107
+DOC-015,Gustavo González Espinosa,Viernes,15:00,15:50,6FM3,Filosofía,D-111
+DOC-015,Gustavo González Espinosa,Viernes,17:50,18:40,5HCS3,Temas Selectos de Filosofía I,C-107
+DOC-015,Gustavo González Espinosa,Viernes,18:40,19:30,6QB2,Filosofía,D-114
+DOC-015,Gustavo González Espinosa,Viernes,19:40,20:30,6EA1,Filosofía,D-101
+DOC-016,Elena Pacheco Sosa,Lunes,15:00,15:50,1C,Ética I,A-103
+DOC-016,Elena Pacheco Sosa,Lunes,15:50,16:40,1C,Ética I,A-103
+DOC-016,Elena Pacheco Sosa,Lunes,16:40,17:30,2B,Ética II,A-202
+DOC-016,Elena Pacheco Sosa,Lunes,17:50,18:40,2B,Ética II,A-202
+DOC-016,Elena Pacheco Sosa,Lunes,18:40,19:30,5HCS4,Temas Selectos de Filosofía I,C-108
+DOC-016,Elena Pacheco Sosa,Lunes,19:40,20:30,5HCS4,Temas Selectos de Filosofía I,C-108
+DOC-016,Elena Pacheco Sosa,Martes,15:00,15:50,2B,Ética II,A-202
+DOC-016,Elena Pacheco Sosa,Martes,15:50,16:40,2B,Ética II,A-202
+DOC-016,Elena Pacheco Sosa,Martes,19:40,20:30,6FM4,Filosofía,D-112
+DOC-016,Elena Pacheco Sosa,Martes,20:30,21:20,6EA2,Filosofía,D-102
+DOC-016,Elena Pacheco Sosa,Miércoles,16:40,17:30,1C,Ética I,A-103
+DOC-016,Elena Pacheco Sosa,Miércoles,17:50,18:40,6QB3,Filosofía,D-115
+DOC-016,Elena Pacheco Sosa,Miércoles,18:40,19:30,6QB3,Filosofía,D-115
+DOC-016,Elena Pacheco Sosa,Miércoles,20:30,21:20,5HCS4,Temas Selectos de Filosofía I,C-108
+DOC-016,Elena Pacheco Sosa,Jueves,15:50,16:40,6QB3,Filosofía,D-115
+DOC-016,Elena Pacheco Sosa,Jueves,18:40,19:30,6EA2,Filosofía,D-102
+DOC-016,Elena Pacheco Sosa,Jueves,19:40,20:30,6EA2,Filosofía,D-102
+DOC-016,Elena Pacheco Sosa,Jueves,20:30,21:20,6FM4,Filosofía,D-112
+DOC-016,Elena Pacheco Sosa,Viernes,15:00,15:50,5HCS4,Temas Selectos de Filosofía I,C-108
+DOC-016,Elena Pacheco Sosa,Viernes,17:50,18:40,1C,Ética I,A-103
+DOC-016,Elena Pacheco Sosa,Viernes,18:40,19:30,6FM4,Filosofía,D-112
+DOC-016,Elena Pacheco Sosa,Viernes,19:40,20:30,5HCS4,Temas Selectos de Filosofía I,C-108
+DOC-017,Francisco Medina Martínez,Lunes,15:00,15:50,1D,Ética I,A-104
+DOC-017,Francisco Medina Martínez,Lunes,15:50,16:40,1D,Ética I,A-104
+DOC-017,Francisco Medina Martínez,Lunes,17:50,18:40,6HCS1,Temas Selectos de Filosofía II,D-105
+DOC-017,Francisco Medina Martínez,Lunes,18:40,19:30,6HCS1,Temas Selectos de Filosofía II,D-105
+DOC-017,Francisco Medina Martínez,Lunes,19:40,20:30,6HCS1,Filosofía,D-105
+DOC-017,Francisco Medina Martínez,Lunes,20:30,21:20,6HCS1,Filosofía,D-105
+DOC-017,Francisco Medina Martínez,Martes,15:00,15:50,2C,Ética II,A-203
+DOC-017,Francisco Medina Martínez,Martes,18:40,19:30,6QB4,Filosofía,D-116
+DOC-017,Francisco Medina Martínez,Martes,19:40,20:30,6QB4,Filosofía,D-116
+DOC-017,Francisco Medina Martínez,Martes,20:30,21:20,1D,Ética I,A-104
+DOC-017,Francisco Medina Martínez,Miércoles,16:40,17:30,2C,Ética II,A-203
+DOC-017,Francisco Medina Martínez,Miércoles,17:50,18:40,2C,Ética II,A-203
+DOC-017,Francisco Medina Martínez,Miércoles,19:40,20:30,1D,Ética I,A-104
+DOC-017,Francisco Medina Martínez,Miércoles,20:30,21:20,6HCS1,Temas Selectos de Filosofía II,D-105
+DOC-017,Francisco Medina Martínez,Jueves,16:40,17:30,6HCS1,Temas Selectos de Filosofía II,D-105
+DOC-017,Francisco Medina Martínez,Jueves,17:50,18:40,6EA3,Filosofía,D-103
+DOC-017,Francisco Medina Martínez,Jueves,19:40,20:30,6HCS1,Filosofía,D-105
+DOC-017,Francisco Medina Martínez,Viernes,15:00,15:50,6EA3,Filosofía,D-103
+DOC-017,Francisco Medina Martínez,Viernes,15:50,16:40,6QB4,Filosofía,D-116
+DOC-017,Francisco Medina Martínez,Viernes,17:50,18:40,2C,Ética II,A-203
+DOC-017,Francisco Medina Martínez,Viernes,19:40,20:30,6HCS1,Temas Selectos de Filosofía II,D-105
+DOC-017,Francisco Medina Martínez,Viernes,20:30,21:20,6EA3,Filosofía,D-103
+DOC-018,Pablo Orozco Santiago,Lunes,16:40,17:30,1E,Ética I,A-105
+DOC-018,Pablo Orozco Santiago,Lunes,17:50,18:40,1E,Ética I,A-105
+DOC-018,Pablo Orozco Santiago,Lunes,19:40,20:30,2D,Ética II,A-204
+DOC-018,Pablo Orozco Santiago,Lunes,20:30,21:20,6HCS2,Temas Selectos de Filosofía II,D-106
+DOC-018,Pablo Orozco Santiago,Martes,18:40,19:30,6EA4,Filosofía,D-104
+DOC-018,Pablo Orozco Santiago,Martes,19:40,20:30,6HCS2,Temas Selectos de Filosofía II,D-106
+DOC-018,Pablo Orozco Santiago,Martes,20:30,21:20,2D,Ética II,A-204
+DOC-018,Pablo Orozco Santiago,Miércoles,16:40,17:30,1E,Ética I,A-105
+DOC-018,Pablo Orozco Santiago,Miércoles,17:50,18:40,1E,Ética I,A-105
+DOC-018,Pablo Orozco Santiago,Miércoles,18:40,19:30,6HCS2,Temas Selectos de Filosofía II,D-106
+DOC-018,Pablo Orozco Santiago,Miércoles,19:40,20:30,6HCS2,Temas Selectos de Filosofía II,D-106
+DOC-018,Pablo Orozco Santiago,Jueves,15:50,16:40,6HCS2,Filosofía,D-106
+DOC-018,Pablo Orozco Santiago,Jueves,18:40,19:30,6HCS2,Temas Selectos de Filosofía II,D-106
+DOC-018,Pablo Orozco Santiago,Jueves,19:40,20:30,2D,Ética II,A-204
+DOC-018,Pablo Orozco Santiago,Jueves,20:30,21:20,6EA4,Filosofía,D-104
+DOC-018,Pablo Orozco Santiago,Viernes,15:00,15:50,6HCS2,Filosofía,D-106
+DOC-018,Pablo Orozco Santiago,Viernes,16:40,17:30,2D,Ética II,A-204
+DOC-018,Pablo Orozco Santiago,Viernes,17:50,18:40,6EA4,Filosofía,D-104
+DOC-018,Pablo Orozco Santiago,Viernes,20:30,21:20,6HCS2,Filosofía,D-106
+DOC-019,Valeria Ríos Salazar,Lunes,18:40,19:30,1F,Ética I,A-106
+DOC-019,Valeria Ríos Salazar,Lunes,19:40,20:30,1F,Ética I,A-106
+DOC-019,Valeria Ríos Salazar,Lunes,20:30,21:20,6FM1,Filosofía,D-109
+DOC-019,Valeria Ríos Salazar,Martes,15:00,15:50,6HCS3,Temas Selectos de Filosofía II,D-107
+DOC-019,Valeria Ríos Salazar,Martes,15:50,16:40,6HCS3,Temas Selectos de Filosofía II,D-107
+DOC-019,Valeria Ríos Salazar,Martes,18:40,19:30,2E,Ética II,A-205
+DOC-019,Valeria Ríos Salazar,Martes,19:40,20:30,2E,Ética II,A-205
+DOC-019,Valeria Ríos Salazar,Miércoles,16:40,17:30,2E,Ética II,A-205
+DOC-019,Valeria Ríos Salazar,Miércoles,17:50,18:40,6HCS3,Filosofía,D-107
+DOC-019,Valeria Ríos Salazar,Miércoles,19:40,20:30,6FM1,Filosofía,D-109
+DOC-019,Valeria Ríos Salazar,Miércoles,20:30,21:20,6FM1,Filosofía,D-109
+DOC-019,Valeria Ríos Salazar,Jueves,15:50,16:40,6HCS3,Temas Selectos de Filosofía II,D-107
+DOC-019,Valeria Ríos Salazar,Jueves,17:50,18:40,1F,Ética I,A-106
+DOC-019,Valeria Ríos Salazar,Jueves,18:40,19:30,6HCS3,Filosofía,D-107
+DOC-019,Valeria Ríos Salazar,Viernes,15:00,15:50,2E,Ética II,A-205
+DOC-019,Valeria Ríos Salazar,Viernes,15:50,16:40,6HCS3,Temas Selectos de Filosofía II,D-107
+DOC-019,Valeria Ríos Salazar,Viernes,16:40,17:30,6HCS3,Temas Selectos de Filosofía II,D-107
+DOC-019,Valeria Ríos Salazar,Viernes,19:40,20:30,6HCS3,Filosofía,D-107
+DOC-019,Valeria Ríos Salazar,Viernes,20:30,21:20,1F,Ética I,A-106
+DOC-020,Emiliano Delgado Sánchez,Lunes,15:50,16:40,3A,Literatura I,B-101
+DOC-020,Emiliano Delgado Sánchez,Lunes,18:40,19:30,1A,Taller de Lectura y Redacción I,A-101
+DOC-020,Emiliano Delgado Sánchez,Lunes,19:40,20:30,1A,Taller de Lectura y Redacción I,A-101
+DOC-020,Emiliano Delgado Sánchez,Lunes,20:30,21:20,2A,Taller de Lectura y Redacción II,A-201
+DOC-020,Emiliano Delgado Sánchez,Martes,15:00,15:50,3A,Literatura I,B-101
+DOC-020,Emiliano Delgado Sánchez,Martes,18:40,19:30,4A,Literatura II,B-201
+DOC-020,Emiliano Delgado Sánchez,Martes,19:40,20:30,4A,Literatura II,B-201
+DOC-020,Emiliano Delgado Sánchez,Miércoles,15:00,15:50,3A,Literatura I,B-101
+DOC-020,Emiliano Delgado Sánchez,Miércoles,15:50,16:40,3A,Literatura I,B-101
+DOC-020,Emiliano Delgado Sánchez,Miércoles,18:40,19:30,2A,Taller de Lectura y Redacción II,A-201
+DOC-020,Emiliano Delgado Sánchez,Miércoles,19:40,20:30,2A,Taller de Lectura y Redacción II,A-201
+DOC-020,Emiliano Delgado Sánchez,Jueves,15:50,16:40,2A,Taller de Lectura y Redacción II,A-201
+DOC-020,Emiliano Delgado Sánchez,Jueves,17:50,18:40,1A,Taller de Lectura y Redacción I,A-101
+DOC-020,Emiliano Delgado Sánchez,Jueves,18:40,19:30,1A,Taller de Lectura y Redacción I,A-101
+DOC-020,Emiliano Delgado Sánchez,Viernes,15:00,15:50,2A,Taller de Lectura y Redacción II,A-201
+DOC-020,Emiliano Delgado Sánchez,Viernes,15:50,16:40,3A,Literatura I,B-101
+DOC-020,Emiliano Delgado Sánchez,Viernes,16:40,17:30,4A,Literatura II,B-201
+DOC-020,Emiliano Delgado Sánchez,Viernes,17:50,18:40,4A,Literatura II,B-201
+DOC-020,Emiliano Delgado Sánchez,Viernes,19:40,20:30,1A,Taller de Lectura y Redacción I,A-101
+DOC-021,Kevin Trujillo Vázquez,Lunes,17:50,18:40,3B,Literatura I,B-102
+DOC-021,Kevin Trujillo Vázquez,Lunes,18:40,19:30,2B,Taller de Lectura y Redacción II,A-202
+DOC-021,Kevin Trujillo Vázquez,Lunes,19:40,20:30,2B,Taller de Lectura y Redacción II,A-202
+DOC-021,Kevin Trujillo Vázquez,Martes,16:40,17:30,3B,Literatura I,B-102
+DOC-021,Kevin Trujillo Vázquez,Martes,17:50,18:40,3B,Literatura I,B-102
+DOC-021,Kevin Trujillo Vázquez,Martes,18:40,19:30,1B,Taller de Lectura y Redacción I,A-102
+DOC-021,Kevin Trujillo Vázquez,Martes,19:40,20:30,1B,Taller de Lectura y Redacción I,A-102
+DOC-021,Kevin Trujillo Vázquez,Martes,20:30,21:20,4B,Literatura II,B-202
+DOC-021,Kevin Trujillo Vázquez,Miércoles,16:40,17:30,3B,Literatura I,B-102
+DOC-021,Kevin Trujillo Vázquez,Miércoles,18:40,19:30,2B,Taller de Lectura y Redacción II,A-202
+DOC-021,Kevin Trujillo Vázquez,Jueves,15:00,15:50,3B,Literatura I,B-102
+DOC-021,Kevin Trujillo Vázquez,Jueves,15:50,16:40,1B,Taller de Lectura y Redacción I,A-102
+DOC-021,Kevin Trujillo Vázquez,Jueves,16:40,17:30,1B,Taller de Lectura y Redacción I,A-102
+DOC-021,Kevin Trujillo Vázquez,Jueves,17:50,18:40,4B,Literatura II,B-202
+DOC-021,Kevin Trujillo Vázquez,Jueves,18:40,19:30,4B,Literatura II,B-202
+DOC-021,Kevin Trujillo Vázquez,Jueves,20:30,21:20,2B,Taller de Lectura y Redacción II,A-202
+DOC-021,Kevin Trujillo Vázquez,Viernes,15:50,16:40,2B,Taller de Lectura y Redacción II,A-202
+DOC-021,Kevin Trujillo Vázquez,Viernes,18:40,19:30,1B,Taller de Lectura y Redacción I,A-102
+DOC-021,Kevin Trujillo Vázquez,Viernes,19:40,20:30,4B,Literatura II,B-202
+DOC-022,Citlali Sosa Vázquez,Lunes,16:40,17:30,1C,Taller de Lectura y Redacción I,A-103
+DOC-022,Citlali Sosa Vázquez,Lunes,17:50,18:40,1C,Taller de Lectura y Redacción I,A-103
+DOC-022,Citlali Sosa Vázquez,Lunes,20:30,21:20,2C,Taller de Lectura y Redacción II,A-203
+DOC-022,Citlali Sosa Vázquez,Martes,16:40,17:30,4C,Literatura II,B-203
+DOC-022,Citlali Sosa Vázquez,Martes,17:50,18:40,2C,Taller de Lectura y Redacción II,A-203
+DOC-022,Citlali Sosa Vázquez,Martes,18:40,19:30,2C,Taller de Lectura y Redacción II,A-203
+DOC-022,Citlali Sosa Vázquez,Martes,20:30,21:20,1C,Taller de Lectura y Redacción I,A-103
+DOC-022,Citlali Sosa Vázquez,Miércoles,15:00,15:50,3C,Literatura I,B-103
+DOC-022,Citlali Sosa Vázquez,Miércoles,15:50,16:40,3C,Literatura I,B-103
+DOC-022,Citlali Sosa Vázquez,Miércoles,19:40,20:30,1C,Taller de Lectura y Redacción I,A-103
+DOC-022,Citlali Sosa Vázquez,Miércoles,20:30,21:20,1C,Taller de Lectura y Redacción I,A-103
+DOC-022,Citlali Sosa Vázquez,Jueves,15:50,16:40,3C,Literatura I,B-103
+DOC-022,Citlali Sosa Vázquez,Jueves,16:40,17:30,3C,Literatura I,B-103
+DOC-022,Citlali Sosa Vázquez,Jueves,17:50,18:40,4C,Literatura II,B-203
+DOC-022,Citlali Sosa Vázquez,Jueves,18:40,19:30,4C,Literatura II,B-203
+DOC-022,Citlali Sosa Vázquez,Viernes,15:50,16:40,2C,Taller de Lectura y Redacción II,A-203
+DOC-022,Citlali Sosa Vázquez,Viernes,16:40,17:30,2C,Taller de Lectura y Redacción II,A-203
+DOC-022,Citlali Sosa Vázquez,Viernes,17:50,18:40,4C,Literatura II,B-203
+DOC-022,Citlali Sosa Vázquez,Viernes,20:30,21:20,3C,Literatura I,B-103
+DOC-023,Isabella Mendoza Galván,Lunes,17:50,18:40,3D,Literatura I,B-104
+DOC-023,Isabella Mendoza Galván,Lunes,18:40,19:30,3D,Literatura I,B-104
+DOC-023,Isabella Mendoza Galván,Lunes,20:30,21:20,1D,Taller de Lectura y Redacción I,A-104
+DOC-023,Isabella Mendoza Galván,Martes,15:00,15:50,2D,Taller de Lectura y Redacción II,A-204
+DOC-023,Isabella Mendoza Galván,Martes,15:50,16:40,2D,Taller de Lectura y Redacción II,A-204
+DOC-023,Isabella Mendoza Galván,Martes,19:40,20:30,4D,Literatura II,B-204
+DOC-023,Isabella Mendoza Galván,Miércoles,15:00,15:50,3D,Literatura I,B-104
+DOC-023,Isabella Mendoza Galván,Miércoles,15:50,16:40,1D,Taller de Lectura y Redacción I,A-104
+DOC-023,Isabella Mendoza Galván,Miércoles,16:40,17:30,1D,Taller de Lectura y Redacción I,A-104
+DOC-023,Isabella Mendoza Galván,Miércoles,17:50,18:40,4D,Literatura II,B-204
+DOC-023,Isabella Mendoza Galván,Miércoles,18:40,19:30,4D,Literatura II,B-204
+DOC-023,Isabella Mendoza Galván,Jueves,15:00,15:50,2D,Taller de Lectura y Redacción II,A-204
+DOC-023,Isabella Mendoza Galván,Jueves,17:50,18:40,3D,Literatura I,B-104
+DOC-023,Isabella Mendoza Galván,Jueves,19:40,20:30,1D,Taller de Lectura y Redacción I,A-104
+DOC-023,Isabella Mendoza Galván,Jueves,20:30,21:20,2D,Taller de Lectura y Redacción II,A-204
+DOC-023,Isabella Mendoza Galván,Viernes,15:00,15:50,3D,Literatura I,B-104
+DOC-023,Isabella Mendoza Galván,Viernes,17:50,18:40,4D,Literatura II,B-204
+DOC-023,Isabella Mendoza Galván,Viernes,18:40,19:30,2D,Taller de Lectura y Redacción II,A-204
+DOC-023,Isabella Mendoza Galván,Viernes,20:30,21:20,1D,Taller de Lectura y Redacción I,A-104
+DOC-024,Laura Morales Báez,Lunes,17:50,18:40,2E,Taller de Lectura y Redacción II,A-205
+DOC-024,Laura Morales Báez,Lunes,18:40,19:30,2E,Taller de Lectura y Redacción II,A-205
+DOC-024,Laura Morales Báez,Lunes,19:40,20:30,3E,Literatura I,B-105
+DOC-024,Laura Morales Báez,Lunes,20:30,21:20,3E,Literatura I,B-105
+DOC-024,Laura Morales Báez,Martes,16:40,17:30,3E,Literatura I,B-105
+DOC-024,Laura Morales Báez,Martes,17:50,18:40,3E,Literatura I,B-105
+DOC-024,Laura Morales Báez,Martes,19:40,20:30,1E,Taller de Lectura y Redacción I,A-105
+DOC-024,Laura Morales Báez,Martes,20:30,21:20,1E,Taller de Lectura y Redacción I,A-105
+DOC-024,Laura Morales Báez,Miércoles,15:50,16:40,4E,Literatura II,B-205
+DOC-024,Laura Morales Báez,Miércoles,17:50,18:40,2E,Taller de Lectura y Redacción II,A-205
+DOC-024,Laura Morales Báez,Jueves,15:00,15:50,1E,Taller de Lectura y Redacción I,A-105
+DOC-024,Laura Morales Báez,Jueves,15:50,16:40,2E,Taller de Lectura y Redacción II,A-205
+DOC-024,Laura Morales Báez,Jueves,16:40,17:30,4E,Literatura II,B-205
+DOC-024,Laura Morales Báez,Jueves,17:50,18:40,4E,Literatura II,B-205
+DOC-024,Laura Morales Báez,Viernes,15:00,15:50,4E,Literatura II,B-205
+DOC-024,Laura Morales Báez,Viernes,15:50,16:40,1E,Taller de Lectura y Redacción I,A-105
+DOC-024,Laura Morales Báez,Viernes,16:40,17:30,3E,Literatura I,B-105
+DOC-024,Laura Morales Báez,Viernes,17:50,18:40,2E,Taller de Lectura y Redacción II,A-205
+DOC-024,Laura Morales Báez,Viernes,19:40,20:30,1E,Taller de Lectura y Redacción I,A-105
+DOC-025,José Luis Aguirre Romero,Lunes,16:40,17:30,1F,Taller de Lectura y Redacción I,A-106
+DOC-025,José Luis Aguirre Romero,Lunes,17:50,18:40,1F,Taller de Lectura y Redacción I,A-106
+DOC-025,José Luis Aguirre Romero,Martes,15:00,15:50,1F,Taller de Lectura y Redacción I,A-106
+DOC-025,José Luis Aguirre Romero,Martes,15:50,16:40,1F,Taller de Lectura y Redacción I,A-106
+DOC-025,José Luis Aguirre Romero,Martes,16:40,17:30,2F,Taller de Lectura y Redacción II,A-206
+DOC-025,José Luis Aguirre Romero,Martes,17:50,18:40,3F,Literatura I,B-106
+DOC-025,José Luis Aguirre Romero,Miércoles,15:00,15:50,4F,Literatura II,B-206
+DOC-025,José Luis Aguirre Romero,Miércoles,15:50,16:40,4F,Literatura II,B-206
+DOC-025,José Luis Aguirre Romero,Miércoles,16:40,17:30,3F,Literatura I,B-106
+DOC-025,José Luis Aguirre Romero,Miércoles,17:50,18:40,2F,Taller de Lectura y Redacción II,A-206
+DOC-025,José Luis Aguirre Romero,Miércoles,20:30,21:20,1F,Taller de Lectura y Redacción I,A-106
+DOC-025,José Luis Aguirre Romero,Jueves,15:50,16:40,3F,Literatura I,B-106
+DOC-025,José Luis Aguirre Romero,Jueves,16:40,17:30,2F,Taller de Lectura y Redacción II,A-206
+DOC-025,José Luis Aguirre Romero,Jueves,17:50,18:40,2F,Taller de Lectura y Redacción II,A-206
+DOC-025,José Luis Aguirre Romero,Jueves,19:40,20:30,4F,Literatura II,B-206
+DOC-025,José Luis Aguirre Romero,Viernes,15:00,15:50,4F,Literatura II,B-206
+DOC-025,José Luis Aguirre Romero,Viernes,16:40,17:30,3F,Literatura I,B-106
+DOC-025,José Luis Aguirre Romero,Viernes,18:40,19:30,2F,Taller de Lectura y Redacción II,A-206
+DOC-025,José Luis Aguirre Romero,Viernes,20:30,21:20,3F,Literatura I,B-106
+DOC-026,Ana Sofía Villegas Villa,Lunes,15:00,15:50,4G,Literatura II,B-207
+DOC-026,Ana Sofía Villegas Villa,Lunes,15:50,16:40,4G,Literatura II,B-207
+DOC-026,Ana Sofía Villegas Villa,Lunes,18:40,19:30,1G,Taller de Lectura y Redacción I,A-107
+DOC-026,Ana Sofía Villegas Villa,Lunes,19:40,20:30,1G,Taller de Lectura y Redacción I,A-107
+DOC-026,Ana Sofía Villegas Villa,Martes,16:40,17:30,3G,Literatura I,B-107
+DOC-026,Ana Sofía Villegas Villa,Martes,17:50,18:40,3G,Literatura I,B-107
+DOC-026,Ana Sofía Villegas Villa,Martes,20:30,21:20,2G,Taller de Lectura y Redacción II,A-207
+DOC-026,Ana Sofía Villegas Villa,Miércoles,15:00,15:50,3G,Literatura I,B-107
+DOC-026,Ana Sofía Villegas Villa,Miércoles,17:50,18:40,4G,Literatura II,B-207
+DOC-026,Ana Sofía Villegas Villa,Miércoles,18:40,19:30,4G,Literatura II,B-207
+DOC-026,Ana Sofía Villegas Villa,Miércoles,19:40,20:30,2G,Taller de Lectura y Redacción II,A-207
+DOC-026,Ana Sofía Villegas Villa,Miércoles,20:30,21:20,2G,Taller de Lectura y Redacción II,A-207
+DOC-026,Ana Sofía Villegas Villa,Jueves,16:40,17:30,2G,Taller de Lectura y Redacción II,A-207
+DOC-026,Ana Sofía Villegas Villa,Jueves,17:50,18:40,3G,Literatura I,B-107
+DOC-026,Ana Sofía Villegas Villa,Jueves,19:40,20:30,1G,Taller de Lectura y Redacción I,A-107
+DOC-026,Ana Sofía Villegas Villa,Jueves,20:30,21:20,1G,Taller de Lectura y Redacción I,A-107
+DOC-026,Ana Sofía Villegas Villa,Viernes,16:40,17:30,2G,Taller de Lectura y Redacción II,A-207
+DOC-026,Ana Sofía Villegas Villa,Viernes,17:50,18:40,1G,Taller de Lectura y Redacción I,A-107
+DOC-026,Ana Sofía Villegas Villa,Viernes,20:30,21:20,3G,Literatura I,B-107
+DOC-027,Alejandra Zamora Chávez,Lunes,16:40,17:30,2C,Informática II,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Lunes,17:50,18:40,2C,Informática II,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Lunes,19:40,20:30,2F,Informática II,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Lunes,20:30,21:20,1G,Informática I,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Martes,16:40,17:30,1D,Informática I,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Martes,17:50,18:40,1D,Informática I,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Martes,19:40,20:30,2F,Informática II,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Martes,20:30,21:20,2F,Informática II,Laboratorio de Cómputo 3
+DOC-027,Alejandra Zamora Chávez,Miércoles,15:50,16:40,1A,Informática I,Laboratorio de Cómputo 2
+DOC-027,Alejandra Zamora Chávez,Miércoles,16:40,17:30,1A,Informática I,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Miércoles,19:40,20:30,2C,Informática II,Laboratorio de Cómputo 2
+DOC-027,Alejandra Zamora Chávez,Jueves,15:00,15:50,1D,Informática I,Laboratorio de Cómputo 2
+DOC-027,Alejandra Zamora Chávez,Jueves,15:50,16:40,1D,Informática I,Laboratorio de Cómputo 2
+DOC-027,Alejandra Zamora Chávez,Jueves,16:40,17:30,1G,Informática I,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Jueves,19:40,20:30,2C,Informática II,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Viernes,15:00,15:50,1G,Informática I,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Viernes,15:50,16:40,1G,Informática I,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Viernes,16:40,17:30,2F,Informática II,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Viernes,17:50,18:40,1A,Informática I,Laboratorio de Cómputo 1
+DOC-027,Alejandra Zamora Chávez,Viernes,20:30,21:20,1A,Informática I,Laboratorio de Cómputo 1
+DOC-028,Sofía Vázquez Cervantes,Lunes,16:40,17:30,2G,Informática II,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Lunes,17:50,18:40,2G,Informática II,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Lunes,18:40,19:30,2A,Informática II,Laboratorio de Cómputo 1
+DOC-028,Sofía Vázquez Cervantes,Lunes,19:40,20:30,2A,Informática II,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Lunes,20:30,21:20,2D,Informática II,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Martes,17:50,18:40,1E,Informática I,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Martes,18:40,19:30,1E,Informática I,Laboratorio de Cómputo 1
+DOC-028,Sofía Vázquez Cervantes,Martes,20:30,21:20,2A,Informática II,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Miércoles,15:50,16:40,1B,Informática I,Laboratorio de Cómputo 3
+DOC-028,Sofía Vázquez Cervantes,Miércoles,16:40,17:30,1B,Informática I,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Miércoles,19:40,20:30,2D,Informática II,Laboratorio de Cómputo 3
+DOC-028,Sofía Vázquez Cervantes,Miércoles,20:30,21:20,2D,Informática II,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Jueves,15:50,16:40,2G,Informática II,Laboratorio de Cómputo 3
+DOC-028,Sofía Vázquez Cervantes,Jueves,18:40,19:30,1B,Informática I,Laboratorio de Cómputo 1
+DOC-028,Sofía Vázquez Cervantes,Jueves,19:40,20:30,1B,Informática I,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Viernes,15:00,15:50,2D,Informática II,Laboratorio de Cómputo 3
+DOC-028,Sofía Vázquez Cervantes,Viernes,15:50,16:40,2A,Informática II,Laboratorio de Cómputo 3
+DOC-028,Sofía Vázquez Cervantes,Viernes,16:40,17:30,1E,Informática I,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Viernes,17:50,18:40,1E,Informática I,Laboratorio de Cómputo 2
+DOC-028,Sofía Vázquez Cervantes,Viernes,18:40,19:30,2G,Informática II,Laboratorio de Cómputo 1
+DOC-029,Miguel Ángel Aguilar Galván,Lunes,19:40,20:30,2E,Informática II,Laboratorio de Cómputo 3
+DOC-029,Miguel Ángel Aguilar Galván,Lunes,20:30,21:20,2E,Informática II,Laboratorio de Cómputo 3
+DOC-029,Miguel Ángel Aguilar Galván,Martes,16:40,17:30,2B,Informática II,Laboratorio de Cómputo 2
+DOC-029,Miguel Ángel Aguilar Galván,Martes,20:30,21:20,1F,Informática I,Laboratorio de Cómputo 1
+DOC-029,Miguel Ángel Aguilar Galván,Miércoles,15:00,15:50,2B,Informática II,Laboratorio de Cómputo 1
+DOC-029,Miguel Ángel Aguilar Galván,Miércoles,15:50,16:40,2B,Informática II,Laboratorio de Cómputo 1
+DOC-029,Miguel Ángel Aguilar Galván,Miércoles,19:40,20:30,1F,Informática I,Laboratorio de Cómputo 1
+DOC-029,Miguel Ángel Aguilar Galván,Miércoles,20:30,21:20,2E,Informática II,Laboratorio de Cómputo 1
+DOC-029,Miguel Ángel Aguilar Galván,Jueves,15:00,15:50,1C,Informática I,Laboratorio de Cómputo 1
+DOC-029,Miguel Ángel Aguilar Galván,Jueves,15:50,16:40,1C,Informática I,Laboratorio de Cómputo 1
+DOC-029,Miguel Ángel Aguilar Galván,Jueves,18:40,19:30,1F,Informática I,Laboratorio de Cómputo 2
+DOC-029,Miguel Ángel Aguilar Galván,Viernes,15:00,15:50,2B,Informática II,Laboratorio de Cómputo 2
+DOC-029,Miguel Ángel Aguilar Galván,Viernes,15:50,16:40,1C,Informática I,Laboratorio de Cómputo 2
+DOC-029,Miguel Ángel Aguilar Galván,Viernes,16:40,17:30,2E,Informática II,Laboratorio de Cómputo 3
+DOC-029,Miguel Ángel Aguilar Galván,Viernes,18:40,19:30,1F,Informática I,Laboratorio de Cómputo 2
+DOC-029,Miguel Ángel Aguilar Galván,Viernes,19:40,20:30,1C,Informática I,Laboratorio de Cómputo 1
+DOC-030,Ricardo Gómez Rivera,Lunes,16:40,17:30,1A,Inglés I,A-101
+DOC-030,Ricardo Gómez Rivera,Lunes,17:50,18:40,1A,Inglés I,A-101
+DOC-030,Ricardo Gómez Rivera,Martes,15:00,15:50,1A,Inglés I,A-101
+DOC-030,Ricardo Gómez Rivera,Martes,16:40,17:30,1G,Inglés I,A-107
+DOC-030,Ricardo Gómez Rivera,Martes,17:50,18:40,1G,Inglés I,A-107
+DOC-030,Ricardo Gómez Rivera,Martes,20:30,21:20,3D,Inglés III,B-104
+DOC-030,Ricardo Gómez Rivera,Miércoles,15:00,15:50,1A,Inglés I,A-101
+DOC-030,Ricardo Gómez Rivera,Miércoles,17:50,18:40,1G,Inglés I,A-107
+DOC-030,Ricardo Gómez Rivera,Miércoles,18:40,19:30,1G,Inglés I,A-107
+DOC-030,Ricardo Gómez Rivera,Miércoles,20:30,21:20,3D,Inglés III,B-104
+DOC-030,Ricardo Gómez Rivera,Jueves,15:00,15:50,4C,Inglés IV,B-203
+DOC-030,Ricardo Gómez Rivera,Jueves,15:50,16:40,4C,Inglés IV,B-203
+DOC-030,Ricardo Gómez Rivera,Jueves,19:40,20:30,1A,Inglés I,A-101
+DOC-030,Ricardo Gómez Rivera,Viernes,15:00,15:50,4C,Inglés IV,B-203
+DOC-030,Ricardo Gómez Rivera,Viernes,15:50,16:40,3D,Inglés III,B-104
+DOC-030,Ricardo Gómez Rivera,Viernes,16:40,17:30,3D,Inglés III,B-104
+DOC-030,Ricardo Gómez Rivera,Viernes,18:40,19:30,1G,Inglés I,A-107
+DOC-030,Ricardo Gómez Rivera,Viernes,19:40,20:30,4C,Inglés IV,B-203
+DOC-031,Mónica Tapia Jiménez,Lunes,15:00,15:50,1B,Inglés I,A-102
+DOC-031,Mónica Tapia Jiménez,Lunes,15:50,16:40,1B,Inglés I,A-102
+DOC-031,Mónica Tapia Jiménez,Lunes,17:50,18:40,3E,Inglés III,B-105
+DOC-031,Mónica Tapia Jiménez,Lunes,18:40,19:30,3E,Inglés III,B-105
+DOC-031,Mónica Tapia Jiménez,Lunes,20:30,21:20,2F,Inglés II,A-206
+DOC-031,Mónica Tapia Jiménez,Martes,15:00,15:50,1B,Inglés I,A-102
+DOC-031,Mónica Tapia Jiménez,Martes,17:50,18:40,4D,Inglés IV,B-204
+DOC-031,Mónica Tapia Jiménez,Martes,18:40,19:30,4D,Inglés IV,B-204
+DOC-031,Mónica Tapia Jiménez,Martes,19:40,20:30,3E,Inglés III,B-105
+DOC-031,Mónica Tapia Jiménez,Martes,20:30,21:20,3E,Inglés III,B-105
+DOC-031,Mónica Tapia Jiménez,Miércoles,16:40,17:30,2A,Inglés II,A-201
+DOC-031,Mónica Tapia Jiménez,Miércoles,17:50,18:40,2A,Inglés II,A-201
+DOC-031,Mónica Tapia Jiménez,Jueves,15:00,15:50,2F,Inglés II,A-206
+DOC-031,Mónica Tapia Jiménez,Jueves,15:50,16:40,2F,Inglés II,A-206
+DOC-031,Mónica Tapia Jiménez,Jueves,18:40,19:30,2A,Inglés II,A-201
+DOC-031,Mónica Tapia Jiménez,Jueves,19:40,20:30,4D,Inglés IV,B-204
+DOC-031,Mónica Tapia Jiménez,Jueves,20:30,21:20,4D,Inglés IV,B-204
+DOC-031,Mónica Tapia Jiménez,Viernes,15:00,15:50,2F,Inglés II,A-206
+DOC-031,Mónica Tapia Jiménez,Viernes,16:40,17:30,1B,Inglés I,A-102
+DOC-031,Mónica Tapia Jiménez,Viernes,18:40,19:30,2A,Inglés II,A-201
+DOC-031,Mónica Tapia Jiménez,Viernes,20:30,21:20,1B,Inglés I,A-102
+DOC-032,Valeria Medina Chávez,Lunes,15:00,15:50,3F,Inglés III,B-106
+DOC-032,Valeria Medina Chávez,Lunes,15:50,16:40,3F,Inglés III,B-106
+DOC-032,Valeria Medina Chávez,Lunes,16:40,17:30,4E,Inglés IV,B-205
+DOC-032,Valeria Medina Chávez,Lunes,17:50,18:40,4E,Inglés IV,B-205
+DOC-032,Valeria Medina Chávez,Lunes,18:40,19:30,1C,Inglés I,A-103
+DOC-032,Valeria Medina Chávez,Lunes,19:40,20:30,1C,Inglés I,A-103
+DOC-032,Valeria Medina Chávez,Martes,17:50,18:40,1C,Inglés I,A-103
+DOC-032,Valeria Medina Chávez,Martes,18:40,19:30,2G,Inglés II,A-207
+DOC-032,Valeria Medina Chávez,Martes,19:40,20:30,2G,Inglés II,A-207
+DOC-032,Valeria Medina Chávez,Miércoles,16:40,17:30,4E,Inglés IV,B-205
+DOC-032,Valeria Medina Chávez,Miércoles,17:50,18:40,2G,Inglés II,A-207
+DOC-032,Valeria Medina Chávez,Miércoles,18:40,19:30,2G,Inglés II,A-207
+DOC-032,Valeria Medina Chávez,Miércoles,19:40,20:30,2B,Inglés II,A-202
+DOC-032,Valeria Medina Chávez,Miércoles,20:30,21:20,2B,Inglés II,A-202
+DOC-032,Valeria Medina Chávez,Jueves,16:40,17:30,2B,Inglés II,A-202
+DOC-032,Valeria Medina Chávez,Jueves,19:40,20:30,4E,Inglés IV,B-205
+DOC-032,Valeria Medina Chávez,Viernes,15:00,15:50,3F,Inglés III,B-106
+DOC-032,Valeria Medina Chávez,Viernes,15:50,16:40,3F,Inglés III,B-106
+DOC-032,Valeria Medina Chávez,Viernes,16:40,17:30,1C,Inglés I,A-103
+DOC-032,Valeria Medina Chávez,Viernes,17:50,18:40,2B,Inglés II,A-202
+DOC-032,Valeria Medina Chávez,Viernes,20:30,21:20,1C,Inglés I,A-103
+DOC-033,Erick Soto Villa,Lunes,15:00,15:50,3G,Inglés III,B-107
+DOC-033,Erick Soto Villa,Lunes,15:50,16:40,3G,Inglés III,B-107
+DOC-033,Erick Soto Villa,Lunes,16:40,17:30,3A,Inglés III,B-101
+DOC-033,Erick Soto Villa,Lunes,17:50,18:40,3A,Inglés III,B-101
+DOC-033,Erick Soto Villa,Lunes,18:40,19:30,1D,Inglés I,A-104
+DOC-033,Erick Soto Villa,Lunes,19:40,20:30,1D,Inglés I,A-104
+DOC-033,Erick Soto Villa,Martes,16:40,17:30,4F,Inglés IV,B-206
+DOC-033,Erick Soto Villa,Martes,17:50,18:40,4F,Inglés IV,B-206
+DOC-033,Erick Soto Villa,Martes,19:40,20:30,2C,Inglés II,A-203
+DOC-033,Erick Soto Villa,Martes,20:30,21:20,2C,Inglés II,A-203
+DOC-033,Erick Soto Villa,Miércoles,16:40,17:30,4F,Inglés IV,B-206
+DOC-033,Erick Soto Villa,Miércoles,18:40,19:30,2C,Inglés II,A-203
+DOC-033,Erick Soto Villa,Miércoles,19:40,20:30,3G,Inglés III,B-107
+DOC-033,Erick Soto Villa,Jueves,15:00,15:50,3A,Inglés III,B-101
+DOC-033,Erick Soto Villa,Jueves,17:50,18:40,1D,Inglés I,A-104
+DOC-033,Erick Soto Villa,Jueves,18:40,19:30,1D,Inglés I,A-104
+DOC-033,Erick Soto Villa,Jueves,20:30,21:20,2C,Inglés II,A-203
+DOC-033,Erick Soto Villa,Viernes,15:50,16:40,4F,Inglés IV,B-206
+DOC-033,Erick Soto Villa,Viernes,17:50,18:40,1D,Inglés I,A-104
+DOC-033,Erick Soto Villa,Viernes,18:40,19:30,3A,Inglés III,B-101
+DOC-033,Erick Soto Villa,Viernes,19:40,20:30,3G,Inglés III,B-107
+DOC-034,Citlali Cruz Salazar,Lunes,15:00,15:50,4A,Inglés IV,B-201
+DOC-034,Citlali Cruz Salazar,Lunes,15:50,16:40,4A,Inglés IV,B-201
+DOC-034,Citlali Cruz Salazar,Lunes,16:40,17:30,2D,Inglés II,A-204
+DOC-034,Citlali Cruz Salazar,Lunes,18:40,19:30,3B,Inglés III,B-102
+DOC-034,Citlali Cruz Salazar,Lunes,19:40,20:30,3B,Inglés III,B-102
+DOC-034,Citlali Cruz Salazar,Lunes,20:30,21:20,1E,Inglés I,A-105
+DOC-034,Citlali Cruz Salazar,Martes,16:40,17:30,2D,Inglés II,A-204
+DOC-034,Citlali Cruz Salazar,Martes,18:40,19:30,4G,Inglés IV,B-207
+DOC-034,Citlali Cruz Salazar,Miércoles,15:00,15:50,2D,Inglés II,A-204
+DOC-034,Citlali Cruz Salazar,Miércoles,15:50,16:40,2D,Inglés II,A-204
+DOC-034,Citlali Cruz Salazar,Miércoles,16:40,17:30,4G,Inglés IV,B-207
+DOC-034,Citlali Cruz Salazar,Miércoles,18:40,19:30,1E,Inglés I,A-105
+DOC-034,Citlali Cruz Salazar,Miércoles,19:40,20:30,1E,Inglés I,A-105
+DOC-034,Citlali Cruz Salazar,Jueves,15:50,16:40,4A,Inglés IV,B-201
+DOC-034,Citlali Cruz Salazar,Jueves,16:40,17:30,4A,Inglés IV,B-201
+DOC-034,Citlali Cruz Salazar,Jueves,19:40,20:30,1E,Inglés I,A-105
+DOC-034,Citlali Cruz Salazar,Jueves,20:30,21:20,1E,Inglés I,A-105
+DOC-034,Citlali Cruz Salazar,Viernes,15:00,15:50,3B,Inglés III,B-102
+DOC-034,Citlali Cruz Salazar,Viernes,15:50,16:40,4G,Inglés IV,B-207
+DOC-034,Citlali Cruz Salazar,Viernes,19:40,20:30,4G,Inglés IV,B-207
+DOC-034,Citlali Cruz Salazar,Viernes,20:30,21:20,3B,Inglés III,B-102
+DOC-035,Roberto Ruiz Galván,Lunes,18:40,19:30,4B,Inglés IV,B-202
+DOC-035,Roberto Ruiz Galván,Martes,16:40,17:30,1F,Inglés I,A-106
+DOC-035,Roberto Ruiz Galván,Martes,17:50,18:40,1F,Inglés I,A-106
+DOC-035,Roberto Ruiz Galván,Martes,18:40,19:30,3C,Inglés III,B-103
+DOC-035,Roberto Ruiz Galván,Martes,19:40,20:30,3C,Inglés III,B-103
+DOC-035,Roberto Ruiz Galván,Miércoles,15:00,15:50,2E,Inglés II,A-205
+DOC-035,Roberto Ruiz Galván,Miércoles,15:50,16:40,2E,Inglés II,A-205
+DOC-035,Roberto Ruiz Galván,Miércoles,18:40,19:30,4B,Inglés IV,B-202
+DOC-035,Roberto Ruiz Galván,Miércoles,20:30,21:20,3C,Inglés III,B-103
+DOC-035,Roberto Ruiz Galván,Jueves,15:00,15:50,1F,Inglés I,A-106
+DOC-035,Roberto Ruiz Galván,Jueves,16:40,17:30,2E,Inglés II,A-205
+DOC-035,Roberto Ruiz Galván,Jueves,19:40,20:30,1F,Inglés I,A-106
+DOC-035,Roberto Ruiz Galván,Jueves,20:30,21:20,4B,Inglés IV,B-202
+DOC-035,Roberto Ruiz Galván,Viernes,15:50,16:40,2E,Inglés II,A-205
+DOC-035,Roberto Ruiz Galván,Viernes,17:50,18:40,3C,Inglés III,B-103
+DOC-035,Roberto Ruiz Galván,Viernes,19:40,20:30,1F,Inglés I,A-106
+DOC-035,Roberto Ruiz Galván,Viernes,20:30,21:20,4B,Inglés IV,B-202
+DOC-036,Regina Solís Villegas,Lunes,20:30,21:20,1A,Química I,A-101
+DOC-036,Regina Solís Villegas,Martes,15:50,16:40,1A,Química I,A-101
+DOC-036,Regina Solís Villegas,Martes,16:40,17:30,1A,Química I,A-101
+DOC-036,Regina Solís Villegas,Martes,18:40,19:30,1G,Química I,A-107
+DOC-036,Regina Solís Villegas,Martes,19:40,20:30,1G,Química I,A-107
+DOC-036,Regina Solís Villegas,Miércoles,15:00,15:50,5QB4,Temas Selectos de Química I,C-116
+DOC-036,Regina Solís Villegas,Miércoles,15:50,16:40,5QB4,Temas Selectos de Química I,C-116
+DOC-036,Regina Solís Villegas,Miércoles,19:40,20:30,1G,Química I,A-107
+DOC-036,Regina Solís Villegas,Miércoles,20:30,21:20,1G,Química I,A-107
+DOC-036,Regina Solís Villegas,Jueves,15:00,15:50,1A,Química I,A-101
+DOC-036,Regina Solís Villegas,Jueves,17:50,18:40,1G,Química I,A-107
+DOC-036,Regina Solís Villegas,Jueves,18:40,19:30,5QB4,Temas Selectos de Química I,C-116
+DOC-036,Regina Solís Villegas,Jueves,19:40,20:30,5QB4,Temas Selectos de Química I,C-116
+DOC-036,Regina Solís Villegas,Viernes,15:50,16:40,1A,Química I,A-101
+DOC-036,Regina Solís Villegas,Viernes,16:40,17:30,1A,Química I,A-101
+DOC-036,Regina Solís Villegas,Viernes,18:40,19:30,5QB4,Temas Selectos de Química I,C-116
+DOC-036,Regina Solís Villegas,Viernes,19:40,20:30,1G,Química I,A-107
+DOC-037,Verónica Peña Ruiz,Lunes,15:00,15:50,2F,Química II,A-206
+DOC-037,Verónica Peña Ruiz,Lunes,15:50,16:40,2F,Química II,A-206
+DOC-037,Verónica Peña Ruiz,Lunes,16:40,17:30,2A,Química II,A-201
+DOC-037,Verónica Peña Ruiz,Lunes,17:50,18:40,2A,Química II,A-201
+DOC-037,Verónica Peña Ruiz,Lunes,19:40,20:30,1B,Química I,A-102
+DOC-037,Verónica Peña Ruiz,Lunes,20:30,21:20,1B,Química I,A-102
+DOC-037,Verónica Peña Ruiz,Martes,15:50,16:40,1B,Química I,A-102
+DOC-037,Verónica Peña Ruiz,Martes,19:40,20:30,6QB1,Temas Selectos de Química II,D-113
+DOC-037,Verónica Peña Ruiz,Martes,20:30,21:20,6QB1,Temas Selectos de Química II,D-113
+DOC-037,Verónica Peña Ruiz,Miércoles,15:00,15:50,1B,Química I,A-102
+DOC-037,Verónica Peña Ruiz,Miércoles,18:40,19:30,2F,Química II,A-206
+DOC-037,Verónica Peña Ruiz,Miércoles,19:40,20:30,2F,Química II,A-206
+DOC-037,Verónica Peña Ruiz,Miércoles,20:30,21:20,2A,Química II,A-201
+DOC-037,Verónica Peña Ruiz,Jueves,15:00,15:50,6QB1,Temas Selectos de Química II,D-113
+DOC-037,Verónica Peña Ruiz,Jueves,17:50,18:40,1B,Química I,A-102
+DOC-037,Verónica Peña Ruiz,Jueves,19:40,20:30,2A,Química II,A-201
+DOC-037,Verónica Peña Ruiz,Jueves,20:30,21:20,2A,Química II,A-201
+DOC-037,Verónica Peña Ruiz,Viernes,15:50,16:40,2F,Química II,A-206
+DOC-037,Verónica Peña Ruiz,Viernes,17:50,18:40,1B,Química I,A-102
+DOC-037,Verónica Peña Ruiz,Viernes,18:40,19:30,6QB1,Temas Selectos de Química II,D-113
+DOC-037,Verónica Peña Ruiz,Viernes,19:40,20:30,6QB1,Temas Selectos de Química II,D-113
+DOC-038,Luz María Cházaro Rangel,Lunes,15:00,15:50,2G,Química II,A-207
+DOC-038,Luz María Cházaro Rangel,Lunes,15:50,16:40,2G,Química II,A-207
+DOC-038,Luz María Cházaro Rangel,Lunes,17:50,18:40,6QB2,Temas Selectos de Química II,D-114
+DOC-038,Luz María Cházaro Rangel,Lunes,18:40,19:30,6QB2,Temas Selectos de Química II,D-114
+DOC-038,Luz María Cházaro Rangel,Lunes,20:30,21:20,1C,Química I,A-103
+DOC-038,Luz María Cházaro Rangel,Martes,16:40,17:30,1C,Química I,A-103
+DOC-038,Luz María Cházaro Rangel,Martes,17:50,18:40,2B,Química II,A-202
+DOC-038,Luz María Cházaro Rangel,Martes,18:40,19:30,2B,Química II,A-202
+DOC-038,Luz María Cházaro Rangel,Miércoles,15:00,15:50,2G,Química II,A-207
+DOC-038,Luz María Cházaro Rangel,Miércoles,16:40,17:30,2B,Química II,A-202
+DOC-038,Luz María Cházaro Rangel,Miércoles,17:50,18:40,1C,Química I,A-103
+DOC-038,Luz María Cházaro Rangel,Miércoles,18:40,19:30,1C,Química I,A-103
+DOC-038,Luz María Cházaro Rangel,Jueves,15:00,15:50,6QB2,Temas Selectos de Química II,D-114
+DOC-038,Luz María Cházaro Rangel,Jueves,15:50,16:40,6QB2,Temas Selectos de Química II,D-114
+DOC-038,Luz María Cházaro Rangel,Jueves,17:50,18:40,2B,Química II,A-202
+DOC-038,Luz María Cházaro Rangel,Jueves,18:40,19:30,1C,Química I,A-103
+DOC-038,Luz María Cházaro Rangel,Jueves,20:30,21:20,2G,Química II,A-207
+DOC-038,Luz María Cházaro Rangel,Viernes,15:50,16:40,2G,Química II,A-207
+DOC-038,Luz María Cházaro Rangel,Viernes,16:40,17:30,2B,Química II,A-202
+DOC-038,Luz María Cházaro Rangel,Viernes,18:40,19:30,1C,Química I,A-103
+DOC-038,Luz María Cházaro Rangel,Viernes,20:30,21:20,6QB2,Temas Selectos de Química II,D-114
+DOC-039,Helena Moreno Castillo,Lunes,15:00,15:50,5QB1,Temas Selectos de Química I,C-113
+DOC-039,Helena Moreno Castillo,Lunes,15:50,16:40,5QB1,Temas Selectos de Química I,C-113
+DOC-039,Helena Moreno Castillo,Lunes,16:40,17:30,1D,Química I,A-104
+DOC-039,Helena Moreno Castillo,Lunes,17:50,18:40,1D,Química I,A-104
+DOC-039,Helena Moreno Castillo,Lunes,20:30,21:20,6QB3,Temas Selectos de Química II,D-115
+DOC-039,Helena Moreno Castillo,Martes,15:50,16:40,2C,Química II,A-203
+DOC-039,Helena Moreno Castillo,Martes,16:40,17:30,2C,Química II,A-203
+DOC-039,Helena Moreno Castillo,Martes,18:40,19:30,1D,Química I,A-104
+DOC-039,Helena Moreno Castillo,Martes,19:40,20:30,1D,Química I,A-104
+DOC-039,Helena Moreno Castillo,Miércoles,15:00,15:50,1D,Química I,A-104
+DOC-039,Helena Moreno Castillo,Miércoles,17:50,18:40,5QB1,Temas Selectos de Química I,C-113
+DOC-039,Helena Moreno Castillo,Miércoles,18:40,19:30,5QB1,Temas Selectos de Química I,C-113
+DOC-039,Helena Moreno Castillo,Jueves,15:00,15:50,2C,Química II,A-203
+DOC-039,Helena Moreno Castillo,Jueves,15:50,16:40,2C,Química II,A-203
+DOC-039,Helena Moreno Castillo,Jueves,16:40,17:30,6QB3,Temas Selectos de Química II,D-115
+DOC-039,Helena Moreno Castillo,Jueves,19:40,20:30,6QB3,Temas Selectos de Química II,D-115
+DOC-039,Helena Moreno Castillo,Viernes,15:00,15:50,2C,Química II,A-203
+DOC-039,Helena Moreno Castillo,Viernes,16:40,17:30,6QB3,Temas Selectos de Química II,D-115
+DOC-039,Helena Moreno Castillo,Viernes,17:50,18:40,6QB3,Temas Selectos de Química II,D-115
+DOC-039,Helena Moreno Castillo,Viernes,18:40,19:30,5QB1,Temas Selectos de Química I,C-113
+DOC-039,Helena Moreno Castillo,Viernes,19:40,20:30,1D,Química I,A-104
+DOC-040,Jorge Medina Espinosa,Lunes,15:00,15:50,2D,Química II,A-204
+DOC-040,Jorge Medina Espinosa,Lunes,15:50,16:40,2D,Química II,A-204
+DOC-040,Jorge Medina Espinosa,Lunes,17:50,18:40,5QB2,Temas Selectos de Química I,C-114
+DOC-040,Jorge Medina Espinosa,Lunes,18:40,19:30,1E,Química I,A-105
+DOC-040,Jorge Medina Espinosa,Lunes,19:40,20:30,6QB4,Temas Selectos de Química II,D-116
+DOC-040,Jorge Medina Espinosa,Lunes,20:30,21:20,6QB4,Temas Selectos de Química II,D-116
+DOC-040,Jorge Medina Espinosa,Martes,16:40,17:30,1E,Química I,A-105
+DOC-040,Jorge Medina Espinosa,Martes,19:40,20:30,5QB2,Temas Selectos de Química I,C-114
+DOC-040,Jorge Medina Espinosa,Martes,20:30,21:20,5QB2,Temas Selectos de Química I,C-114
+DOC-040,Jorge Medina Espinosa,Miércoles,15:00,15:50,1E,Química I,A-105
+DOC-040,Jorge Medina Espinosa,Miércoles,15:50,16:40,1E,Química I,A-105
+DOC-040,Jorge Medina Espinosa,Miércoles,18:40,19:30,2D,Química II,A-204
+DOC-040,Jorge Medina Espinosa,Jueves,15:00,15:50,6QB4,Temas Selectos de Química II,D-116
+DOC-040,Jorge Medina Espinosa,Jueves,15:50,16:40,1E,Química I,A-105
+DOC-040,Jorge Medina Espinosa,Jueves,18:40,19:30,2D,Química II,A-204
+DOC-040,Jorge Medina Espinosa,Jueves,19:40,20:30,5QB2,Temas Selectos de Química I,C-114
+DOC-040,Jorge Medina Espinosa,Jueves,20:30,21:20,5QB2,Temas Selectos de Química I,C-114
+DOC-040,Jorge Medina Espinosa,Viernes,15:50,16:40,2D,Química II,A-204
+DOC-040,Jorge Medina Espinosa,Viernes,16:40,17:30,6QB4,Temas Selectos de Química II,D-116
+DOC-040,Jorge Medina Espinosa,Viernes,18:40,19:30,1E,Química I,A-105
+DOC-040,Jorge Medina Espinosa,Viernes,20:30,21:20,6QB4,Temas Selectos de Química II,D-116
+DOC-041,Daniela Villegas Contreras,Lunes,20:30,21:20,1F,Química I,A-106
+DOC-041,Daniela Villegas Contreras,Martes,16:40,17:30,2E,Química II,A-205
+DOC-041,Daniela Villegas Contreras,Martes,17:50,18:40,2E,Química II,A-205
+DOC-041,Daniela Villegas Contreras,Martes,20:30,21:20,5QB3,Temas Selectos de Química I,C-115
+DOC-041,Daniela Villegas Contreras,Miércoles,15:00,15:50,1F,Química I,A-106
+DOC-041,Daniela Villegas Contreras,Miércoles,15:50,16:40,1F,Química I,A-106
+DOC-041,Daniela Villegas Contreras,Miércoles,18:40,19:30,2E,Química II,A-205
+DOC-041,Daniela Villegas Contreras,Miércoles,19:40,20:30,5QB3,Temas Selectos de Química I,C-115
+DOC-041,Daniela Villegas Contreras,Miércoles,20:30,21:20,5QB3,Temas Selectos de Química I,C-115
+DOC-041,Daniela Villegas Contreras,Jueves,16:40,17:30,1F,Química I,A-106
+DOC-041,Daniela Villegas Contreras,Jueves,19:40,20:30,2E,Química II,A-205
+DOC-041,Daniela Villegas Contreras,Jueves,20:30,21:20,2E,Química II,A-205
+DOC-041,Daniela Villegas Contreras,Viernes,15:50,16:40,5QB3,Temas Selectos de Química I,C-115
+DOC-041,Daniela Villegas Contreras,Viernes,16:40,17:30,1F,Química I,A-106
+DOC-041,Daniela Villegas Contreras,Viernes,17:50,18:40,1F,Química I,A-106
+DOC-041,Daniela Villegas Contreras,Viernes,19:40,20:30,5QB3,Temas Selectos de Química I,C-115
+DOC-042,Julieta Aguilar Ramírez,Lunes,15:00,15:50,1A,Metodología de la Investigación,A-101
+DOC-042,Julieta Aguilar Ramírez,Lunes,15:50,16:40,1A,Metodología de la Investigación,A-101
+DOC-042,Julieta Aguilar Ramírez,Lunes,19:40,20:30,1E,Metodología de la Investigación,A-105
+DOC-042,Julieta Aguilar Ramírez,Lunes,20:30,21:20,5QB2,Psicología I,C-114
+DOC-042,Julieta Aguilar Ramírez,Martes,15:00,15:50,6QB2,Psicología II,D-114
+DOC-042,Julieta Aguilar Ramírez,Martes,17:50,18:40,1A,Metodología de la Investigación,A-101
+DOC-042,Julieta Aguilar Ramírez,Martes,18:40,19:30,1A,Metodología de la Investigación,A-101
+DOC-042,Julieta Aguilar Ramírez,Miércoles,15:00,15:50,5QB2,Psicología I,C-114
+DOC-042,Julieta Aguilar Ramírez,Miércoles,15:50,16:40,5QB2,Psicología I,C-114
+DOC-042,Julieta Aguilar Ramírez,Miércoles,17:50,18:40,6QB2,Psicología II,D-114
+DOC-042,Julieta Aguilar Ramírez,Miércoles,18:40,19:30,6QB2,Psicología II,D-114
+DOC-042,Julieta Aguilar Ramírez,Miércoles,20:30,21:20,1E,Metodología de la Investigación,A-105
+DOC-042,Julieta Aguilar Ramírez,Jueves,16:40,17:30,6QB2,Psicología II,D-114
+DOC-042,Julieta Aguilar Ramírez,Jueves,17:50,18:40,1E,Metodología de la Investigación,A-105
+DOC-042,Julieta Aguilar Ramírez,Jueves,18:40,19:30,1E,Metodología de la Investigación,A-105
+DOC-042,Julieta Aguilar Ramírez,Viernes,15:00,15:50,1A,Metodología de la Investigación,A-101
+DOC-042,Julieta Aguilar Ramírez,Viernes,15:50,16:40,5QB2,Psicología I,C-114
+DOC-042,Julieta Aguilar Ramírez,Viernes,16:40,17:30,5QB2,Psicología I,C-114
+DOC-042,Julieta Aguilar Ramírez,Viernes,19:40,20:30,6QB2,Psicología II,D-114
+DOC-042,Julieta Aguilar Ramírez,Viernes,20:30,21:20,1E,Metodología de la Investigación,A-105
+DOC-043,Isabella Ruiz Cházaro,Lunes,15:00,15:50,1F,Metodología de la Investigación,A-106
+DOC-043,Isabella Ruiz Cházaro,Lunes,15:50,16:40,1F,Metodología de la Investigación,A-106
+DOC-043,Isabella Ruiz Cházaro,Lunes,18:40,19:30,1B,Metodología de la Investigación,A-102
+DOC-043,Isabella Ruiz Cházaro,Lunes,19:40,20:30,6QB3,Psicología II,D-115
+DOC-043,Isabella Ruiz Cházaro,Lunes,20:30,21:20,5QB3,Psicología I,C-115
+DOC-043,Isabella Ruiz Cházaro,Martes,18:40,19:30,5QB3,Psicología I,C-115
+DOC-043,Isabella Ruiz Cházaro,Martes,19:40,20:30,5QB3,Psicología I,C-115
+DOC-043,Isabella Ruiz Cházaro,Martes,20:30,21:20,6QB3,Psicología II,D-115
+DOC-043,Isabella Ruiz Cházaro,Miércoles,16:40,17:30,5QB3,Psicología I,C-115
+DOC-043,Isabella Ruiz Cházaro,Miércoles,17:50,18:40,1F,Metodología de la Investigación,A-106
+DOC-043,Isabella Ruiz Cházaro,Miércoles,18:40,19:30,1F,Metodología de la Investigación,A-106
+DOC-043,Isabella Ruiz Cházaro,Miércoles,20:30,21:20,1B,Metodología de la Investigación,A-102
+DOC-043,Isabella Ruiz Cházaro,Jueves,15:00,15:50,1B,Metodología de la Investigación,A-102
+DOC-043,Isabella Ruiz Cházaro,Jueves,17:50,18:40,6QB3,Psicología II,D-115
+DOC-043,Isabella Ruiz Cházaro,Jueves,18:40,19:30,6QB3,Psicología II,D-115
+DOC-043,Isabella Ruiz Cházaro,Jueves,20:30,21:20,1F,Metodología de la Investigación,A-106
+DOC-043,Isabella Ruiz Cházaro,Viernes,15:00,15:50,1B,Metodología de la Investigación,A-102
+DOC-043,Isabella Ruiz Cházaro,Viernes,15:50,16:40,1B,Metodología de la Investigación,A-102
+DOC-043,Isabella Ruiz Cházaro,Viernes,17:50,18:40,5QB3,Psicología I,C-115
+DOC-043,Isabella Ruiz Cházaro,Viernes,20:30,21:20,6QB3,Psicología II,D-115
+DOC-044,Diana Gómez Aguirre,Lunes,15:00,15:50,1G,Metodología de la Investigación,A-107
+DOC-044,Diana Gómez Aguirre,Lunes,15:50,16:40,1G,Metodología de la Investigación,A-107
+DOC-044,Diana Gómez Aguirre,Lunes,18:40,19:30,5QB4,Psicología I,C-116
+DOC-044,Diana Gómez Aguirre,Lunes,19:40,20:30,5QB4,Psicología I,C-116
+DOC-044,Diana Gómez Aguirre,Martes,15:50,16:40,6QB4,Psicología II,D-116
+DOC-044,Diana Gómez Aguirre,Martes,16:40,17:30,6QB4,Psicología II,D-116
+DOC-044,Diana Gómez Aguirre,Martes,18:40,19:30,1C,Metodología de la Investigación,A-103
+DOC-044,Diana Gómez Aguirre,Martes,19:40,20:30,1C,Metodología de la Investigación,A-103
+DOC-044,Diana Gómez Aguirre,Miércoles,16:40,17:30,5QB4,Psicología I,C-116
+DOC-044,Diana Gómez Aguirre,Miércoles,17:50,18:40,6QB4,Psicología II,D-116
+DOC-044,Diana Gómez Aguirre,Miércoles,18:40,19:30,6QB4,Psicología II,D-116
+DOC-044,Diana Gómez Aguirre,Jueves,15:00,15:50,1G,Metodología de la Investigación,A-107
+DOC-044,Diana Gómez Aguirre,Jueves,15:50,16:40,1G,Metodología de la Investigación,A-107
+DOC-044,Diana Gómez Aguirre,Jueves,16:40,17:30,1C,Metodología de la Investigación,A-103
+DOC-044,Diana Gómez Aguirre,Jueves,17:50,18:40,1C,Metodología de la Investigación,A-103
+DOC-044,Diana Gómez Aguirre,Jueves,20:30,21:20,5QB4,Psicología I,C-116
+DOC-044,Diana Gómez Aguirre,Viernes,15:00,15:50,1C,Metodología de la Investigación,A-103
+DOC-044,Diana Gómez Aguirre,Viernes,17:50,18:40,5QB4,Psicología I,C-116
+DOC-044,Diana Gómez Aguirre,Viernes,18:40,19:30,6QB4,Psicología II,D-116
+DOC-044,Diana Gómez Aguirre,Viernes,20:30,21:20,1G,Metodología de la Investigación,A-107
+DOC-045,María José Morales Lara,Martes,16:40,17:30,6QB1,Psicología II,D-113
+DOC-045,María José Morales Lara,Martes,17:50,18:40,6QB1,Psicología II,D-113
+DOC-045,María José Morales Lara,Martes,19:40,20:30,5QB1,Psicología I,C-113
+DOC-045,María José Morales Lara,Martes,20:30,21:20,5QB1,Psicología I,C-113
+DOC-045,María José Morales Lara,Miércoles,17:50,18:40,1D,Metodología de la Investigación,A-104
+DOC-045,María José Morales Lara,Miércoles,18:40,19:30,1D,Metodología de la Investigación,A-104
+DOC-045,María José Morales Lara,Miércoles,19:40,20:30,5QB1,Psicología I,C-113
+DOC-045,María José Morales Lara,Jueves,15:50,16:40,6QB1,Psicología II,D-113
+DOC-045,María José Morales Lara,Jueves,16:40,17:30,6QB1,Psicología II,D-113
+DOC-045,María José Morales Lara,Jueves,19:40,20:30,5QB1,Psicología I,C-113
+DOC-045,María José Morales Lara,Jueves,20:30,21:20,1D,Metodología de la Investigación,A-104
+DOC-045,María José Morales Lara,Viernes,15:50,16:40,1D,Metodología de la Investigación,A-104
+DOC-045,María José Morales Lara,Viernes,16:40,17:30,1D,Metodología de la Investigación,A-104
+DOC-045,María José Morales Lara,Viernes,17:50,18:40,5QB1,Psicología I,C-113
+DOC-045,María José Morales Lara,Viernes,20:30,21:20,6QB1,Psicología II,D-113
+DOC-046,Ximena Franco Espinosa,Lunes,15:00,15:50,2E,Introducción a las Ciencias Sociales,A-205
+DOC-046,Ximena Franco Espinosa,Lunes,17:50,18:40,6HCS2,Sociología II,D-106
+DOC-046,Ximena Franco Espinosa,Lunes,18:40,19:30,5HCS2,Sociología I,C-106
+DOC-046,Ximena Franco Espinosa,Lunes,19:40,20:30,5HCS2,Sociología I,C-106
+DOC-046,Ximena Franco Espinosa,Martes,15:00,15:50,2A,Introducción a las Ciencias Sociales,A-201
+DOC-046,Ximena Franco Espinosa,Martes,15:50,16:40,2A,Introducción a las Ciencias Sociales,A-201
+DOC-046,Ximena Franco Espinosa,Martes,18:40,19:30,6HCS2,Sociología II,D-106
+DOC-046,Ximena Franco Espinosa,Martes,20:30,21:20,2E,Introducción a las Ciencias Sociales,A-205
+DOC-046,Ximena Franco Espinosa,Miércoles,15:00,15:50,2A,Introducción a las Ciencias Sociales,A-201
+DOC-046,Ximena Franco Espinosa,Miércoles,15:50,16:40,2A,Introducción a las Ciencias Sociales,A-201
+DOC-046,Ximena Franco Espinosa,Miércoles,19:40,20:30,2E,Introducción a las Ciencias Sociales,A-205
+DOC-046,Ximena Franco Espinosa,Miércoles,20:30,21:20,6HCS2,Sociología II,D-106
+DOC-046,Ximena Franco Espinosa,Jueves,15:00,15:50,6HCS2,Sociología II,D-106
+DOC-046,Ximena Franco Espinosa,Jueves,17:50,18:40,2E,Introducción a las Ciencias Sociales,A-205
+DOC-046,Ximena Franco Espinosa,Jueves,18:40,19:30,2E,Introducción a las Ciencias Sociales,A-205
+DOC-046,Ximena Franco Espinosa,Jueves,19:40,20:30,5HCS2,Sociología I,C-106
+DOC-046,Ximena Franco Espinosa,Viernes,15:00,15:50,5HCS2,Sociología I,C-106
+DOC-046,Ximena Franco Espinosa,Viernes,17:50,18:40,2A,Introducción a las Ciencias Sociales,A-201
+DOC-046,Ximena Franco Espinosa,Viernes,18:40,19:30,6HCS2,Sociología II,D-106
+DOC-046,Ximena Franco Espinosa,Viernes,20:30,21:20,5HCS2,Sociología I,C-106
+DOC-047,Ana Sofía Rangel Sánchez,Lunes,16:40,17:30,2F,Introducción a las Ciencias Sociales,A-206
+DOC-047,Ana Sofía Rangel Sánchez,Lunes,17:50,18:40,6HCS3,Sociología II,D-107
+DOC-047,Ana Sofía Rangel Sánchez,Lunes,18:40,19:30,6HCS3,Sociología II,D-107
+DOC-047,Ana Sofía Rangel Sánchez,Lunes,20:30,21:20,2B,Introducción a las Ciencias Sociales,A-202
+DOC-047,Ana Sofía Rangel Sánchez,Martes,16:40,17:30,6HCS3,Sociología II,D-107
+DOC-047,Ana Sofía Rangel Sánchez,Martes,17:50,18:40,2F,Introducción a las Ciencias Sociales,A-206
+DOC-047,Ana Sofía Rangel Sánchez,Martes,18:40,19:30,5HCS3,Sociología I,C-107
+DOC-047,Ana Sofía Rangel Sánchez,Martes,19:40,20:30,5HCS3,Sociología I,C-107
+DOC-047,Ana Sofía Rangel Sánchez,Miércoles,15:00,15:50,2F,Introducción a las Ciencias Sociales,A-206
+DOC-047,Ana Sofía Rangel Sánchez,Miércoles,15:50,16:40,2F,Introducción a las Ciencias Sociales,A-206
+DOC-047,Ana Sofía Rangel Sánchez,Miércoles,17:50,18:40,2B,Introducción a las Ciencias Sociales,A-202
+DOC-047,Ana Sofía Rangel Sánchez,Jueves,15:00,15:50,2B,Introducción a las Ciencias Sociales,A-202
+DOC-047,Ana Sofía Rangel Sánchez,Jueves,15:50,16:40,2B,Introducción a las Ciencias Sociales,A-202
+DOC-047,Ana Sofía Rangel Sánchez,Jueves,17:50,18:40,5HCS3,Sociología I,C-107
+DOC-047,Ana Sofía Rangel Sánchez,Jueves,18:40,19:30,2F,Introducción a las Ciencias Sociales,A-206
+DOC-047,Ana Sofía Rangel Sánchez,Jueves,20:30,21:20,6HCS3,Sociología II,D-107
+DOC-047,Ana Sofía Rangel Sánchez,Viernes,15:00,15:50,5HCS3,Sociología I,C-107
+DOC-047,Ana Sofía Rangel Sánchez,Viernes,17:50,18:40,6HCS3,Sociología II,D-107
+DOC-047,Ana Sofía Rangel Sánchez,Viernes,18:40,19:30,2B,Introducción a las Ciencias Sociales,A-202
+DOC-047,Ana Sofía Rangel Sánchez,Viernes,20:30,21:20,5HCS3,Sociología I,C-107
+DOC-048,Jorge Acosta Ibarra,Lunes,16:40,17:30,5HCS4,Sociología I,C-108
+DOC-048,Jorge Acosta Ibarra,Lunes,17:50,18:40,5HCS4,Sociología I,C-108
+DOC-048,Jorge Acosta Ibarra,Lunes,18:40,19:30,2C,Introducción a las Ciencias Sociales,A-203
+DOC-048,Jorge Acosta Ibarra,Lunes,19:40,20:30,2C,Introducción a las Ciencias Sociales,A-203
+DOC-048,Jorge Acosta Ibarra,Lunes,20:30,21:20,2G,Introducción a las Ciencias Sociales,A-207
+DOC-048,Jorge Acosta Ibarra,Martes,16:40,17:30,6HCS4,Sociología II,D-108
+DOC-048,Jorge Acosta Ibarra,Martes,17:50,18:40,6HCS4,Sociología II,D-108
+DOC-048,Jorge Acosta Ibarra,Martes,20:30,21:20,5HCS4,Sociología I,C-108
+DOC-048,Jorge Acosta Ibarra,Miércoles,15:50,16:40,2G,Introducción a las Ciencias Sociales,A-207
+DOC-048,Jorge Acosta Ibarra,Miércoles,16:40,17:30,2G,Introducción a las Ciencias Sociales,A-207
+DOC-048,Jorge Acosta Ibarra,Miércoles,20:30,21:20,2C,Introducción a las Ciencias Sociales,A-203
+DOC-048,Jorge Acosta Ibarra,Jueves,15:00,15:50,2G,Introducción a las Ciencias Sociales,A-207
+DOC-048,Jorge Acosta Ibarra,Jueves,15:50,16:40,6HCS4,Sociología II,D-108
+DOC-048,Jorge Acosta Ibarra,Jueves,17:50,18:40,2C,Introducción a las Ciencias Sociales,A-203
+DOC-048,Jorge Acosta Ibarra,Jueves,18:40,19:30,2C,Introducción a las Ciencias Sociales,A-203
+DOC-048,Jorge Acosta Ibarra,Viernes,15:00,15:50,6HCS4,Sociología II,D-108
+DOC-048,Jorge Acosta Ibarra,Viernes,15:50,16:40,5HCS4,Sociología I,C-108
+DOC-048,Jorge Acosta Ibarra,Viernes,16:40,17:30,5HCS4,Sociología I,C-108
+DOC-048,Jorge Acosta Ibarra,Viernes,17:50,18:40,2G,Introducción a las Ciencias Sociales,A-207
+DOC-048,Jorge Acosta Ibarra,Viernes,20:30,21:20,6HCS4,Sociología II,D-108
+DOC-049,Iván Pacheco Navarro,Martes,18:40,19:30,5HCS1,Sociología I,C-105
+DOC-049,Iván Pacheco Navarro,Martes,19:40,20:30,2D,Introducción a las Ciencias Sociales,A-204
+DOC-049,Iván Pacheco Navarro,Martes,20:30,21:20,6HCS1,Sociología II,D-105
+DOC-049,Iván Pacheco Navarro,Miércoles,16:40,17:30,2D,Introducción a las Ciencias Sociales,A-204
+DOC-049,Iván Pacheco Navarro,Miércoles,17:50,18:40,2D,Introducción a las Ciencias Sociales,A-204
+DOC-049,Iván Pacheco Navarro,Miércoles,18:40,19:30,6HCS1,Sociología II,D-105
+DOC-049,Iván Pacheco Navarro,Miércoles,19:40,20:30,5HCS1,Sociología I,C-105
+DOC-049,Iván Pacheco Navarro,Jueves,15:50,16:40,2D,Introducción a las Ciencias Sociales,A-204
+DOC-049,Iván Pacheco Navarro,Jueves,16:40,17:30,2D,Introducción a las Ciencias Sociales,A-204
+DOC-049,Iván Pacheco Navarro,Jueves,18:40,19:30,5HCS1,Sociología I,C-105
+DOC-049,Iván Pacheco Navarro,Jueves,20:30,21:20,6HCS1,Sociología II,D-105
+DOC-049,Iván Pacheco Navarro,Viernes,16:40,17:30,5HCS1,Sociología I,C-105
+DOC-049,Iván Pacheco Navarro,Viernes,17:50,18:40,6HCS1,Sociología II,D-105
+DOC-049,Iván Pacheco Navarro,Viernes,18:40,19:30,6HCS1,Sociología II,D-105
+DOC-049,Iván Pacheco Navarro,Viernes,19:40,20:30,5HCS1,Sociología I,C-105
+DOC-050,Citlali Zamora Hurtado,Lunes,15:50,16:40,4F,Física II,B-206
+DOC-050,Citlali Zamora Hurtado,Lunes,16:40,17:30,4F,Física II,B-206
+DOC-050,Citlali Zamora Hurtado,Lunes,20:30,21:20,3G,Física I,B-107
+DOC-050,Citlali Zamora Hurtado,Martes,15:50,16:40,3A,Física I,B-101
+DOC-050,Citlali Zamora Hurtado,Martes,16:40,17:30,3A,Física I,B-101
+DOC-050,Citlali Zamora Hurtado,Martes,18:40,19:30,4F,Física II,B-206
+DOC-050,Citlali Zamora Hurtado,Martes,19:40,20:30,4F,Física II,B-206
+DOC-050,Citlali Zamora Hurtado,Miércoles,15:50,16:40,3G,Física I,B-107
+DOC-050,Citlali Zamora Hurtado,Miércoles,17:50,18:40,4F,Física II,B-206
+DOC-050,Citlali Zamora Hurtado,Miércoles,20:30,21:20,3A,Física I,B-101
+DOC-050,Citlali Zamora Hurtado,Jueves,15:00,15:50,3G,Física I,B-107
+DOC-050,Citlali Zamora Hurtado,Jueves,15:50,16:40,3G,Física I,B-107
+DOC-050,Citlali Zamora Hurtado,Jueves,17:50,18:40,3A,Física I,B-101
+DOC-050,Citlali Zamora Hurtado,Viernes,15:00,15:50,3G,Física I,B-107
+DOC-050,Citlali Zamora Hurtado,Viernes,15:50,16:40,3G,Física I,B-107
+DOC-050,Citlali Zamora Hurtado,Viernes,16:40,17:30,3A,Física I,B-101
+DOC-050,Citlali Zamora Hurtado,Viernes,17:50,18:40,3A,Física I,B-101
+DOC-050,Citlali Zamora Hurtado,Viernes,20:30,21:20,4F,Física II,B-206
+DOC-051,Héctor Zepeda Córdoba,Lunes,17:50,18:40,4A,Física II,B-201
+DOC-051,Héctor Zepeda Córdoba,Lunes,18:40,19:30,4G,Física II,B-207
+DOC-051,Héctor Zepeda Córdoba,Lunes,20:30,21:20,3B,Física I,B-102
+DOC-051,Héctor Zepeda Córdoba,Martes,16:40,17:30,4G,Física II,B-207
+DOC-051,Héctor Zepeda Córdoba,Martes,17:50,18:40,4G,Física II,B-207
+DOC-051,Héctor Zepeda Córdoba,Martes,20:30,21:20,4A,Física II,B-201
+DOC-051,Héctor Zepeda Córdoba,Miércoles,15:00,15:50,3B,Física I,B-102
+DOC-051,Héctor Zepeda Córdoba,Miércoles,15:50,16:40,3B,Física I,B-102
+DOC-051,Héctor Zepeda Córdoba,Miércoles,17:50,18:40,4A,Física II,B-201
+DOC-051,Héctor Zepeda Córdoba,Miércoles,18:40,19:30,4A,Física II,B-201
+DOC-051,Héctor Zepeda Córdoba,Jueves,15:00,15:50,4G,Física II,B-207
+DOC-051,Héctor Zepeda Córdoba,Jueves,16:40,17:30,3B,Física I,B-102
+DOC-051,Héctor Zepeda Córdoba,Jueves,17:50,18:40,3B,Física I,B-102
+DOC-051,Héctor Zepeda Córdoba,Jueves,19:40,20:30,4A,Física II,B-201
+DOC-051,Héctor Zepeda Córdoba,Viernes,15:50,16:40,3B,Física I,B-102
+DOC-051,Héctor Zepeda Córdoba,Viernes,16:40,17:30,4G,Física II,B-207
+DOC-051,Héctor Zepeda Córdoba,Viernes,17:50,18:40,4G,Física II,B-207
+DOC-051,Héctor Zepeda Córdoba,Viernes,19:40,20:30,4A,Física II,B-201
+DOC-052,Marco Antonio Acosta Zamora,Lunes,15:00,15:50,5FM1,Temas Selectos de Física I,C-109
+DOC-052,Marco Antonio Acosta Zamora,Lunes,15:50,16:40,5FM1,Temas Selectos de Física I,C-109
+DOC-052,Marco Antonio Acosta Zamora,Lunes,17:50,18:40,4B,Física II,B-202
+DOC-052,Marco Antonio Acosta Zamora,Lunes,18:40,19:30,6FM1,Temas Selectos de Física II,D-109
+DOC-052,Marco Antonio Acosta Zamora,Lunes,19:40,20:30,6FM1,Temas Selectos de Física II,D-109
+DOC-052,Marco Antonio Acosta Zamora,Lunes,20:30,21:20,3C,Física I,B-103
+DOC-052,Marco Antonio Acosta Zamora,Martes,15:00,15:50,3C,Física I,B-103
+DOC-052,Marco Antonio Acosta Zamora,Martes,15:50,16:40,3C,Física I,B-103
+DOC-052,Marco Antonio Acosta Zamora,Martes,18:40,19:30,4B,Física II,B-202
+DOC-052,Marco Antonio Acosta Zamora,Martes,19:40,20:30,4B,Física II,B-202
+DOC-052,Marco Antonio Acosta Zamora,Miércoles,15:00,15:50,5FM1,Temas Selectos de Física I,C-109
+DOC-052,Marco Antonio Acosta Zamora,Miércoles,15:50,16:40,5FM1,Temas Selectos de Física I,C-109
+DOC-052,Marco Antonio Acosta Zamora,Miércoles,16:40,17:30,3C,Física I,B-103
+DOC-052,Marco Antonio Acosta Zamora,Jueves,15:00,15:50,4B,Física II,B-202
+DOC-052,Marco Antonio Acosta Zamora,Jueves,15:50,16:40,4B,Física II,B-202
+DOC-052,Marco Antonio Acosta Zamora,Jueves,17:50,18:40,3C,Física I,B-103
+DOC-052,Marco Antonio Acosta Zamora,Jueves,19:40,20:30,6FM1,Temas Selectos de Física II,D-109
+DOC-052,Marco Antonio Acosta Zamora,Jueves,20:30,21:20,6FM1,Temas Selectos de Física II,D-109
+DOC-052,Marco Antonio Acosta Zamora,Viernes,15:50,16:40,4B,Física II,B-202
+DOC-052,Marco Antonio Acosta Zamora,Viernes,17:50,18:40,6FM1,Temas Selectos de Física II,D-109
+DOC-052,Marco Antonio Acosta Zamora,Viernes,18:40,19:30,5FM1,Temas Selectos de Física I,C-109
+DOC-052,Marco Antonio Acosta Zamora,Viernes,19:40,20:30,3C,Física I,B-103
+DOC-053,Zoe Guzmán Barradas,Lunes,15:00,15:50,5FM2,Temas Selectos de Física I,C-110
+DOC-053,Zoe Guzmán Barradas,Lunes,15:50,16:40,5FM2,Temas Selectos de Física I,C-110
+DOC-053,Zoe Guzmán Barradas,Lunes,16:40,17:30,3D,Física I,B-104
+DOC-053,Zoe Guzmán Barradas,Lunes,17:50,18:40,4C,Física II,B-203
+DOC-053,Zoe Guzmán Barradas,Lunes,18:40,19:30,6FM2,Temas Selectos de Física II,D-110
+DOC-053,Zoe Guzmán Barradas,Martes,15:00,15:50,4C,Física II,B-203
+DOC-053,Zoe Guzmán Barradas,Martes,15:50,16:40,4C,Física II,B-203
+DOC-053,Zoe Guzmán Barradas,Martes,17:50,18:40,3D,Física I,B-104
+DOC-053,Zoe Guzmán Barradas,Martes,18:40,19:30,5FM2,Temas Selectos de Física I,C-110
+DOC-053,Zoe Guzmán Barradas,Miércoles,15:00,15:50,4C,Física II,B-203
+DOC-053,Zoe Guzmán Barradas,Miércoles,15:50,16:40,4C,Física II,B-203
+DOC-053,Zoe Guzmán Barradas,Miércoles,17:50,18:40,3D,Física I,B-104
+DOC-053,Zoe Guzmán Barradas,Miércoles,18:40,19:30,6FM2,Temas Selectos de Física II,D-110
+DOC-053,Zoe Guzmán Barradas,Jueves,15:00,15:50,6FM2,Temas Selectos de Física II,D-110
+DOC-053,Zoe Guzmán Barradas,Jueves,15:50,16:40,3D,Física I,B-104
+DOC-053,Zoe Guzmán Barradas,Jueves,16:40,17:30,3D,Física I,B-104
+DOC-053,Zoe Guzmán Barradas,Jueves,20:30,21:20,6FM2,Temas Selectos de Física II,D-110
+DOC-053,Zoe Guzmán Barradas,Viernes,15:00,15:50,5FM2,Temas Selectos de Física I,C-110
+DOC-053,Zoe Guzmán Barradas,Viernes,15:50,16:40,5FM2,Temas Selectos de Física I,C-110
+DOC-053,Zoe Guzmán Barradas,Viernes,17:50,18:40,3D,Física I,B-104
+DOC-053,Zoe Guzmán Barradas,Viernes,19:40,20:30,6FM2,Temas Selectos de Física II,D-110
+DOC-053,Zoe Guzmán Barradas,Viernes,20:30,21:20,4C,Física II,B-203
+DOC-054,Isabella Quiroz Villegas,Lunes,15:00,15:50,4D,Física II,B-204
+DOC-054,Isabella Quiroz Villegas,Lunes,15:50,16:40,4D,Física II,B-204
+DOC-054,Isabella Quiroz Villegas,Lunes,16:40,17:30,3E,Física I,B-105
+DOC-054,Isabella Quiroz Villegas,Lunes,17:50,18:40,6FM3,Temas Selectos de Física II,D-111
+DOC-054,Isabella Quiroz Villegas,Lunes,18:40,19:30,6FM3,Temas Selectos de Física II,D-111
+DOC-054,Isabella Quiroz Villegas,Lunes,19:40,20:30,5FM3,Temas Selectos de Física I,C-111
+DOC-054,Isabella Quiroz Villegas,Lunes,20:30,21:20,5FM3,Temas Selectos de Física I,C-111
+DOC-054,Isabella Quiroz Villegas,Martes,15:50,16:40,3E,Física I,B-105
+DOC-054,Isabella Quiroz Villegas,Martes,16:40,17:30,4D,Física II,B-204
+DOC-054,Isabella Quiroz Villegas,Miércoles,15:00,15:50,5FM3,Temas Selectos de Física I,C-111
+DOC-054,Isabella Quiroz Villegas,Miércoles,15:50,16:40,5FM3,Temas Selectos de Física I,C-111
+DOC-054,Isabella Quiroz Villegas,Miércoles,17:50,18:40,6FM3,Temas Selectos de Física II,D-111
+DOC-054,Isabella Quiroz Villegas,Miércoles,19:40,20:30,3E,Física I,B-105
+DOC-054,Isabella Quiroz Villegas,Miércoles,20:30,21:20,3E,Física I,B-105
+DOC-054,Isabella Quiroz Villegas,Jueves,16:40,17:30,4D,Física II,B-204
+DOC-054,Isabella Quiroz Villegas,Jueves,17:50,18:40,4D,Física II,B-204
+DOC-054,Isabella Quiroz Villegas,Jueves,19:40,20:30,6FM3,Temas Selectos de Física II,D-111
+DOC-054,Isabella Quiroz Villegas,Jueves,20:30,21:20,6FM3,Temas Selectos de Física II,D-111
+DOC-054,Isabella Quiroz Villegas,Viernes,15:00,15:50,4D,Física II,B-204
+DOC-054,Isabella Quiroz Villegas,Viernes,16:40,17:30,5FM3,Temas Selectos de Física I,C-111
+DOC-054,Isabella Quiroz Villegas,Viernes,17:50,18:40,3E,Física I,B-105
+DOC-054,Isabella Quiroz Villegas,Viernes,19:40,20:30,3E,Física I,B-105
+DOC-055,Roberto Córdoba Moreno,Lunes,15:00,15:50,5FM4,Temas Selectos de Física I,C-112
+DOC-055,Roberto Córdoba Moreno,Lunes,15:50,16:40,5FM4,Temas Selectos de Física I,C-112
+DOC-055,Roberto Córdoba Moreno,Lunes,16:40,17:30,3F,Física I,B-106
+DOC-055,Roberto Córdoba Moreno,Lunes,17:50,18:40,3F,Física I,B-106
+DOC-055,Roberto Córdoba Moreno,Lunes,18:40,19:30,4E,Física II,B-205
+DOC-055,Roberto Córdoba Moreno,Lunes,20:30,21:20,6FM4,Temas Selectos de Física II,D-112
+DOC-055,Roberto Córdoba Moreno,Martes,15:00,15:50,4E,Física II,B-205
+DOC-055,Roberto Córdoba Moreno,Martes,18:40,19:30,3F,Física I,B-106
+DOC-055,Roberto Córdoba Moreno,Martes,19:40,20:30,3F,Física I,B-106
+DOC-055,Roberto Córdoba Moreno,Miércoles,15:00,15:50,3F,Física I,B-106
+DOC-055,Roberto Córdoba Moreno,Miércoles,15:50,16:40,3F,Física I,B-106
+DOC-055,Roberto Córdoba Moreno,Miércoles,17:50,18:40,4E,Física II,B-205
+DOC-055,Roberto Córdoba Moreno,Miércoles,18:40,19:30,4E,Física II,B-205
+DOC-055,Roberto Córdoba Moreno,Miércoles,20:30,21:20,6FM4,Temas Selectos de Física II,D-112
+DOC-055,Roberto Córdoba Moreno,Jueves,15:00,15:50,6FM4,Temas Selectos de Física II,D-112
+DOC-055,Roberto Córdoba Moreno,Jueves,15:50,16:40,6FM4,Temas Selectos de Física II,D-112
+DOC-055,Roberto Córdoba Moreno,Jueves,18:40,19:30,5FM4,Temas Selectos de Física I,C-112
+DOC-055,Roberto Córdoba Moreno,Jueves,20:30,21:20,4E,Física II,B-205
+DOC-055,Roberto Córdoba Moreno,Viernes,15:50,16:40,4E,Física II,B-205
+DOC-055,Roberto Córdoba Moreno,Viernes,16:40,17:30,5FM4,Temas Selectos de Física I,C-112
+DOC-055,Roberto Córdoba Moreno,Viernes,17:50,18:40,5FM4,Temas Selectos de Física I,C-112
+DOC-055,Roberto Córdoba Moreno,Viernes,20:30,21:20,6FM4,Temas Selectos de Física II,D-112
+DOC-056,Daniel Tlapa Franco,Lunes,15:00,15:50,3A,Biología I,B-101
+DOC-056,Daniel Tlapa Franco,Lunes,15:50,16:40,4B,Biología II,B-202
+DOC-056,Daniel Tlapa Franco,Lunes,16:40,17:30,4B,Biología II,B-202
+DOC-056,Daniel Tlapa Franco,Lunes,17:50,18:40,6QB1,Ciencias de la Salud II,D-113
+DOC-056,Daniel Tlapa Franco,Lunes,18:40,19:30,5QB1,Ciencias de la Salud I,C-113
+DOC-056,Daniel Tlapa Franco,Lunes,19:40,20:30,5QB1,Ciencias de la Salud I,C-113
+DOC-056,Daniel Tlapa Franco,Martes,15:00,15:50,6QB1,Ciencias de la Salud II,D-113
+DOC-056,Daniel Tlapa Franco,Martes,15:50,16:40,6QB1,Ciencias de la Salud II,D-113
+DOC-056,Daniel Tlapa Franco,Martes,17:50,18:40,4B,Biología II,B-202
+DOC-056,Daniel Tlapa Franco,Martes,19:40,20:30,3A,Biología I,B-101
+DOC-056,Daniel Tlapa Franco,Martes,20:30,21:20,3A,Biología I,B-101
+DOC-056,Daniel Tlapa Franco,Miércoles,17:50,18:40,6QB1,Ciencias de la Salud II,D-113
+DOC-056,Daniel Tlapa Franco,Miércoles,18:40,19:30,3A,Biología I,B-101
+DOC-056,Daniel Tlapa Franco,Miércoles,19:40,20:30,3A,Biología I,B-101
+DOC-056,Daniel Tlapa Franco,Miércoles,20:30,21:20,5QB1,Ciencias de la Salud I,C-113
+DOC-056,Daniel Tlapa Franco,Jueves,16:40,17:30,4B,Biología II,B-202
+DOC-056,Daniel Tlapa Franco,Jueves,19:40,20:30,6QB1,Ciencias de la Salud II,D-113
+DOC-056,Daniel Tlapa Franco,Jueves,20:30,21:20,5QB1,Ciencias de la Salud I,C-113
+DOC-056,Daniel Tlapa Franco,Viernes,15:00,15:50,5QB1,Ciencias de la Salud I,C-113
+DOC-056,Daniel Tlapa Franco,Viernes,16:40,17:30,4B,Biología II,B-202
+DOC-056,Daniel Tlapa Franco,Viernes,17:50,18:40,4B,Biología II,B-202
+DOC-056,Daniel Tlapa Franco,Viernes,19:40,20:30,3A,Biología I,B-101
+DOC-057,Karen Zamora Ruiz,Lunes,15:00,15:50,3B,Biología I,B-102
+DOC-057,Karen Zamora Ruiz,Lunes,15:50,16:40,4C,Biología II,B-203
+DOC-057,Karen Zamora Ruiz,Lunes,16:40,17:30,4C,Biología II,B-203
+DOC-057,Karen Zamora Ruiz,Lunes,18:40,19:30,5QB2,Ciencias de la Salud I,C-114
+DOC-057,Karen Zamora Ruiz,Lunes,19:40,20:30,5QB2,Ciencias de la Salud I,C-114
+DOC-057,Karen Zamora Ruiz,Martes,15:00,15:50,3B,Biología I,B-102
+DOC-057,Karen Zamora Ruiz,Martes,15:50,16:40,3B,Biología I,B-102
+DOC-057,Karen Zamora Ruiz,Martes,17:50,18:40,4C,Biología II,B-203
+DOC-057,Karen Zamora Ruiz,Martes,18:40,19:30,4C,Biología II,B-203
+DOC-057,Karen Zamora Ruiz,Martes,19:40,20:30,6QB2,Ciencias de la Salud II,D-114
+DOC-057,Karen Zamora Ruiz,Martes,20:30,21:20,6QB2,Ciencias de la Salud II,D-114
+DOC-057,Karen Zamora Ruiz,Miércoles,17:50,18:40,3B,Biología I,B-102
+DOC-057,Karen Zamora Ruiz,Miércoles,18:40,19:30,4C,Biología II,B-203
+DOC-057,Karen Zamora Ruiz,Miércoles,20:30,21:20,5QB2,Ciencias de la Salud I,C-114
+DOC-057,Karen Zamora Ruiz,Jueves,15:50,16:40,3B,Biología I,B-102
+DOC-057,Karen Zamora Ruiz,Jueves,17:50,18:40,6QB2,Ciencias de la Salud II,D-114
+DOC-057,Karen Zamora Ruiz,Jueves,18:40,19:30,5QB2,Ciencias de la Salud I,C-114
+DOC-057,Karen Zamora Ruiz,Jueves,20:30,21:20,4C,Biología II,B-203
+DOC-057,Karen Zamora Ruiz,Viernes,15:50,16:40,6QB2,Ciencias de la Salud II,D-114
+DOC-057,Karen Zamora Ruiz,Viernes,16:40,17:30,6QB2,Ciencias de la Salud II,D-114
+DOC-057,Karen Zamora Ruiz,Viernes,18:40,19:30,3B,Biología I,B-102
+DOC-057,Karen Zamora Ruiz,Viernes,20:30,21:20,5QB2,Ciencias de la Salud I,C-114
+DOC-058,Óscar Herrera Castillo,Lunes,15:00,15:50,3C,Biología I,B-103
+DOC-058,Óscar Herrera Castillo,Lunes,15:50,16:40,3C,Biología I,B-103
+DOC-058,Óscar Herrera Castillo,Lunes,16:40,17:30,5QB3,Ciencias de la Salud I,C-115
+DOC-058,Óscar Herrera Castillo,Lunes,17:50,18:40,5QB3,Ciencias de la Salud I,C-115
+DOC-058,Óscar Herrera Castillo,Lunes,18:40,19:30,4D,Biología II,B-204
+DOC-058,Óscar Herrera Castillo,Martes,15:00,15:50,6QB3,Ciencias de la Salud II,D-115
+DOC-058,Óscar Herrera Castillo,Martes,15:50,16:40,6QB3,Ciencias de la Salud II,D-115
+DOC-058,Óscar Herrera Castillo,Martes,16:40,17:30,3C,Biología I,B-103
+DOC-058,Óscar Herrera Castillo,Martes,17:50,18:40,3C,Biología I,B-103
+DOC-058,Óscar Herrera Castillo,Martes,20:30,21:20,4D,Biología II,B-204
+DOC-058,Óscar Herrera Castillo,Miércoles,15:50,16:40,4D,Biología II,B-204
+DOC-058,Óscar Herrera Castillo,Miércoles,16:40,17:30,4D,Biología II,B-204
+DOC-058,Óscar Herrera Castillo,Miércoles,19:40,20:30,6QB3,Ciencias de la Salud II,D-115
+DOC-058,Óscar Herrera Castillo,Miércoles,20:30,21:20,6QB3,Ciencias de la Salud II,D-115
+DOC-058,Óscar Herrera Castillo,Jueves,15:00,15:50,3C,Biología I,B-103
+DOC-058,Óscar Herrera Castillo,Jueves,17:50,18:40,5QB3,Ciencias de la Salud I,C-115
+DOC-058,Óscar Herrera Castillo,Jueves,18:40,19:30,5QB3,Ciencias de la Salud I,C-115
+DOC-058,Óscar Herrera Castillo,Jueves,20:30,21:20,6QB3,Ciencias de la Salud II,D-115
+DOC-058,Óscar Herrera Castillo,Viernes,15:00,15:50,3C,Biología I,B-103
+DOC-058,Óscar Herrera Castillo,Viernes,16:40,17:30,4D,Biología II,B-204
+DOC-058,Óscar Herrera Castillo,Viernes,18:40,19:30,5QB3,Ciencias de la Salud I,C-115
+DOC-058,Óscar Herrera Castillo,Viernes,19:40,20:30,4D,Biología II,B-204
+DOC-059,Joaquín Orozco Espinosa,Lunes,15:00,15:50,4E,Biología II,B-205
+DOC-059,Joaquín Orozco Espinosa,Lunes,15:50,16:40,4E,Biología II,B-205
+DOC-059,Joaquín Orozco Espinosa,Lunes,17:50,18:40,6QB4,Ciencias de la Salud II,D-116
+DOC-059,Joaquín Orozco Espinosa,Lunes,18:40,19:30,6QB4,Ciencias de la Salud II,D-116
+DOC-059,Joaquín Orozco Espinosa,Lunes,19:40,20:30,3D,Biología I,B-104
+DOC-059,Joaquín Orozco Espinosa,Lunes,20:30,21:20,5QB4,Ciencias de la Salud I,C-116
+DOC-059,Joaquín Orozco Espinosa,Martes,15:50,16:40,4E,Biología II,B-205
+DOC-059,Joaquín Orozco Espinosa,Martes,16:40,17:30,4E,Biología II,B-205
+DOC-059,Joaquín Orozco Espinosa,Martes,18:40,19:30,3D,Biología I,B-104
+DOC-059,Joaquín Orozco Espinosa,Martes,19:40,20:30,3D,Biología I,B-104
+DOC-059,Joaquín Orozco Espinosa,Miércoles,15:50,16:40,3D,Biología I,B-104
+DOC-059,Joaquín Orozco Espinosa,Miércoles,16:40,17:30,3D,Biología I,B-104
+DOC-059,Joaquín Orozco Espinosa,Miércoles,17:50,18:40,5QB4,Ciencias de la Salud I,C-116
+DOC-059,Joaquín Orozco Espinosa,Jueves,15:50,16:40,6QB4,Ciencias de la Salud II,D-116
+DOC-059,Joaquín Orozco Espinosa,Jueves,16:40,17:30,6QB4,Ciencias de la Salud II,D-116
+DOC-059,Joaquín Orozco Espinosa,Jueves,17:50,18:40,5QB4,Ciencias de la Salud I,C-116
+DOC-059,Joaquín Orozco Espinosa,Jueves,18:40,19:30,4E,Biología II,B-205
+DOC-059,Joaquín Orozco Espinosa,Viernes,15:00,15:50,6QB4,Ciencias de la Salud II,D-116
+DOC-059,Joaquín Orozco Espinosa,Viernes,15:50,16:40,5QB4,Ciencias de la Salud I,C-116
+DOC-059,Joaquín Orozco Espinosa,Viernes,16:40,17:30,5QB4,Ciencias de la Salud I,C-116
+DOC-059,Joaquín Orozco Espinosa,Viernes,18:40,19:30,3D,Biología I,B-104
+DOC-059,Joaquín Orozco Espinosa,Viernes,19:40,20:30,4E,Biología II,B-205
+DOC-060,Marco Antonio Solís Ramos,Lunes,17:50,18:40,4F,Biología II,B-206
+DOC-060,Marco Antonio Solís Ramos,Lunes,18:40,19:30,4F,Biología II,B-206
+DOC-060,Marco Antonio Solís Ramos,Martes,15:00,15:50,3E,Biología I,B-105
+DOC-060,Marco Antonio Solís Ramos,Martes,18:40,19:30,6QB1,Temas Selectos de Biología II,D-113
+DOC-060,Marco Antonio Solís Ramos,Martes,20:30,21:20,4F,Biología II,B-206
+DOC-060,Marco Antonio Solís Ramos,Miércoles,15:00,15:50,3E,Biología I,B-105
+DOC-060,Marco Antonio Solís Ramos,Miércoles,15:50,16:40,3E,Biología I,B-105
+DOC-060,Marco Antonio Solís Ramos,Miércoles,20:30,21:20,6QB1,Temas Selectos de Biología II,D-113
+DOC-060,Marco Antonio Solís Ramos,Jueves,15:00,15:50,3E,Biología I,B-105
+DOC-060,Marco Antonio Solís Ramos,Jueves,15:50,16:40,3E,Biología I,B-105
+DOC-060,Marco Antonio Solís Ramos,Jueves,16:40,17:30,4F,Biología II,B-206
+DOC-060,Marco Antonio Solís Ramos,Jueves,18:40,19:30,6QB1,Temas Selectos de Biología II,D-113
+DOC-060,Marco Antonio Solís Ramos,Jueves,20:30,21:20,4F,Biología II,B-206
+DOC-060,Marco Antonio Solís Ramos,Viernes,15:00,15:50,6QB1,Temas Selectos de Biología II,D-113
+DOC-060,Marco Antonio Solís Ramos,Viernes,17:50,18:40,6QB1,Temas Selectos de Biología II,D-113
+DOC-060,Marco Antonio Solís Ramos,Viernes,18:40,19:30,3E,Biología I,B-105
+DOC-060,Marco Antonio Solís Ramos,Viernes,19:40,20:30,4F,Biología II,B-206
+DOC-061,Alejandra Acosta Uscanga,Lunes,20:30,21:20,3F,Biología I,B-106
+DOC-061,Alejandra Acosta Uscanga,Martes,16:40,17:30,3F,Biología I,B-106
+DOC-061,Alejandra Acosta Uscanga,Martes,17:50,18:40,6QB2,Temas Selectos de Biología II,D-114
+DOC-061,Alejandra Acosta Uscanga,Martes,18:40,19:30,6QB2,Temas Selectos de Biología II,D-114
+DOC-061,Alejandra Acosta Uscanga,Martes,19:40,20:30,4G,Biología II,B-207
+DOC-061,Alejandra Acosta Uscanga,Martes,20:30,21:20,4G,Biología II,B-207
+DOC-061,Alejandra Acosta Uscanga,Miércoles,17:50,18:40,3F,Biología I,B-106
+DOC-061,Alejandra Acosta Uscanga,Miércoles,18:40,19:30,3F,Biología I,B-106
+DOC-061,Alejandra Acosta Uscanga,Jueves,15:00,15:50,3F,Biología I,B-106
+DOC-061,Alejandra Acosta Uscanga,Jueves,15:50,16:40,4G,Biología II,B-207
+DOC-061,Alejandra Acosta Uscanga,Jueves,16:40,17:30,4G,Biología II,B-207
+DOC-061,Alejandra Acosta Uscanga,Jueves,18:40,19:30,6QB2,Temas Selectos de Biología II,D-114
+DOC-061,Alejandra Acosta Uscanga,Jueves,19:40,20:30,6QB2,Temas Selectos de Biología II,D-114
+DOC-061,Alejandra Acosta Uscanga,Viernes,15:00,15:50,4G,Biología II,B-207
+DOC-061,Alejandra Acosta Uscanga,Viernes,17:50,18:40,6QB2,Temas Selectos de Biología II,D-114
+DOC-061,Alejandra Acosta Uscanga,Viernes,18:40,19:30,3F,Biología I,B-106
+DOC-061,Alejandra Acosta Uscanga,Viernes,20:30,21:20,4G,Biología II,B-207
+DOC-062,Cristian Herrera Ibáñez,Lunes,15:00,15:50,5QB3,Temas Selectos de Biología I,C-115
+DOC-062,Cristian Herrera Ibáñez,Lunes,15:50,16:40,5QB3,Temas Selectos de Biología I,C-115
+DOC-062,Cristian Herrera Ibáñez,Lunes,16:40,17:30,5QB1,Temas Selectos de Biología I,C-113
+DOC-062,Cristian Herrera Ibáñez,Lunes,17:50,18:40,5QB1,Temas Selectos de Biología I,C-113
+DOC-062,Cristian Herrera Ibáñez,Lunes,18:40,19:30,3G,Biología I,B-107
+DOC-062,Cristian Herrera Ibáñez,Lunes,19:40,20:30,3G,Biología I,B-107
+DOC-062,Cristian Herrera Ibáñez,Martes,16:40,17:30,6QB3,Temas Selectos de Biología II,D-115
+DOC-062,Cristian Herrera Ibáñez,Martes,17:50,18:40,6QB3,Temas Selectos de Biología II,D-115
+DOC-062,Cristian Herrera Ibáñez,Martes,19:40,20:30,3G,Biología I,B-107
+DOC-062,Cristian Herrera Ibáñez,Martes,20:30,21:20,3G,Biología I,B-107
+DOC-062,Cristian Herrera Ibáñez,Miércoles,17:50,18:40,5QB3,Temas Selectos de Biología I,C-115
+DOC-062,Cristian Herrera Ibáñez,Miércoles,18:40,19:30,5QB3,Temas Selectos de Biología I,C-115
+DOC-062,Cristian Herrera Ibáñez,Miércoles,20:30,21:20,3G,Biología I,B-107
+DOC-062,Cristian Herrera Ibáñez,Jueves,15:00,15:50,6QB3,Temas Selectos de Biología II,D-115
+DOC-062,Cristian Herrera Ibáñez,Jueves,17:50,18:40,5QB1,Temas Selectos de Biología I,C-113
+DOC-062,Cristian Herrera Ibáñez,Jueves,18:40,19:30,5QB1,Temas Selectos de Biología I,C-113
+DOC-062,Cristian Herrera Ibáñez,Viernes,15:00,15:50,6QB3,Temas Selectos de Biología II,D-115
+DOC-062,Cristian Herrera Ibáñez,Viernes,16:40,17:30,5QB3,Temas Selectos de Biología I,C-115
+DOC-062,Cristian Herrera Ibáñez,Viernes,17:50,18:40,3G,Biología I,B-107
+DOC-062,Cristian Herrera Ibáñez,Viernes,19:40,20:30,6QB3,Temas Selectos de Biología II,D-115
+DOC-062,Cristian Herrera Ibáñez,Viernes,20:30,21:20,5QB1,Temas Selectos de Biología I,C-113
+DOC-063,Gael Zamora Carrillo,Lunes,15:00,15:50,5QB2,Temas Selectos de Biología I,C-114
+DOC-063,Gael Zamora Carrillo,Lunes,15:50,16:40,5QB2,Temas Selectos de Biología I,C-114
+DOC-063,Gael Zamora Carrillo,Lunes,16:40,17:30,5QB4,Temas Selectos de Biología I,C-116
+DOC-063,Gael Zamora Carrillo,Lunes,17:50,18:40,5QB4,Temas Selectos de Biología I,C-116
+DOC-063,Gael Zamora Carrillo,Lunes,18:40,19:30,4A,Biología II,B-201
+DOC-063,Gael Zamora Carrillo,Martes,15:00,15:50,6QB4,Temas Selectos de Biología II,D-116
+DOC-063,Gael Zamora Carrillo,Martes,16:40,17:30,4A,Biología II,B-201
+DOC-063,Gael Zamora Carrillo,Martes,17:50,18:40,4A,Biología II,B-201
+DOC-063,Gael Zamora Carrillo,Miércoles,15:00,15:50,4A,Biología II,B-201
+DOC-063,Gael Zamora Carrillo,Miércoles,16:40,17:30,5QB2,Temas Selectos de Biología I,C-114
+DOC-063,Gael Zamora Carrillo,Miércoles,17:50,18:40,5QB2,Temas Selectos de Biología I,C-114
+DOC-063,Gael Zamora Carrillo,Miércoles,18:40,19:30,5QB4,Temas Selectos de Biología I,C-116
+DOC-063,Gael Zamora Carrillo,Miércoles,19:40,20:30,6QB4,Temas Selectos de Biología II,D-116
+DOC-063,Gael Zamora Carrillo,Miércoles,20:30,21:20,6QB4,Temas Selectos de Biología II,D-116
+DOC-063,Gael Zamora Carrillo,Jueves,17:50,18:40,4A,Biología II,B-201
+DOC-063,Gael Zamora Carrillo,Jueves,18:40,19:30,4A,Biología II,B-201
+DOC-063,Gael Zamora Carrillo,Jueves,20:30,21:20,6QB4,Temas Selectos de Biología II,D-116
+DOC-063,Gael Zamora Carrillo,Viernes,15:00,15:50,5QB4,Temas Selectos de Biología I,C-116
+DOC-063,Gael Zamora Carrillo,Viernes,17:50,18:40,6QB4,Temas Selectos de Biología II,D-116
+DOC-063,Gael Zamora Carrillo,Viernes,18:40,19:30,5QB2,Temas Selectos de Biología I,C-114
+DOC-063,Gael Zamora Carrillo,Viernes,20:30,21:20,5QB4,Temas Selectos de Biología I,C-116
+DOC-064,Samuel González Trujillo,Lunes,18:40,19:30,3A,Historia de México I,B-101
+DOC-064,Samuel González Trujillo,Lunes,19:40,20:30,6FM4,Historia Universal Contemporánea,D-112
+DOC-064,Samuel González Trujillo,Lunes,20:30,21:20,6EA4,Historia Universal Contemporánea,D-104
+DOC-064,Samuel González Trujillo,Martes,15:00,15:50,3G,Historia de México I,B-107
+DOC-064,Samuel González Trujillo,Martes,15:50,16:40,3G,Historia de México I,B-107
+DOC-064,Samuel González Trujillo,Martes,17:50,18:40,3A,Historia de México I,B-101
+DOC-064,Samuel González Trujillo,Martes,18:40,19:30,3A,Historia de México I,B-101
+DOC-064,Samuel González Trujillo,Miércoles,16:40,17:30,3G,Historia de México I,B-107
+DOC-064,Samuel González Trujillo,Miércoles,17:50,18:40,3G,Historia de México I,B-107
+DOC-064,Samuel González Trujillo,Miércoles,19:40,20:30,6QB2,Historia Universal Contemporánea,D-114
+DOC-064,Samuel González Trujillo,Miércoles,20:30,21:20,6QB2,Historia Universal Contemporánea,D-114
+DOC-064,Samuel González Trujillo,Jueves,15:50,16:40,3A,Historia de México I,B-101
+DOC-064,Samuel González Trujillo,Jueves,16:40,17:30,3A,Historia de México I,B-101
+DOC-064,Samuel González Trujillo,Jueves,19:40,20:30,6FM4,Historia Universal Contemporánea,D-112
+DOC-064,Samuel González Trujillo,Viernes,15:00,15:50,6QB2,Historia Universal Contemporánea,D-114
+DOC-064,Samuel González Trujillo,Viernes,15:50,16:40,6EA4,Historia Universal Contemporánea,D-104
+DOC-064,Samuel González Trujillo,Viernes,16:40,17:30,6FM4,Historia Universal Contemporánea,D-112
+DOC-064,Samuel González Trujillo,Viernes,18:40,19:30,3G,Historia de México I,B-107
+DOC-064,Samuel González Trujillo,Viernes,19:40,20:30,6EA4,Historia Universal Contemporánea,D-104
+DOC-065,Karla Santiago Quiroz,Lunes,15:50,16:40,3B,Historia de México I,B-102
+DOC-065,Karla Santiago Quiroz,Lunes,16:40,17:30,3B,Historia de México I,B-102
+DOC-065,Karla Santiago Quiroz,Martes,15:00,15:50,4F,Historia de México II,B-206
+DOC-065,Karla Santiago Quiroz,Martes,15:50,16:40,4F,Historia de México II,B-206
+DOC-065,Karla Santiago Quiroz,Martes,18:40,19:30,6HCS1,Historia Universal Contemporánea,D-105
+DOC-065,Karla Santiago Quiroz,Martes,19:40,20:30,6QB3,Historia Universal Contemporánea,D-115
+DOC-065,Karla Santiago Quiroz,Martes,20:30,21:20,3B,Historia de México I,B-102
+DOC-065,Karla Santiago Quiroz,Miércoles,15:50,16:40,4A,Historia de México II,B-201
+DOC-065,Karla Santiago Quiroz,Miércoles,16:40,17:30,4A,Historia de México II,B-201
+DOC-065,Karla Santiago Quiroz,Miércoles,20:30,21:20,3B,Historia de México I,B-102
+DOC-065,Karla Santiago Quiroz,Jueves,15:00,15:50,6HCS1,Historia Universal Contemporánea,D-105
+DOC-065,Karla Santiago Quiroz,Jueves,15:50,16:40,6HCS1,Historia Universal Contemporánea,D-105
+DOC-065,Karla Santiago Quiroz,Jueves,17:50,18:40,4F,Historia de México II,B-206
+DOC-065,Karla Santiago Quiroz,Jueves,18:40,19:30,4F,Historia de México II,B-206
+DOC-065,Karla Santiago Quiroz,Jueves,20:30,21:20,4A,Historia de México II,B-201
+DOC-065,Karla Santiago Quiroz,Viernes,15:50,16:40,6QB3,Historia Universal Contemporánea,D-115
+DOC-065,Karla Santiago Quiroz,Viernes,17:50,18:40,3B,Historia de México I,B-102
+DOC-065,Karla Santiago Quiroz,Viernes,18:40,19:30,6QB3,Historia Universal Contemporánea,D-115
+DOC-065,Karla Santiago Quiroz,Viernes,20:30,21:20,4A,Historia de México II,B-201
+DOC-066,Carlos Córdoba Galván,Lunes,16:40,17:30,3C,Historia de México I,B-103
+DOC-066,Carlos Córdoba Galván,Lunes,17:50,18:40,3C,Historia de México I,B-103
+DOC-066,Carlos Córdoba Galván,Martes,15:00,15:50,4G,Historia de México II,B-207
+DOC-066,Carlos Córdoba Galván,Martes,15:50,16:40,4G,Historia de México II,B-207
+DOC-066,Carlos Córdoba Galván,Martes,16:40,17:30,4B,Historia de México II,B-202
+DOC-066,Carlos Córdoba Galván,Martes,17:50,18:40,6QB4,Historia Universal Contemporánea,D-116
+DOC-066,Carlos Córdoba Galván,Martes,20:30,21:20,6HCS2,Historia Universal Contemporánea,D-106
+DOC-066,Carlos Córdoba Galván,Miércoles,15:00,15:50,4B,Historia de México II,B-202
+DOC-066,Carlos Córdoba Galván,Miércoles,15:50,16:40,4B,Historia de México II,B-202
+DOC-066,Carlos Córdoba Galván,Miércoles,18:40,19:30,3C,Historia de México I,B-103
+DOC-066,Carlos Córdoba Galván,Miércoles,19:40,20:30,3C,Historia de México I,B-103
+DOC-066,Carlos Córdoba Galván,Jueves,16:40,17:30,6HCS2,Historia Universal Contemporánea,D-106
+DOC-066,Carlos Córdoba Galván,Jueves,17:50,18:40,6QB4,Historia Universal Contemporánea,D-116
+DOC-066,Carlos Córdoba Galván,Jueves,18:40,19:30,4G,Historia de México II,B-207
+DOC-066,Carlos Córdoba Galván,Jueves,19:40,20:30,4G,Historia de México II,B-207
+DOC-066,Carlos Córdoba Galván,Viernes,15:00,15:50,4B,Historia de México II,B-202
+DOC-066,Carlos Córdoba Galván,Viernes,16:40,17:30,6HCS2,Historia Universal Contemporánea,D-106
+DOC-066,Carlos Córdoba Galván,Viernes,18:40,19:30,3C,Historia de México I,B-103
+DOC-066,Carlos Córdoba Galván,Viernes,19:40,20:30,6QB4,Historia Universal Contemporánea,D-116
+DOC-067,Sergio Mendoza Peña,Lunes,18:40,19:30,4C,Historia de México II,B-203
+DOC-067,Sergio Mendoza Peña,Lunes,20:30,21:20,3D,Historia de México I,B-104
+DOC-067,Sergio Mendoza Peña,Martes,15:00,15:50,3D,Historia de México I,B-104
+DOC-067,Sergio Mendoza Peña,Martes,17:50,18:40,6HCS3,Historia Universal Contemporánea,D-107
+DOC-067,Sergio Mendoza Peña,Martes,19:40,20:30,6FM1,Historia Universal Contemporánea,D-109
+DOC-067,Sergio Mendoza Peña,Martes,20:30,21:20,6EA1,Historia Universal Contemporánea,D-101
+DOC-067,Sergio Mendoza Peña,Miércoles,16:40,17:30,4C,Historia de México II,B-203
+DOC-067,Sergio Mendoza Peña,Miércoles,17:50,18:40,4C,Historia de México II,B-203
+DOC-067,Sergio Mendoza Peña,Miércoles,18:40,19:30,3D,Historia de México I,B-104
+DOC-067,Sergio Mendoza Peña,Miércoles,19:40,20:30,3D,Historia de México I,B-104
+DOC-067,Sergio Mendoza Peña,Jueves,16:40,17:30,4C,Historia de México II,B-203
+DOC-067,Sergio Mendoza Peña,Jueves,18:40,19:30,6FM1,Historia Universal Contemporánea,D-109
+DOC-067,Sergio Mendoza Peña,Jueves,19:40,20:30,6HCS3,Historia Universal Contemporánea,D-107
+DOC-067,Sergio Mendoza Peña,Jueves,20:30,21:20,6EA1,Historia Universal Contemporánea,D-101
+DOC-067,Sergio Mendoza Peña,Viernes,16:40,17:30,6FM1,Historia Universal Contemporánea,D-109
+DOC-067,Sergio Mendoza Peña,Viernes,17:50,18:40,6EA1,Historia Universal Contemporánea,D-101
+DOC-067,Sergio Mendoza Peña,Viernes,19:40,20:30,3D,Historia de México I,B-104
+DOC-067,Sergio Mendoza Peña,Viernes,20:30,21:20,6HCS3,Historia Universal Contemporánea,D-107
+DOC-068,Gabriela Vargas Ruiz,Lunes,18:40,19:30,6EA2,Historia Universal Contemporánea,D-102
+DOC-068,Gabriela Vargas Ruiz,Lunes,19:40,20:30,6EA2,Historia Universal Contemporánea,D-102
+DOC-068,Gabriela Vargas Ruiz,Martes,15:00,15:50,4D,Historia de México II,B-204
+DOC-068,Gabriela Vargas Ruiz,Martes,15:50,16:40,4D,Historia de México II,B-204
+DOC-068,Gabriela Vargas Ruiz,Martes,18:40,19:30,3E,Historia de México I,B-105
+DOC-068,Gabriela Vargas Ruiz,Martes,19:40,20:30,6FM2,Historia Universal Contemporánea,D-110
+DOC-068,Gabriela Vargas Ruiz,Martes,20:30,21:20,6HCS4,Historia Universal Contemporánea,D-108
+DOC-068,Gabriela Vargas Ruiz,Miércoles,16:40,17:30,3E,Historia de México I,B-105
+DOC-068,Gabriela Vargas Ruiz,Miércoles,20:30,21:20,6EA2,Historia Universal Contemporánea,D-102
+DOC-068,Gabriela Vargas Ruiz,Jueves,15:00,15:50,4D,Historia de México II,B-204
+DOC-068,Gabriela Vargas Ruiz,Jueves,15:50,16:40,4D,Historia de México II,B-204
+DOC-068,Gabriela Vargas Ruiz,Jueves,16:40,17:30,3E,Historia de México I,B-105
+DOC-068,Gabriela Vargas Ruiz,Jueves,17:50,18:40,3E,Historia de México I,B-105
+DOC-068,Gabriela Vargas Ruiz,Jueves,20:30,21:20,6HCS4,Historia Universal Contemporánea,D-108
+DOC-068,Gabriela Vargas Ruiz,Viernes,15:50,16:40,3E,Historia de México I,B-105
+DOC-068,Gabriela Vargas Ruiz,Viernes,16:40,17:30,6FM2,Historia Universal Contemporánea,D-110
+DOC-068,Gabriela Vargas Ruiz,Viernes,17:50,18:40,6HCS4,Historia Universal Contemporánea,D-108
+DOC-068,Gabriela Vargas Ruiz,Viernes,20:30,21:20,6FM2,Historia Universal Contemporánea,D-110
+DOC-069,Pablo Ibáñez Flores,Lunes,19:40,20:30,6FM3,Historia Universal Contemporánea,D-111
+DOC-069,Pablo Ibáñez Flores,Lunes,20:30,21:20,6FM3,Historia Universal Contemporánea,D-111
+DOC-069,Pablo Ibáñez Flores,Martes,15:00,15:50,3F,Historia de México I,B-106
+DOC-069,Pablo Ibáñez Flores,Martes,15:50,16:40,3F,Historia de México I,B-106
+DOC-069,Pablo Ibáñez Flores,Martes,17:50,18:40,4E,Historia de México II,B-205
+DOC-069,Pablo Ibáñez Flores,Martes,18:40,19:30,4E,Historia de México II,B-205
+DOC-069,Pablo Ibáñez Flores,Miércoles,15:00,15:50,4E,Historia de México II,B-205
+DOC-069,Pablo Ibáñez Flores,Miércoles,17:50,18:40,6EA3,Historia Universal Contemporánea,D-103
+DOC-069,Pablo Ibáñez Flores,Miércoles,18:40,19:30,6EA3,Historia Universal Contemporánea,D-103
+DOC-069,Pablo Ibáñez Flores,Miércoles,19:40,20:30,3F,Historia de México I,B-106
+DOC-069,Pablo Ibáñez Flores,Miércoles,20:30,21:20,3F,Historia de México I,B-106
+DOC-069,Pablo Ibáñez Flores,Jueves,17:50,18:40,6QB1,Historia Universal Contemporánea,D-113
+DOC-069,Pablo Ibáñez Flores,Jueves,19:40,20:30,6EA3,Historia Universal Contemporánea,D-103
+DOC-069,Pablo Ibáñez Flores,Jueves,20:30,21:20,6QB1,Historia Universal Contemporánea,D-113
+DOC-069,Pablo Ibáñez Flores,Viernes,16:40,17:30,6QB1,Historia Universal Contemporánea,D-113
+DOC-069,Pablo Ibáñez Flores,Viernes,17:50,18:40,3F,Historia de México I,B-106
+DOC-069,Pablo Ibáñez Flores,Viernes,18:40,19:30,6FM3,Historia Universal Contemporánea,D-111
+DOC-069,Pablo Ibáñez Flores,Viernes,20:30,21:20,4E,Historia de México II,B-205
+DOC-070,Ximena Ortiz Herrera,Lunes,18:40,19:30,5EA1,Geografía,C-101
+DOC-070,Ximena Ortiz Herrera,Lunes,19:40,20:30,5EA1,Geografía,C-101
+DOC-070,Ximena Ortiz Herrera,Lunes,20:30,21:20,5QB1,Geografía,C-113
+DOC-070,Ximena Ortiz Herrera,Martes,18:40,19:30,6HCS3,Ecología y Medio Ambiente,D-107
+DOC-070,Ximena Ortiz Herrera,Martes,19:40,20:30,6HCS3,Ecología y Medio Ambiente,D-107
+DOC-070,Ximena Ortiz Herrera,Martes,20:30,21:20,6FM1,Ecología y Medio Ambiente,D-109
+DOC-070,Ximena Ortiz Herrera,Miércoles,15:00,15:50,5QB1,Geografía,C-113
+DOC-070,Ximena Ortiz Herrera,Miércoles,17:50,18:40,6FM1,Ecología y Medio Ambiente,D-109
+DOC-070,Ximena Ortiz Herrera,Miércoles,18:40,19:30,6FM1,Ecología y Medio Ambiente,D-109
+DOC-070,Ximena Ortiz Herrera,Miércoles,19:40,20:30,5FM3,Geografía,C-111
+DOC-070,Ximena Ortiz Herrera,Jueves,17:50,18:40,5EA1,Geografía,C-101
+DOC-070,Ximena Ortiz Herrera,Jueves,18:40,19:30,5FM3,Geografía,C-111
+DOC-070,Ximena Ortiz Herrera,Jueves,19:40,20:30,5FM3,Geografía,C-111
+DOC-070,Ximena Ortiz Herrera,Viernes,15:00,15:50,5EA1,Geografía,C-101
+DOC-070,Ximena Ortiz Herrera,Viernes,15:50,16:40,5QB1,Geografía,C-113
+DOC-070,Ximena Ortiz Herrera,Viernes,16:40,17:30,5QB1,Geografía,C-113
+DOC-070,Ximena Ortiz Herrera,Viernes,18:40,19:30,6HCS3,Ecología y Medio Ambiente,D-107
+DOC-070,Ximena Ortiz Herrera,Viernes,20:30,21:20,5FM3,Geografía,C-111
+DOC-071,Bruno Tapia Moreno,Lunes,19:40,20:30,6HCS4,Ecología y Medio Ambiente,D-108
+DOC-071,Bruno Tapia Moreno,Lunes,20:30,21:20,6HCS4,Ecología y Medio Ambiente,D-108
+DOC-071,Bruno Tapia Moreno,Martes,16:40,17:30,6FM2,Ecología y Medio Ambiente,D-110
+DOC-071,Bruno Tapia Moreno,Martes,18:40,19:30,5FM4,Geografía,C-112
+DOC-071,Bruno Tapia Moreno,Martes,19:40,20:30,5FM4,Geografía,C-112
+DOC-071,Bruno Tapia Moreno,Martes,20:30,21:20,5EA2,Geografía,C-102
+DOC-071,Bruno Tapia Moreno,Miércoles,15:50,16:40,5EA2,Geografía,C-102
+DOC-071,Bruno Tapia Moreno,Miércoles,16:40,17:30,5EA2,Geografía,C-102
+DOC-071,Bruno Tapia Moreno,Miércoles,18:40,19:30,5QB2,Geografía,C-114
+DOC-071,Bruno Tapia Moreno,Miércoles,19:40,20:30,5QB2,Geografía,C-114
+DOC-071,Bruno Tapia Moreno,Jueves,16:40,17:30,6FM2,Ecología y Medio Ambiente,D-110
+DOC-071,Bruno Tapia Moreno,Jueves,17:50,18:40,5QB2,Geografía,C-114
+DOC-071,Bruno Tapia Moreno,Jueves,19:40,20:30,6HCS4,Ecología y Medio Ambiente,D-108
+DOC-071,Bruno Tapia Moreno,Viernes,15:00,15:50,5FM4,Geografía,C-112
+DOC-071,Bruno Tapia Moreno,Viernes,15:50,16:40,5FM4,Geografía,C-112
+DOC-071,Bruno Tapia Moreno,Viernes,17:50,18:40,5QB2,Geografía,C-114
+DOC-071,Bruno Tapia Moreno,Viernes,18:40,19:30,6FM2,Ecología y Medio Ambiente,D-110
+DOC-071,Bruno Tapia Moreno,Viernes,19:40,20:30,5EA2,Geografía,C-102
+DOC-072,Jorge Montiel Mendoza,Lunes,19:40,20:30,5HCS1,Geografía,C-105
+DOC-072,Jorge Montiel Mendoza,Lunes,20:30,21:20,6QB1,Ecología y Medio Ambiente,D-113
+DOC-072,Jorge Montiel Mendoza,Martes,16:40,17:30,6FM3,Ecología y Medio Ambiente,D-111
+DOC-072,Jorge Montiel Mendoza,Martes,18:40,19:30,5EA3,Geografía,C-103
+DOC-072,Jorge Montiel Mendoza,Martes,19:40,20:30,5EA3,Geografía,C-103
+DOC-072,Jorge Montiel Mendoza,Miércoles,15:00,15:50,5QB3,Geografía,C-115
+DOC-072,Jorge Montiel Mendoza,Miércoles,15:50,16:40,5QB3,Geografía,C-115
+DOC-072,Jorge Montiel Mendoza,Miércoles,18:40,19:30,6QB1,Ecología y Medio Ambiente,D-113
+DOC-072,Jorge Montiel Mendoza,Miércoles,19:40,20:30,6QB1,Ecología y Medio Ambiente,D-113
+DOC-072,Jorge Montiel Mendoza,Miércoles,20:30,21:20,5HCS1,Geografía,C-105
+DOC-072,Jorge Montiel Mendoza,Jueves,16:40,17:30,6FM3,Ecología y Medio Ambiente,D-111
+DOC-072,Jorge Montiel Mendoza,Jueves,17:50,18:40,6FM3,Ecología y Medio Ambiente,D-111
+DOC-072,Jorge Montiel Mendoza,Jueves,19:40,20:30,5HCS1,Geografía,C-105
+DOC-072,Jorge Montiel Mendoza,Jueves,20:30,21:20,5HCS1,Geografía,C-105
+DOC-072,Jorge Montiel Mendoza,Viernes,15:00,15:50,5QB3,Geografía,C-115
+DOC-072,Jorge Montiel Mendoza,Viernes,17:50,18:40,5EA3,Geografía,C-103
+DOC-072,Jorge Montiel Mendoza,Viernes,18:40,19:30,5EA3,Geografía,C-103
+DOC-072,Jorge Montiel Mendoza,Viernes,20:30,21:20,5QB3,Geografía,C-115
+DOC-073,Teresa Ortiz Gutiérrez,Lunes,20:30,21:20,5EA4,Geografía,C-104
+DOC-073,Teresa Ortiz Gutiérrez,Martes,15:50,16:40,6QB2,Ecología y Medio Ambiente,D-114
+DOC-073,Teresa Ortiz Gutiérrez,Martes,16:40,17:30,6QB2,Ecología y Medio Ambiente,D-114
+DOC-073,Teresa Ortiz Gutiérrez,Martes,18:40,19:30,5QB4,Geografía,C-116
+DOC-073,Teresa Ortiz Gutiérrez,Martes,19:40,20:30,5QB4,Geografía,C-116
+DOC-073,Teresa Ortiz Gutiérrez,Martes,20:30,21:20,6FM4,Ecología y Medio Ambiente,D-112
+DOC-073,Teresa Ortiz Gutiérrez,Miércoles,16:40,17:30,5HCS2,Geografía,C-106
+DOC-073,Teresa Ortiz Gutiérrez,Miércoles,17:50,18:40,5EA4,Geografía,C-104
+DOC-073,Teresa Ortiz Gutiérrez,Miércoles,19:40,20:30,5QB4,Geografía,C-116
+DOC-073,Teresa Ortiz Gutiérrez,Miércoles,20:30,21:20,5QB4,Geografía,C-116
+DOC-073,Teresa Ortiz Gutiérrez,Jueves,16:40,17:30,6FM4,Ecología y Medio Ambiente,D-112
+DOC-073,Teresa Ortiz Gutiérrez,Jueves,17:50,18:40,5HCS2,Geografía,C-106
+DOC-073,Teresa Ortiz Gutiérrez,Jueves,18:40,19:30,5HCS2,Geografía,C-106
+DOC-073,Teresa Ortiz Gutiérrez,Jueves,20:30,21:20,6QB2,Ecología y Medio Ambiente,D-114
+DOC-073,Teresa Ortiz Gutiérrez,Viernes,15:00,15:50,5EA4,Geografía,C-104
+DOC-073,Teresa Ortiz Gutiérrez,Viernes,17:50,18:40,5HCS2,Geografía,C-106
+DOC-073,Teresa Ortiz Gutiérrez,Viernes,19:40,20:30,6FM4,Ecología y Medio Ambiente,D-112
+DOC-073,Teresa Ortiz Gutiérrez,Viernes,20:30,21:20,5EA4,Geografía,C-104
+DOC-074,Óscar Lara Chávez,Lunes,17:50,18:40,6QB3,Ecología y Medio Ambiente,D-115
+DOC-074,Óscar Lara Chávez,Lunes,18:40,19:30,6QB3,Ecología y Medio Ambiente,D-115
+DOC-074,Óscar Lara Chávez,Lunes,20:30,21:20,5HCS3,Geografía,C-107
+DOC-074,Óscar Lara Chávez,Martes,16:40,17:30,6EA1,Ecología y Medio Ambiente,D-101
+DOC-074,Óscar Lara Chávez,Martes,18:40,19:30,6QB3,Ecología y Medio Ambiente,D-115
+DOC-074,Óscar Lara Chávez,Martes,19:40,20:30,6HCS1,Ecología y Medio Ambiente,D-105
+DOC-074,Óscar Lara Chávez,Martes,20:30,21:20,5FM1,Geografía,C-109
+DOC-074,Óscar Lara Chávez,Miércoles,15:00,15:50,5HCS3,Geografía,C-107
+DOC-074,Óscar Lara Chávez,Miércoles,15:50,16:40,5HCS3,Geografía,C-107
+DOC-074,Óscar Lara Chávez,Miércoles,17:50,18:40,6HCS1,Ecología y Medio Ambiente,D-105
+DOC-074,Óscar Lara Chávez,Miércoles,18:40,19:30,5FM1,Geografía,C-109
+DOC-074,Óscar Lara Chávez,Jueves,15:00,15:50,6EA3,Ecología y Medio Ambiente,D-103
+DOC-074,Óscar Lara Chávez,Jueves,17:50,18:40,6HCS1,Ecología y Medio Ambiente,D-105
+DOC-074,Óscar Lara Chávez,Jueves,18:40,19:30,6EA1,Ecología y Medio Ambiente,D-101
+DOC-074,Óscar Lara Chávez,Jueves,19:40,20:30,6EA1,Ecología y Medio Ambiente,D-101
+DOC-074,Óscar Lara Chávez,Viernes,15:00,15:50,5FM1,Geografía,C-109
+DOC-074,Óscar Lara Chávez,Viernes,15:50,16:40,5FM1,Geografía,C-109
+DOC-074,Óscar Lara Chávez,Viernes,16:40,17:30,6EA3,Ecología y Medio Ambiente,D-103
+DOC-074,Óscar Lara Chávez,Viernes,17:50,18:40,6EA3,Ecología y Medio Ambiente,D-103
+DOC-074,Óscar Lara Chávez,Viernes,18:40,19:30,5HCS3,Geografía,C-107
+DOC-075,María Fernanda Pacheco Martínez,Lunes,17:50,18:40,6EA2,Ecología y Medio Ambiente,D-102
+DOC-075,María Fernanda Pacheco Martínez,Lunes,18:40,19:30,6EA4,Ecología y Medio Ambiente,D-104
+DOC-075,María Fernanda Pacheco Martínez,Lunes,19:40,20:30,6EA4,Ecología y Medio Ambiente,D-104
+DOC-075,María Fernanda Pacheco Martínez,Lunes,20:30,21:20,5FM2,Geografía,C-110
+DOC-075,María Fernanda Pacheco Martínez,Martes,16:40,17:30,6HCS2,Ecología y Medio Ambiente,D-106
+DOC-075,María Fernanda Pacheco Martínez,Martes,17:50,18:40,6HCS2,Ecología y Medio Ambiente,D-106
+DOC-075,María Fernanda Pacheco Martínez,Martes,18:40,19:30,5HCS4,Geografía,C-108
+DOC-075,María Fernanda Pacheco Martínez,Martes,19:40,20:30,5HCS4,Geografía,C-108
+DOC-075,María Fernanda Pacheco Martínez,Martes,20:30,21:20,6QB4,Ecología y Medio Ambiente,D-116
+DOC-075,María Fernanda Pacheco Martínez,Miércoles,17:50,18:40,6HCS2,Ecología y Medio Ambiente,D-106
+DOC-075,María Fernanda Pacheco Martínez,Miércoles,19:40,20:30,5FM2,Geografía,C-110
+DOC-075,María Fernanda Pacheco Martínez,Miércoles,20:30,21:20,5FM2,Geografía,C-110
+DOC-075,María Fernanda Pacheco Martínez,Jueves,17:50,18:40,6EA2,Ecología y Medio Ambiente,D-102
+DOC-075,María Fernanda Pacheco Martínez,Jueves,18:40,19:30,6QB4,Ecología y Medio Ambiente,D-116
+DOC-075,María Fernanda Pacheco Martínez,Jueves,19:40,20:30,6QB4,Ecología y Medio Ambiente,D-116
+DOC-075,María Fernanda Pacheco Martínez,Jueves,20:30,21:20,5HCS4,Geografía,C-108
+DOC-075,María Fernanda Pacheco Martínez,Viernes,16:40,17:30,6EA4,Ecología y Medio Ambiente,D-104
+DOC-075,María Fernanda Pacheco Martínez,Viernes,17:50,18:40,5FM2,Geografía,C-110
+DOC-075,María Fernanda Pacheco Martínez,Viernes,19:40,20:30,6EA2,Ecología y Medio Ambiente,D-102
+DOC-075,María Fernanda Pacheco Martínez,Viernes,20:30,21:20,5HCS4,Geografía,C-108
+DOC-076,Victoria Espinosa Maldonado,Lunes,15:00,15:50,5HCS2,Estructura Socioeconómica de México,C-106
+DOC-076,Victoria Espinosa Maldonado,Lunes,15:50,16:40,5HCS2,Estructura Socioeconómica de México,C-106
+DOC-076,Victoria Espinosa Maldonado,Lunes,16:40,17:30,5EA1,Economía I,C-101
+DOC-076,Victoria Espinosa Maldonado,Lunes,17:50,18:40,5EA1,Economía I,C-101
+DOC-076,Victoria Espinosa Maldonado,Lunes,18:40,19:30,5QB3,Estructura Socioeconómica de México,C-115
+DOC-076,Victoria Espinosa Maldonado,Lunes,19:40,20:30,5QB3,Estructura Socioeconómica de México,C-115
+DOC-076,Victoria Espinosa Maldonado,Martes,16:40,17:30,6EA2,Economía II,D-102
+DOC-076,Victoria Espinosa Maldonado,Martes,17:50,18:40,6EA2,Economía II,D-102
+DOC-076,Victoria Espinosa Maldonado,Martes,18:40,19:30,5FM1,Estructura Socioeconómica de México,C-109
+DOC-076,Victoria Espinosa Maldonado,Miércoles,15:00,15:50,5EA1,Economía I,C-101
+DOC-076,Victoria Espinosa Maldonado,Miércoles,15:50,16:40,5EA1,Economía I,C-101
+DOC-076,Victoria Espinosa Maldonado,Miércoles,17:50,18:40,5FM1,Estructura Socioeconómica de México,C-109
+DOC-076,Victoria Espinosa Maldonado,Miércoles,19:40,20:30,5HCS2,Estructura Socioeconómica de México,C-106
+DOC-076,Victoria Espinosa Maldonado,Miércoles,20:30,21:20,5HCS2,Estructura Socioeconómica de México,C-106
+DOC-076,Victoria Espinosa Maldonado,Jueves,16:40,17:30,6EA2,Economía II,D-102
+DOC-076,Victoria Espinosa Maldonado,Jueves,18:40,19:30,5FM1,Estructura Socioeconómica de México,C-109
+DOC-076,Victoria Espinosa Maldonado,Jueves,19:40,20:30,5QB3,Estructura Socioeconómica de México,C-115
+DOC-076,Victoria Espinosa Maldonado,Jueves,20:30,21:20,5QB3,Estructura Socioeconómica de México,C-115
+DOC-076,Victoria Espinosa Maldonado,Viernes,15:00,15:50,6EA2,Economía II,D-102
+DOC-076,Victoria Espinosa Maldonado,Viernes,17:50,18:40,6EA2,Economía II,D-102
+DOC-076,Victoria Espinosa Maldonado,Viernes,19:40,20:30,5FM1,Estructura Socioeconómica de México,C-109
+DOC-076,Victoria Espinosa Maldonado,Viernes,20:30,21:20,5EA1,Economía I,C-101
+DOC-077,Gabriel Luna Escobar,Lunes,15:00,15:50,5QB4,Estructura Socioeconómica de México,C-116
+DOC-077,Gabriel Luna Escobar,Lunes,15:50,16:40,5QB4,Estructura Socioeconómica de México,C-116
+DOC-077,Gabriel Luna Escobar,Lunes,17:50,18:40,6EA3,Economía II,D-103
+DOC-077,Gabriel Luna Escobar,Lunes,18:40,19:30,5HCS3,Estructura Socioeconómica de México,C-107
+DOC-077,Gabriel Luna Escobar,Lunes,19:40,20:30,5EA2,Economía I,C-102
+DOC-077,Gabriel Luna Escobar,Lunes,20:30,21:20,5EA2,Economía I,C-102
+DOC-077,Gabriel Luna Escobar,Martes,16:40,17:30,6EA3,Economía II,D-103
+DOC-077,Gabriel Luna Escobar,Martes,17:50,18:40,6EA3,Economía II,D-103
+DOC-077,Gabriel Luna Escobar,Martes,20:30,21:20,5QB4,Estructura Socioeconómica de México,C-116
+DOC-077,Gabriel Luna Escobar,Miércoles,15:00,15:50,5FM2,Estructura Socioeconómica de México,C-110
+DOC-077,Gabriel Luna Escobar,Miércoles,15:50,16:40,5FM2,Estructura Socioeconómica de México,C-110
+DOC-077,Gabriel Luna Escobar,Miércoles,18:40,19:30,5EA2,Economía I,C-102
+DOC-077,Gabriel Luna Escobar,Miércoles,19:40,20:30,5HCS3,Estructura Socioeconómica de México,C-107
+DOC-077,Gabriel Luna Escobar,Miércoles,20:30,21:20,5HCS3,Estructura Socioeconómica de México,C-107
+DOC-077,Gabriel Luna Escobar,Jueves,16:40,17:30,6EA3,Economía II,D-103
+DOC-077,Gabriel Luna Escobar,Jueves,17:50,18:40,5FM2,Estructura Socioeconómica de México,C-110
+DOC-077,Gabriel Luna Escobar,Jueves,18:40,19:30,5FM2,Estructura Socioeconómica de México,C-110
+DOC-077,Gabriel Luna Escobar,Jueves,20:30,21:20,5EA2,Economía I,C-102
+DOC-077,Gabriel Luna Escobar,Viernes,15:50,16:40,5HCS3,Estructura Socioeconómica de México,C-107
+DOC-077,Gabriel Luna Escobar,Viernes,17:50,18:40,5EA2,Economía I,C-102
+DOC-077,Gabriel Luna Escobar,Viernes,18:40,19:30,6EA3,Economía II,D-103
+DOC-077,Gabriel Luna Escobar,Viernes,19:40,20:30,5QB4,Estructura Socioeconómica de México,C-116
+DOC-078,Citlali Galván Flores,Lunes,17:50,18:40,5EA3,Economía I,C-103
+DOC-078,Citlali Galván Flores,Lunes,20:30,21:20,5HCS4,Estructura Socioeconómica de México,C-108
+DOC-078,Citlali Galván Flores,Martes,16:40,17:30,6EA4,Economía II,D-104
+DOC-078,Citlali Galván Flores,Martes,18:40,19:30,5FM3,Estructura Socioeconómica de México,C-111
+DOC-078,Citlali Galván Flores,Martes,19:40,20:30,5FM3,Estructura Socioeconómica de México,C-111
+DOC-078,Citlali Galván Flores,Martes,20:30,21:20,5EA3,Economía I,C-103
+DOC-078,Citlali Galván Flores,Miércoles,16:40,17:30,5HCS4,Estructura Socioeconómica de México,C-108
+DOC-078,Citlali Galván Flores,Miércoles,17:50,18:40,5HCS4,Estructura Socioeconómica de México,C-108
+DOC-078,Citlali Galván Flores,Miércoles,18:40,19:30,6EA4,Economía II,D-104
+DOC-078,Citlali Galván Flores,Miércoles,19:40,20:30,6EA4,Economía II,D-104
+DOC-078,Citlali Galván Flores,Miércoles,20:30,21:20,5EA3,Economía I,C-103
+DOC-078,Citlali Galván Flores,Jueves,18:40,19:30,6EA4,Economía II,D-104
+DOC-078,Citlali Galván Flores,Jueves,19:40,20:30,6EA4,Economía II,D-104
+DOC-078,Citlali Galván Flores,Jueves,20:30,21:20,5FM3,Estructura Socioeconómica de México,C-111
+DOC-078,Citlali Galván Flores,Viernes,15:50,16:40,5EA3,Economía I,C-103
+DOC-078,Citlali Galván Flores,Viernes,17:50,18:40,5FM3,Estructura Socioeconómica de México,C-111
+DOC-078,Citlali Galván Flores,Viernes,18:40,19:30,5HCS4,Estructura Socioeconómica de México,C-108
+DOC-078,Citlali Galván Flores,Viernes,19:40,20:30,5EA3,Economía I,C-103
+DOC-079,Emanuel Cervantes Escobar,Lunes,15:50,16:40,5EA1,Estructura Socioeconómica de México,C-101
+DOC-079,Emanuel Cervantes Escobar,Lunes,16:40,17:30,5EA4,Economía I,C-104
+DOC-079,Emanuel Cervantes Escobar,Lunes,17:50,18:40,5EA4,Economía I,C-104
+DOC-079,Emanuel Cervantes Escobar,Lunes,20:30,21:20,5EA3,Estructura Socioeconómica de México,C-103
+DOC-079,Emanuel Cervantes Escobar,Martes,18:40,19:30,5QB1,Estructura Socioeconómica de México,C-113
+DOC-079,Emanuel Cervantes Escobar,Martes,19:40,20:30,5EA4,Economía I,C-104
+DOC-079,Emanuel Cervantes Escobar,Martes,20:30,21:20,5FM4,Estructura Socioeconómica de México,C-112
+DOC-079,Emanuel Cervantes Escobar,Miércoles,15:00,15:50,5FM4,Estructura Socioeconómica de México,C-112
+DOC-079,Emanuel Cervantes Escobar,Miércoles,15:50,16:40,5QB1,Estructura Socioeconómica de México,C-113
+DOC-079,Emanuel Cervantes Escobar,Miércoles,16:40,17:30,5QB1,Estructura Socioeconómica de México,C-113
+DOC-079,Emanuel Cervantes Escobar,Miércoles,18:40,19:30,5EA3,Estructura Socioeconómica de México,C-103
+DOC-079,Emanuel Cervantes Escobar,Miércoles,19:40,20:30,5EA3,Estructura Socioeconómica de México,C-103
+DOC-079,Emanuel Cervantes Escobar,Miércoles,20:30,21:20,5EA4,Economía I,C-104
+DOC-079,Emanuel Cervantes Escobar,Jueves,17:50,18:40,5EA3,Estructura Socioeconómica de México,C-103
+DOC-079,Emanuel Cervantes Escobar,Jueves,18:40,19:30,5EA1,Estructura Socioeconómica de México,C-101
+DOC-079,Emanuel Cervantes Escobar,Jueves,19:40,20:30,5FM4,Estructura Socioeconómica de México,C-112
+DOC-079,Emanuel Cervantes Escobar,Jueves,20:30,21:20,5FM4,Estructura Socioeconómica de México,C-112
+DOC-079,Emanuel Cervantes Escobar,Viernes,15:50,16:40,5EA1,Estructura Socioeconómica de México,C-101
+DOC-079,Emanuel Cervantes Escobar,Viernes,16:40,17:30,5EA1,Estructura Socioeconómica de México,C-101
+DOC-079,Emanuel Cervantes Escobar,Viernes,18:40,19:30,5EA4,Economía I,C-104
+DOC-079,Emanuel Cervantes Escobar,Viernes,19:40,20:30,5QB1,Estructura Socioeconómica de México,C-113
+DOC-080,Carolina Galván Castillo,Lunes,16:40,17:30,5QB2,Estructura Socioeconómica de México,C-114
+DOC-080,Carolina Galván Castillo,Lunes,17:50,18:40,5HCS1,Estructura Socioeconómica de México,C-105
+DOC-080,Carolina Galván Castillo,Lunes,18:40,19:30,5HCS1,Estructura Socioeconómica de México,C-105
+DOC-080,Carolina Galván Castillo,Lunes,19:40,20:30,6EA1,Economía II,D-101
+DOC-080,Carolina Galván Castillo,Lunes,20:30,21:20,6EA1,Economía II,D-101
+DOC-080,Carolina Galván Castillo,Martes,17:50,18:40,6EA1,Economía II,D-101
+DOC-080,Carolina Galván Castillo,Martes,18:40,19:30,5QB2,Estructura Socioeconómica de México,C-114
+DOC-080,Carolina Galván Castillo,Martes,19:40,20:30,5EA2,Estructura Socioeconómica de México,C-102
+DOC-080,Carolina Galván Castillo,Miércoles,15:00,15:50,5EA4,Estructura Socioeconómica de México,C-104
+DOC-080,Carolina Galván Castillo,Miércoles,17:50,18:40,5HCS1,Estructura Socioeconómica de México,C-105
+DOC-080,Carolina Galván Castillo,Miércoles,18:40,19:30,5HCS1,Estructura Socioeconómica de México,C-105
+DOC-080,Carolina Galván Castillo,Miércoles,19:40,20:30,5EA2,Estructura Socioeconómica de México,C-102
+DOC-080,Carolina Galván Castillo,Miércoles,20:30,21:20,5EA2,Estructura Socioeconómica de México,C-102
+DOC-080,Carolina Galván Castillo,Jueves,15:50,16:40,6EA1,Economía II,D-101
+DOC-080,Carolina Galván Castillo,Jueves,16:40,17:30,6EA1,Economía II,D-101
+DOC-080,Carolina Galván Castillo,Jueves,18:40,19:30,5EA4,Estructura Socioeconómica de México,C-104
+DOC-080,Carolina Galván Castillo,Viernes,15:00,15:50,5QB2,Estructura Socioeconómica de México,C-114
+DOC-080,Carolina Galván Castillo,Viernes,15:50,16:40,5EA4,Estructura Socioeconómica de México,C-104
+DOC-080,Carolina Galván Castillo,Viernes,16:40,17:30,5EA4,Estructura Socioeconómica de México,C-104
+DOC-080,Carolina Galván Castillo,Viernes,19:40,20:30,5QB2,Estructura Socioeconómica de México,C-114
+DOC-080,Carolina Galván Castillo,Viernes,20:30,21:20,5EA2,Estructura Socioeconómica de México,C-102
+DOC-081,Hugo Salazar Escobar,Lunes,15:00,15:50,5EA1,Administración I,C-101
+DOC-081,Hugo Salazar Escobar,Lunes,17:50,18:40,6EA1,Administración II,D-101
+DOC-081,Hugo Salazar Escobar,Lunes,18:40,19:30,6EA1,Administración II,D-101
+DOC-081,Hugo Salazar Escobar,Martes,15:00,15:50,6EA1,Contabilidad II,D-101
+DOC-081,Hugo Salazar Escobar,Martes,15:50,16:40,6EA1,Contabilidad II,D-101
+DOC-081,Hugo Salazar Escobar,Martes,18:40,19:30,5EA1,Contabilidad I,C-101
+DOC-081,Hugo Salazar Escobar,Martes,19:40,20:30,5EA1,Contabilidad I,C-101
+DOC-081,Hugo Salazar Escobar,Martes,20:30,21:20,5EA1,Administración I,C-101
+DOC-081,Hugo Salazar Escobar,Miércoles,16:40,17:30,5EA1,Contabilidad I,C-101
+DOC-081,Hugo Salazar Escobar,Miércoles,17:50,18:40,6EA1,Administración II,D-101
+DOC-081,Hugo Salazar Escobar,Miércoles,18:40,19:30,6EA1,Administración II,D-101
+DOC-081,Hugo Salazar Escobar,Miércoles,19:40,20:30,5EA1,Administración I,C-101
+DOC-081,Hugo Salazar Escobar,Miércoles,20:30,21:20,5EA1,Administración I,C-101
+DOC-081,Hugo Salazar Escobar,Jueves,17:50,18:40,6EA1,Contabilidad II,D-101
+DOC-081,Hugo Salazar Escobar,Jueves,19:40,20:30,5EA1,Contabilidad I,C-101
+DOC-081,Hugo Salazar Escobar,Jueves,20:30,21:20,5EA1,Contabilidad I,C-101
+DOC-081,Hugo Salazar Escobar,Viernes,15:00,15:50,6EA1,Contabilidad II,D-101
+DOC-081,Hugo Salazar Escobar,Viernes,17:50,18:40,5EA1,Administración I,C-101
+DOC-081,Hugo Salazar Escobar,Viernes,18:40,19:30,6EA1,Administración II,D-101
+DOC-081,Hugo Salazar Escobar,Viernes,20:30,21:20,6EA1,Contabilidad II,D-101
+DOC-082,Rocío Navarro Vargas,Lunes,16:40,17:30,5EA2,Contabilidad I,C-102
+DOC-082,Rocío Navarro Vargas,Lunes,17:50,18:40,5EA2,Contabilidad I,C-102
+DOC-082,Rocío Navarro Vargas,Lunes,18:40,19:30,5EA2,Administración I,C-102
+DOC-082,Rocío Navarro Vargas,Lunes,20:30,21:20,6EA2,Contabilidad II,D-102
+DOC-082,Rocío Navarro Vargas,Martes,15:00,15:50,6EA2,Contabilidad II,D-102
+DOC-082,Rocío Navarro Vargas,Martes,15:50,16:40,6EA2,Contabilidad II,D-102
+DOC-082,Rocío Navarro Vargas,Martes,18:40,19:30,6EA2,Administración II,D-102
+DOC-082,Rocío Navarro Vargas,Martes,19:40,20:30,6EA2,Administración II,D-102
+DOC-082,Rocío Navarro Vargas,Miércoles,15:00,15:50,5EA2,Administración I,C-102
+DOC-082,Rocío Navarro Vargas,Miércoles,17:50,18:40,5EA2,Contabilidad I,C-102
+DOC-082,Rocío Navarro Vargas,Miércoles,19:40,20:30,6EA2,Contabilidad II,D-102
+DOC-082,Rocío Navarro Vargas,Jueves,15:00,15:50,6EA2,Administración II,D-102
+DOC-082,Rocío Navarro Vargas,Jueves,15:50,16:40,6EA2,Administración II,D-102
+DOC-082,Rocío Navarro Vargas,Jueves,17:50,18:40,5EA2,Administración I,C-102
+DOC-082,Rocío Navarro Vargas,Jueves,18:40,19:30,5EA2,Administración I,C-102
+DOC-082,Rocío Navarro Vargas,Viernes,15:00,15:50,5EA2,Contabilidad I,C-102
+DOC-082,Rocío Navarro Vargas,Viernes,15:50,16:40,5EA2,Contabilidad I,C-102
+DOC-082,Rocío Navarro Vargas,Viernes,16:40,17:30,5EA2,Administración I,C-102
+DOC-082,Rocío Navarro Vargas,Viernes,18:40,19:30,6EA2,Contabilidad II,D-102
+DOC-082,Rocío Navarro Vargas,Viernes,20:30,21:20,6EA2,Administración II,D-102
+DOC-083,Óscar Gutiérrez Barradas,Lunes,15:50,16:40,5EA3,Administración I,C-103
+DOC-083,Óscar Gutiérrez Barradas,Lunes,16:40,17:30,5EA3,Administración I,C-103
+DOC-083,Óscar Gutiérrez Barradas,Lunes,18:40,19:30,5EA3,Contabilidad I,C-103
+DOC-083,Óscar Gutiérrez Barradas,Lunes,19:40,20:30,5EA3,Contabilidad I,C-103
+DOC-083,Óscar Gutiérrez Barradas,Lunes,20:30,21:20,6EA3,Administración II,D-103
+DOC-083,Óscar Gutiérrez Barradas,Martes,18:40,19:30,6EA3,Contabilidad II,D-103
+DOC-083,Óscar Gutiérrez Barradas,Martes,19:40,20:30,6EA3,Contabilidad II,D-103
+DOC-083,Óscar Gutiérrez Barradas,Martes,20:30,21:20,6EA3,Administración II,D-103
+DOC-083,Óscar Gutiérrez Barradas,Miércoles,15:00,15:50,5EA3,Administración I,C-103
+DOC-083,Óscar Gutiérrez Barradas,Miércoles,17:50,18:40,5EA3,Contabilidad I,C-103
+DOC-083,Óscar Gutiérrez Barradas,Miércoles,19:40,20:30,6EA3,Contabilidad II,D-103
+DOC-083,Óscar Gutiérrez Barradas,Miércoles,20:30,21:20,6EA3,Contabilidad II,D-103
+DOC-083,Óscar Gutiérrez Barradas,Jueves,15:50,16:40,6EA3,Administración II,D-103
+DOC-083,Óscar Gutiérrez Barradas,Jueves,18:40,19:30,5EA3,Administración I,C-103
+DOC-083,Óscar Gutiérrez Barradas,Jueves,19:40,20:30,5EA3,Administración I,C-103
+DOC-083,Óscar Gutiérrez Barradas,Jueves,20:30,21:20,6EA3,Contabilidad II,D-103
+DOC-083,Óscar Gutiérrez Barradas,Viernes,15:50,16:40,6EA3,Administración II,D-103
+DOC-083,Óscar Gutiérrez Barradas,Viernes,16:40,17:30,5EA3,Contabilidad I,C-103
+DOC-083,Óscar Gutiérrez Barradas,Viernes,19:40,20:30,6EA3,Administración II,D-103
+DOC-083,Óscar Gutiérrez Barradas,Viernes,20:30,21:20,5EA3,Contabilidad I,C-103
+DOC-084,Yaretzi Ibarra Rangel,Lunes,15:00,15:50,5EA4,Administración I,C-104
+DOC-084,Yaretzi Ibarra Rangel,Lunes,15:50,16:40,5EA4,Administración I,C-104
+DOC-084,Yaretzi Ibarra Rangel,Lunes,18:40,19:30,5EA4,Contabilidad I,C-104
+DOC-084,Yaretzi Ibarra Rangel,Lunes,19:40,20:30,5EA4,Contabilidad I,C-104
+DOC-084,Yaretzi Ibarra Rangel,Martes,17:50,18:40,6EA4,Administración II,D-104
+DOC-084,Yaretzi Ibarra Rangel,Martes,18:40,19:30,5EA4,Contabilidad I,C-104
+DOC-084,Yaretzi Ibarra Rangel,Martes,19:40,20:30,6EA4,Contabilidad II,D-104
+DOC-084,Yaretzi Ibarra Rangel,Martes,20:30,21:20,6EA4,Contabilidad II,D-104
+DOC-084,Yaretzi Ibarra Rangel,Miércoles,17:50,18:40,6EA4,Contabilidad II,D-104
+DOC-084,Yaretzi Ibarra Rangel,Miércoles,18:40,19:30,5EA4,Administración I,C-104
+DOC-084,Yaretzi Ibarra Rangel,Miércoles,19:40,20:30,5EA4,Administración I,C-104
+DOC-084,Yaretzi Ibarra Rangel,Miércoles,20:30,21:20,6EA4,Administración II,D-104
+DOC-084,Yaretzi Ibarra Rangel,Jueves,16:40,17:30,6EA4,Administración II,D-104
+DOC-084,Yaretzi Ibarra Rangel,Jueves,17:50,18:40,6EA4,Administración II,D-104
+DOC-084,Yaretzi Ibarra Rangel,Jueves,19:40,20:30,5EA4,Administración I,C-104
+DOC-084,Yaretzi Ibarra Rangel,Jueves,20:30,21:20,5EA4,Contabilidad I,C-104
+DOC-084,Yaretzi Ibarra Rangel,Viernes,15:00,15:50,6EA4,Contabilidad II,D-104
+DOC-084,Yaretzi Ibarra Rangel,Viernes,17:50,18:40,5EA4,Contabilidad I,C-104
+DOC-084,Yaretzi Ibarra Rangel,Viernes,18:40,19:30,6EA4,Administración II,D-104
+DOC-084,Yaretzi Ibarra Rangel,Viernes,20:30,21:20,6EA4,Contabilidad II,D-104
+DOC-085,Ximena Álvarez Ruiz,Lunes,15:00,15:50,5EA3,Ciencias de la Comunicación I,C-103
+DOC-085,Ximena Álvarez Ruiz,Lunes,18:40,19:30,6EA3,Ciencias de la Comunicación II,D-103
+DOC-085,Ximena Álvarez Ruiz,Lunes,19:40,20:30,6EA3,Ciencias de la Comunicación II,D-103
+DOC-085,Ximena Álvarez Ruiz,Lunes,20:30,21:20,5EA1,Ciencias de la Comunicación I,C-101
+DOC-085,Ximena Álvarez Ruiz,Martes,15:00,15:50,6EA3,Ciencias de la Comunicación II,D-103
+DOC-085,Ximena Álvarez Ruiz,Martes,15:50,16:40,6EA3,Ciencias de la Comunicación II,D-103
+DOC-085,Ximena Álvarez Ruiz,Martes,18:40,19:30,6EA1,Ciencias de la Comunicación II,D-101
+DOC-085,Ximena Álvarez Ruiz,Martes,19:40,20:30,6EA1,Ciencias de la Comunicación II,D-101
+DOC-085,Ximena Álvarez Ruiz,Miércoles,15:50,16:40,5EA3,Ciencias de la Comunicación I,C-103
+DOC-085,Ximena Álvarez Ruiz,Miércoles,16:40,17:30,5EA3,Ciencias de la Comunicación I,C-103
+DOC-085,Ximena Álvarez Ruiz,Miércoles,17:50,18:40,5EA1,Ciencias de la Comunicación I,C-101
+DOC-085,Ximena Álvarez Ruiz,Miércoles,18:40,19:30,5EA1,Ciencias de la Comunicación I,C-101
+DOC-085,Ximena Álvarez Ruiz,Jueves,15:00,15:50,6EA1,Ciencias de la Comunicación II,D-101
+DOC-085,Ximena Álvarez Ruiz,Jueves,18:40,19:30,6EA3,Ciencias de la Comunicación II,D-103
+DOC-085,Ximena Álvarez Ruiz,Jueves,20:30,21:20,5EA3,Ciencias de la Comunicación I,C-103
+DOC-085,Ximena Álvarez Ruiz,Viernes,15:00,15:50,5EA3,Ciencias de la Comunicación I,C-103
+DOC-085,Ximena Álvarez Ruiz,Viernes,15:50,16:40,6EA1,Ciencias de la Comunicación II,D-101
+DOC-085,Ximena Álvarez Ruiz,Viernes,16:40,17:30,6EA1,Ciencias de la Comunicación II,D-101
+DOC-085,Ximena Álvarez Ruiz,Viernes,18:40,19:30,5EA1,Ciencias de la Comunicación I,C-101
+DOC-085,Ximena Álvarez Ruiz,Viernes,19:40,20:30,5EA1,Ciencias de la Comunicación I,C-101
+DOC-086,Manuel Rivera Ibarra,Lunes,15:00,15:50,5EA2,Ciencias de la Comunicación I,C-102
+DOC-086,Manuel Rivera Ibarra,Lunes,15:50,16:40,5EA2,Ciencias de la Comunicación I,C-102
+DOC-086,Manuel Rivera Ibarra,Lunes,17:50,18:40,6EA4,Ciencias de la Comunicación II,D-104
+DOC-086,Manuel Rivera Ibarra,Martes,15:00,15:50,6EA4,Ciencias de la Comunicación II,D-104
+DOC-086,Manuel Rivera Ibarra,Martes,15:50,16:40,6EA4,Ciencias de la Comunicación II,D-104
+DOC-086,Manuel Rivera Ibarra,Martes,18:40,19:30,5EA2,Ciencias de la Comunicación I,C-102
+DOC-086,Manuel Rivera Ibarra,Martes,20:30,21:20,5EA4,Ciencias de la Comunicación I,C-104
+DOC-086,Manuel Rivera Ibarra,Miércoles,15:50,16:40,5EA4,Ciencias de la Comunicación I,C-104
+DOC-086,Manuel Rivera Ibarra,Miércoles,16:40,17:30,5EA4,Ciencias de la Comunicación I,C-104
+DOC-086,Manuel Rivera Ibarra,Miércoles,17:50,18:40,6EA2,Ciencias de la Comunicación II,D-102
+DOC-086,Manuel Rivera Ibarra,Miércoles,18:40,19:30,6EA2,Ciencias de la Comunicación II,D-102
+DOC-086,Manuel Rivera Ibarra,Jueves,15:00,15:50,6EA4,Ciencias de la Comunicación II,D-104
+DOC-086,Manuel Rivera Ibarra,Jueves,15:50,16:40,6EA4,Ciencias de la Comunicación II,D-104
+DOC-086,Manuel Rivera Ibarra,Jueves,17:50,18:40,5EA4,Ciencias de la Comunicación I,C-104
+DOC-086,Manuel Rivera Ibarra,Jueves,19:40,20:30,5EA2,Ciencias de la Comunicación I,C-102
+DOC-086,Manuel Rivera Ibarra,Jueves,20:30,21:20,6EA2,Ciencias de la Comunicación II,D-102
+DOC-086,Manuel Rivera Ibarra,Viernes,15:50,16:40,6EA2,Ciencias de la Comunicación II,D-102
+DOC-086,Manuel Rivera Ibarra,Viernes,16:40,17:30,6EA2,Ciencias de la Comunicación II,D-102
+DOC-086,Manuel Rivera Ibarra,Viernes,18:40,19:30,5EA2,Ciencias de la Comunicación I,C-102
+DOC-086,Manuel Rivera Ibarra,Viernes,19:40,20:30,5EA4,Ciencias de la Comunicación I,C-104
+DOC-087,Guadalupe Pérez Escobar,Lunes,15:00,15:50,5HCS1,Derecho I,C-105
+DOC-087,Guadalupe Pérez Escobar,Lunes,15:50,16:40,5HCS1,Derecho I,C-105
+DOC-087,Guadalupe Pérez Escobar,Lunes,19:40,20:30,5HCS3,Derecho I,C-107
+DOC-087,Guadalupe Pérez Escobar,Lunes,20:30,21:20,6HCS3,Derecho II,D-107
+DOC-087,Guadalupe Pérez Escobar,Martes,16:40,17:30,6HCS1,Derecho II,D-105
+DOC-087,Guadalupe Pérez Escobar,Martes,17:50,18:40,6HCS1,Derecho II,D-105
+DOC-087,Guadalupe Pérez Escobar,Martes,20:30,21:20,5HCS3,Derecho I,C-107
+DOC-087,Guadalupe Pérez Escobar,Miércoles,15:00,15:50,5HCS1,Derecho I,C-105
+DOC-087,Guadalupe Pérez Escobar,Miércoles,17:50,18:40,5HCS3,Derecho I,C-107
+DOC-087,Guadalupe Pérez Escobar,Miércoles,18:40,19:30,5HCS3,Derecho I,C-107
+DOC-087,Guadalupe Pérez Escobar,Miércoles,19:40,20:30,6HCS3,Derecho II,D-107
+DOC-087,Guadalupe Pérez Escobar,Miércoles,20:30,21:20,6HCS3,Derecho II,D-107
+DOC-087,Guadalupe Pérez Escobar,Jueves,16:40,17:30,6HCS3,Derecho II,D-107
+DOC-087,Guadalupe Pérez Escobar,Jueves,17:50,18:40,6HCS3,Derecho II,D-107
+DOC-087,Guadalupe Pérez Escobar,Jueves,18:40,19:30,6HCS1,Derecho II,D-105
+DOC-087,Guadalupe Pérez Escobar,Viernes,15:00,15:50,6HCS1,Derecho II,D-105
+DOC-087,Guadalupe Pérez Escobar,Viernes,15:50,16:40,5HCS1,Derecho I,C-105
+DOC-087,Guadalupe Pérez Escobar,Viernes,16:40,17:30,5HCS3,Derecho I,C-107
+DOC-087,Guadalupe Pérez Escobar,Viernes,18:40,19:30,5HCS1,Derecho I,C-105
+DOC-087,Guadalupe Pérez Escobar,Viernes,20:30,21:20,6HCS1,Derecho II,D-105
+DOC-088,Hugo Bautista Peña,Lunes,16:40,17:30,5HCS2,Derecho I,C-106
+DOC-088,Hugo Bautista Peña,Lunes,17:50,18:40,5HCS2,Derecho I,C-106
+DOC-088,Hugo Bautista Peña,Lunes,18:40,19:30,6HCS2,Derecho II,D-106
+DOC-088,Hugo Bautista Peña,Lunes,19:40,20:30,6HCS2,Derecho II,D-106
+DOC-088,Hugo Bautista Peña,Martes,15:00,15:50,6HCS4,Derecho II,D-108
+DOC-088,Hugo Bautista Peña,Martes,15:50,16:40,6HCS4,Derecho II,D-108
+DOC-088,Hugo Bautista Peña,Martes,19:40,20:30,5HCS2,Derecho I,C-106
+DOC-088,Hugo Bautista Peña,Martes,20:30,21:20,5HCS2,Derecho I,C-106
+DOC-088,Hugo Bautista Peña,Miércoles,15:00,15:50,5HCS4,Derecho I,C-108
+DOC-088,Hugo Bautista Peña,Miércoles,15:50,16:40,5HCS4,Derecho I,C-108
+DOC-088,Hugo Bautista Peña,Miércoles,19:40,20:30,6HCS4,Derecho II,D-108
+DOC-088,Hugo Bautista Peña,Miércoles,20:30,21:20,6HCS4,Derecho II,D-108
+DOC-088,Hugo Bautista Peña,Jueves,17:50,18:40,5HCS4,Derecho I,C-108
+DOC-088,Hugo Bautista Peña,Jueves,18:40,19:30,5HCS4,Derecho I,C-108
+DOC-088,Hugo Bautista Peña,Jueves,19:40,20:30,6HCS2,Derecho II,D-106
+DOC-088,Hugo Bautista Peña,Jueves,20:30,21:20,6HCS2,Derecho II,D-106
+DOC-088,Hugo Bautista Peña,Viernes,15:50,16:40,6HCS2,Derecho II,D-106
+DOC-088,Hugo Bautista Peña,Viernes,17:50,18:40,5HCS4,Derecho I,C-108
+DOC-088,Hugo Bautista Peña,Viernes,18:40,19:30,5HCS2,Derecho I,C-106
+DOC-088,Hugo Bautista Peña,Viernes,19:40,20:30,6HCS4,Derecho II,D-108
+DOC-089,Leonardo Rojas Ibáñez,Lunes,16:40,17:30,5HCS3,Historia del Arte I,C-107
+DOC-089,Leonardo Rojas Ibáñez,Lunes,17:50,18:40,5HCS3,Historia del Arte I,C-107
+DOC-089,Leonardo Rojas Ibáñez,Lunes,19:40,20:30,6HCS3,Historia del Arte II,D-107
+DOC-089,Leonardo Rojas Ibáñez,Lunes,20:30,21:20,5HCS1,Historia del Arte I,C-105
+DOC-089,Leonardo Rojas Ibáñez,Martes,15:00,15:50,6HCS1,Historia del Arte II,D-105
+DOC-089,Leonardo Rojas Ibáñez,Martes,15:50,16:40,6HCS1,Historia del Arte II,D-105
+DOC-089,Leonardo Rojas Ibáñez,Martes,20:30,21:20,6HCS3,Historia del Arte II,D-107
+DOC-089,Leonardo Rojas Ibáñez,Miércoles,15:50,16:40,5HCS1,Historia del Arte I,C-105
+DOC-089,Leonardo Rojas Ibáñez,Miércoles,16:40,17:30,5HCS1,Historia del Arte I,C-105
+DOC-089,Leonardo Rojas Ibáñez,Miércoles,18:40,19:30,6HCS3,Historia del Arte II,D-107
+DOC-089,Leonardo Rojas Ibáñez,Miércoles,19:40,20:30,6HCS1,Historia del Arte II,D-105
+DOC-089,Leonardo Rojas Ibáñez,Jueves,15:00,15:50,6HCS3,Historia del Arte II,D-107
+DOC-089,Leonardo Rojas Ibáñez,Jueves,17:50,18:40,5HCS1,Historia del Arte I,C-105
+DOC-089,Leonardo Rojas Ibáñez,Jueves,18:40,19:30,5HCS3,Historia del Arte I,C-107
+DOC-089,Leonardo Rojas Ibáñez,Jueves,19:40,20:30,5HCS3,Historia del Arte I,C-107
+DOC-089,Leonardo Rojas Ibáñez,Viernes,15:00,15:50,6HCS3,Historia del Arte II,D-107
+DOC-089,Leonardo Rojas Ibáñez,Viernes,15:50,16:40,6HCS1,Historia del Arte II,D-105
+DOC-089,Leonardo Rojas Ibáñez,Viernes,16:40,17:30,6HCS1,Historia del Arte II,D-105
+DOC-089,Leonardo Rojas Ibáñez,Viernes,17:50,18:40,5HCS1,Historia del Arte I,C-105
+DOC-089,Leonardo Rojas Ibáñez,Viernes,19:40,20:30,5HCS3,Historia del Arte I,C-107
+DOC-090,Guadalupe Moreno Galván,Lunes,15:00,15:50,5HCS4,Historia del Arte I,C-108
+DOC-090,Guadalupe Moreno Galván,Lunes,15:50,16:40,5HCS4,Historia del Arte I,C-108
+DOC-090,Guadalupe Moreno Galván,Lunes,17:50,18:40,6HCS4,Historia del Arte II,D-108
+DOC-090,Guadalupe Moreno Galván,Lunes,18:40,19:30,6HCS4,Historia del Arte II,D-108
+DOC-090,Guadalupe Moreno Galván,Martes,15:00,15:50,6HCS2,Historia del Arte II,D-106
+DOC-090,Guadalupe Moreno Galván,Martes,15:50,16:40,6HCS2,Historia del Arte II,D-106
+DOC-090,Guadalupe Moreno Galván,Martes,18:40,19:30,6HCS4,Historia del Arte II,D-108
+DOC-090,Guadalupe Moreno Galván,Martes,19:40,20:30,6HCS4,Historia del Arte II,D-108
+DOC-090,Guadalupe Moreno Galván,Miércoles,15:00,15:50,5HCS2,Historia del Arte I,C-106
+DOC-090,Guadalupe Moreno Galván,Miércoles,15:50,16:40,5HCS2,Historia del Arte I,C-106
+DOC-090,Guadalupe Moreno Galván,Miércoles,18:40,19:30,5HCS4,Historia del Arte I,C-108
+DOC-090,Guadalupe Moreno Galván,Miércoles,19:40,20:30,5HCS4,Historia del Arte I,C-108
+DOC-090,Guadalupe Moreno Galván,Jueves,17:50,18:40,6HCS2,Historia del Arte II,D-106
+DOC-090,Guadalupe Moreno Galván,Jueves,18:40,19:30,6HCS4,Historia del Arte II,D-108
+DOC-090,Guadalupe Moreno Galván,Jueves,19:40,20:30,5HCS4,Historia del Arte I,C-108
+DOC-090,Guadalupe Moreno Galván,Jueves,20:30,21:20,5HCS2,Historia del Arte I,C-106
+DOC-090,Guadalupe Moreno Galván,Viernes,15:50,16:40,5HCS2,Historia del Arte I,C-106
+DOC-090,Guadalupe Moreno Galván,Viernes,16:40,17:30,5HCS2,Historia del Arte I,C-106
+DOC-090,Guadalupe Moreno Galván,Viernes,17:50,18:40,6HCS2,Historia del Arte II,D-106
+DOC-090,Guadalupe Moreno Galván,Viernes,19:40,20:30,6HCS2,Historia del Arte II,D-106
+DOC-091,Bruno Zepeda Ortiz,Lunes,15:00,15:50,5FM3,Dibujo I,C-111
+DOC-091,Bruno Zepeda Ortiz,Lunes,17:50,18:40,6FM1,Dibujo II,D-109
+DOC-091,Bruno Zepeda Ortiz,Lunes,18:40,19:30,5FM1,Dibujo I,C-109
+DOC-091,Bruno Zepeda Ortiz,Martes,15:00,15:50,6FM3,Dibujo II,D-111
+DOC-091,Bruno Zepeda Ortiz,Martes,15:50,16:40,6FM3,Dibujo II,D-111
+DOC-091,Bruno Zepeda Ortiz,Martes,16:40,17:30,6FM1,Dibujo II,D-109
+DOC-091,Bruno Zepeda Ortiz,Martes,19:40,20:30,5FM1,Dibujo I,C-109
+DOC-091,Bruno Zepeda Ortiz,Martes,20:30,21:20,5FM3,Dibujo I,C-111
+DOC-091,Bruno Zepeda Ortiz,Miércoles,16:40,17:30,5FM3,Dibujo I,C-111
+DOC-091,Bruno Zepeda Ortiz,Miércoles,17:50,18:40,5FM3,Dibujo I,C-111
+DOC-091,Bruno Zepeda Ortiz,Miércoles,18:40,19:30,6FM3,Dibujo II,D-111
+DOC-091,Bruno Zepeda Ortiz,Miércoles,19:40,20:30,6FM3,Dibujo II,D-111
+DOC-091,Bruno Zepeda Ortiz,Jueves,15:50,16:40,6FM1,Dibujo II,D-109
+DOC-091,Bruno Zepeda Ortiz,Jueves,16:40,17:30,6FM1,Dibujo II,D-109
+DOC-091,Bruno Zepeda Ortiz,Jueves,19:40,20:30,5FM1,Dibujo I,C-109
+DOC-091,Bruno Zepeda Ortiz,Jueves,20:30,21:20,5FM1,Dibujo I,C-109
+DOC-091,Bruno Zepeda Ortiz,Viernes,15:50,16:40,6FM1,Dibujo II,D-109
+DOC-091,Bruno Zepeda Ortiz,Viernes,16:40,17:30,5FM1,Dibujo I,C-109
+DOC-091,Bruno Zepeda Ortiz,Viernes,18:40,19:30,5FM3,Dibujo I,C-111
+DOC-091,Bruno Zepeda Ortiz,Viernes,19:40,20:30,6FM3,Dibujo II,D-111
+DOC-092,Camila Fuentes Tapia,Lunes,17:50,18:40,6FM4,Dibujo II,D-112
+DOC-092,Camila Fuentes Tapia,Lunes,18:40,19:30,6FM4,Dibujo II,D-112
+DOC-092,Camila Fuentes Tapia,Lunes,20:30,21:20,5FM4,Dibujo I,C-112
+DOC-092,Camila Fuentes Tapia,Martes,15:00,15:50,6FM4,Dibujo II,D-112
+DOC-092,Camila Fuentes Tapia,Martes,15:50,16:40,6FM4,Dibujo II,D-112
+DOC-092,Camila Fuentes Tapia,Martes,17:50,18:40,6FM2,Dibujo II,D-110
+DOC-092,Camila Fuentes Tapia,Martes,18:40,19:30,6FM2,Dibujo II,D-110
+DOC-092,Camila Fuentes Tapia,Martes,20:30,21:20,5FM2,Dibujo I,C-110
+DOC-092,Camila Fuentes Tapia,Miércoles,15:50,16:40,5FM4,Dibujo I,C-112
+DOC-092,Camila Fuentes Tapia,Miércoles,16:40,17:30,5FM2,Dibujo I,C-110
+DOC-092,Camila Fuentes Tapia,Miércoles,17:50,18:40,5FM2,Dibujo I,C-110
+DOC-092,Camila Fuentes Tapia,Miércoles,20:30,21:20,5FM4,Dibujo I,C-112
+DOC-092,Camila Fuentes Tapia,Jueves,15:50,16:40,6FM2,Dibujo II,D-110
+DOC-092,Camila Fuentes Tapia,Jueves,17:50,18:40,5FM4,Dibujo I,C-112
+DOC-092,Camila Fuentes Tapia,Jueves,20:30,21:20,5FM2,Dibujo I,C-110
+DOC-092,Camila Fuentes Tapia,Viernes,15:00,15:50,6FM2,Dibujo II,D-110
+DOC-092,Camila Fuentes Tapia,Viernes,15:50,16:40,6FM2,Dibujo II,D-110
+DOC-092,Camila Fuentes Tapia,Viernes,17:50,18:40,6FM4,Dibujo II,D-112
+DOC-092,Camila Fuentes Tapia,Viernes,18:40,19:30,5FM2,Dibujo I,C-110
+DOC-092,Camila Fuentes Tapia,Viernes,19:40,20:30,5FM4,Dibujo I,C-112
+DOC-093,Hugo Herrera Báez,Jueves,18:40,19:30,APA-FUT-S3,Fútbol,Cancha de Fútbol
+DOC-093,Hugo Herrera Báez,Jueves,19:40,20:30,APA-FUT-S3,Fútbol,Cancha de Fútbol
+DOC-093,Hugo Herrera Báez,Jueves,20:30,21:20,APA-FUT-S3,Fútbol,Cancha de Fútbol
+DOC-093,Hugo Herrera Báez,Viernes,19:40,20:30,APA-FUT-S2,Fútbol,Cancha de Fútbol
+DOC-093,Hugo Herrera Báez,Viernes,20:30,21:20,APA-FUT-S2,Fútbol,Cancha de Fútbol
+DOC-094,Ximena Lara Cortés,Jueves,18:40,19:30,APA-BAS-S3,Basquetbol,Cancha de Basquetbol
+DOC-094,Ximena Lara Cortés,Jueves,19:40,20:30,APA-BAS-S3,Basquetbol,Cancha de Basquetbol
+DOC-094,Ximena Lara Cortés,Jueves,20:30,21:20,APA-BAS-S3,Basquetbol,Cancha de Basquetbol
+DOC-094,Ximena Lara Cortés,Viernes,19:40,20:30,APA-BAS-S2,Basquetbol,Cancha de Basquetbol
+DOC-094,Ximena Lara Cortés,Viernes,20:30,21:20,APA-BAS-S2,Basquetbol,Cancha de Basquetbol
+DOC-095,Daniel Acosta Tapia,Jueves,18:40,19:30,APA-VOL-S3,Voleibol,Cancha de Voleibol
+DOC-095,Daniel Acosta Tapia,Jueves,19:40,20:30,APA-VOL-S3,Voleibol,Cancha de Voleibol
+DOC-095,Daniel Acosta Tapia,Jueves,20:30,21:20,APA-VOL-S3,Voleibol,Cancha de Voleibol
+DOC-095,Daniel Acosta Tapia,Viernes,19:40,20:30,APA-VOL-S2,Voleibol,Cancha de Voleibol
+DOC-095,Daniel Acosta Tapia,Viernes,20:30,21:20,APA-VOL-S2,Voleibol,Cancha de Voleibol
+DOC-096,Isabella Trujillo Tapia,Jueves,18:40,19:30,APA-AJE-S3,Entrenamiento de Ajedrez,Sala de Ajedrez
+DOC-096,Isabella Trujillo Tapia,Jueves,19:40,20:30,APA-AJE-S3,Entrenamiento de Ajedrez,Sala de Ajedrez
+DOC-096,Isabella Trujillo Tapia,Jueves,20:30,21:20,APA-AJE-S3,Entrenamiento de Ajedrez,Sala de Ajedrez
+DOC-096,Isabella Trujillo Tapia,Viernes,19:40,20:30,APA-AJE-S2,Entrenamiento de Ajedrez,Sala de Ajedrez
+DOC-096,Isabella Trujillo Tapia,Viernes,20:30,21:20,APA-AJE-S2,Entrenamiento de Ajedrez,Sala de Ajedrez
+DOC-097,Camila Gutiérrez Montiel,Jueves,18:40,19:30,APA-PIN-S3,Taller de Pintura,Taller de Pintura
+DOC-097,Camila Gutiérrez Montiel,Jueves,19:40,20:30,APA-PIN-S3,Taller de Pintura,Taller de Pintura
+DOC-097,Camila Gutiérrez Montiel,Jueves,20:30,21:20,APA-PIN-S3,Taller de Pintura,Taller de Pintura
+DOC-097,Camila Gutiérrez Montiel,Viernes,19:40,20:30,APA-PIN-S2,Taller de Pintura,Taller de Pintura
+DOC-097,Camila Gutiérrez Montiel,Viernes,20:30,21:20,APA-PIN-S2,Taller de Pintura,Taller de Pintura
+DOC-098,Joaquín Galván Ortiz,Jueves,18:40,19:30,APA-DIB-S3,Taller de Dibujo,Taller de Dibujo
+DOC-098,Joaquín Galván Ortiz,Jueves,19:40,20:30,APA-DIB-S3,Taller de Dibujo,Taller de Dibujo
+DOC-098,Joaquín Galván Ortiz,Jueves,20:30,21:20,APA-DIB-S3,Taller de Dibujo,Taller de Dibujo
+DOC-098,Joaquín Galván Ortiz,Viernes,19:40,20:30,APA-DIB-S2,Taller de Dibujo,Taller de Dibujo
+DOC-098,Joaquín Galván Ortiz,Viernes,20:30,21:20,APA-DIB-S2,Taller de Dibujo,Taller de Dibujo
+DOC-099,Ismael Barradas Cházaro,Jueves,18:40,19:30,APA-PTX-S3,Taller de Pintura Textil,Taller de Pintura Textil
+DOC-099,Ismael Barradas Cházaro,Jueves,19:40,20:30,APA-PTX-S3,Taller de Pintura Textil,Taller de Pintura Textil
+DOC-099,Ismael Barradas Cházaro,Jueves,20:30,21:20,APA-PTX-S3,Taller de Pintura Textil,Taller de Pintura Textil
+DOC-099,Ismael Barradas Cházaro,Viernes,19:40,20:30,APA-PTX-S2,Taller de Pintura Textil,Taller de Pintura Textil
+DOC-099,Ismael Barradas Cházaro,Viernes,20:30,21:20,APA-PTX-S2,Taller de Pintura Textil,Taller de Pintura Textil
+DOC-100,Fernando Contreras Peña,Jueves,18:40,19:30,APA-MES-S3,Taller de Montajes Escenográficos,Taller de Montajes Escenográficos
+DOC-100,Fernando Contreras Peña,Jueves,19:40,20:30,APA-MES-S3,Taller de Montajes Escenográficos,Taller de Montajes Escenográficos
+DOC-100,Fernando Contreras Peña,Jueves,20:30,21:20,APA-MES-S3,Taller de Montajes Escenográficos,Taller de Montajes Escenográficos
+DOC-100,Fernando Contreras Peña,Viernes,19:40,20:30,APA-MES-S2,Taller de Montajes Escenográficos,Taller de Montajes Escenográficos
+DOC-100,Fernando Contreras Peña,Viernes,20:30,21:20,APA-MES-S2,Taller de Montajes Escenográficos,Taller de Montajes Escenográficos
+DOC-101,Mónica Córdoba Ríos,Lunes,15:00,15:50,CAPA-ADM-S6,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Lunes,15:50,16:40,CAPA-ADM-S6,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Lunes,16:40,17:30,CAPA-ADM-S6,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Lunes,19:40,20:30,CAPA-ADM-S4,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Lunes,20:30,21:20,CAPA-ADM-S4,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Martes,15:00,15:50,CAPA-ADM-S5,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Martes,15:50,16:40,CAPA-ADM-S5,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Martes,16:40,17:30,CAPA-ADM-S5,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Martes,17:50,18:40,CAPA-ADM-S5,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Miércoles,15:00,15:50,CAPA-ADM-S6,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Miércoles,15:50,16:40,CAPA-ADM-S6,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Miércoles,16:40,17:30,CAPA-ADM-S6,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Miércoles,19:40,20:30,CAPA-ADM-S4,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Miércoles,20:30,21:20,CAPA-ADM-S4,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Jueves,15:00,15:50,CAPA-ADM-S5,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Jueves,15:50,16:40,CAPA-ADM-S5,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Jueves,16:40,17:30,CAPA-ADM-S5,Administración,Taller CAPA - Administración
+DOC-101,Mónica Córdoba Ríos,Viernes,18:40,19:30,CAPA-ADM-S4,Administración,Taller CAPA - Administración
+DOC-102,Carolina Reyes Franco,Lunes,15:00,15:50,CAPA-AIN-S6,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Lunes,15:50,16:40,CAPA-AIN-S6,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Lunes,16:40,17:30,CAPA-AIN-S6,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Lunes,19:40,20:30,CAPA-AIN-S4,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Lunes,20:30,21:20,CAPA-AIN-S4,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Martes,15:00,15:50,CAPA-AIN-S5,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Martes,15:50,16:40,CAPA-AIN-S5,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Martes,16:40,17:30,CAPA-AIN-S5,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Martes,17:50,18:40,CAPA-AIN-S5,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Miércoles,15:00,15:50,CAPA-AIN-S6,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Miércoles,15:50,16:40,CAPA-AIN-S6,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Miércoles,16:40,17:30,CAPA-AIN-S6,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Miércoles,19:40,20:30,CAPA-AIN-S4,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Miércoles,20:30,21:20,CAPA-AIN-S4,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Jueves,15:00,15:50,CAPA-AIN-S5,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Jueves,15:50,16:40,CAPA-AIN-S5,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Jueves,16:40,17:30,CAPA-AIN-S5,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-102,Carolina Reyes Franco,Viernes,18:40,19:30,CAPA-AIN-S4,Asistencia Infantil,Taller CAPA - Asistencia Infantil
+DOC-103,Manuel Guzmán Aguilar,Lunes,15:00,15:50,CAPA-COM-S6,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Lunes,15:50,16:40,CAPA-COM-S6,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Lunes,16:40,17:30,CAPA-COM-S6,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Lunes,19:40,20:30,CAPA-COM-S4,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Lunes,20:30,21:20,CAPA-COM-S4,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Martes,15:00,15:50,CAPA-COM-S5,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Martes,15:50,16:40,CAPA-COM-S5,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Martes,16:40,17:30,CAPA-COM-S5,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Martes,17:50,18:40,CAPA-COM-S5,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Miércoles,15:00,15:50,CAPA-COM-S6,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Miércoles,15:50,16:40,CAPA-COM-S6,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Miércoles,16:40,17:30,CAPA-COM-S6,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Miércoles,19:40,20:30,CAPA-COM-S4,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Miércoles,20:30,21:20,CAPA-COM-S4,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Jueves,15:00,15:50,CAPA-COM-S5,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Jueves,15:50,16:40,CAPA-COM-S5,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Jueves,16:40,17:30,CAPA-COM-S5,Comunicación,Taller CAPA - Comunicación
+DOC-103,Manuel Guzmán Aguilar,Viernes,18:40,19:30,CAPA-COM-S4,Comunicación,Taller CAPA - Comunicación
+DOC-104,Manuel Ibáñez Ríos,Lunes,15:00,15:50,CAPA-CON-S6,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Lunes,15:50,16:40,CAPA-CON-S6,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Lunes,16:40,17:30,CAPA-CON-S6,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Lunes,19:40,20:30,CAPA-CON-S4,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Lunes,20:30,21:20,CAPA-CON-S4,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Martes,15:00,15:50,CAPA-CON-S5,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Martes,15:50,16:40,CAPA-CON-S5,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Martes,16:40,17:30,CAPA-CON-S5,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Martes,17:50,18:40,CAPA-CON-S5,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Miércoles,15:00,15:50,CAPA-CON-S6,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Miércoles,15:50,16:40,CAPA-CON-S6,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Miércoles,16:40,17:30,CAPA-CON-S6,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Miércoles,19:40,20:30,CAPA-CON-S4,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Miércoles,20:30,21:20,CAPA-CON-S4,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Jueves,15:00,15:50,CAPA-CON-S5,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Jueves,15:50,16:40,CAPA-CON-S5,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Jueves,16:40,17:30,CAPA-CON-S5,Contabilidad,Taller CAPA - Contabilidad
+DOC-104,Manuel Ibáñez Ríos,Viernes,18:40,19:30,CAPA-CON-S4,Contabilidad,Taller CAPA - Contabilidad
+DOC-105,Sofía Uscanga Gutiérrez,Lunes,15:00,15:50,CAPA-DCO-S6,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Lunes,15:50,16:40,CAPA-DCO-S6,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Lunes,16:40,17:30,CAPA-DCO-S6,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Lunes,19:40,20:30,CAPA-DCO-S4,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Lunes,20:30,21:20,CAPA-DCO-S4,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Martes,15:00,15:50,CAPA-DCO-S5,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Martes,15:50,16:40,CAPA-DCO-S5,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Martes,16:40,17:30,CAPA-DCO-S5,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Martes,17:50,18:40,CAPA-DCO-S5,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Miércoles,15:00,15:50,CAPA-DCO-S6,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Miércoles,15:50,16:40,CAPA-DCO-S6,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Miércoles,16:40,17:30,CAPA-DCO-S6,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Miércoles,19:40,20:30,CAPA-DCO-S4,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Miércoles,20:30,21:20,CAPA-DCO-S4,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Jueves,15:00,15:50,CAPA-DCO-S5,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Jueves,15:50,16:40,CAPA-DCO-S5,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Jueves,16:40,17:30,CAPA-DCO-S5,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-105,Sofía Uscanga Gutiérrez,Viernes,18:40,19:30,CAPA-DCO-S4,Desarrollo Comunitario,Taller CAPA - Desarrollo Comunitario
+DOC-106,Luz María Barradas Orozco,Lunes,15:00,15:50,CAPA-DAC-S6,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Lunes,15:50,16:40,CAPA-DAC-S6,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Lunes,16:40,17:30,CAPA-DAC-S6,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Lunes,19:40,20:30,CAPA-DAC-S4,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Lunes,20:30,21:20,CAPA-DAC-S4,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Martes,15:00,15:50,CAPA-DAC-S5,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Martes,15:50,16:40,CAPA-DAC-S5,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Martes,16:40,17:30,CAPA-DAC-S5,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Martes,17:50,18:40,CAPA-DAC-S5,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Miércoles,15:00,15:50,CAPA-DAC-S6,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Miércoles,15:50,16:40,CAPA-DAC-S6,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Miércoles,16:40,17:30,CAPA-DAC-S6,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Miércoles,19:40,20:30,CAPA-DAC-S4,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Miércoles,20:30,21:20,CAPA-DAC-S4,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Jueves,15:00,15:50,CAPA-DAC-S5,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Jueves,15:50,16:40,CAPA-DAC-S5,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Jueves,16:40,17:30,CAPA-DAC-S5,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-106,Luz María Barradas Orozco,Viernes,18:40,19:30,CAPA-DAC-S4,Dibujo Arquitectónico y de Construcción,Taller CAPA - Dibujo Arquitectónico y de Construcción
+DOC-107,Andrea Ríos Ramos,Lunes,15:00,15:50,CAPA-DGR-S6,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Lunes,15:50,16:40,CAPA-DGR-S6,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Lunes,16:40,17:30,CAPA-DGR-S6,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Lunes,19:40,20:30,CAPA-DGR-S4,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Lunes,20:30,21:20,CAPA-DGR-S4,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Martes,15:00,15:50,CAPA-DGR-S5,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Martes,15:50,16:40,CAPA-DGR-S5,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Martes,16:40,17:30,CAPA-DGR-S5,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Martes,17:50,18:40,CAPA-DGR-S5,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Miércoles,15:00,15:50,CAPA-DGR-S6,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Miércoles,15:50,16:40,CAPA-DGR-S6,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Miércoles,16:40,17:30,CAPA-DGR-S6,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Miércoles,19:40,20:30,CAPA-DGR-S4,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Miércoles,20:30,21:20,CAPA-DGR-S4,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Jueves,15:00,15:50,CAPA-DGR-S5,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Jueves,15:50,16:40,CAPA-DGR-S5,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Jueves,16:40,17:30,CAPA-DGR-S5,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-107,Andrea Ríos Ramos,Viernes,18:40,19:30,CAPA-DGR-S4,Diseño Gráfico,Taller CAPA - Diseño Gráfico
+DOC-108,Natalia Aguirre Jiménez,Lunes,15:00,15:50,CAPA-ELE-S6,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Lunes,15:50,16:40,CAPA-ELE-S6,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Lunes,16:40,17:30,CAPA-ELE-S6,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Lunes,19:40,20:30,CAPA-ELE-S4,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Lunes,20:30,21:20,CAPA-ELE-S4,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Martes,15:00,15:50,CAPA-ELE-S5,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Martes,15:50,16:40,CAPA-ELE-S5,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Martes,16:40,17:30,CAPA-ELE-S5,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Martes,17:50,18:40,CAPA-ELE-S5,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Miércoles,15:00,15:50,CAPA-ELE-S6,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Miércoles,15:50,16:40,CAPA-ELE-S6,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Miércoles,16:40,17:30,CAPA-ELE-S6,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Miércoles,19:40,20:30,CAPA-ELE-S4,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Miércoles,20:30,21:20,CAPA-ELE-S4,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Jueves,15:00,15:50,CAPA-ELE-S5,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Jueves,15:50,16:40,CAPA-ELE-S5,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Jueves,16:40,17:30,CAPA-ELE-S5,Electrónica,Taller CAPA - Electrónica
+DOC-108,Natalia Aguirre Jiménez,Viernes,18:40,19:30,CAPA-ELE-S4,Electrónica,Taller CAPA - Electrónica
+DOC-109,Ximena Cortés Cabrera,Lunes,15:00,15:50,CAPA-HSC-S6,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Lunes,15:50,16:40,CAPA-HSC-S6,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Lunes,16:40,17:30,CAPA-HSC-S6,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Lunes,19:40,20:30,CAPA-HSC-S4,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Lunes,20:30,21:20,CAPA-HSC-S4,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Martes,15:00,15:50,CAPA-HSC-S5,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Martes,15:50,16:40,CAPA-HSC-S5,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Martes,16:40,17:30,CAPA-HSC-S5,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Martes,17:50,18:40,CAPA-HSC-S5,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Miércoles,15:00,15:50,CAPA-HSC-S6,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Miércoles,15:50,16:40,CAPA-HSC-S6,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Miércoles,16:40,17:30,CAPA-HSC-S6,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Miércoles,19:40,20:30,CAPA-HSC-S4,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Miércoles,20:30,21:20,CAPA-HSC-S4,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Jueves,15:00,15:50,CAPA-HSC-S5,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Jueves,15:50,16:40,CAPA-HSC-S5,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Jueves,16:40,17:30,CAPA-HSC-S5,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-109,Ximena Cortés Cabrera,Viernes,18:40,19:30,CAPA-HSC-S4,Higiene y Salud Comunitaria,Taller CAPA - Higiene y Salud Comunitaria
+DOC-110,Roberto Salazar Navarro,Lunes,15:00,15:50,CAPA-ITI-S6,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Lunes,15:50,16:40,CAPA-ITI-S6,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Lunes,16:40,17:30,CAPA-ITI-S6,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Lunes,19:40,20:30,CAPA-ITI-S4,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Lunes,20:30,21:20,CAPA-ITI-S4,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Martes,15:00,15:50,CAPA-ITI-S5,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Martes,15:50,16:40,CAPA-ITI-S5,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Martes,16:40,17:30,CAPA-ITI-S5,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Martes,17:50,18:40,CAPA-ITI-S5,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Miércoles,15:00,15:50,CAPA-ITI-S6,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Miércoles,15:50,16:40,CAPA-ITI-S6,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Miércoles,16:40,17:30,CAPA-ITI-S6,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Miércoles,19:40,20:30,CAPA-ITI-S4,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Miércoles,20:30,21:20,CAPA-ITI-S4,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Jueves,15:00,15:50,CAPA-ITI-S5,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Jueves,15:50,16:40,CAPA-ITI-S5,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Jueves,16:40,17:30,CAPA-ITI-S5,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-110,Roberto Salazar Navarro,Viernes,18:40,19:30,CAPA-ITI-S4,Interpretación y Traducción del idioma Inglés,Taller CAPA - Interpretación y Traducción del idioma Inglés
+DOC-111,Luz María Orozco Medina,Lunes,15:00,15:50,CAPA-IEO-S6,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Lunes,15:50,16:40,CAPA-IEO-S6,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Lunes,16:40,17:30,CAPA-IEO-S6,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Lunes,19:40,20:30,CAPA-IEO-S4,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Lunes,20:30,21:20,CAPA-IEO-S4,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Martes,15:00,15:50,CAPA-IEO-S5,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Martes,15:50,16:40,CAPA-IEO-S5,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Martes,16:40,17:30,CAPA-IEO-S5,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Martes,17:50,18:40,CAPA-IEO-S5,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Miércoles,15:00,15:50,CAPA-IEO-S6,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Miércoles,15:50,16:40,CAPA-IEO-S6,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Miércoles,16:40,17:30,CAPA-IEO-S6,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Miércoles,19:40,20:30,CAPA-IEO-S4,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Miércoles,20:30,21:20,CAPA-IEO-S4,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Jueves,15:00,15:50,CAPA-IEO-S5,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Jueves,15:50,16:40,CAPA-IEO-S5,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Jueves,16:40,17:30,CAPA-IEO-S5,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-111,Luz María Orozco Medina,Viernes,18:40,19:30,CAPA-IEO-S4,Intervención en la Educación Obligatoria,Taller CAPA - Intervención en la Educación Obligatoria
+DOC-112,Itzel Escobar Rojas,Lunes,15:00,15:50,CAPA-LCL-S6,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Lunes,15:50,16:40,CAPA-LCL-S6,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Lunes,16:40,17:30,CAPA-LCL-S6,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Lunes,19:40,20:30,CAPA-LCL-S4,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Lunes,20:30,21:20,CAPA-LCL-S4,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Martes,15:00,15:50,CAPA-LCL-S5,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Martes,15:50,16:40,CAPA-LCL-S5,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Martes,16:40,17:30,CAPA-LCL-S5,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Martes,17:50,18:40,CAPA-LCL-S5,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Miércoles,15:00,15:50,CAPA-LCL-S6,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Miércoles,15:50,16:40,CAPA-LCL-S6,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Miércoles,16:40,17:30,CAPA-LCL-S6,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Miércoles,19:40,20:30,CAPA-LCL-S4,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Miércoles,20:30,21:20,CAPA-LCL-S4,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Jueves,15:00,15:50,CAPA-LCL-S5,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Jueves,15:50,16:40,CAPA-LCL-S5,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Jueves,16:40,17:30,CAPA-LCL-S5,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-112,Itzel Escobar Rojas,Viernes,18:40,19:30,CAPA-LCL-S4,Laboratorista Clínico,Taller CAPA - Laboratorista Clínico
+DOC-113,Jesús Mora Ruiz,Lunes,15:00,15:50,CAPA-LQU-S6,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Lunes,15:50,16:40,CAPA-LQU-S6,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Lunes,16:40,17:30,CAPA-LQU-S6,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Lunes,19:40,20:30,CAPA-LQU-S4,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Lunes,20:30,21:20,CAPA-LQU-S4,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Martes,15:00,15:50,CAPA-LQU-S5,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Martes,15:50,16:40,CAPA-LQU-S5,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Martes,16:40,17:30,CAPA-LQU-S5,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Martes,17:50,18:40,CAPA-LQU-S5,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Miércoles,15:00,15:50,CAPA-LQU-S6,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Miércoles,15:50,16:40,CAPA-LQU-S6,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Miércoles,16:40,17:30,CAPA-LQU-S6,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Miércoles,19:40,20:30,CAPA-LQU-S4,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Miércoles,20:30,21:20,CAPA-LQU-S4,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Jueves,15:00,15:50,CAPA-LQU-S5,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Jueves,15:50,16:40,CAPA-LQU-S5,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Jueves,16:40,17:30,CAPA-LQU-S5,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-113,Jesús Mora Ruiz,Viernes,18:40,19:30,CAPA-LQU-S4,Laboratorista Químico,Taller CAPA - Laboratorista Químico
+DOC-114,Iván Solís Morales,Lunes,15:00,15:50,CAPA-MDE-S6,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Lunes,15:50,16:40,CAPA-MDE-S6,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Lunes,16:40,17:30,CAPA-MDE-S6,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Lunes,19:40,20:30,CAPA-MDE-S4,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Lunes,20:30,21:20,CAPA-MDE-S4,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Martes,15:00,15:50,CAPA-MDE-S5,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Martes,15:50,16:40,CAPA-MDE-S5,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Martes,16:40,17:30,CAPA-MDE-S5,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Martes,17:50,18:40,CAPA-MDE-S5,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Miércoles,15:00,15:50,CAPA-MDE-S6,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Miércoles,15:50,16:40,CAPA-MDE-S6,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Miércoles,16:40,17:30,CAPA-MDE-S6,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Miércoles,19:40,20:30,CAPA-MDE-S4,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Miércoles,20:30,21:20,CAPA-MDE-S4,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Jueves,15:00,15:50,CAPA-MDE-S5,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Jueves,15:50,16:40,CAPA-MDE-S5,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Jueves,16:40,17:30,CAPA-MDE-S5,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-114,Iván Solís Morales,Viernes,18:40,19:30,CAPA-MDE-S4,Mecánica Dental,Taller CAPA - Mecánica Dental
+DOC-115,Axel Cortés Hurtado,Lunes,15:00,15:50,CAPA-PSO-S6,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Lunes,15:50,16:40,CAPA-PSO-S6,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Lunes,16:40,17:30,CAPA-PSO-S6,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Lunes,19:40,20:30,CAPA-PSO-S4,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Lunes,20:30,21:20,CAPA-PSO-S4,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Martes,15:00,15:50,CAPA-PSO-S5,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Martes,15:50,16:40,CAPA-PSO-S5,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Martes,16:40,17:30,CAPA-PSO-S5,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Martes,17:50,18:40,CAPA-PSO-S5,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Miércoles,15:00,15:50,CAPA-PSO-S6,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Miércoles,15:50,16:40,CAPA-PSO-S6,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Miércoles,16:40,17:30,CAPA-PSO-S6,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Miércoles,19:40,20:30,CAPA-PSO-S4,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Miércoles,20:30,21:20,CAPA-PSO-S4,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Jueves,15:00,15:50,CAPA-PSO-S5,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Jueves,15:50,16:40,CAPA-PSO-S5,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Jueves,16:40,17:30,CAPA-PSO-S5,Promoción Social,Taller CAPA - Promoción Social
+DOC-115,Axel Cortés Hurtado,Viernes,18:40,19:30,CAPA-PSO-S4,Promoción Social,Taller CAPA - Promoción Social
+DOC-116,Brenda Hurtado Cruz,Lunes,15:00,15:50,CAPA-TIC-S6,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Lunes,15:50,16:40,CAPA-TIC-S6,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Lunes,16:40,17:30,CAPA-TIC-S6,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Lunes,19:40,20:30,CAPA-TIC-S4,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Lunes,20:30,21:20,CAPA-TIC-S4,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Martes,15:00,15:50,CAPA-TIC-S5,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Martes,15:50,16:40,CAPA-TIC-S5,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Martes,16:40,17:30,CAPA-TIC-S5,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Martes,17:50,18:40,CAPA-TIC-S5,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Miércoles,15:00,15:50,CAPA-TIC-S6,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Miércoles,15:50,16:40,CAPA-TIC-S6,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Miércoles,16:40,17:30,CAPA-TIC-S6,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Miércoles,19:40,20:30,CAPA-TIC-S4,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Miércoles,20:30,21:20,CAPA-TIC-S4,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Jueves,15:00,15:50,CAPA-TIC-S5,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Jueves,15:50,16:40,CAPA-TIC-S5,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Jueves,16:40,17:30,CAPA-TIC-S5,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-116,Brenda Hurtado Cruz,Viernes,18:40,19:30,CAPA-TIC-S4,Tecnologías de la Información y la Comunicación,Taller CAPA - Tecnologías de la Información y la Comunicación
+DOC-117,Sandra Carrillo López,Lunes,15:00,15:50,CAPA-TAD-S6,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Lunes,15:50,16:40,CAPA-TAD-S6,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Lunes,16:40,17:30,CAPA-TAD-S6,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Lunes,19:40,20:30,CAPA-TAD-S4,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Lunes,20:30,21:20,CAPA-TAD-S4,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Martes,15:00,15:50,CAPA-TAD-S5,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Martes,15:50,16:40,CAPA-TAD-S5,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Martes,16:40,17:30,CAPA-TAD-S5,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Martes,17:50,18:40,CAPA-TAD-S5,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Miércoles,15:00,15:50,CAPA-TAD-S6,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Miércoles,15:50,16:40,CAPA-TAD-S6,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Miércoles,16:40,17:30,CAPA-TAD-S6,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Miércoles,19:40,20:30,CAPA-TAD-S4,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Miércoles,20:30,21:20,CAPA-TAD-S4,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Jueves,15:00,15:50,CAPA-TAD-S5,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Jueves,15:50,16:40,CAPA-TAD-S5,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Jueves,16:40,17:30,CAPA-TAD-S5,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-117,Sandra Carrillo López,Viernes,18:40,19:30,CAPA-TAD-S4,Tramitación Aduanal,Taller CAPA - Tramitación Aduanal
+DOC-118,Teresa Salazar Gómez,Lunes,15:00,15:50,CAPA-TUR-S6,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Lunes,15:50,16:40,CAPA-TUR-S6,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Lunes,16:40,17:30,CAPA-TUR-S6,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Lunes,19:40,20:30,CAPA-TUR-S4,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Lunes,20:30,21:20,CAPA-TUR-S4,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Martes,15:00,15:50,CAPA-TUR-S5,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Martes,15:50,16:40,CAPA-TUR-S5,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Martes,16:40,17:30,CAPA-TUR-S5,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Martes,17:50,18:40,CAPA-TUR-S5,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Miércoles,15:00,15:50,CAPA-TUR-S6,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Miércoles,15:50,16:40,CAPA-TUR-S6,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Miércoles,16:40,17:30,CAPA-TUR-S6,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Miércoles,19:40,20:30,CAPA-TUR-S4,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Miércoles,20:30,21:20,CAPA-TUR-S4,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Jueves,15:00,15:50,CAPA-TUR-S5,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Jueves,15:50,16:40,CAPA-TUR-S5,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Jueves,16:40,17:30,CAPA-TUR-S5,Turismo,Taller CAPA - Turismo
+DOC-118,Teresa Salazar Gómez,Viernes,18:40,19:30,CAPA-TUR-S4,Turismo,Taller CAPA - Turismo

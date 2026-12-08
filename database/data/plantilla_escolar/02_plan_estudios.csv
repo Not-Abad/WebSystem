@@ -1,0 +1,64 @@
+﻿id_materia,materia,semestre,tipo,area_propedeutica,horas_semana,bloque_docente
+MAT-001,Matemáticas I,1,Formación básica,Tronco común,6,MAT
+MAT-002,Ética I,1,Formación básica,Tronco común,4,FIL
+MAT-003,Taller de Lectura y Redacción I,1,Formación básica,Tronco común,5,LEN
+MAT-004,Informática I,1,Formación básica,Tronco común,4,INF
+MAT-005,Inglés I,1,Formación básica,Tronco común,5,ING
+MAT-006,Química I,1,Formación básica,Tronco común,6,QUI
+MAT-007,Metodología de la Investigación,1,Formación básica,Tronco común,5,PSI
+MAT-008,Matemáticas II,2,Formación básica,Tronco común,6,MAT
+MAT-009,Ética II,2,Formación básica,Tronco común,4,FIL
+MAT-010,Introducción a las Ciencias Sociales,2,Formación básica,Tronco común,5,SOC
+MAT-011,Taller de Lectura y Redacción II,2,Formación básica,Tronco común,5,LEN
+MAT-012,Informática II,2,Formación básica,Tronco común,4,INF
+MAT-013,Química II,2,Formación básica,Tronco común,5,QUI
+MAT-014,Inglés II,2,Formación básica,Tronco común,4,ING
+MAT-015,Matemáticas III,3,Formación básica,Tronco común,6,MAT
+MAT-016,Física I,3,Formación básica,Tronco común,6,FIS
+MAT-017,Biología I,3,Formación básica,Tronco común,6,BIO
+MAT-018,Historia de México I,3,Formación básica,Tronco común,5,HIS
+MAT-019,Literatura I,3,Formación básica,Tronco común,5,LEN
+MAT-020,Inglés III,3,Formación básica,Tronco común,4,ING
+MAT-021,Matemáticas IV,4,Formación básica,Tronco común,6,MAT
+MAT-022,Física II,4,Formación básica,Tronco común,6,FIS
+MAT-023,Biología II,4,Formación básica,Tronco común,6,BIO
+MAT-024,Historia de México II,4,Formación básica,Tronco común,4,HIS
+MAT-025,Literatura II,4,Formación básica,Tronco común,4,LEN
+MAT-026,Inglés IV,4,Formación básica,Tronco común,4,ING
+MAT-027,Geografía,5,Tronco común,Tronco común,4,GEO
+MAT-028,Estructura Socioeconómica de México,5,Tronco común,Tronco común,4,ECO
+MAT-029,Ecología y Medio Ambiente,6,Tronco común,Tronco común,3,GEO
+MAT-030,Filosofía,6,Tronco común,Tronco común,3,FIL
+MAT-031,Historia Universal Contemporánea,6,Tronco común,Tronco común,3,HIS
+MAT-032,Administración I,5,Propedéutica,Económico-Administrativa,5,ADM
+MAT-033,Contabilidad I,5,Propedéutica,Económico-Administrativa,5,ADM
+MAT-034,Economía I,5,Propedéutica,Económico-Administrativa,5,ECO
+MAT-035,Ciencias de la Comunicación I,5,Propedéutica,Económico-Administrativa,5,COM
+MAT-036,Administración II,6,Propedéutica,Económico-Administrativa,5,ADM
+MAT-037,Contabilidad II,6,Propedéutica,Económico-Administrativa,5,ADM
+MAT-038,Economía II,6,Propedéutica,Económico-Administrativa,5,ECO
+MAT-039,Ciencias de la Comunicación II,6,Propedéutica,Económico-Administrativa,5,COM
+MAT-040,Derecho I,5,Propedéutica,Humanidades y Ciencias Sociales,5,DER
+MAT-041,Sociología I,5,Propedéutica,Humanidades y Ciencias Sociales,5,SOC
+MAT-042,Historia del Arte I,5,Propedéutica,Humanidades y Ciencias Sociales,5,ARTE
+MAT-043,Temas Selectos de Filosofía I,5,Propedéutica,Humanidades y Ciencias Sociales,5,FIL
+MAT-044,Derecho II,6,Propedéutica,Humanidades y Ciencias Sociales,5,DER
+MAT-045,Sociología II,6,Propedéutica,Humanidades y Ciencias Sociales,5,SOC
+MAT-046,Historia del Arte II,6,Propedéutica,Humanidades y Ciencias Sociales,5,ARTE
+MAT-047,Temas Selectos de Filosofía II,6,Propedéutica,Humanidades y Ciencias Sociales,5,FIL
+MAT-048,Cálculo Diferencial,5,Propedéutica,Físico-Matemática,5,MAT
+MAT-049,Temas Selectos de Física I,5,Propedéutica,Físico-Matemática,5,FIS
+MAT-050,Dibujo I,5,Propedéutica,Físico-Matemática,5,DIB
+MAT-051,Probabilidad y Estadística I,5,Propedéutica,Físico-Matemática,5,MAT
+MAT-052,Cálculo Integral,6,Propedéutica,Físico-Matemática,5,MAT
+MAT-053,Temas Selectos de Física II,6,Propedéutica,Físico-Matemática,5,FIS
+MAT-054,Dibujo II,6,Propedéutica,Físico-Matemática,5,DIB
+MAT-055,Probabilidad y Estadística II,6,Propedéutica,Físico-Matemática,5,MAT
+MAT-056,Temas Selectos de Biología I,5,Propedéutica,Químico-Biológica,5,BIO
+MAT-057,Temas Selectos de Química I,5,Propedéutica,Químico-Biológica,5,QUI
+MAT-058,Ciencias de la Salud I,5,Propedéutica,Químico-Biológica,5,BIO
+MAT-059,Psicología I,5,Propedéutica,Químico-Biológica,5,PSI
+MAT-060,Temas Selectos de Biología II,6,Propedéutica,Químico-Biológica,5,BIO
+MAT-061,Temas Selectos de Química II,6,Propedéutica,Químico-Biológica,5,QUI
+MAT-062,Ciencias de la Salud II,6,Propedéutica,Químico-Biológica,5,BIO
+MAT-063,Psicología II,6,Propedéutica,Químico-Biológica,5,PSI

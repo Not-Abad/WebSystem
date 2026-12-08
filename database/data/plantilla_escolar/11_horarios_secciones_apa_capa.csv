@@ -1,0 +1,365 @@
+﻿id_seccion,semestre,tipo,actividad,dia,hora_inicio,hora_fin,num_hora,id_docente,docente,salon,inscritos
+APA-FUT-S2,2,APA,Fútbol,Viernes,19:40,20:30,6,DOC-093,Hugo Herrera Báez,Cancha de Fútbol,27
+APA-FUT-S2,2,APA,Fútbol,Viernes,20:30,21:20,7,DOC-093,Hugo Herrera Báez,Cancha de Fútbol,27
+APA-BAS-S2,2,APA,Basquetbol,Viernes,19:40,20:30,6,DOC-094,Ximena Lara Cortés,Cancha de Basquetbol,27
+APA-BAS-S2,2,APA,Basquetbol,Viernes,20:30,21:20,7,DOC-094,Ximena Lara Cortés,Cancha de Basquetbol,27
+APA-VOL-S2,2,APA,Voleibol,Viernes,19:40,20:30,6,DOC-095,Daniel Acosta Tapia,Cancha de Voleibol,26
+APA-VOL-S2,2,APA,Voleibol,Viernes,20:30,21:20,7,DOC-095,Daniel Acosta Tapia,Cancha de Voleibol,26
+APA-AJE-S2,2,APA,Entrenamiento de Ajedrez,Viernes,19:40,20:30,6,DOC-096,Isabella Trujillo Tapia,Sala de Ajedrez,26
+APA-AJE-S2,2,APA,Entrenamiento de Ajedrez,Viernes,20:30,21:20,7,DOC-096,Isabella Trujillo Tapia,Sala de Ajedrez,26
+APA-PIN-S2,2,APA,Taller de Pintura,Viernes,19:40,20:30,6,DOC-097,Camila Gutiérrez Montiel,Taller de Pintura,26
+APA-PIN-S2,2,APA,Taller de Pintura,Viernes,20:30,21:20,7,DOC-097,Camila Gutiérrez Montiel,Taller de Pintura,26
+APA-DIB-S2,2,APA,Taller de Dibujo,Viernes,19:40,20:30,6,DOC-098,Joaquín Galván Ortiz,Taller de Dibujo,26
+APA-DIB-S2,2,APA,Taller de Dibujo,Viernes,20:30,21:20,7,DOC-098,Joaquín Galván Ortiz,Taller de Dibujo,26
+APA-PTX-S2,2,APA,Taller de Pintura Textil,Viernes,19:40,20:30,6,DOC-099,Ismael Barradas Cházaro,Taller de Pintura Textil,26
+APA-PTX-S2,2,APA,Taller de Pintura Textil,Viernes,20:30,21:20,7,DOC-099,Ismael Barradas Cházaro,Taller de Pintura Textil,26
+APA-MES-S2,2,APA,Taller de Montajes Escenográficos,Viernes,19:40,20:30,6,DOC-100,Fernando Contreras Peña,Taller de Montajes Escenográficos,26
+APA-MES-S2,2,APA,Taller de Montajes Escenográficos,Viernes,20:30,21:20,7,DOC-100,Fernando Contreras Peña,Taller de Montajes Escenográficos,26
+APA-FUT-S3,3,APA,Fútbol,Jueves,18:40,19:30,5,DOC-093,Hugo Herrera Báez,Cancha de Fútbol,27
+APA-FUT-S3,3,APA,Fútbol,Jueves,19:40,20:30,6,DOC-093,Hugo Herrera Báez,Cancha de Fútbol,27
+APA-FUT-S3,3,APA,Fútbol,Jueves,20:30,21:20,7,DOC-093,Hugo Herrera Báez,Cancha de Fútbol,27
+APA-BAS-S3,3,APA,Basquetbol,Jueves,18:40,19:30,5,DOC-094,Ximena Lara Cortés,Cancha de Basquetbol,27
+APA-BAS-S3,3,APA,Basquetbol,Jueves,19:40,20:30,6,DOC-094,Ximena Lara Cortés,Cancha de Basquetbol,27
+APA-BAS-S3,3,APA,Basquetbol,Jueves,20:30,21:20,7,DOC-094,Ximena Lara Cortés,Cancha de Basquetbol,27
+APA-VOL-S3,3,APA,Voleibol,Jueves,18:40,19:30,5,DOC-095,Daniel Acosta Tapia,Cancha de Voleibol,26
+APA-VOL-S3,3,APA,Voleibol,Jueves,19:40,20:30,6,DOC-095,Daniel Acosta Tapia,Cancha de Voleibol,26
+APA-VOL-S3,3,APA,Voleibol,Jueves,20:30,21:20,7,DOC-095,Daniel Acosta Tapia,Cancha de Voleibol,26
+APA-AJE-S3,3,APA,Entrenamiento de Ajedrez,Jueves,18:40,19:30,5,DOC-096,Isabella Trujillo Tapia,Sala de Ajedrez,26
+APA-AJE-S3,3,APA,Entrenamiento de Ajedrez,Jueves,19:40,20:30,6,DOC-096,Isabella Trujillo Tapia,Sala de Ajedrez,26
+APA-AJE-S3,3,APA,Entrenamiento de Ajedrez,Jueves,20:30,21:20,7,DOC-096,Isabella Trujillo Tapia,Sala de Ajedrez,26
+APA-PIN-S3,3,APA,Taller de Pintura,Jueves,18:40,19:30,5,DOC-097,Camila Gutiérrez Montiel,Taller de Pintura,26
+APA-PIN-S3,3,APA,Taller de Pintura,Jueves,19:40,20:30,6,DOC-097,Camila Gutiérrez Montiel,Taller de Pintura,26
+APA-PIN-S3,3,APA,Taller de Pintura,Jueves,20:30,21:20,7,DOC-097,Camila Gutiérrez Montiel,Taller de Pintura,26
+APA-DIB-S3,3,APA,Taller de Dibujo,Jueves,18:40,19:30,5,DOC-098,Joaquín Galván Ortiz,Taller de Dibujo,26
+APA-DIB-S3,3,APA,Taller de Dibujo,Jueves,19:40,20:30,6,DOC-098,Joaquín Galván Ortiz,Taller de Dibujo,26
+APA-DIB-S3,3,APA,Taller de Dibujo,Jueves,20:30,21:20,7,DOC-098,Joaquín Galván Ortiz,Taller de Dibujo,26
+APA-PTX-S3,3,APA,Taller de Pintura Textil,Jueves,18:40,19:30,5,DOC-099,Ismael Barradas Cházaro,Taller de Pintura Textil,26
+APA-PTX-S3,3,APA,Taller de Pintura Textil,Jueves,19:40,20:30,6,DOC-099,Ismael Barradas Cházaro,Taller de Pintura Textil,26
+APA-PTX-S3,3,APA,Taller de Pintura Textil,Jueves,20:30,21:20,7,DOC-099,Ismael Barradas Cházaro,Taller de Pintura Textil,26
+APA-MES-S3,3,APA,Taller de Montajes Escenográficos,Jueves,18:40,19:30,5,DOC-100,Fernando Contreras Peña,Taller de Montajes Escenográficos,26
+APA-MES-S3,3,APA,Taller de Montajes Escenográficos,Jueves,19:40,20:30,6,DOC-100,Fernando Contreras Peña,Taller de Montajes Escenográficos,26
+APA-MES-S3,3,APA,Taller de Montajes Escenográficos,Jueves,20:30,21:20,7,DOC-100,Fernando Contreras Peña,Taller de Montajes Escenográficos,26
+CAPA-ADM-S4,4,CAPA,Administración,Lunes,19:40,20:30,6,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,12
+CAPA-ADM-S4,4,CAPA,Administración,Lunes,20:30,21:20,7,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,12
+CAPA-ADM-S4,4,CAPA,Administración,Miércoles,19:40,20:30,6,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,12
+CAPA-ADM-S4,4,CAPA,Administración,Miércoles,20:30,21:20,7,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,12
+CAPA-ADM-S4,4,CAPA,Administración,Viernes,18:40,19:30,5,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,12
+CAPA-AIN-S4,4,CAPA,Asistencia Infantil,Lunes,19:40,20:30,6,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,12
+CAPA-AIN-S4,4,CAPA,Asistencia Infantil,Lunes,20:30,21:20,7,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,12
+CAPA-AIN-S4,4,CAPA,Asistencia Infantil,Miércoles,19:40,20:30,6,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,12
+CAPA-AIN-S4,4,CAPA,Asistencia Infantil,Miércoles,20:30,21:20,7,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,12
+CAPA-AIN-S4,4,CAPA,Asistencia Infantil,Viernes,18:40,19:30,5,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,12
+CAPA-COM-S4,4,CAPA,Comunicación,Lunes,19:40,20:30,6,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,12
+CAPA-COM-S4,4,CAPA,Comunicación,Lunes,20:30,21:20,7,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,12
+CAPA-COM-S4,4,CAPA,Comunicación,Miércoles,19:40,20:30,6,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,12
+CAPA-COM-S4,4,CAPA,Comunicación,Miércoles,20:30,21:20,7,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,12
+CAPA-COM-S4,4,CAPA,Comunicación,Viernes,18:40,19:30,5,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,12
+CAPA-CON-S4,4,CAPA,Contabilidad,Lunes,19:40,20:30,6,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,12
+CAPA-CON-S4,4,CAPA,Contabilidad,Lunes,20:30,21:20,7,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,12
+CAPA-CON-S4,4,CAPA,Contabilidad,Miércoles,19:40,20:30,6,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,12
+CAPA-CON-S4,4,CAPA,Contabilidad,Miércoles,20:30,21:20,7,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,12
+CAPA-CON-S4,4,CAPA,Contabilidad,Viernes,18:40,19:30,5,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,12
+CAPA-DCO-S4,4,CAPA,Desarrollo Comunitario,Lunes,19:40,20:30,6,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,12
+CAPA-DCO-S4,4,CAPA,Desarrollo Comunitario,Lunes,20:30,21:20,7,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,12
+CAPA-DCO-S4,4,CAPA,Desarrollo Comunitario,Miércoles,19:40,20:30,6,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,12
+CAPA-DCO-S4,4,CAPA,Desarrollo Comunitario,Miércoles,20:30,21:20,7,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,12
+CAPA-DCO-S4,4,CAPA,Desarrollo Comunitario,Viernes,18:40,19:30,5,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,12
+CAPA-DAC-S4,4,CAPA,Dibujo Arquitectónico y de Construcción,Lunes,19:40,20:30,6,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,12
+CAPA-DAC-S4,4,CAPA,Dibujo Arquitectónico y de Construcción,Lunes,20:30,21:20,7,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,12
+CAPA-DAC-S4,4,CAPA,Dibujo Arquitectónico y de Construcción,Miércoles,19:40,20:30,6,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,12
+CAPA-DAC-S4,4,CAPA,Dibujo Arquitectónico y de Construcción,Miércoles,20:30,21:20,7,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,12
+CAPA-DAC-S4,4,CAPA,Dibujo Arquitectónico y de Construcción,Viernes,18:40,19:30,5,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,12
+CAPA-DGR-S4,4,CAPA,Diseño Gráfico,Lunes,19:40,20:30,6,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,12
+CAPA-DGR-S4,4,CAPA,Diseño Gráfico,Lunes,20:30,21:20,7,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,12
+CAPA-DGR-S4,4,CAPA,Diseño Gráfico,Miércoles,19:40,20:30,6,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,12
+CAPA-DGR-S4,4,CAPA,Diseño Gráfico,Miércoles,20:30,21:20,7,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,12
+CAPA-DGR-S4,4,CAPA,Diseño Gráfico,Viernes,18:40,19:30,5,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,12
+CAPA-ELE-S4,4,CAPA,Electrónica,Lunes,19:40,20:30,6,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,12
+CAPA-ELE-S4,4,CAPA,Electrónica,Lunes,20:30,21:20,7,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,12
+CAPA-ELE-S4,4,CAPA,Electrónica,Miércoles,19:40,20:30,6,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,12
+CAPA-ELE-S4,4,CAPA,Electrónica,Miércoles,20:30,21:20,7,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,12
+CAPA-ELE-S4,4,CAPA,Electrónica,Viernes,18:40,19:30,5,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,12
+CAPA-HSC-S4,4,CAPA,Higiene y Salud Comunitaria,Lunes,19:40,20:30,6,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,12
+CAPA-HSC-S4,4,CAPA,Higiene y Salud Comunitaria,Lunes,20:30,21:20,7,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,12
+CAPA-HSC-S4,4,CAPA,Higiene y Salud Comunitaria,Miércoles,19:40,20:30,6,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,12
+CAPA-HSC-S4,4,CAPA,Higiene y Salud Comunitaria,Miércoles,20:30,21:20,7,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,12
+CAPA-HSC-S4,4,CAPA,Higiene y Salud Comunitaria,Viernes,18:40,19:30,5,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,12
+CAPA-ITI-S4,4,CAPA,Interpretación y Traducción del idioma Inglés,Lunes,19:40,20:30,6,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,12
+CAPA-ITI-S4,4,CAPA,Interpretación y Traducción del idioma Inglés,Lunes,20:30,21:20,7,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,12
+CAPA-ITI-S4,4,CAPA,Interpretación y Traducción del idioma Inglés,Miércoles,19:40,20:30,6,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,12
+CAPA-ITI-S4,4,CAPA,Interpretación y Traducción del idioma Inglés,Miércoles,20:30,21:20,7,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,12
+CAPA-ITI-S4,4,CAPA,Interpretación y Traducción del idioma Inglés,Viernes,18:40,19:30,5,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,12
+CAPA-IEO-S4,4,CAPA,Intervención en la Educación Obligatoria,Lunes,19:40,20:30,6,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,12
+CAPA-IEO-S4,4,CAPA,Intervención en la Educación Obligatoria,Lunes,20:30,21:20,7,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,12
+CAPA-IEO-S4,4,CAPA,Intervención en la Educación Obligatoria,Miércoles,19:40,20:30,6,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,12
+CAPA-IEO-S4,4,CAPA,Intervención en la Educación Obligatoria,Miércoles,20:30,21:20,7,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,12
+CAPA-IEO-S4,4,CAPA,Intervención en la Educación Obligatoria,Viernes,18:40,19:30,5,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,12
+CAPA-LCL-S4,4,CAPA,Laboratorista Clínico,Lunes,19:40,20:30,6,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,12
+CAPA-LCL-S4,4,CAPA,Laboratorista Clínico,Lunes,20:30,21:20,7,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,12
+CAPA-LCL-S4,4,CAPA,Laboratorista Clínico,Miércoles,19:40,20:30,6,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,12
+CAPA-LCL-S4,4,CAPA,Laboratorista Clínico,Miércoles,20:30,21:20,7,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,12
+CAPA-LCL-S4,4,CAPA,Laboratorista Clínico,Viernes,18:40,19:30,5,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,12
+CAPA-LQU-S4,4,CAPA,Laboratorista Químico,Lunes,19:40,20:30,6,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,11
+CAPA-LQU-S4,4,CAPA,Laboratorista Químico,Lunes,20:30,21:20,7,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,11
+CAPA-LQU-S4,4,CAPA,Laboratorista Químico,Miércoles,19:40,20:30,6,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,11
+CAPA-LQU-S4,4,CAPA,Laboratorista Químico,Miércoles,20:30,21:20,7,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,11
+CAPA-LQU-S4,4,CAPA,Laboratorista Químico,Viernes,18:40,19:30,5,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,11
+CAPA-MDE-S4,4,CAPA,Mecánica Dental,Lunes,19:40,20:30,6,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,11
+CAPA-MDE-S4,4,CAPA,Mecánica Dental,Lunes,20:30,21:20,7,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,11
+CAPA-MDE-S4,4,CAPA,Mecánica Dental,Miércoles,19:40,20:30,6,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,11
+CAPA-MDE-S4,4,CAPA,Mecánica Dental,Miércoles,20:30,21:20,7,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,11
+CAPA-MDE-S4,4,CAPA,Mecánica Dental,Viernes,18:40,19:30,5,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,11
+CAPA-PSO-S4,4,CAPA,Promoción Social,Lunes,19:40,20:30,6,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,11
+CAPA-PSO-S4,4,CAPA,Promoción Social,Lunes,20:30,21:20,7,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,11
+CAPA-PSO-S4,4,CAPA,Promoción Social,Miércoles,19:40,20:30,6,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,11
+CAPA-PSO-S4,4,CAPA,Promoción Social,Miércoles,20:30,21:20,7,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,11
+CAPA-PSO-S4,4,CAPA,Promoción Social,Viernes,18:40,19:30,5,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,11
+CAPA-TIC-S4,4,CAPA,Tecnologías de la Información y la Comunicación,Lunes,19:40,20:30,6,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,11
+CAPA-TIC-S4,4,CAPA,Tecnologías de la Información y la Comunicación,Lunes,20:30,21:20,7,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,11
+CAPA-TIC-S4,4,CAPA,Tecnologías de la Información y la Comunicación,Miércoles,19:40,20:30,6,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,11
+CAPA-TIC-S4,4,CAPA,Tecnologías de la Información y la Comunicación,Miércoles,20:30,21:20,7,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,11
+CAPA-TIC-S4,4,CAPA,Tecnologías de la Información y la Comunicación,Viernes,18:40,19:30,5,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,11
+CAPA-TAD-S4,4,CAPA,Tramitación Aduanal,Lunes,19:40,20:30,6,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,11
+CAPA-TAD-S4,4,CAPA,Tramitación Aduanal,Lunes,20:30,21:20,7,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,11
+CAPA-TAD-S4,4,CAPA,Tramitación Aduanal,Miércoles,19:40,20:30,6,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,11
+CAPA-TAD-S4,4,CAPA,Tramitación Aduanal,Miércoles,20:30,21:20,7,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,11
+CAPA-TAD-S4,4,CAPA,Tramitación Aduanal,Viernes,18:40,19:30,5,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,11
+CAPA-TUR-S4,4,CAPA,Turismo,Lunes,19:40,20:30,6,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,11
+CAPA-TUR-S4,4,CAPA,Turismo,Lunes,20:30,21:20,7,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,11
+CAPA-TUR-S4,4,CAPA,Turismo,Miércoles,19:40,20:30,6,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,11
+CAPA-TUR-S4,4,CAPA,Turismo,Miércoles,20:30,21:20,7,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,11
+CAPA-TUR-S4,4,CAPA,Turismo,Viernes,18:40,19:30,5,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,11
+CAPA-ADM-S5,5,CAPA,Administración,Martes,15:00,15:50,1,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S5,5,CAPA,Administración,Martes,15:50,16:40,2,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S5,5,CAPA,Administración,Martes,16:40,17:30,3,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S5,5,CAPA,Administración,Martes,17:50,18:40,4,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S5,5,CAPA,Administración,Jueves,15:00,15:50,1,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S5,5,CAPA,Administración,Jueves,15:50,16:40,2,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S5,5,CAPA,Administración,Jueves,16:40,17:30,3,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-AIN-S5,5,CAPA,Asistencia Infantil,Martes,15:00,15:50,1,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S5,5,CAPA,Asistencia Infantil,Martes,15:50,16:40,2,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S5,5,CAPA,Asistencia Infantil,Martes,16:40,17:30,3,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S5,5,CAPA,Asistencia Infantil,Martes,17:50,18:40,4,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S5,5,CAPA,Asistencia Infantil,Jueves,15:00,15:50,1,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S5,5,CAPA,Asistencia Infantil,Jueves,15:50,16:40,2,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S5,5,CAPA,Asistencia Infantil,Jueves,16:40,17:30,3,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-COM-S5,5,CAPA,Comunicación,Martes,15:00,15:50,1,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S5,5,CAPA,Comunicación,Martes,15:50,16:40,2,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S5,5,CAPA,Comunicación,Martes,16:40,17:30,3,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S5,5,CAPA,Comunicación,Martes,17:50,18:40,4,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S5,5,CAPA,Comunicación,Jueves,15:00,15:50,1,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S5,5,CAPA,Comunicación,Jueves,15:50,16:40,2,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S5,5,CAPA,Comunicación,Jueves,16:40,17:30,3,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-CON-S5,5,CAPA,Contabilidad,Martes,15:00,15:50,1,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S5,5,CAPA,Contabilidad,Martes,15:50,16:40,2,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S5,5,CAPA,Contabilidad,Martes,16:40,17:30,3,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S5,5,CAPA,Contabilidad,Martes,17:50,18:40,4,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S5,5,CAPA,Contabilidad,Jueves,15:00,15:50,1,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S5,5,CAPA,Contabilidad,Jueves,15:50,16:40,2,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S5,5,CAPA,Contabilidad,Jueves,16:40,17:30,3,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-DCO-S5,5,CAPA,Desarrollo Comunitario,Martes,15:00,15:50,1,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S5,5,CAPA,Desarrollo Comunitario,Martes,15:50,16:40,2,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S5,5,CAPA,Desarrollo Comunitario,Martes,16:40,17:30,3,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S5,5,CAPA,Desarrollo Comunitario,Martes,17:50,18:40,4,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S5,5,CAPA,Desarrollo Comunitario,Jueves,15:00,15:50,1,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S5,5,CAPA,Desarrollo Comunitario,Jueves,15:50,16:40,2,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S5,5,CAPA,Desarrollo Comunitario,Jueves,16:40,17:30,3,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DAC-S5,5,CAPA,Dibujo Arquitectónico y de Construcción,Martes,15:00,15:50,1,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S5,5,CAPA,Dibujo Arquitectónico y de Construcción,Martes,15:50,16:40,2,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S5,5,CAPA,Dibujo Arquitectónico y de Construcción,Martes,16:40,17:30,3,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S5,5,CAPA,Dibujo Arquitectónico y de Construcción,Martes,17:50,18:40,4,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S5,5,CAPA,Dibujo Arquitectónico y de Construcción,Jueves,15:00,15:50,1,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S5,5,CAPA,Dibujo Arquitectónico y de Construcción,Jueves,15:50,16:40,2,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S5,5,CAPA,Dibujo Arquitectónico y de Construcción,Jueves,16:40,17:30,3,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DGR-S5,5,CAPA,Diseño Gráfico,Martes,15:00,15:50,1,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S5,5,CAPA,Diseño Gráfico,Martes,15:50,16:40,2,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S5,5,CAPA,Diseño Gráfico,Martes,16:40,17:30,3,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S5,5,CAPA,Diseño Gráfico,Martes,17:50,18:40,4,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S5,5,CAPA,Diseño Gráfico,Jueves,15:00,15:50,1,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S5,5,CAPA,Diseño Gráfico,Jueves,15:50,16:40,2,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S5,5,CAPA,Diseño Gráfico,Jueves,16:40,17:30,3,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-ELE-S5,5,CAPA,Electrónica,Martes,15:00,15:50,1,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S5,5,CAPA,Electrónica,Martes,15:50,16:40,2,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S5,5,CAPA,Electrónica,Martes,16:40,17:30,3,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S5,5,CAPA,Electrónica,Martes,17:50,18:40,4,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S5,5,CAPA,Electrónica,Jueves,15:00,15:50,1,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S5,5,CAPA,Electrónica,Jueves,15:50,16:40,2,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S5,5,CAPA,Electrónica,Jueves,16:40,17:30,3,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-HSC-S5,5,CAPA,Higiene y Salud Comunitaria,Martes,15:00,15:50,1,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S5,5,CAPA,Higiene y Salud Comunitaria,Martes,15:50,16:40,2,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S5,5,CAPA,Higiene y Salud Comunitaria,Martes,16:40,17:30,3,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S5,5,CAPA,Higiene y Salud Comunitaria,Martes,17:50,18:40,4,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S5,5,CAPA,Higiene y Salud Comunitaria,Jueves,15:00,15:50,1,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S5,5,CAPA,Higiene y Salud Comunitaria,Jueves,15:50,16:40,2,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S5,5,CAPA,Higiene y Salud Comunitaria,Jueves,16:40,17:30,3,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-ITI-S5,5,CAPA,Interpretación y Traducción del idioma Inglés,Martes,15:00,15:50,1,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S5,5,CAPA,Interpretación y Traducción del idioma Inglés,Martes,15:50,16:40,2,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S5,5,CAPA,Interpretación y Traducción del idioma Inglés,Martes,16:40,17:30,3,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S5,5,CAPA,Interpretación y Traducción del idioma Inglés,Martes,17:50,18:40,4,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S5,5,CAPA,Interpretación y Traducción del idioma Inglés,Jueves,15:00,15:50,1,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S5,5,CAPA,Interpretación y Traducción del idioma Inglés,Jueves,15:50,16:40,2,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S5,5,CAPA,Interpretación y Traducción del idioma Inglés,Jueves,16:40,17:30,3,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-IEO-S5,5,CAPA,Intervención en la Educación Obligatoria,Martes,15:00,15:50,1,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S5,5,CAPA,Intervención en la Educación Obligatoria,Martes,15:50,16:40,2,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S5,5,CAPA,Intervención en la Educación Obligatoria,Martes,16:40,17:30,3,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S5,5,CAPA,Intervención en la Educación Obligatoria,Martes,17:50,18:40,4,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S5,5,CAPA,Intervención en la Educación Obligatoria,Jueves,15:00,15:50,1,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S5,5,CAPA,Intervención en la Educación Obligatoria,Jueves,15:50,16:40,2,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S5,5,CAPA,Intervención en la Educación Obligatoria,Jueves,16:40,17:30,3,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-LCL-S5,5,CAPA,Laboratorista Clínico,Martes,15:00,15:50,1,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S5,5,CAPA,Laboratorista Clínico,Martes,15:50,16:40,2,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S5,5,CAPA,Laboratorista Clínico,Martes,16:40,17:30,3,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S5,5,CAPA,Laboratorista Clínico,Martes,17:50,18:40,4,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S5,5,CAPA,Laboratorista Clínico,Jueves,15:00,15:50,1,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S5,5,CAPA,Laboratorista Clínico,Jueves,15:50,16:40,2,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S5,5,CAPA,Laboratorista Clínico,Jueves,16:40,17:30,3,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LQU-S5,5,CAPA,Laboratorista Químico,Martes,15:00,15:50,1,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S5,5,CAPA,Laboratorista Químico,Martes,15:50,16:40,2,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S5,5,CAPA,Laboratorista Químico,Martes,16:40,17:30,3,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S5,5,CAPA,Laboratorista Químico,Martes,17:50,18:40,4,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S5,5,CAPA,Laboratorista Químico,Jueves,15:00,15:50,1,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S5,5,CAPA,Laboratorista Químico,Jueves,15:50,16:40,2,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S5,5,CAPA,Laboratorista Químico,Jueves,16:40,17:30,3,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-MDE-S5,5,CAPA,Mecánica Dental,Martes,15:00,15:50,1,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S5,5,CAPA,Mecánica Dental,Martes,15:50,16:40,2,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S5,5,CAPA,Mecánica Dental,Martes,16:40,17:30,3,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S5,5,CAPA,Mecánica Dental,Martes,17:50,18:40,4,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S5,5,CAPA,Mecánica Dental,Jueves,15:00,15:50,1,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S5,5,CAPA,Mecánica Dental,Jueves,15:50,16:40,2,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S5,5,CAPA,Mecánica Dental,Jueves,16:40,17:30,3,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-PSO-S5,5,CAPA,Promoción Social,Martes,15:00,15:50,1,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S5,5,CAPA,Promoción Social,Martes,15:50,16:40,2,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S5,5,CAPA,Promoción Social,Martes,16:40,17:30,3,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S5,5,CAPA,Promoción Social,Martes,17:50,18:40,4,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S5,5,CAPA,Promoción Social,Jueves,15:00,15:50,1,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S5,5,CAPA,Promoción Social,Jueves,15:50,16:40,2,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S5,5,CAPA,Promoción Social,Jueves,16:40,17:30,3,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-TIC-S5,5,CAPA,Tecnologías de la Información y la Comunicación,Martes,15:00,15:50,1,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S5,5,CAPA,Tecnologías de la Información y la Comunicación,Martes,15:50,16:40,2,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S5,5,CAPA,Tecnologías de la Información y la Comunicación,Martes,16:40,17:30,3,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S5,5,CAPA,Tecnologías de la Información y la Comunicación,Martes,17:50,18:40,4,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S5,5,CAPA,Tecnologías de la Información y la Comunicación,Jueves,15:00,15:50,1,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S5,5,CAPA,Tecnologías de la Información y la Comunicación,Jueves,15:50,16:40,2,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S5,5,CAPA,Tecnologías de la Información y la Comunicación,Jueves,16:40,17:30,3,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TAD-S5,5,CAPA,Tramitación Aduanal,Martes,15:00,15:50,1,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S5,5,CAPA,Tramitación Aduanal,Martes,15:50,16:40,2,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S5,5,CAPA,Tramitación Aduanal,Martes,16:40,17:30,3,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S5,5,CAPA,Tramitación Aduanal,Martes,17:50,18:40,4,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S5,5,CAPA,Tramitación Aduanal,Jueves,15:00,15:50,1,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S5,5,CAPA,Tramitación Aduanal,Jueves,15:50,16:40,2,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S5,5,CAPA,Tramitación Aduanal,Jueves,16:40,17:30,3,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TUR-S5,5,CAPA,Turismo,Martes,15:00,15:50,1,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S5,5,CAPA,Turismo,Martes,15:50,16:40,2,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S5,5,CAPA,Turismo,Martes,16:40,17:30,3,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S5,5,CAPA,Turismo,Martes,17:50,18:40,4,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S5,5,CAPA,Turismo,Jueves,15:00,15:50,1,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S5,5,CAPA,Turismo,Jueves,15:50,16:40,2,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S5,5,CAPA,Turismo,Jueves,16:40,17:30,3,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-ADM-S6,6,CAPA,Administración,Lunes,15:00,15:50,1,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S6,6,CAPA,Administración,Lunes,15:50,16:40,2,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S6,6,CAPA,Administración,Lunes,16:40,17:30,3,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S6,6,CAPA,Administración,Miércoles,15:00,15:50,1,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S6,6,CAPA,Administración,Miércoles,15:50,16:40,2,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-ADM-S6,6,CAPA,Administración,Miércoles,16:40,17:30,3,DOC-101,Mónica Córdoba Ríos,Taller CAPA - Administración,27
+CAPA-AIN-S6,6,CAPA,Asistencia Infantil,Lunes,15:00,15:50,1,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S6,6,CAPA,Asistencia Infantil,Lunes,15:50,16:40,2,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S6,6,CAPA,Asistencia Infantil,Lunes,16:40,17:30,3,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S6,6,CAPA,Asistencia Infantil,Miércoles,15:00,15:50,1,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S6,6,CAPA,Asistencia Infantil,Miércoles,15:50,16:40,2,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-AIN-S6,6,CAPA,Asistencia Infantil,Miércoles,16:40,17:30,3,DOC-102,Carolina Reyes Franco,Taller CAPA - Asistencia Infantil,27
+CAPA-COM-S6,6,CAPA,Comunicación,Lunes,15:00,15:50,1,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S6,6,CAPA,Comunicación,Lunes,15:50,16:40,2,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S6,6,CAPA,Comunicación,Lunes,16:40,17:30,3,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S6,6,CAPA,Comunicación,Miércoles,15:00,15:50,1,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S6,6,CAPA,Comunicación,Miércoles,15:50,16:40,2,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-COM-S6,6,CAPA,Comunicación,Miércoles,16:40,17:30,3,DOC-103,Manuel Guzmán Aguilar,Taller CAPA - Comunicación,27
+CAPA-CON-S6,6,CAPA,Contabilidad,Lunes,15:00,15:50,1,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S6,6,CAPA,Contabilidad,Lunes,15:50,16:40,2,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S6,6,CAPA,Contabilidad,Lunes,16:40,17:30,3,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S6,6,CAPA,Contabilidad,Miércoles,15:00,15:50,1,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S6,6,CAPA,Contabilidad,Miércoles,15:50,16:40,2,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-CON-S6,6,CAPA,Contabilidad,Miércoles,16:40,17:30,3,DOC-104,Manuel Ibáñez Ríos,Taller CAPA - Contabilidad,27
+CAPA-DCO-S6,6,CAPA,Desarrollo Comunitario,Lunes,15:00,15:50,1,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S6,6,CAPA,Desarrollo Comunitario,Lunes,15:50,16:40,2,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S6,6,CAPA,Desarrollo Comunitario,Lunes,16:40,17:30,3,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S6,6,CAPA,Desarrollo Comunitario,Miércoles,15:00,15:50,1,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S6,6,CAPA,Desarrollo Comunitario,Miércoles,15:50,16:40,2,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DCO-S6,6,CAPA,Desarrollo Comunitario,Miércoles,16:40,17:30,3,DOC-105,Sofía Uscanga Gutiérrez,Taller CAPA - Desarrollo Comunitario,27
+CAPA-DAC-S6,6,CAPA,Dibujo Arquitectónico y de Construcción,Lunes,15:00,15:50,1,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S6,6,CAPA,Dibujo Arquitectónico y de Construcción,Lunes,15:50,16:40,2,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S6,6,CAPA,Dibujo Arquitectónico y de Construcción,Lunes,16:40,17:30,3,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S6,6,CAPA,Dibujo Arquitectónico y de Construcción,Miércoles,15:00,15:50,1,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S6,6,CAPA,Dibujo Arquitectónico y de Construcción,Miércoles,15:50,16:40,2,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DAC-S6,6,CAPA,Dibujo Arquitectónico y de Construcción,Miércoles,16:40,17:30,3,DOC-106,Luz María Barradas Orozco,Taller CAPA - Dibujo Arquitectónico y de Construcción,27
+CAPA-DGR-S6,6,CAPA,Diseño Gráfico,Lunes,15:00,15:50,1,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S6,6,CAPA,Diseño Gráfico,Lunes,15:50,16:40,2,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S6,6,CAPA,Diseño Gráfico,Lunes,16:40,17:30,3,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S6,6,CAPA,Diseño Gráfico,Miércoles,15:00,15:50,1,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S6,6,CAPA,Diseño Gráfico,Miércoles,15:50,16:40,2,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-DGR-S6,6,CAPA,Diseño Gráfico,Miércoles,16:40,17:30,3,DOC-107,Andrea Ríos Ramos,Taller CAPA - Diseño Gráfico,27
+CAPA-ELE-S6,6,CAPA,Electrónica,Lunes,15:00,15:50,1,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S6,6,CAPA,Electrónica,Lunes,15:50,16:40,2,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S6,6,CAPA,Electrónica,Lunes,16:40,17:30,3,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S6,6,CAPA,Electrónica,Miércoles,15:00,15:50,1,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S6,6,CAPA,Electrónica,Miércoles,15:50,16:40,2,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-ELE-S6,6,CAPA,Electrónica,Miércoles,16:40,17:30,3,DOC-108,Natalia Aguirre Jiménez,Taller CAPA - Electrónica,27
+CAPA-HSC-S6,6,CAPA,Higiene y Salud Comunitaria,Lunes,15:00,15:50,1,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S6,6,CAPA,Higiene y Salud Comunitaria,Lunes,15:50,16:40,2,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S6,6,CAPA,Higiene y Salud Comunitaria,Lunes,16:40,17:30,3,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S6,6,CAPA,Higiene y Salud Comunitaria,Miércoles,15:00,15:50,1,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S6,6,CAPA,Higiene y Salud Comunitaria,Miércoles,15:50,16:40,2,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-HSC-S6,6,CAPA,Higiene y Salud Comunitaria,Miércoles,16:40,17:30,3,DOC-109,Ximena Cortés Cabrera,Taller CAPA - Higiene y Salud Comunitaria,27
+CAPA-ITI-S6,6,CAPA,Interpretación y Traducción del idioma Inglés,Lunes,15:00,15:50,1,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S6,6,CAPA,Interpretación y Traducción del idioma Inglés,Lunes,15:50,16:40,2,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S6,6,CAPA,Interpretación y Traducción del idioma Inglés,Lunes,16:40,17:30,3,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S6,6,CAPA,Interpretación y Traducción del idioma Inglés,Miércoles,15:00,15:50,1,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S6,6,CAPA,Interpretación y Traducción del idioma Inglés,Miércoles,15:50,16:40,2,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-ITI-S6,6,CAPA,Interpretación y Traducción del idioma Inglés,Miércoles,16:40,17:30,3,DOC-110,Roberto Salazar Navarro,Taller CAPA - Interpretación y Traducción del idioma Inglés,27
+CAPA-IEO-S6,6,CAPA,Intervención en la Educación Obligatoria,Lunes,15:00,15:50,1,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S6,6,CAPA,Intervención en la Educación Obligatoria,Lunes,15:50,16:40,2,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S6,6,CAPA,Intervención en la Educación Obligatoria,Lunes,16:40,17:30,3,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S6,6,CAPA,Intervención en la Educación Obligatoria,Miércoles,15:00,15:50,1,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S6,6,CAPA,Intervención en la Educación Obligatoria,Miércoles,15:50,16:40,2,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-IEO-S6,6,CAPA,Intervención en la Educación Obligatoria,Miércoles,16:40,17:30,3,DOC-111,Luz María Orozco Medina,Taller CAPA - Intervención en la Educación Obligatoria,27
+CAPA-LCL-S6,6,CAPA,Laboratorista Clínico,Lunes,15:00,15:50,1,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S6,6,CAPA,Laboratorista Clínico,Lunes,15:50,16:40,2,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S6,6,CAPA,Laboratorista Clínico,Lunes,16:40,17:30,3,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S6,6,CAPA,Laboratorista Clínico,Miércoles,15:00,15:50,1,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S6,6,CAPA,Laboratorista Clínico,Miércoles,15:50,16:40,2,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LCL-S6,6,CAPA,Laboratorista Clínico,Miércoles,16:40,17:30,3,DOC-112,Itzel Escobar Rojas,Taller CAPA - Laboratorista Clínico,27
+CAPA-LQU-S6,6,CAPA,Laboratorista Químico,Lunes,15:00,15:50,1,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S6,6,CAPA,Laboratorista Químico,Lunes,15:50,16:40,2,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S6,6,CAPA,Laboratorista Químico,Lunes,16:40,17:30,3,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S6,6,CAPA,Laboratorista Químico,Miércoles,15:00,15:50,1,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S6,6,CAPA,Laboratorista Químico,Miércoles,15:50,16:40,2,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-LQU-S6,6,CAPA,Laboratorista Químico,Miércoles,16:40,17:30,3,DOC-113,Jesús Mora Ruiz,Taller CAPA - Laboratorista Químico,26
+CAPA-MDE-S6,6,CAPA,Mecánica Dental,Lunes,15:00,15:50,1,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S6,6,CAPA,Mecánica Dental,Lunes,15:50,16:40,2,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S6,6,CAPA,Mecánica Dental,Lunes,16:40,17:30,3,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S6,6,CAPA,Mecánica Dental,Miércoles,15:00,15:50,1,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S6,6,CAPA,Mecánica Dental,Miércoles,15:50,16:40,2,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-MDE-S6,6,CAPA,Mecánica Dental,Miércoles,16:40,17:30,3,DOC-114,Iván Solís Morales,Taller CAPA - Mecánica Dental,26
+CAPA-PSO-S6,6,CAPA,Promoción Social,Lunes,15:00,15:50,1,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S6,6,CAPA,Promoción Social,Lunes,15:50,16:40,2,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S6,6,CAPA,Promoción Social,Lunes,16:40,17:30,3,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S6,6,CAPA,Promoción Social,Miércoles,15:00,15:50,1,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S6,6,CAPA,Promoción Social,Miércoles,15:50,16:40,2,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-PSO-S6,6,CAPA,Promoción Social,Miércoles,16:40,17:30,3,DOC-115,Axel Cortés Hurtado,Taller CAPA - Promoción Social,26
+CAPA-TIC-S6,6,CAPA,Tecnologías de la Información y la Comunicación,Lunes,15:00,15:50,1,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S6,6,CAPA,Tecnologías de la Información y la Comunicación,Lunes,15:50,16:40,2,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S6,6,CAPA,Tecnologías de la Información y la Comunicación,Lunes,16:40,17:30,3,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S6,6,CAPA,Tecnologías de la Información y la Comunicación,Miércoles,15:00,15:50,1,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S6,6,CAPA,Tecnologías de la Información y la Comunicación,Miércoles,15:50,16:40,2,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TIC-S6,6,CAPA,Tecnologías de la Información y la Comunicación,Miércoles,16:40,17:30,3,DOC-116,Brenda Hurtado Cruz,Taller CAPA - Tecnologías de la Información y la Comunicación,26
+CAPA-TAD-S6,6,CAPA,Tramitación Aduanal,Lunes,15:00,15:50,1,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S6,6,CAPA,Tramitación Aduanal,Lunes,15:50,16:40,2,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S6,6,CAPA,Tramitación Aduanal,Lunes,16:40,17:30,3,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S6,6,CAPA,Tramitación Aduanal,Miércoles,15:00,15:50,1,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S6,6,CAPA,Tramitación Aduanal,Miércoles,15:50,16:40,2,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TAD-S6,6,CAPA,Tramitación Aduanal,Miércoles,16:40,17:30,3,DOC-117,Sandra Carrillo López,Taller CAPA - Tramitación Aduanal,26
+CAPA-TUR-S6,6,CAPA,Turismo,Lunes,15:00,15:50,1,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S6,6,CAPA,Turismo,Lunes,15:50,16:40,2,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S6,6,CAPA,Turismo,Lunes,16:40,17:30,3,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S6,6,CAPA,Turismo,Miércoles,15:00,15:50,1,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S6,6,CAPA,Turismo,Miércoles,15:50,16:40,2,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26
+CAPA-TUR-S6,6,CAPA,Turismo,Miércoles,16:40,17:30,3,DOC-118,Teresa Salazar Gómez,Taller CAPA - Turismo,26

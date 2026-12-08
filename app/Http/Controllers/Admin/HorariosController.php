@@ -518,12 +518,13 @@ class HorariosController extends Controller
 
         $plantilla = \App\Models\PlantillaHorario::updateOrCreate(
             [
-                'id_plan' => $grupo->id_plan,
-                'id_semestre' => $grupo->id_semestre,
-                'id_area_propedeutica' => $grupo->id_area_propedeutica,
+                'id_grupo' => $grupo->id_grupo,
                 'nombre' => $nombre,
             ],
             [
+                'id_plan' => $grupo->id_plan,
+                'id_semestre' => $grupo->id_semestre,
+                'id_area_propedeutica' => $grupo->id_area_propedeutica,
                 'celdas_json' => $payload,
                 'creado_por' => auth()->id(),
             ]
@@ -532,15 +533,14 @@ class HorariosController extends Controller
         BitacoraService::registrar(
             'plantillas_horario',
             'EDICION',
-            'Plantilla de horario guardada: '.$plantilla->nombre.' ('.count($payload).' celdas).',
+            'Plantilla de horario guardada para el grupo '.$grupo->etiqueta().': '.$plantilla->nombre.' ('.count($payload).' celdas).',
             $plantilla->id_plantilla_horario
         );
 
         return redirect()->route('admin.horarios.index', [
             'id_plan' => $grupo->id_plan,
             'id_grupo' => $grupo->id_grupo,
-        ])->with('status', 'Plantilla de horario guardada. Podrás precargarla al habilitar grupos.');
-    }
+        ])->with('status', 'Plantilla de horario guardada para este grupo.');    }
 
     /**
      * Carga una plantilla guardada en el grupo seleccionado.
@@ -563,12 +563,18 @@ class HorariosController extends Controller
                 ->withErrors(['plantilla' => 'El grupo no pertenece a los semestres del periodo habilitado.']);
         }
 
-        if ((int) $plantilla->id_plan !== (int) $grupo->id_plan
-            || (int) $plantilla->id_semestre !== (int) $grupo->id_semestre
-            || (int) ($plantilla->id_area_propedeutica ?? 0) !== (int) ($grupo->id_area_propedeutica ?? 0)) {
+        if ($plantilla->id_grupo && (int) $plantilla->id_grupo !== (int) $grupo->id_grupo) {
             return redirect()
                 ->route('admin.horarios.index', ['id_plan' => $grupo->id_plan, 'id_grupo' => $grupo->id_grupo])
-                ->withErrors(['plantilla' => 'La plantilla no corresponde al plan, semestre y especialidad del grupo.']);
+                ->withErrors(['plantilla' => 'La plantilla pertenece a otro grupo. Cada grupo tiene sus propias plantillas.']);
+        }
+
+        if (! $plantilla->id_grupo && ((int) $plantilla->id_plan !== (int) $grupo->id_plan
+            || (int) $plantilla->id_semestre !== (int) $grupo->id_semestre
+            || (int) ($plantilla->id_area_propedeutica ?? 0) !== (int) ($grupo->id_area_propedeutica ?? 0))) {
+            return redirect()
+                ->route('admin.horarios.index', ['id_plan' => $grupo->id_plan, 'id_grupo' => $grupo->id_grupo])
+                ->withErrors(['plantilla' => 'La plantilla no corresponde al grupo seleccionado.']);
         }
 
         $aplicadas = $this->plantillas->aplicar($grupo, $plantilla);
@@ -593,13 +599,13 @@ class HorariosController extends Controller
      */
     private function plantillasParaMostrar(?Grupo $grupo, mixed $idPlan): array
     {
-        $consulta = PlantillaHorario::with(['plan', 'semestre', 'area']);
+        $consulta = PlantillaHorario::with(['plan', 'semestre', 'area', 'grupo']);
 
         if ($grupo) {
-            $consulta->where('id_plan', $grupo->id_plan)
-                ->where('id_semestre', $grupo->id_semestre);
-        } elseif ($idPlan) {
-            $consulta->where('id_plan', $idPlan);
+            $consulta->where('id_grupo', $grupo->id_grupo);
+        } else {
+            // Sin grupo seleccionado no se muestran plantillas de otros grupos.
+            return [];
         }
 
         $plantillas = $consulta->orderByDesc('updated_at')->limit(50)->get();
@@ -626,9 +632,7 @@ class HorariosController extends Controller
 
         return $plantillas->map(function (PlantillaHorario $plantilla) use ($grupo, $materias, $docentes, $salones) {
             $compatible = $grupo
-                && (int) $plantilla->id_plan === (int) $grupo->id_plan
-                && (int) $plantilla->id_semestre === (int) $grupo->id_semestre
-                && (int) ($plantilla->id_area_propedeutica ?? 0) === (int) ($grupo->id_area_propedeutica ?? 0);
+                && (int) $plantilla->id_grupo === (int) $grupo->id_grupo;
 
             $celdas = collect($plantilla->celdas())->map(fn (array $celda) => [
                 'dia' => ($celda['dia'] ?? null) === 'Miercoles' ? 'Miércoles' : ($celda['dia'] ?? '—'),
@@ -777,3 +781,4 @@ class HorariosController extends Controller
         return [$docentes, $salones];
     }
 }
+

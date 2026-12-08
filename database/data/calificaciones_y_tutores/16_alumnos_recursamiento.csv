@@ -1,0 +1,96 @@
+﻿matricula,nombre,apellido_paterno,apellido_materno,semestre,grupo,materia_a_recursar,promedio_final
+202600018,Julián,Ibáñez,Ibarra,1,1A,Matemáticas I,5.5
+202600018,Julián,Ibáñez,Ibarra,1,1A,Taller de Lectura y Redacción I,5.3
+202600022,Patricia,Aguirre,Carrillo,1,1A,Inglés I,5.6
+202600024,Laura,Ibáñez,Torres,1,1A,Inglés I,5.9
+202600028,Zoe,Ibarra,Vargas,1,1A,Ética I,5.4
+202600028,Zoe,Ibarra,Vargas,1,1A,Inglés I,5.6
+202600044,Carlos,Ibáñez,Vázquez,1,1B,Metodología de la Investigación,5.4
+202600048,Arturo,Cházaro,Córdoba,1,1B,Matemáticas I,5.3
+202600048,Arturo,Cházaro,Córdoba,1,1B,Ética I,5.9
+202600052,Carlos,Hurtado,Morales,1,1B,Metodología de la Investigación,5.1
+202600071,Itzel,Rodríguez,Mora,1,1C,Química I,5.1
+202600077,Nayeli,Flores,Córdoba,1,1C,Taller de Lectura y Redacción I,5.8
+202600089,Dulce,Domínguez,Santiago,1,1C,Matemáticas I,5.5
+202600089,Dulce,Domínguez,Santiago,1,1C,Metodología de la Investigación,5.7
+202600120,Valeria,Galván,Rangel,1,1D,Informática I,5.4
+202600135,Ismael,Tlapa,Tlapa,1,1E,Inglés I,5.5
+202600151,Sergio,García,Guzmán,1,1F,Metodología de la Investigación,5.9
+202600161,Renata,Castro,Montiel,1,1F,Matemáticas I,5.7
+202600162,Verónica,Peña,Sosa,1,1F,Matemáticas I,5.5
+202600162,Verónica,Peña,Sosa,1,1F,Inglés I,5.7
+202600163,Citlali,Orozco,Contreras,1,1F,Informática I,5.9
+202600172,Andrea,Vargas,Quiroz,1,1F,Matemáticas I,5.5
+202600197,Adrián,García,Lara,1,1G,Ética I,5.3
+202600198,Gael,Barradas,Escobar,1,1G,Ética I,5.4
+202600198,Gael,Barradas,Escobar,1,1G,Química I,5.3
+202500449,Carlos,Rivera,Quiroz,3,3A,Historia de México I,5.6
+202500467,Daniela,Sánchez,Moreno,3,3B,Matemáticas III,5.1
+202500477,Ángel,Solís,Contreras,3,3B,Literatura I,5.2
+202500521,Paola,Ríos,Cabrera,3,3D,Matemáticas III,5.5
+202500521,Paola,Ríos,Cabrera,3,3D,Historia de México I,5.1
+202500534,Julián,Villa,Lagunes,3,3D,Matemáticas III,5.8
+202500534,Julián,Villa,Lagunes,3,3D,Inglés III,5.9
+202500539,Emanuel,Delgado,Domínguez,3,3D,Historia de México I,5.6
+202500539,Emanuel,Delgado,Domínguez,3,3D,Inglés III,5.1
+202500566,Manuel,Zepeda,Luna,3,3E,Biología I,5.1
+202500586,José Luis,Santiago,Moreno,3,3F,Matemáticas III,5.7
+202500586,José Luis,Santiago,Moreno,3,3F,Física I,5.1
+202500621,Brenda,Navarro,Castro,3,3G,Matemáticas III,5.4
+202500621,Brenda,Navarro,Castro,3,3G,Biología I,5.1
+202400880,Pablo,Aguirre,Jiménez,5,5EA2,Economía I,5.8
+202400884,Diana,Mendoza,Soto,5,5EA2,Estructura Socioeconómica de México,5.1
+202400885,Guadalupe,Galván,Díaz,5,5EA2,Estructura Socioeconómica de México,5.5
+202400893,Yaretzi,Delgado,Uscanga,5,5EA2,Geografía,5.1
+202400893,Yaretzi,Delgado,Uscanga,5,5EA2,Economía I,5.6
+202400902,Marco Antonio,Galván,Romero,5,5EA3,Geografía,5.6
+202400921,Renata,Herrera,Moreno,5,5EA3,Economía I,5.1
+202400923,Bruno,Escobar,Álvarez,5,5EA3,Economía I,5.1
+202400940,Gabriel,Galván,Moreno,5,5EA4,Geografía,5.5
+202400956,Gabriela,Uscanga,Solís,5,5EA4,Economía I,5.1
+202400956,Gabriela,Uscanga,Solís,5,5EA4,Ciencias de la Comunicación I,5.7
+202400966,Rocío,Santiago,Castro,5,5HCS1,Temas Selectos de Filosofía I,5.4
+202400967,Joaquín,Tlapa,Ibáñez,5,5HCS1,Geografía,5.1
+202400967,Joaquín,Tlapa,Ibáñez,5,5HCS1,Derecho I,5.9
+202400977,Montserrat,Tlapa,Álvarez,5,5HCS1,Estructura Socioeconómica de México,5.1
+202400991,Alejandro,Ruiz,Bautista,5,5HCS2,Estructura Socioeconómica de México,5.5
+202400997,Nayeli,Villegas,Pérez,5,5HCS2,Geografía,5.6
+202401014,Helena,Rojas,Villa,5,5HCS2,Temas Selectos de Filosofía I,5.5
+202401016,Emanuel,Mora,Franco,5,5HCS2,Temas Selectos de Filosofía I,5.7
+202401039,Rodrigo,Montiel,Uscanga,5,5HCS3,Sociología I,5.1
+202401050,Andrea,Cruz,Córdoba,5,5HCS3,Derecho I,5.5
+202401058,Pablo,González,Ibáñez,5,5HCS4,Derecho I,5.4
+202401058,Pablo,González,Ibáñez,5,5HCS4,Sociología I,5.1
+202401069,Gael,Sánchez,Torres,5,5HCS4,Geografía,5.7
+202401083,Juan Carlos,González,Cruz,5,5FM1,Dibujo I,5.1
+202401088,Gael,Romero,Zamora,5,5FM1,Geografía,5.8
+202401103,Laura,Espinosa,Chávez,5,5FM1,Probabilidad y Estadística I,5.4
+202401108,Ismael,Ortiz,Cházaro,5,5FM1,Geografía,5.6
+202401120,Arturo,Carrillo,Torres,5,5FM2,Dibujo I,5.5
+202401134,Ángel,Cabrera,García,5,5FM2,Geografía,5.8
+202401142,Dulce,Álvarez,Reyes,5,5FM3,Dibujo I,5.4
+202401154,Montserrat,Quiroz,Cházaro,5,5FM3,Probabilidad y Estadística I,5.8
+202401160,Samuel,Mendoza,Rangel,5,5FM3,Estructura Socioeconómica de México,5.9
+202401167,Karla,Villa,Delgado,5,5FM3,Estructura Socioeconómica de México,5.8
+202401169,Alejandra,Aguirre,Cházaro,5,5FM3,Probabilidad y Estadística I,5.6
+202401172,Mónica,Morales,Martínez,5,5FM4,Probabilidad y Estadística I,5.6
+202401185,Dulce,Orozco,Córdoba,5,5FM4,Probabilidad y Estadística I,5.5
+202401194,Samuel,Zepeda,Cházaro,5,5FM4,Dibujo I,5.1
+202401206,Mariana,Peña,Ríos,5,5QB1,Temas Selectos de Química I,5.5
+202401226,Karla,Guzmán,Castillo,5,5QB1,Temas Selectos de Química I,5.4
+202401227,José Luis,Martínez,Soto,5,5QB1,Temas Selectos de Química I,5.7
+202401241,Verónica,Hernández,Fuentes,5,5QB2,Ciencias de la Salud I,5.5
+202401242,Emiliano,Castro,Quiroz,5,5QB2,Geografía,5.5
+202401242,Emiliano,Castro,Quiroz,5,5QB2,Psicología I,5.9
+202401244,Victoria,Torres,Vázquez,5,5QB2,Ciencias de la Salud I,5.9
+202401263,Axel,Contreras,Reyes,5,5QB3,Estructura Socioeconómica de México,5.1
+202401263,Axel,Contreras,Reyes,5,5QB3,Temas Selectos de Biología I,5.6
+202401270,Isabella,Romero,Hernández,5,5QB3,Geografía,5.7
+202401270,Isabella,Romero,Hernández,5,5QB3,Estructura Socioeconómica de México,5.1
+202401275,Rocío,Vargas,Fuentes,5,5QB3,Temas Selectos de Química I,5.6
+202401283,Daniel,Aguirre,Medina,5,5QB3,Ciencias de la Salud I,5.7
+202401305,José Luis,Aguirre,Quiroz,5,5QB4,Estructura Socioeconómica de México,5.1
+202401317,Zoe,Sánchez,Cabrera,5,5QB4,Geografía,5.8
+202401318,Valeria,Trujillo,Cervantes,5,5QB4,Temas Selectos de Biología I,5.4
+202401318,Valeria,Trujillo,Cervantes,5,5QB4,Ciencias de la Salud I,5.5
+202401319,Kevin,Mendoza,Quiroz,5,5QB4,Estructura Socioeconómica de México,5.4

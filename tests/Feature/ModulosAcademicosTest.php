@@ -73,6 +73,62 @@ class ModulosAcademicosTest extends TestCase
     }
 
     /**
+     * Crea un alumno con el semestre, estado y grupo indicados para probar la
+     * asignación desde el módulo de grupos.
+     */
+    private function crearAlumnoAsignable(
+        int $idSemestre,
+        string $sufijo,
+        int $estado = EstadoAlumno::ACTIVO,
+        bool $cuentaActiva = true,
+        ?int $idGrupo = null
+    ): Alumno {
+        $usuario = User::create([
+            'id_rol' => Rol::ALUMNO,
+            'username' => 'asignar.'.$sufijo,
+            'password_hash' => 'Prueba123!',
+            'is_active' => $cuentaActiva,
+        ]);
+
+        return Alumno::create([
+            'id_usuario' => $usuario->id_usuario,
+            'id_grupo' => $idGrupo,
+            'id_estado_alumno' => $estado,
+            'id_plan' => 1,
+            'id_semestre' => $idSemestre,
+            'nombre' => 'Alumno '.$sufijo,
+            'apellido_paterno' => 'Asignacion',
+            'apellido_materno' => ucfirst($sufijo),
+            'curp' => strtoupper(str_pad($sufijo, 18, 'X', STR_PAD_RIGHT)),
+            'acta_nacimiento_ruta' => 'alumnos/acta_'.$sufijo.'.pdf',
+            'boleta_secundaria_ruta' => 'alumnos/boleta_'.$sufijo.'.pdf',
+            'correo' => 'asignar.'.$sufijo.'@eba-amr.edu.mx',
+        ]);
+    }
+
+    /**
+     * Prepara el periodo Agosto-Enero y devuelve el primer grupo base del
+     * semestre indicado.
+     *
+     * @return array{0: Periodo, 1: Semestre, 2: Grupo}
+     */
+    private function periodoConGrupoBase(int $numeroSemestre = 1): array
+    {
+        $periodo = Periodo::where('temporada', 'AGO_ENE')->firstOrFail();
+        $this->post(route('admin.grupos.periodo.habilitar', $periodo));
+        $semestre = Semestre::where('numero_semestre', $numeroSemestre)->firstOrFail();
+
+        $this->get(route('admin.grupos.semestre', [$periodo, $semestre]))->assertOk();
+
+        $grupo = Grupo::where('id_semestre', $semestre->id_semestre)
+            ->where('nombre', 'G')
+            ->whereNull('id_area_propedeutica')
+            ->firstOrFail();
+
+        return [$periodo, $semestre, $grupo];
+    }
+
+    /**
      * Escenario: alta de un plan de estudios nuevo y de una materia en uno de sus semestres.
      * Preparación: administrador autenticado; se crea el plan `DGB-2026` y una materia de
      * 3.er semestre con 5 horas.
@@ -341,6 +397,9 @@ class ModulosAcademicosTest extends TestCase
 
         $semestre = Semestre::where('numero_semestre', 1)->firstOrFail();
 
+        // Simula un semestre sin grupos para comprobar la precarga por defecto.
+        Grupo::where('id_semestre', $semestre->id_semestre)->delete();
+
         $this->get(route('admin.grupos.semestre', [$agosto, $semestre]))
             ->assertOk()
             ->assertSee('<strong>G</strong>', false)
@@ -404,6 +463,9 @@ class ModulosAcademicosTest extends TestCase
 
         $semestre = Semestre::where('numero_semestre', 5)->firstOrFail();
 
+        // Simula un semestre sin grupos para comprobar la precarga por defecto.
+        Grupo::where('id_semestre', $semestre->id_semestre)->delete();
+
         $this->get(route('admin.grupos.semestre', [$agosto, $semestre]))
             ->assertOk()
             ->assertSee('5A-Físico-Matemático')
@@ -431,6 +493,149 @@ class ModulosAcademicosTest extends TestCase
     }
 
     /**
+     * Escenario: apartado para asignar alumnos desde el módulo de grupos.
+     * Preparación: periodo Agosto-Enero habilitado, primer semestre inspeccionado y
+     * alumnos con distintos estados, cuentas y semestres.
+     * Comprueba: solo aparecen los preinscritos/activos, con cuenta activa, del
+     * semestre inspeccionado y sin grupo.
+     */
+    public function test_asignar_alumnos_solo_muestra_elegibles_del_semestre(): void
+    {
+        $this->actingAs($this->administrador());
+        [$periodo, $semestre, $grupo] = $this->periodoConGrupoBase();
+
+        $elegible = $this->crearAlumnoAsignable($semestre->id_semestre, 'elegible');
+        $preinscrito = $this->crearAlumnoAsignable($semestre->id_semestre, 'preinscrito', EstadoAlumno::PREINSCRITO);
+        $otroSemestre = $this->crearAlumnoAsignable(
+            Semestre::where('numero_semestre', 2)->value('id_semestre'),
+            'otrosemestre'
+        );
+        $inactivo = $this->crearAlumnoAsignable($semestre->id_semestre, 'cuentainactiva', EstadoAlumno::ACTIVO, false);
+        $baja = $this->crearAlumnoAsignable($semestre->id_semestre, 'bajadefinitiva', EstadoAlumno::BAJA_DEFINITIVA);
+        $conGrupo = $this->crearAlumnoAsignable($semestre->id_semestre, 'yacongrupo', EstadoAlumno::ACTIVO, true, $grupo->id_grupo);
+
+        $this->get(route('admin.grupos.grupo.alumnos', [$periodo, $semestre, $grupo]))
+            ->assertOk()
+            ->assertSee('Asignar alumnos disponibles')
+            ->assertSee($elegible->nombreCompleto())
+            ->assertSee($preinscrito->nombreCompleto())
+            ->assertDontSee($otroSemestre->nombreCompleto())
+            ->assertDontSee($inactivo->nombreCompleto())
+            ->assertDontSee($baja->nombreCompleto())
+            // Ya pertenece al grupo: se lista como miembro, no como disponible.
+            ->assertSee($conGrupo->nombreCompleto())
+            ->assertDontSee('name="alumnos[]" value="'.$conGrupo->id_alumno.'"', false)
+            ->assertDontSee('site-footer');
+    }
+
+    /**
+     * Escenario: asignación de alumnos elegibles a un grupo.
+     * Preparación: dos alumnos activos del semestre sin grupo.
+     * Comprueba: se guardan en el grupo, se registra en bitácora y se quitan
+     * dejándolos nuevamente sin grupo.
+     */
+    public function test_asignar_y_quitar_alumnos_de_un_grupo(): void
+    {
+        $this->actingAs($this->administrador());
+        [$periodo, $semestre, $grupo] = $this->periodoConGrupoBase();
+
+        $primero = $this->crearAlumnoAsignable($semestre->id_semestre, 'primero');
+        $segundo = $this->crearAlumnoAsignable($semestre->id_semestre, 'segundo');
+
+        $this->post(route('admin.grupos.grupo.alumnos.asignar', [$periodo, $semestre, $grupo]), [
+            'alumnos' => [$primero->id_alumno, $segundo->id_alumno],
+        ])->assertRedirect(route('admin.grupos.grupo.alumnos', [$periodo, $semestre, $grupo]));
+
+        $this->assertDatabaseHas('alumnos', [
+            'id_alumno' => $primero->id_alumno,
+            'id_grupo' => $grupo->id_grupo,
+        ]);
+        $this->assertDatabaseHas('alumnos', [
+            'id_alumno' => $segundo->id_alumno,
+            'id_grupo' => $grupo->id_grupo,
+        ]);
+        $this->assertDatabaseHas('bitacora_auditoria', [
+            'tabla_afectada' => 'grupos',
+            'accion' => 'EDICION',
+            'id_registro_afectado' => $grupo->id_grupo,
+        ]);
+
+        $this->delete(route('admin.grupos.grupo.alumnos.quitar', [$periodo, $semestre, $grupo, $primero]))
+            ->assertRedirect(route('admin.grupos.grupo.alumnos', [$periodo, $semestre, $grupo]));
+
+        $this->assertNull($primero->fresh()->id_grupo);
+        $this->assertSame((int) $grupo->id_grupo, (int) $segundo->fresh()->id_grupo);
+    }
+
+    /**
+     * Escenario: reglas de exclusividad al asignar alumnos.
+     * Preparación: un alumno de otro semestre y otro ya colocado en un grupo
+     * distinto del mismo semestre.
+     * Comprueba: ambos son rechazados y conservan su grupo original.
+     */
+    public function test_no_permite_asignar_alumno_de_otro_semestre_o_ya_asignado(): void
+    {
+        $this->actingAs($this->administrador());
+        [$periodo, $semestre, $grupo] = $this->periodoConGrupoBase();
+
+        $otroSemestre = $this->crearAlumnoAsignable(
+            Semestre::where('numero_semestre', 2)->value('id_semestre'),
+            'semestreajeno'
+        );
+
+        $this->post(route('admin.grupos.grupo.alumnos.asignar', [$periodo, $semestre, $grupo]), [
+            'alumnos' => [$otroSemestre->id_alumno],
+        ])->assertSessionHasErrors('alumnos');
+
+        $this->assertNull($otroSemestre->fresh()->id_grupo);
+
+        $otroGrupo = Grupo::where('id_semestre', $semestre->id_semestre)
+            ->where('id_grupo', '!=', $grupo->id_grupo)
+            ->orderBy('id_grupo')
+            ->firstOrFail();
+
+        $yaAsignado = $this->crearAlumnoAsignable(
+            $semestre->id_semestre,
+            'grupoajeno',
+            EstadoAlumno::ACTIVO,
+            true,
+            $otroGrupo->id_grupo
+        );
+
+        $this->post(route('admin.grupos.grupo.alumnos.asignar', [$periodo, $semestre, $grupo]), [
+            'alumnos' => [$yaAsignado->id_alumno],
+        ])->assertSessionHasErrors('alumnos');
+
+        $this->assertSame((int) $otroGrupo->id_grupo, (int) $yaAsignado->fresh()->id_grupo);
+
+        // El mismo alumno no puede quedar en dos grupos ni moverse de semestre
+        // con una simple reasignación.
+        $this->assertSame(1, Alumno::where('id_alumno', $yaAsignado->id_alumno)->count());
+    }
+
+    /**
+     * Escenario: alumnos con cuenta inactiva o estado distinto de preinscrito/activo.
+     * Preparación: dos alumnos del semestre y un grupo vacío.
+     * Comprueba: la asignación manual es rechazada para ambos.
+     */
+    public function test_no_permite_asignar_alumnos_inactivos_o_con_baja(): void
+    {
+        $this->actingAs($this->administrador());
+        [$periodo, $semestre, $grupo] = $this->periodoConGrupoBase();
+
+        $inactivo = $this->crearAlumnoAsignable($semestre->id_semestre, 'inactivo2', EstadoAlumno::ACTIVO, false);
+        $baja = $this->crearAlumnoAsignable($semestre->id_semestre, 'baja2', EstadoAlumno::BAJA_TEMPORAL);
+
+        foreach ([$inactivo, $baja] as $alumno) {
+            $this->post(route('admin.grupos.grupo.alumnos.asignar', [$periodo, $semestre, $grupo]), [
+                'alumnos' => [$alumno->id_alumno],
+            ])->assertSessionHasErrors('alumnos');
+
+            $this->assertNull($alumno->fresh()->id_grupo);
+        }
+    }
+
+    /**
      * Escenario: vista de horarios de un grupo de 3.er semestre.
      * Preparación: administrador autenticado y consulta del plan 1 con el grupo 3.
      * Comprueba: se listan solo las materias del semestre (no las de primer semestre), se
@@ -451,6 +656,8 @@ class ModulosAcademicosTest extends TestCase
             ->assertSee('21:20')
             ->assertSee('celda-vacia')
             ->assertSee('A-101')
+            ->assertSee('Limpiar horario')
+            ->assertSee('boton-limpiar-horario')
             ->assertDontSee('site-footer');
     }
 

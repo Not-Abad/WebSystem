@@ -21,6 +21,7 @@ class PlantillaHorario extends Model
         'id_plan',
         'id_semestre',
         'id_area_propedeutica',
+        'id_grupo',
         'celdas_json',
         'creado_por',
     ];
@@ -42,6 +43,11 @@ class PlantillaHorario extends Model
     public function area(): BelongsTo
     {
         return $this->belongsTo(AreaPropedeutica::class, 'id_area_propedeutica', 'id_area_propedeutica');
+    }
+
+    public function grupo(): BelongsTo
+    {
+        return $this->belongsTo(Grupo::class, 'id_grupo', 'id_grupo');
     }
 
     /**

@@ -50,29 +50,25 @@ class CatalogosBaseSeeder extends Seeder
         ]);
 
         // Dos periodos institucionales: solo uno se habilita desde el módulo de grupos.
-        $ahora = now();
-        $anio = (int) $ahora->format('Y');
-        $mes = (int) $ahora->format('n');
-        $inicioAgosto = $mes >= 8 ? $anio : $anio - 1;
-        $inicioFebrero = $inicioAgosto + 1;
+        $anio = (int) now()->format('Y');
 
         DB::table('periodos_academicos')->insertOrIgnore([
             [
                 'id_periodo' => 1,
-                'clave' => 'AGO-ENE-'.$inicioAgosto,
-                'nombre' => 'Agosto-Enero '.$inicioAgosto.'-'.$inicioFebrero,
+                'clave' => 'AGO-ENE',
+                'nombre' => 'Agosto-Enero',
                 'temporada' => 'AGO_ENE',
-                'fecha_inicio' => $inicioAgosto.'-08-17',
-                'fecha_fin' => $inicioAgosto.'-12-18',
+                'fecha_inicio' => $anio.'-08-01',
+                'fecha_fin' => ($anio + 1).'-01-31',
                 'habilitado' => false,
             ],
             [
                 'id_periodo' => 2,
-                'clave' => 'FEB-JUL-'.$inicioFebrero,
-                'nombre' => 'Febrero-Julio '.$inicioFebrero,
+                'clave' => 'FEB-JUL',
+                'nombre' => 'Febrero-Julio',
                 'temporada' => 'FEB_JUL',
-                'fecha_inicio' => $inicioFebrero.'-02-01',
-                'fecha_fin' => $inicioFebrero.'-06-30',
+                'fecha_inicio' => $anio.'-02-01',
+                'fecha_fin' => $anio.'-07-31',
                 'habilitado' => false,
             ],
         ]);

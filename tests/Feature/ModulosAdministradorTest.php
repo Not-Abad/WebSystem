@@ -206,7 +206,8 @@ class ModulosAdministradorTest extends TestCase
 
         $this->assertDatabaseHas('alumnos', [
             'id_alumno' => $alumno->id_alumno,
-            'id_grupo' => 1,
+            // El grupo del alta se ignora: ahora se asigna desde el módulo de grupos.
+            'id_grupo' => null,
             'id_tutor' => null,
             'id_area_propedeutica' => null,
             'actividad_escolar_apa' => 'Deportes',
@@ -347,18 +348,18 @@ class ModulosAdministradorTest extends TestCase
     }
 
     /**
-
-     * Caso de prueba: Grupo debe corresponder al semestre seleccionado.
-
+ 
+     * Caso de prueba: El alta de alumno ignora cualquier grupo enviado.
+ 
      *
-
+ 
      * Prepara el escenario necesario y verifica el comportamiento esperado
-
+ 
      * mediante aserciones HTTP, de base de datos o de salida.
-
+ 
      */
-
-    public function test_grupo_debe_corresponder_al_semestre_seleccionado(): void
+ 
+    public function test_alta_de_alumno_ignora_el_grupo_enviado(): void
     {
         $this->actingAs($this->administrador());
 
@@ -378,7 +379,13 @@ class ModulosAdministradorTest extends TestCase
             'username' => 'alumno.grupo.invalido',
             'password' => 'Prueba123!',
             'password_confirmation' => 'Prueba123!',
-        ])->assertSessionHasErrors('id_grupo');
+        ])->assertRedirect(route('admin.alumnos.index'));
+
+        $alumno = Alumno::where('correo', 'grupo.invalido@eba-amr.edu.mx')->firstOrFail();
+
+        // El grupo se ignora en el alta; queda pendiente de asignarse en Grupos.
+        $this->assertSame(3, (int) $alumno->id_semestre);
+        $this->assertNull($alumno->id_grupo);
     }
 
     /**

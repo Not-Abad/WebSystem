@@ -1,0 +1,391 @@
+﻿id_grupo,semestre,materia,horas_semana,id_docente,docente
+1A,1,Matemáticas I,6,DOC-001,Alejandro Gutiérrez Gutiérrez
+1A,1,Ética I,4,DOC-014,Zoe Soto Cervantes
+1A,1,Taller de Lectura y Redacción I,5,DOC-020,Emiliano Delgado Sánchez
+1A,1,Informática I,4,DOC-027,Alejandra Zamora Chávez
+1A,1,Inglés I,5,DOC-030,Ricardo Gómez Rivera
+1A,1,Química I,6,DOC-036,Regina Solís Villegas
+1A,1,Metodología de la Investigación,5,DOC-042,Julieta Aguilar Ramírez
+1B,1,Matemáticas I,6,DOC-002,Jorge Zepeda Uscanga
+1B,1,Ética I,4,DOC-015,Gustavo González Espinosa
+1B,1,Taller de Lectura y Redacción I,5,DOC-021,Kevin Trujillo Vázquez
+1B,1,Informática I,4,DOC-028,Sofía Vázquez Cervantes
+1B,1,Inglés I,5,DOC-031,Mónica Tapia Jiménez
+1B,1,Química I,6,DOC-037,Verónica Peña Ruiz
+1B,1,Metodología de la Investigación,5,DOC-043,Isabella Ruiz Cházaro
+1C,1,Matemáticas I,6,DOC-003,Arturo Rivera Díaz
+1C,1,Ética I,4,DOC-016,Elena Pacheco Sosa
+1C,1,Taller de Lectura y Redacción I,5,DOC-022,Citlali Sosa Vázquez
+1C,1,Informática I,4,DOC-029,Miguel Ángel Aguilar Galván
+1C,1,Inglés I,5,DOC-032,Valeria Medina Chávez
+1C,1,Química I,6,DOC-038,Luz María Cházaro Rangel
+1C,1,Metodología de la Investigación,5,DOC-044,Diana Gómez Aguirre
+1D,1,Matemáticas I,6,DOC-004,Diana Pacheco Díaz
+1D,1,Ética I,4,DOC-017,Francisco Medina Martínez
+1D,1,Taller de Lectura y Redacción I,5,DOC-023,Isabella Mendoza Galván
+1D,1,Informática I,4,DOC-027,Alejandra Zamora Chávez
+1D,1,Inglés I,5,DOC-033,Erick Soto Villa
+1D,1,Química I,6,DOC-039,Helena Moreno Castillo
+1D,1,Metodología de la Investigación,5,DOC-045,María José Morales Lara
+1E,1,Matemáticas I,6,DOC-005,Cristian Franco Morales
+1E,1,Ética I,4,DOC-018,Pablo Orozco Santiago
+1E,1,Taller de Lectura y Redacción I,5,DOC-024,Laura Morales Báez
+1E,1,Informática I,4,DOC-028,Sofía Vázquez Cervantes
+1E,1,Inglés I,5,DOC-034,Citlali Cruz Salazar
+1E,1,Química I,6,DOC-040,Jorge Medina Espinosa
+1E,1,Metodología de la Investigación,5,DOC-042,Julieta Aguilar Ramírez
+1F,1,Matemáticas I,6,DOC-006,Sergio Santiago Reyes
+1F,1,Ética I,4,DOC-019,Valeria Ríos Salazar
+1F,1,Taller de Lectura y Redacción I,5,DOC-025,José Luis Aguirre Romero
+1F,1,Informática I,4,DOC-029,Miguel Ángel Aguilar Galván
+1F,1,Inglés I,5,DOC-035,Roberto Ruiz Galván
+1F,1,Química I,6,DOC-041,Daniela Villegas Contreras
+1F,1,Metodología de la Investigación,5,DOC-043,Isabella Ruiz Cházaro
+1G,1,Matemáticas I,6,DOC-007,Fernando Flores Barradas
+1G,1,Ética I,4,DOC-014,Zoe Soto Cervantes
+1G,1,Taller de Lectura y Redacción I,5,DOC-026,Ana Sofía Villegas Villa
+1G,1,Informática I,4,DOC-027,Alejandra Zamora Chávez
+1G,1,Inglés I,5,DOC-030,Ricardo Gómez Rivera
+1G,1,Química I,6,DOC-036,Regina Solís Villegas
+1G,1,Metodología de la Investigación,5,DOC-044,Diana Gómez Aguirre
+2A,2,Matemáticas II,6,DOC-008,Fátima Ibáñez Navarro
+2A,2,Ética II,4,DOC-015,Gustavo González Espinosa
+2A,2,Introducción a las Ciencias Sociales,5,DOC-046,Ximena Franco Espinosa
+2A,2,Taller de Lectura y Redacción II,5,DOC-020,Emiliano Delgado Sánchez
+2A,2,Informática II,4,DOC-028,Sofía Vázquez Cervantes
+2A,2,Química II,5,DOC-037,Verónica Peña Ruiz
+2A,2,Inglés II,4,DOC-031,Mónica Tapia Jiménez
+2B,2,Matemáticas II,6,DOC-009,Axel Escobar Espinosa
+2B,2,Ética II,4,DOC-016,Elena Pacheco Sosa
+2B,2,Introducción a las Ciencias Sociales,5,DOC-047,Ana Sofía Rangel Sánchez
+2B,2,Taller de Lectura y Redacción II,5,DOC-021,Kevin Trujillo Vázquez
+2B,2,Informática II,4,DOC-029,Miguel Ángel Aguilar Galván
+2B,2,Química II,5,DOC-038,Luz María Cházaro Rangel
+2B,2,Inglés II,4,DOC-032,Valeria Medina Chávez
+2C,2,Matemáticas II,6,DOC-010,Gustavo Mora Domínguez
+2C,2,Ética II,4,DOC-017,Francisco Medina Martínez
+2C,2,Introducción a las Ciencias Sociales,5,DOC-048,Jorge Acosta Ibarra
+2C,2,Taller de Lectura y Redacción II,5,DOC-022,Citlali Sosa Vázquez
+2C,2,Informática II,4,DOC-027,Alejandra Zamora Chávez
+2C,2,Química II,5,DOC-039,Helena Moreno Castillo
+2C,2,Inglés II,4,DOC-033,Erick Soto Villa
+2D,2,Matemáticas II,6,DOC-011,Valeria Peña Bautista
+2D,2,Ética II,4,DOC-018,Pablo Orozco Santiago
+2D,2,Introducción a las Ciencias Sociales,5,DOC-049,Iván Pacheco Navarro
+2D,2,Taller de Lectura y Redacción II,5,DOC-023,Isabella Mendoza Galván
+2D,2,Informática II,4,DOC-028,Sofía Vázquez Cervantes
+2D,2,Química II,5,DOC-040,Jorge Medina Espinosa
+2D,2,Inglés II,4,DOC-034,Citlali Cruz Salazar
+2E,2,Matemáticas II,6,DOC-012,Eduardo Aguirre Rodríguez
+2E,2,Ética II,4,DOC-019,Valeria Ríos Salazar
+2E,2,Introducción a las Ciencias Sociales,5,DOC-046,Ximena Franco Espinosa
+2E,2,Taller de Lectura y Redacción II,5,DOC-024,Laura Morales Báez
+2E,2,Informática II,4,DOC-029,Miguel Ángel Aguilar Galván
+2E,2,Química II,5,DOC-041,Daniela Villegas Contreras
+2E,2,Inglés II,4,DOC-035,Roberto Ruiz Galván
+2F,2,Matemáticas II,6,DOC-001,Alejandro Gutiérrez Gutiérrez
+2F,2,Ética II,4,DOC-013,Samuel Rojas Tlapa
+2F,2,Introducción a las Ciencias Sociales,5,DOC-047,Ana Sofía Rangel Sánchez
+2F,2,Taller de Lectura y Redacción II,5,DOC-025,José Luis Aguirre Romero
+2F,2,Informática II,4,DOC-027,Alejandra Zamora Chávez
+2F,2,Química II,5,DOC-037,Verónica Peña Ruiz
+2F,2,Inglés II,4,DOC-031,Mónica Tapia Jiménez
+2G,2,Matemáticas II,6,DOC-002,Jorge Zepeda Uscanga
+2G,2,Ética II,4,DOC-014,Zoe Soto Cervantes
+2G,2,Introducción a las Ciencias Sociales,5,DOC-048,Jorge Acosta Ibarra
+2G,2,Taller de Lectura y Redacción II,5,DOC-026,Ana Sofía Villegas Villa
+2G,2,Informática II,4,DOC-028,Sofía Vázquez Cervantes
+2G,2,Química II,5,DOC-038,Luz María Cházaro Rangel
+2G,2,Inglés II,4,DOC-032,Valeria Medina Chávez
+3A,3,Matemáticas III,6,DOC-003,Arturo Rivera Díaz
+3A,3,Física I,6,DOC-050,Citlali Zamora Hurtado
+3A,3,Biología I,6,DOC-056,Daniel Tlapa Franco
+3A,3,Historia de México I,5,DOC-064,Samuel González Trujillo
+3A,3,Literatura I,5,DOC-020,Emiliano Delgado Sánchez
+3A,3,Inglés III,4,DOC-033,Erick Soto Villa
+3B,3,Matemáticas III,6,DOC-004,Diana Pacheco Díaz
+3B,3,Física I,6,DOC-051,Héctor Zepeda Córdoba
+3B,3,Biología I,6,DOC-057,Karen Zamora Ruiz
+3B,3,Historia de México I,5,DOC-065,Karla Santiago Quiroz
+3B,3,Literatura I,5,DOC-021,Kevin Trujillo Vázquez
+3B,3,Inglés III,4,DOC-034,Citlali Cruz Salazar
+3C,3,Matemáticas III,6,DOC-005,Cristian Franco Morales
+3C,3,Física I,6,DOC-052,Marco Antonio Acosta Zamora
+3C,3,Biología I,6,DOC-058,Óscar Herrera Castillo
+3C,3,Historia de México I,5,DOC-066,Carlos Córdoba Galván
+3C,3,Literatura I,5,DOC-022,Citlali Sosa Vázquez
+3C,3,Inglés III,4,DOC-035,Roberto Ruiz Galván
+3D,3,Matemáticas III,6,DOC-006,Sergio Santiago Reyes
+3D,3,Física I,6,DOC-053,Zoe Guzmán Barradas
+3D,3,Biología I,6,DOC-059,Joaquín Orozco Espinosa
+3D,3,Historia de México I,5,DOC-067,Sergio Mendoza Peña
+3D,3,Literatura I,5,DOC-023,Isabella Mendoza Galván
+3D,3,Inglés III,4,DOC-030,Ricardo Gómez Rivera
+3E,3,Matemáticas III,6,DOC-007,Fernando Flores Barradas
+3E,3,Física I,6,DOC-054,Isabella Quiroz Villegas
+3E,3,Biología I,6,DOC-060,Marco Antonio Solís Ramos
+3E,3,Historia de México I,5,DOC-068,Gabriela Vargas Ruiz
+3E,3,Literatura I,5,DOC-024,Laura Morales Báez
+3E,3,Inglés III,4,DOC-031,Mónica Tapia Jiménez
+3F,3,Matemáticas III,6,DOC-008,Fátima Ibáñez Navarro
+3F,3,Física I,6,DOC-055,Roberto Córdoba Moreno
+3F,3,Biología I,6,DOC-061,Alejandra Acosta Uscanga
+3F,3,Historia de México I,5,DOC-069,Pablo Ibáñez Flores
+3F,3,Literatura I,5,DOC-025,José Luis Aguirre Romero
+3F,3,Inglés III,4,DOC-032,Valeria Medina Chávez
+3G,3,Matemáticas III,6,DOC-009,Axel Escobar Espinosa
+3G,3,Física I,6,DOC-050,Citlali Zamora Hurtado
+3G,3,Biología I,6,DOC-062,Cristian Herrera Ibáñez
+3G,3,Historia de México I,5,DOC-064,Samuel González Trujillo
+3G,3,Literatura I,5,DOC-026,Ana Sofía Villegas Villa
+3G,3,Inglés III,4,DOC-033,Erick Soto Villa
+4A,4,Matemáticas IV,6,DOC-010,Gustavo Mora Domínguez
+4A,4,Física II,6,DOC-051,Héctor Zepeda Córdoba
+4A,4,Biología II,6,DOC-063,Gael Zamora Carrillo
+4A,4,Historia de México II,4,DOC-065,Karla Santiago Quiroz
+4A,4,Literatura II,4,DOC-020,Emiliano Delgado Sánchez
+4A,4,Inglés IV,4,DOC-034,Citlali Cruz Salazar
+4B,4,Matemáticas IV,6,DOC-011,Valeria Peña Bautista
+4B,4,Física II,6,DOC-052,Marco Antonio Acosta Zamora
+4B,4,Biología II,6,DOC-056,Daniel Tlapa Franco
+4B,4,Historia de México II,4,DOC-066,Carlos Córdoba Galván
+4B,4,Literatura II,4,DOC-021,Kevin Trujillo Vázquez
+4B,4,Inglés IV,4,DOC-035,Roberto Ruiz Galván
+4C,4,Matemáticas IV,6,DOC-012,Eduardo Aguirre Rodríguez
+4C,4,Física II,6,DOC-053,Zoe Guzmán Barradas
+4C,4,Biología II,6,DOC-057,Karen Zamora Ruiz
+4C,4,Historia de México II,4,DOC-067,Sergio Mendoza Peña
+4C,4,Literatura II,4,DOC-022,Citlali Sosa Vázquez
+4C,4,Inglés IV,4,DOC-030,Ricardo Gómez Rivera
+4D,4,Matemáticas IV,6,DOC-001,Alejandro Gutiérrez Gutiérrez
+4D,4,Física II,6,DOC-054,Isabella Quiroz Villegas
+4D,4,Biología II,6,DOC-058,Óscar Herrera Castillo
+4D,4,Historia de México II,4,DOC-068,Gabriela Vargas Ruiz
+4D,4,Literatura II,4,DOC-023,Isabella Mendoza Galván
+4D,4,Inglés IV,4,DOC-031,Mónica Tapia Jiménez
+4E,4,Matemáticas IV,6,DOC-002,Jorge Zepeda Uscanga
+4E,4,Física II,6,DOC-055,Roberto Córdoba Moreno
+4E,4,Biología II,6,DOC-059,Joaquín Orozco Espinosa
+4E,4,Historia de México II,4,DOC-069,Pablo Ibáñez Flores
+4E,4,Literatura II,4,DOC-024,Laura Morales Báez
+4E,4,Inglés IV,4,DOC-032,Valeria Medina Chávez
+4F,4,Matemáticas IV,6,DOC-003,Arturo Rivera Díaz
+4F,4,Física II,6,DOC-050,Citlali Zamora Hurtado
+4F,4,Biología II,6,DOC-060,Marco Antonio Solís Ramos
+4F,4,Historia de México II,4,DOC-065,Karla Santiago Quiroz
+4F,4,Literatura II,4,DOC-025,José Luis Aguirre Romero
+4F,4,Inglés IV,4,DOC-033,Erick Soto Villa
+4G,4,Matemáticas IV,6,DOC-004,Diana Pacheco Díaz
+4G,4,Física II,6,DOC-051,Héctor Zepeda Córdoba
+4G,4,Biología II,6,DOC-061,Alejandra Acosta Uscanga
+4G,4,Historia de México II,4,DOC-066,Carlos Córdoba Galván
+4G,4,Literatura II,4,DOC-026,Ana Sofía Villegas Villa
+4G,4,Inglés IV,4,DOC-034,Citlali Cruz Salazar
+5EA1,5,Geografía,4,DOC-070,Ximena Ortiz Herrera
+5EA1,5,Estructura Socioeconómica de México,4,DOC-079,Emanuel Cervantes Escobar
+5EA1,5,Administración I,5,DOC-081,Hugo Salazar Escobar
+5EA1,5,Contabilidad I,5,DOC-081,Hugo Salazar Escobar
+5EA1,5,Economía I,5,DOC-076,Victoria Espinosa Maldonado
+5EA1,5,Ciencias de la Comunicación I,5,DOC-085,Ximena Álvarez Ruiz
+5EA2,5,Geografía,4,DOC-071,Bruno Tapia Moreno
+5EA2,5,Estructura Socioeconómica de México,4,DOC-080,Carolina Galván Castillo
+5EA2,5,Administración I,5,DOC-082,Rocío Navarro Vargas
+5EA2,5,Contabilidad I,5,DOC-082,Rocío Navarro Vargas
+5EA2,5,Economía I,5,DOC-077,Gabriel Luna Escobar
+5EA2,5,Ciencias de la Comunicación I,5,DOC-086,Manuel Rivera Ibarra
+5EA3,5,Geografía,4,DOC-072,Jorge Montiel Mendoza
+5EA3,5,Estructura Socioeconómica de México,4,DOC-079,Emanuel Cervantes Escobar
+5EA3,5,Administración I,5,DOC-083,Óscar Gutiérrez Barradas
+5EA3,5,Contabilidad I,5,DOC-083,Óscar Gutiérrez Barradas
+5EA3,5,Economía I,5,DOC-078,Citlali Galván Flores
+5EA3,5,Ciencias de la Comunicación I,5,DOC-085,Ximena Álvarez Ruiz
+5EA4,5,Geografía,4,DOC-073,Teresa Ortiz Gutiérrez
+5EA4,5,Estructura Socioeconómica de México,4,DOC-080,Carolina Galván Castillo
+5EA4,5,Administración I,5,DOC-084,Yaretzi Ibarra Rangel
+5EA4,5,Contabilidad I,5,DOC-084,Yaretzi Ibarra Rangel
+5EA4,5,Economía I,5,DOC-079,Emanuel Cervantes Escobar
+5EA4,5,Ciencias de la Comunicación I,5,DOC-086,Manuel Rivera Ibarra
+5HCS1,5,Geografía,4,DOC-072,Jorge Montiel Mendoza
+5HCS1,5,Estructura Socioeconómica de México,4,DOC-080,Carolina Galván Castillo
+5HCS1,5,Derecho I,5,DOC-087,Guadalupe Pérez Escobar
+5HCS1,5,Sociología I,5,DOC-049,Iván Pacheco Navarro
+5HCS1,5,Historia del Arte I,5,DOC-089,Leonardo Rojas Ibáñez
+5HCS1,5,Temas Selectos de Filosofía I,5,DOC-013,Samuel Rojas Tlapa
+5HCS2,5,Geografía,4,DOC-073,Teresa Ortiz Gutiérrez
+5HCS2,5,Estructura Socioeconómica de México,4,DOC-076,Victoria Espinosa Maldonado
+5HCS2,5,Derecho I,5,DOC-088,Hugo Bautista Peña
+5HCS2,5,Sociología I,5,DOC-046,Ximena Franco Espinosa
+5HCS2,5,Historia del Arte I,5,DOC-090,Guadalupe Moreno Galván
+5HCS2,5,Temas Selectos de Filosofía I,5,DOC-014,Zoe Soto Cervantes
+5HCS3,5,Geografía,4,DOC-074,Óscar Lara Chávez
+5HCS3,5,Estructura Socioeconómica de México,4,DOC-077,Gabriel Luna Escobar
+5HCS3,5,Derecho I,5,DOC-087,Guadalupe Pérez Escobar
+5HCS3,5,Sociología I,5,DOC-047,Ana Sofía Rangel Sánchez
+5HCS3,5,Historia del Arte I,5,DOC-089,Leonardo Rojas Ibáñez
+5HCS3,5,Temas Selectos de Filosofía I,5,DOC-015,Gustavo González Espinosa
+5HCS4,5,Geografía,4,DOC-075,María Fernanda Pacheco Martínez
+5HCS4,5,Estructura Socioeconómica de México,4,DOC-078,Citlali Galván Flores
+5HCS4,5,Derecho I,5,DOC-088,Hugo Bautista Peña
+5HCS4,5,Sociología I,5,DOC-048,Jorge Acosta Ibarra
+5HCS4,5,Historia del Arte I,5,DOC-090,Guadalupe Moreno Galván
+5HCS4,5,Temas Selectos de Filosofía I,5,DOC-016,Elena Pacheco Sosa
+5FM1,5,Geografía,4,DOC-074,Óscar Lara Chávez
+5FM1,5,Estructura Socioeconómica de México,4,DOC-076,Victoria Espinosa Maldonado
+5FM1,5,Cálculo Diferencial,5,DOC-005,Cristian Franco Morales
+5FM1,5,Temas Selectos de Física I,5,DOC-052,Marco Antonio Acosta Zamora
+5FM1,5,Dibujo I,5,DOC-091,Bruno Zepeda Ortiz
+5FM1,5,Probabilidad y Estadística I,5,DOC-009,Axel Escobar Espinosa
+5FM2,5,Geografía,4,DOC-075,María Fernanda Pacheco Martínez
+5FM2,5,Estructura Socioeconómica de México,4,DOC-077,Gabriel Luna Escobar
+5FM2,5,Cálculo Diferencial,5,DOC-006,Sergio Santiago Reyes
+5FM2,5,Temas Selectos de Física I,5,DOC-053,Zoe Guzmán Barradas
+5FM2,5,Dibujo I,5,DOC-092,Camila Fuentes Tapia
+5FM2,5,Probabilidad y Estadística I,5,DOC-010,Gustavo Mora Domínguez
+5FM3,5,Geografía,4,DOC-070,Ximena Ortiz Herrera
+5FM3,5,Estructura Socioeconómica de México,4,DOC-078,Citlali Galván Flores
+5FM3,5,Cálculo Diferencial,5,DOC-007,Fernando Flores Barradas
+5FM3,5,Temas Selectos de Física I,5,DOC-054,Isabella Quiroz Villegas
+5FM3,5,Dibujo I,5,DOC-091,Bruno Zepeda Ortiz
+5FM3,5,Probabilidad y Estadística I,5,DOC-011,Valeria Peña Bautista
+5FM4,5,Geografía,4,DOC-071,Bruno Tapia Moreno
+5FM4,5,Estructura Socioeconómica de México,4,DOC-079,Emanuel Cervantes Escobar
+5FM4,5,Cálculo Diferencial,5,DOC-008,Fátima Ibáñez Navarro
+5FM4,5,Temas Selectos de Física I,5,DOC-055,Roberto Córdoba Moreno
+5FM4,5,Dibujo I,5,DOC-092,Camila Fuentes Tapia
+5FM4,5,Probabilidad y Estadística I,5,DOC-012,Eduardo Aguirre Rodríguez
+5QB1,5,Geografía,4,DOC-070,Ximena Ortiz Herrera
+5QB1,5,Estructura Socioeconómica de México,4,DOC-079,Emanuel Cervantes Escobar
+5QB1,5,Temas Selectos de Biología I,5,DOC-062,Cristian Herrera Ibáñez
+5QB1,5,Temas Selectos de Química I,5,DOC-039,Helena Moreno Castillo
+5QB1,5,Ciencias de la Salud I,5,DOC-056,Daniel Tlapa Franco
+5QB1,5,Psicología I,5,DOC-045,María José Morales Lara
+5QB2,5,Geografía,4,DOC-071,Bruno Tapia Moreno
+5QB2,5,Estructura Socioeconómica de México,4,DOC-080,Carolina Galván Castillo
+5QB2,5,Temas Selectos de Biología I,5,DOC-063,Gael Zamora Carrillo
+5QB2,5,Temas Selectos de Química I,5,DOC-040,Jorge Medina Espinosa
+5QB2,5,Ciencias de la Salud I,5,DOC-057,Karen Zamora Ruiz
+5QB2,5,Psicología I,5,DOC-042,Julieta Aguilar Ramírez
+5QB3,5,Geografía,4,DOC-072,Jorge Montiel Mendoza
+5QB3,5,Estructura Socioeconómica de México,4,DOC-076,Victoria Espinosa Maldonado
+5QB3,5,Temas Selectos de Biología I,5,DOC-062,Cristian Herrera Ibáñez
+5QB3,5,Temas Selectos de Química I,5,DOC-041,Daniela Villegas Contreras
+5QB3,5,Ciencias de la Salud I,5,DOC-058,Óscar Herrera Castillo
+5QB3,5,Psicología I,5,DOC-043,Isabella Ruiz Cházaro
+5QB4,5,Geografía,4,DOC-073,Teresa Ortiz Gutiérrez
+5QB4,5,Estructura Socioeconómica de México,4,DOC-077,Gabriel Luna Escobar
+5QB4,5,Temas Selectos de Biología I,5,DOC-063,Gael Zamora Carrillo
+5QB4,5,Temas Selectos de Química I,5,DOC-036,Regina Solís Villegas
+5QB4,5,Ciencias de la Salud I,5,DOC-059,Joaquín Orozco Espinosa
+5QB4,5,Psicología I,5,DOC-044,Diana Gómez Aguirre
+6EA1,6,Ecología y Medio Ambiente,3,DOC-074,Óscar Lara Chávez
+6EA1,6,Filosofía,3,DOC-015,Gustavo González Espinosa
+6EA1,6,Historia Universal Contemporánea,3,DOC-067,Sergio Mendoza Peña
+6EA1,6,Administración II,5,DOC-081,Hugo Salazar Escobar
+6EA1,6,Contabilidad II,5,DOC-081,Hugo Salazar Escobar
+6EA1,6,Economía II,5,DOC-080,Carolina Galván Castillo
+6EA1,6,Ciencias de la Comunicación II,5,DOC-085,Ximena Álvarez Ruiz
+6EA2,6,Ecología y Medio Ambiente,3,DOC-075,María Fernanda Pacheco Martínez
+6EA2,6,Filosofía,3,DOC-016,Elena Pacheco Sosa
+6EA2,6,Historia Universal Contemporánea,3,DOC-068,Gabriela Vargas Ruiz
+6EA2,6,Administración II,5,DOC-082,Rocío Navarro Vargas
+6EA2,6,Contabilidad II,5,DOC-082,Rocío Navarro Vargas
+6EA2,6,Economía II,5,DOC-076,Victoria Espinosa Maldonado
+6EA2,6,Ciencias de la Comunicación II,5,DOC-086,Manuel Rivera Ibarra
+6EA3,6,Ecología y Medio Ambiente,3,DOC-074,Óscar Lara Chávez
+6EA3,6,Filosofía,3,DOC-017,Francisco Medina Martínez
+6EA3,6,Historia Universal Contemporánea,3,DOC-069,Pablo Ibáñez Flores
+6EA3,6,Administración II,5,DOC-083,Óscar Gutiérrez Barradas
+6EA3,6,Contabilidad II,5,DOC-083,Óscar Gutiérrez Barradas
+6EA3,6,Economía II,5,DOC-077,Gabriel Luna Escobar
+6EA3,6,Ciencias de la Comunicación II,5,DOC-085,Ximena Álvarez Ruiz
+6EA4,6,Ecología y Medio Ambiente,3,DOC-075,María Fernanda Pacheco Martínez
+6EA4,6,Filosofía,3,DOC-018,Pablo Orozco Santiago
+6EA4,6,Historia Universal Contemporánea,3,DOC-064,Samuel González Trujillo
+6EA4,6,Administración II,5,DOC-084,Yaretzi Ibarra Rangel
+6EA4,6,Contabilidad II,5,DOC-084,Yaretzi Ibarra Rangel
+6EA4,6,Economía II,5,DOC-078,Citlali Galván Flores
+6EA4,6,Ciencias de la Comunicación II,5,DOC-086,Manuel Rivera Ibarra
+6HCS1,6,Ecología y Medio Ambiente,3,DOC-074,Óscar Lara Chávez
+6HCS1,6,Filosofía,3,DOC-017,Francisco Medina Martínez
+6HCS1,6,Historia Universal Contemporánea,3,DOC-065,Karla Santiago Quiroz
+6HCS1,6,Derecho II,5,DOC-087,Guadalupe Pérez Escobar
+6HCS1,6,Sociología II,5,DOC-049,Iván Pacheco Navarro
+6HCS1,6,Historia del Arte II,5,DOC-089,Leonardo Rojas Ibáñez
+6HCS1,6,Temas Selectos de Filosofía II,5,DOC-017,Francisco Medina Martínez
+6HCS2,6,Ecología y Medio Ambiente,3,DOC-075,María Fernanda Pacheco Martínez
+6HCS2,6,Filosofía,3,DOC-018,Pablo Orozco Santiago
+6HCS2,6,Historia Universal Contemporánea,3,DOC-066,Carlos Córdoba Galván
+6HCS2,6,Derecho II,5,DOC-088,Hugo Bautista Peña
+6HCS2,6,Sociología II,5,DOC-046,Ximena Franco Espinosa
+6HCS2,6,Historia del Arte II,5,DOC-090,Guadalupe Moreno Galván
+6HCS2,6,Temas Selectos de Filosofía II,5,DOC-018,Pablo Orozco Santiago
+6HCS3,6,Ecología y Medio Ambiente,3,DOC-070,Ximena Ortiz Herrera
+6HCS3,6,Filosofía,3,DOC-019,Valeria Ríos Salazar
+6HCS3,6,Historia Universal Contemporánea,3,DOC-067,Sergio Mendoza Peña
+6HCS3,6,Derecho II,5,DOC-087,Guadalupe Pérez Escobar
+6HCS3,6,Sociología II,5,DOC-047,Ana Sofía Rangel Sánchez
+6HCS3,6,Historia del Arte II,5,DOC-089,Leonardo Rojas Ibáñez
+6HCS3,6,Temas Selectos de Filosofía II,5,DOC-019,Valeria Ríos Salazar
+6HCS4,6,Ecología y Medio Ambiente,3,DOC-071,Bruno Tapia Moreno
+6HCS4,6,Filosofía,3,DOC-013,Samuel Rojas Tlapa
+6HCS4,6,Historia Universal Contemporánea,3,DOC-068,Gabriela Vargas Ruiz
+6HCS4,6,Derecho II,5,DOC-088,Hugo Bautista Peña
+6HCS4,6,Sociología II,5,DOC-048,Jorge Acosta Ibarra
+6HCS4,6,Historia del Arte II,5,DOC-090,Guadalupe Moreno Galván
+6HCS4,6,Temas Selectos de Filosofía II,5,DOC-013,Samuel Rojas Tlapa
+6FM1,6,Ecología y Medio Ambiente,3,DOC-070,Ximena Ortiz Herrera
+6FM1,6,Filosofía,3,DOC-019,Valeria Ríos Salazar
+6FM1,6,Historia Universal Contemporánea,3,DOC-067,Sergio Mendoza Peña
+6FM1,6,Cálculo Integral,5,DOC-005,Cristian Franco Morales
+6FM1,6,Temas Selectos de Física II,5,DOC-052,Marco Antonio Acosta Zamora
+6FM1,6,Dibujo II,5,DOC-091,Bruno Zepeda Ortiz
+6FM1,6,Probabilidad y Estadística II,5,DOC-009,Axel Escobar Espinosa
+6FM2,6,Ecología y Medio Ambiente,3,DOC-071,Bruno Tapia Moreno
+6FM2,6,Filosofía,3,DOC-013,Samuel Rojas Tlapa
+6FM2,6,Historia Universal Contemporánea,3,DOC-068,Gabriela Vargas Ruiz
+6FM2,6,Cálculo Integral,5,DOC-006,Sergio Santiago Reyes
+6FM2,6,Temas Selectos de Física II,5,DOC-053,Zoe Guzmán Barradas
+6FM2,6,Dibujo II,5,DOC-092,Camila Fuentes Tapia
+6FM2,6,Probabilidad y Estadística II,5,DOC-010,Gustavo Mora Domínguez
+6FM3,6,Ecología y Medio Ambiente,3,DOC-072,Jorge Montiel Mendoza
+6FM3,6,Filosofía,3,DOC-015,Gustavo González Espinosa
+6FM3,6,Historia Universal Contemporánea,3,DOC-069,Pablo Ibáñez Flores
+6FM3,6,Cálculo Integral,5,DOC-007,Fernando Flores Barradas
+6FM3,6,Temas Selectos de Física II,5,DOC-054,Isabella Quiroz Villegas
+6FM3,6,Dibujo II,5,DOC-091,Bruno Zepeda Ortiz
+6FM3,6,Probabilidad y Estadística II,5,DOC-011,Valeria Peña Bautista
+6FM4,6,Ecología y Medio Ambiente,3,DOC-073,Teresa Ortiz Gutiérrez
+6FM4,6,Filosofía,3,DOC-016,Elena Pacheco Sosa
+6FM4,6,Historia Universal Contemporánea,3,DOC-064,Samuel González Trujillo
+6FM4,6,Cálculo Integral,5,DOC-008,Fátima Ibáñez Navarro
+6FM4,6,Temas Selectos de Física II,5,DOC-055,Roberto Córdoba Moreno
+6FM4,6,Dibujo II,5,DOC-092,Camila Fuentes Tapia
+6FM4,6,Probabilidad y Estadística II,5,DOC-012,Eduardo Aguirre Rodríguez
+6QB1,6,Ecología y Medio Ambiente,3,DOC-072,Jorge Montiel Mendoza
+6QB1,6,Filosofía,3,DOC-014,Zoe Soto Cervantes
+6QB1,6,Historia Universal Contemporánea,3,DOC-069,Pablo Ibáñez Flores
+6QB1,6,Temas Selectos de Biología II,5,DOC-060,Marco Antonio Solís Ramos
+6QB1,6,Temas Selectos de Química II,5,DOC-037,Verónica Peña Ruiz
+6QB1,6,Ciencias de la Salud II,5,DOC-056,Daniel Tlapa Franco
+6QB1,6,Psicología II,5,DOC-045,María José Morales Lara
+6QB2,6,Ecología y Medio Ambiente,3,DOC-073,Teresa Ortiz Gutiérrez
+6QB2,6,Filosofía,3,DOC-015,Gustavo González Espinosa
+6QB2,6,Historia Universal Contemporánea,3,DOC-064,Samuel González Trujillo
+6QB2,6,Temas Selectos de Biología II,5,DOC-061,Alejandra Acosta Uscanga
+6QB2,6,Temas Selectos de Química II,5,DOC-038,Luz María Cházaro Rangel
+6QB2,6,Ciencias de la Salud II,5,DOC-057,Karen Zamora Ruiz
+6QB2,6,Psicología II,5,DOC-042,Julieta Aguilar Ramírez
+6QB3,6,Ecología y Medio Ambiente,3,DOC-074,Óscar Lara Chávez
+6QB3,6,Filosofía,3,DOC-016,Elena Pacheco Sosa
+6QB3,6,Historia Universal Contemporánea,3,DOC-065,Karla Santiago Quiroz
+6QB3,6,Temas Selectos de Biología II,5,DOC-062,Cristian Herrera Ibáñez
+6QB3,6,Temas Selectos de Química II,5,DOC-039,Helena Moreno Castillo
+6QB3,6,Ciencias de la Salud II,5,DOC-058,Óscar Herrera Castillo
+6QB3,6,Psicología II,5,DOC-043,Isabella Ruiz Cházaro
+6QB4,6,Ecología y Medio Ambiente,3,DOC-075,María Fernanda Pacheco Martínez
+6QB4,6,Filosofía,3,DOC-017,Francisco Medina Martínez
+6QB4,6,Historia Universal Contemporánea,3,DOC-066,Carlos Córdoba Galván
+6QB4,6,Temas Selectos de Biología II,5,DOC-063,Gael Zamora Carrillo
+6QB4,6,Temas Selectos de Química II,5,DOC-040,Jorge Medina Espinosa
+6QB4,6,Ciencias de la Salud II,5,DOC-059,Joaquín Orozco Espinosa
+6QB4,6,Psicología II,5,DOC-044,Diana Gómez Aguirre

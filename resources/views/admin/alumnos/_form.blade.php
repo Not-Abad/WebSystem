@@ -15,18 +15,21 @@
         </select>
     </div>
 
-    {{-- Grupos del catálogo; los atributos data-semestre y data-area permiten
-         que el script final oculte las opciones que no corresponden. --}}
-    <div class="form-campo">
-        <label for="id_grupo">Grupo</label>
-        <select id="id_grupo" name="id_grupo">
-            <option value="">Sin asignar</option>
-            @foreach ($grupos as $grupo)
-                <option value="{{ $grupo['id'] }}" data-semestre="{{ $grupo['id_semestre'] }}" data-plan="{{ $grupo['id_plan'] ?? '' }}" data-area="{{ $grupo['id_area'] ?? '' }}"
-                        @selected(old('id_grupo', $alumno->id_grupo ?? '') == $grupo['id'])>{{ $grupo['etiqueta'] }}</option>
-            @endforeach
-        </select>
-    </div>
+    {{-- El grupo solo se selecciona al editar: en el alta se asigna después
+         desde el módulo de grupos. Los atributos data-semestre y data-area
+         permiten que el script final oculte las opciones que no corresponden. --}}
+    @if (isset($alumno))
+        <div class="form-campo">
+            <label for="id_grupo">Grupo</label>
+            <select id="id_grupo" name="id_grupo">
+                <option value="">Sin asignar</option>
+                @foreach ($grupos as $grupo)
+                    <option value="{{ $grupo['id'] }}" data-semestre="{{ $grupo['id_semestre'] }}" data-plan="{{ $grupo['id_plan'] ?? '' }}" data-area="{{ $grupo['id_area'] ?? '' }}"
+                            @selected(old('id_grupo', $alumno->id_grupo ?? '') == $grupo['id'])>{{ $grupo['etiqueta'] }}</option>
+                @endforeach
+            </select>
+        </div>
+    @endif
 
     {{-- Estatus escolar del alumno; en alta se propone PREINSCRITO por defecto. --}}
     <div class="form-campo">
@@ -182,7 +185,9 @@
     (function () {
         const semestre = document.getElementById('id_semestre');
         const grupo = document.getElementById('id_grupo');
-        const opcionesGrupo = Array.from(grupo.options).filter(opcion => opcion.value !== '');
+        const opcionesGrupo = grupo
+            ? Array.from(grupo.options).filter(opcion => opcion.value !== '')
+            : [];
         const campoArea = document.getElementById('campo-area-propedeutica');
         const campoApa = document.getElementById('campo-apa');
         const selectArea = campoArea.querySelector('select');
@@ -190,6 +195,8 @@
         const semestresApa = @json($semestresApa);
 
         function filtrarGrupos() {
+            if (! grupo) return;
+
             const idSemestre = Number(semestre.value);
             const conArea = semestresArea.includes(idSemestre);
             const idArea = Number(selectArea.value);
@@ -227,6 +234,8 @@
         }
 
         function aplicarGrupo() {
+            if (! grupo) return;
+
             const opcion = grupo.options[grupo.selectedIndex];
             if (!opcion || !opcion.value) return;
             const plan = document.getElementById('id_plan');
@@ -248,9 +257,11 @@
 
         semestre.addEventListener('change', alCambiarSemestre);
         selectArea.addEventListener('change', filtrarGrupos);
-        grupo.addEventListener('change', aplicarGrupo);
+        if (grupo) {
+            grupo.addEventListener('change', aplicarGrupo);
+        }
         alCambiarSemestre();
-        if (grupo.value) {
+        if (grupo && grupo.value) {
             aplicarGrupo();
         }
     })();

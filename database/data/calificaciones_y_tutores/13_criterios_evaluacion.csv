@@ -1,0 +1,21 @@
+﻿esquema,num_criterio,criterio,ponderacion_pct,nota
+GENERAL,1,Exámenes,40,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+GENERAL,2,Proyecto,20,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+GENERAL,3,Tareas,15,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+GENERAL,4,Actividades en clase,15,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+GENERAL,5,Participación,10,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+CIENCIAS,1,Exámenes,40,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+CIENCIAS,2,Prácticas de laboratorio,20,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+CIENCIAS,3,Tareas,15,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+CIENCIAS,4,Actividades en clase,15,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+CIENCIAS,5,Participación,10,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+INGLES,1,Exámenes (written/listening),35,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+INGLES,2,Proyecto integrador,15,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+INGLES,3,Tareas,15,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+INGLES,4,Actividades en clase,20,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+INGLES,5,Participación oral (speaking),15,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+INFORMATICA,1,Exámenes,30,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+INFORMATICA,2,Prácticas en computadora,30,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+INFORMATICA,3,Tareas,15,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+INFORMATICA,4,Actividades en clase,15,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0
+INFORMATICA,5,Participación,10,Escala 0-10 por criterio; la calificación del parcial es el promedio ponderado; promedio final = promedio de los 3 parciales; mínimo aprobatorio 6.0

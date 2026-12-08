@@ -1,0 +1,61 @@
+﻿id_grupo,semestre,area_propedeutica,salon_base,num_alumnos,horas_clase_semana,horas_apa_capa_semana
+1A,1,Tronco común (sin área),A-101,30,35,0
+1B,1,Tronco común (sin área),A-102,30,35,0
+1C,1,Tronco común (sin área),A-103,30,35,0
+1D,1,Tronco común (sin área),A-104,30,35,0
+1E,1,Tronco común (sin área),A-105,30,35,0
+1F,1,Tronco común (sin área),A-106,30,35,0
+1G,1,Tronco común (sin área),A-107,30,35,0
+2A,2,Tronco común (sin área),A-201,30,33,2
+2B,2,Tronco común (sin área),A-202,30,33,2
+2C,2,Tronco común (sin área),A-203,30,33,2
+2D,2,Tronco común (sin área),A-204,30,33,2
+2E,2,Tronco común (sin área),A-205,30,33,2
+2F,2,Tronco común (sin área),A-206,30,33,2
+2G,2,Tronco común (sin área),A-207,30,33,2
+3A,3,Tronco común (sin área),B-101,30,32,3
+3B,3,Tronco común (sin área),B-102,30,32,3
+3C,3,Tronco común (sin área),B-103,30,32,3
+3D,3,Tronco común (sin área),B-104,30,32,3
+3E,3,Tronco común (sin área),B-105,30,32,3
+3F,3,Tronco común (sin área),B-106,30,32,3
+3G,3,Tronco común (sin área),B-107,30,32,3
+4A,4,Tronco común (sin área),B-201,30,30,5
+4B,4,Tronco común (sin área),B-202,30,30,5
+4C,4,Tronco común (sin área),B-203,30,30,5
+4D,4,Tronco común (sin área),B-204,30,30,5
+4E,4,Tronco común (sin área),B-205,30,30,5
+4F,4,Tronco común (sin área),B-206,30,30,5
+4G,4,Tronco común (sin área),B-207,30,30,5
+5EA1,5,Económico-Administrativa,C-101,30,28,7
+5EA2,5,Económico-Administrativa,C-102,30,28,7
+5EA3,5,Económico-Administrativa,C-103,30,28,7
+5EA4,5,Económico-Administrativa,C-104,30,28,7
+5HCS1,5,Humanidades y Ciencias Sociales,C-105,30,28,7
+5HCS2,5,Humanidades y Ciencias Sociales,C-106,30,28,7
+5HCS3,5,Humanidades y Ciencias Sociales,C-107,30,28,7
+5HCS4,5,Humanidades y Ciencias Sociales,C-108,30,28,7
+5FM1,5,Físico-Matemática,C-109,30,28,7
+5FM2,5,Físico-Matemática,C-110,30,28,7
+5FM3,5,Físico-Matemática,C-111,30,28,7
+5FM4,5,Físico-Matemática,C-112,30,28,7
+5QB1,5,Químico-Biológica,C-113,30,28,7
+5QB2,5,Químico-Biológica,C-114,30,28,7
+5QB3,5,Químico-Biológica,C-115,30,28,7
+5QB4,5,Químico-Biológica,C-116,30,28,7
+6EA1,6,Económico-Administrativa,D-101,30,29,6
+6EA2,6,Económico-Administrativa,D-102,30,29,6
+6EA3,6,Económico-Administrativa,D-103,30,29,6
+6EA4,6,Económico-Administrativa,D-104,30,29,6
+6HCS1,6,Humanidades y Ciencias Sociales,D-105,30,29,6
+6HCS2,6,Humanidades y Ciencias Sociales,D-106,30,29,6
+6HCS3,6,Humanidades y Ciencias Sociales,D-107,30,29,6
+6HCS4,6,Humanidades y Ciencias Sociales,D-108,30,29,6
+6FM1,6,Físico-Matemática,D-109,30,29,6
+6FM2,6,Físico-Matemática,D-110,30,29,6
+6FM3,6,Físico-Matemática,D-111,30,29,6
+6FM4,6,Físico-Matemática,D-112,30,29,6
+6QB1,6,Químico-Biológica,D-113,30,29,6
+6QB2,6,Químico-Biológica,D-114,30,29,6
+6QB3,6,Químico-Biológica,D-115,30,29,6
+6QB4,6,Químico-Biológica,D-116,30,29,6

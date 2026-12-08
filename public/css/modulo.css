@@ -2997,12 +2997,41 @@ a.paginacion-enlace:hover {
     margin-bottom: 12px;
 }
 
+/* Asignación de alumnos a un grupo: lista de casillas con desplazamiento. */
+.alumnos-check-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 8px;
+    max-height: 420px;
+    overflow-y: auto;
+    padding: 4px 2px;
+    margin-bottom: 18px;
+}
+
+.alumnos-check-grid .form-campo-check {
+    align-items: flex-start;
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    padding: 10px 12px;
+}
+
+.alumnos-check-grid .form-campo-check small {
+    display: block;
+    font-weight: 400;
+    margin-top: 3px;
+}
+
 @media (max-width: 640px) {
     .periodo-fechas {
         grid-template-columns: 1fr;
     }
 
     .semestre-metricas {
+        grid-template-columns: 1fr;
+    }
+
+    .alumnos-check-grid {
         grid-template-columns: 1fr;
     }
 }

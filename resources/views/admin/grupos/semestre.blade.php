@@ -83,6 +83,10 @@
                             </td>
                             <td>
                                 <div class="acciones">
+                                    <a href="{{ route('admin.grupos.grupo.alumnos', [$periodo, $semestre, $grupo]) }}">
+                                        <i class="fas fa-user-plus"></i> Asignar alumnos
+                                    </a>
+
                                     <a href="{{ route('admin.horarios.index', ['id_plan' => $grupo->id_plan, 'id_grupo' => $grupo->id_grupo]) }}">
                                         <i class="fas fa-calendar-day"></i> Crear / cargar / guardar horario
                                     </a>
@@ -104,5 +108,65 @@
                 </tbody>
             </table>
         </div>
+    </section>
+
+    <section class="modulo-card">
+        <div class="modulo-card-header">
+            <div>
+                <h2><i class="fas fa-copy"></i> Plantilla global del periodo</h2>
+                <p>Guarda una plantilla de los 3 semestres del periodo con todos los horarios puestos hasta el momento. Cada grupo conserva su propia plantilla por separado.</p>
+            </div>
+        </div>
+
+        <form method="POST" action="{{ route('admin.grupos.periodo.plantilla.guardar', $periodo) }}" class="form-plan-semestre" style="margin-bottom: 1rem;">
+            @csrf
+            <div class="filtros">
+                <div class="filtro" style="flex:2;">
+                    <label for="nombre_plantilla_periodo">Nombre de la plantilla global</label>
+                    <input type="text" id="nombre_plantilla_periodo" name="nombre_plantilla_periodo" maxlength="120" placeholder="Ej. Plantilla {{ $periodo->nombre }} completa">
+                </div>
+                <div class="filtro" style="align-self:flex-end;">
+                    <button type="submit" class="btn-modulo btn-primario" style="width:100%;">
+                        <i class="fas fa-save"></i> Guardar plantilla del periodo completo
+                    </button>
+                </div>
+            </div>
+            <p class="periodo-nota">
+                <i class="fas fa-circle-info"></i>
+                <span>Se guardarán los horarios actuales de todos los grupos de los 3 semestres de {{ $periodo->nombre }}.</span>
+            </p>
+        </form>
+
+        @if(($plantillasPeriodo ?? collect())->isNotEmpty())
+            <div class="tabla-wrap">
+                <table class="tabla-modulo">
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Actualizada</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach($plantillasPeriodo as $pp)
+                            <tr>
+                                <td><strong>{{ $pp->nombre }}</strong></td>
+                                <td class="texto-sutil">{{ optional($pp->updated_at)->format('d/m/Y H:i') }}</td>
+                                <td>
+                                    <form method="POST" action="{{ route('admin.grupos.periodo.plantilla.aplicar', [$periodo, $pp]) }}" onsubmit="return confirm('¿Aplicar esta plantilla global al periodo? Se precargarán los horarios faltantes en los grupos coincidentes.');">
+                                        @csrf
+                                        <button type="submit" class="btn-modulo" style="padding:.35rem .7rem;">
+                                            <i class="fas fa-upload"></i> Cargar en el periodo
+                                        </button>
+                                    </form>
+                                </td>
+                            </tr>
+                        @endforeach
+                    </tbody>
+                </table>
+            </div>
+        @else
+            <p class="texto-sutil" style="margin:0;">Aún no hay plantillas globales guardadas para este periodo.</p>
+        @endif
     </section>
 @endsection

@@ -13,6 +13,11 @@
             </div>
         </div>
 
+        <div class="periodo-nota">
+            <i class="fas fa-circle-info"></i>
+            <span>El grupo se asigna después desde <strong>Grupos y clases</strong>, en el semestre correspondiente.</span>
+        </div>
+
         <form method="POST" action="{{ route('admin.alumnos.store') }}">
             @csrf
             {{-- Envía el alta al controlador; el parcial _form contiene los campos comunes. --}}

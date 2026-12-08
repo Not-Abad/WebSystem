@@ -92,10 +92,55 @@ class Periodo extends Model
             .' ('.$this->fecha_inicio->format('d/m/Y').'). Al habilitarlo se deshabilitará el otro periodo.';
     }
 
-    public function etiquetaTemporada(): string
+        public function etiquetaTemporada(): string
     {
         return $this->temporada === 'FEB_JUL'
             ? 'Febrero-Julio (2.º, 4.º y 6.º)'
             : 'Agosto-Enero (1.º, 3.º y 5.º)';
+    }
+
+    /**
+     * Rango de fechas permitido para el periodo en el año actual.
+     *
+     * @return array{inicio_min:string,inicio_max:string,fin_min:string,fin_max:string,mes_inicio:int,mes_fin:int,anio_inicio:int,anio_fin:int}
+     */
+    public function rangoFechasPermitido(?int $anio = null): array
+    {
+        $anio = $anio ?? (int) now()->format('Y');
+
+        if ($this->temporada === 'FEB_JUL') {
+            $inicioMin = sprintf('%04d-02-01', $anio);
+            $inicioMax = sprintf('%04d-02-%02d', $anio, cal_days_in_month(CAL_GREGORIAN, 2, $anio));
+            $finMin = sprintf('%04d-07-01', $anio);
+            $finMax = sprintf('%04d-07-31', $anio);
+
+            return [
+                'inicio_min' => $inicioMin,
+                'inicio_max' => $inicioMax,
+                'fin_min' => $finMin,
+                'fin_max' => $finMax,
+                'mes_inicio' => 2,
+                'mes_fin' => 7,
+                'anio_inicio' => $anio,
+                'anio_fin' => $anio,
+            ];
+        }
+
+        $anioFin = $anio + 1;
+        $inicioMin = sprintf('%04d-08-01', $anio);
+        $inicioMax = sprintf('%04d-08-31', $anio);
+        $finMin = sprintf('%04d-01-01', $anioFin);
+        $finMax = sprintf('%04d-01-31', $anioFin);
+
+        return [
+            'inicio_min' => $inicioMin,
+            'inicio_max' => $inicioMax,
+            'fin_min' => $finMin,
+            'fin_max' => $finMax,
+            'mes_inicio' => 8,
+            'mes_fin' => 1,
+            'anio_inicio' => $anio,
+            'anio_fin' => $anioFin,
+        ];
     }
 }

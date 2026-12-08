@@ -1,0 +1,27 @@
+﻿tipo,codigo,nombre,semestres,id_docente,espacio
+APA,FUT,Fútbol,2° y 3°,DOC-093,Cancha de Fútbol
+APA,BAS,Basquetbol,2° y 3°,DOC-094,Cancha de Basquetbol
+APA,VOL,Voleibol,2° y 3°,DOC-095,Cancha de Voleibol
+APA,AJE,Entrenamiento de Ajedrez,2° y 3°,DOC-096,Sala de Ajedrez
+APA,PIN,Taller de Pintura,2° y 3°,DOC-097,Taller de Pintura
+APA,DIB,Taller de Dibujo,2° y 3°,DOC-098,Taller de Dibujo
+APA,PTX,Taller de Pintura Textil,2° y 3°,DOC-099,Taller de Pintura Textil
+APA,MES,Taller de Montajes Escenográficos,2° y 3°,DOC-100,Taller de Montajes Escenográficos
+CAPA,ADM,Administración,"4°, 5° y 6°",DOC-101,Taller CAPA - Administración
+CAPA,AIN,Asistencia Infantil,"4°, 5° y 6°",DOC-102,Taller CAPA - Asistencia Infantil
+CAPA,COM,Comunicación,"4°, 5° y 6°",DOC-103,Taller CAPA - Comunicación
+CAPA,CON,Contabilidad,"4°, 5° y 6°",DOC-104,Taller CAPA - Contabilidad
+CAPA,DCO,Desarrollo Comunitario,"4°, 5° y 6°",DOC-105,Taller CAPA - Desarrollo Comunitario
+CAPA,DAC,Dibujo Arquitectónico y de Construcción,"4°, 5° y 6°",DOC-106,Taller CAPA - Dibujo Arquitectónico y de Construcción
+CAPA,DGR,Diseño Gráfico,"4°, 5° y 6°",DOC-107,Taller CAPA - Diseño Gráfico
+CAPA,ELE,Electrónica,"4°, 5° y 6°",DOC-108,Taller CAPA - Electrónica
+CAPA,HSC,Higiene y Salud Comunitaria,"4°, 5° y 6°",DOC-109,Taller CAPA - Higiene y Salud Comunitaria
+CAPA,ITI,Interpretación y Traducción del idioma Inglés,"4°, 5° y 6°",DOC-110,Taller CAPA - Interpretación y Traducción del idioma Inglés
+CAPA,IEO,Intervención en la Educación Obligatoria,"4°, 5° y 6°",DOC-111,Taller CAPA - Intervención en la Educación Obligatoria
+CAPA,LCL,Laboratorista Clínico,"4°, 5° y 6°",DOC-112,Taller CAPA - Laboratorista Clínico
+CAPA,LQU,Laboratorista Químico,"4°, 5° y 6°",DOC-113,Taller CAPA - Laboratorista Químico
+CAPA,MDE,Mecánica Dental,"4°, 5° y 6°",DOC-114,Taller CAPA - Mecánica Dental
+CAPA,PSO,Promoción Social,"4°, 5° y 6°",DOC-115,Taller CAPA - Promoción Social
+CAPA,TIC,Tecnologías de la Información y la Comunicación,"4°, 5° y 6°",DOC-116,Taller CAPA - Tecnologías de la Información y la Comunicación
+CAPA,TAD,Tramitación Aduanal,"4°, 5° y 6°",DOC-117,Taller CAPA - Tramitación Aduanal
+CAPA,TUR,Turismo,"4°, 5° y 6°",DOC-118,Taller CAPA - Turismo

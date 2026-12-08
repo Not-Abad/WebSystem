@@ -191,6 +191,14 @@
         <div class="horario-resumen" id="horario-resumen">
             <span>Sin selección</span>
         </div>
+        <div id="acciones-horario" style="margin: 0 0 12px 0; display: none;">
+            <button type="button" class="btn-modulo btn-secundario" id="btn-cambiar-docente">
+                <i class="fas fa-user-pen"></i> Cambiar docente de la materia
+            </button>
+            <small id="ayuda-cambiar-docente" class="texto-sutil" style="display:none; margin-left: 10px;">
+                Selecciona el nuevo docente en el panel de docentes; se actualizarán todas las horas de esta materia.
+            </small>
+        </div>
 
         <div class="tabla-wrap">
             <table class="tabla-horario" id="tabla-horario">
@@ -246,6 +254,9 @@
                     </button>
                     <button type="submit" class="btn-modulo btn-secundario" formaction="{{ route('admin.horarios.plantilla') }}" formmethod="POST">
                         <i class="fas fa-bookmark"></i> Guardar como plantilla para precargar
+                    </button>
+                    <button type="button" class="btn-modulo btn-peligro" id="boton-limpiar-horario">
+                        <i class="fas fa-eraser"></i> Limpiar horario
                     </button>
                     <a href="{{ route('admin.grupos.index') }}" class="btn-modulo btn-secundario">Volver a grupos</a>
                 </div>
@@ -359,6 +370,10 @@
             const buscadorDocente = document.getElementById('buscar-docente');
             const buscadorSalon = document.getElementById('buscar-salon');
             const seleccion = { materia: null, docente: null, salon: null };
+            const btnCambiarDocente = document.getElementById('btn-cambiar-docente');
+            const ayudaCambiarDocente = document.getElementById('ayuda-cambiar-docente');
+            const accionesHorario = document.getElementById('acciones-horario');
+            let cambiandoDocente = false;
 
             function escapar(texto) {
                 const contenedor = document.createElement('div');
@@ -423,7 +438,7 @@
                     const id = Number(item.dataset.id);
                     const permitido = permitidos.includes(id);
                     const agotado = celdasOcupadas(ocupacionesDocentes, item.dataset.id).length >= total;
-                    const otroDocente = docenteAsignado !== null && id !== docenteAsignado;
+                    const otroDocente = docenteAsignado !== null && id !== docenteAsignado && !cambiandoDocente;
                     item.style.display = permitido ? '' : 'none';
                     item.classList.toggle('selector-oculto', !permitido);
                     item.disabled = !permitido || agotado || otroDocente;
@@ -433,9 +448,11 @@
                             ? 'Esta materia no tiene docentes calificados en el catalogo del plan de estudios.'
                             : 'Este docente no esta asignado a la materia seleccionada.';
                     } else if (otroDocente) {
-                        item.title = 'Esta materia ya tiene un docente asignado en este horario.';
+                        item.title = 'Esta materia ya tiene un docente asignado en este horario. Usa "Cambiar docente de la materia" para reasignarla.';
                     } else if (agotado) {
                         item.title = 'Este docente ya no tiene bloques disponibles.';
+                    } else if (cambiandoDocente && docenteAsignado !== null && id !== docenteAsignado) {
+                        item.title = 'Selecciona este docente para reasignar todas las horas de la materia.';
                     } else {
                         item.title = '';
                     }
@@ -547,6 +564,85 @@
                 });
             }
 
+            function actualizarAccionesHorario() {
+                if (!accionesHorario || !btnCambiarDocente) return;
+                const idMateria = seleccion.materia ? Number(seleccion.materia.dataset.id) : null;
+                const tieneAsignacion = idMateria !== null && docenteDeMateria(idMateria) !== null;
+                accionesHorario.style.display = tieneAsignacion ? '' : 'none';
+                btnCambiarDocente.disabled = !tieneAsignacion;
+                if (ayudaCambiarDocente) {
+                    ayudaCambiarDocente.style.display = cambiandoDocente ? '' : 'none';
+                }
+                btnCambiarDocente.innerHTML = cambiandoDocente
+                    ? '<i class="fas fa-xmark"></i> Cancelar cambio de docente'
+                    : '<i class="fas fa-user-pen"></i> Cambiar docente de la materia';
+            }
+
+            function reasignarDocenteMateria(idMateria, docenteItem) {
+                const nuevoId = Number(docenteItem.dataset.id);
+                const nuevoNombre = docenteItem.dataset.nombre;
+                const clavesMateria = Object.keys(asignaciones).filter(function (clave) {
+                    return Number(asignaciones[clave].id_materia) === Number(idMateria);
+                });
+
+                const conflictos = [];
+                clavesMateria.forEach(function (clave) {
+                    const partes = clave.split('|');
+                    const dia = partes[0];
+                    const inicio = (partes[1] || '').substr(0, 5);
+                    const fin = (partes[2] || '').substr(0, 5);
+                    const etiqueta = dia + ' ' + inicio + '-' + fin;
+                    const disponibles = disponibilidadDocentes[String(nuevoId)] || [];
+                    if (Array.isArray(disponibles) && disponibles.length > 0 && !disponibles.includes(clave)) {
+                        conflictos.push(etiqueta + ': el docente no tiene disponibilidad en ese horario.');
+                        return;
+                    }
+                    const ocupadasDoc = celdasOcupadas(ocupacionesDocentes, String(nuevoId));
+                    if (ocupadasDoc.includes(clave)) {
+                        conflictos.push(etiqueta + ': el docente ya tiene clase en otro horario.');
+                        return;
+                    }
+                    const idSalon = asignaciones[clave].id_salon;
+                    const ocupadasSalon = celdasOcupadas(ocupacionesSalones, String(idSalon));
+                    if (ocupadasSalon.includes(clave)) {
+                        conflictos.push(etiqueta + ': el salón ya está ocupado en otro horario.');
+                    }
+                });
+
+                if (conflictos.length > 0) {
+                    cambiandoDocente = false;
+                    actualizarAccionesHorario();
+                    actualizarDisponibilidadSelector();
+                    renderCeldas();
+                    actualizarResumen();
+                    const lista = '<ul style="margin:6px 0 0 18px;">' + conflictos.map(function (c) {
+                        return '<li>' + escapar(c) + '</li>';
+                    }).join('') + '</ul>';
+                    resumen.innerHTML = '<span class="resumen-alerta"><strong>No se pudo cambiar el docente.</strong> Hay horas ocupadas/conflictivas:' + lista + '</span>';
+                    return;
+                }
+
+                Object.keys(asignaciones).forEach(function (clave) {
+                    if (Number(asignaciones[clave].id_materia) === Number(idMateria)) {
+                        asignaciones[clave].id_docente = nuevoId;
+                        asignaciones[clave].docente = nuevoNombre;
+                    }
+                });
+                cambiandoDocente = false;
+                seleccion.docente = docenteItem;
+                document.querySelectorAll('.docente-item').forEach(function (otro) {
+                    otro.classList.remove('seleccion-activo');
+                });
+                docenteItem.classList.add('seleccion-activo');
+                renderCeldas();
+                renderOcultos();
+                actualizarContadores();
+                actualizarDisponibilidadSelector();
+                actualizarResumen();
+                actualizarAccionesHorario();
+                resumen.innerHTML += '<span class="resumen-formacion"><strong>Docente reasignado:</strong> ' + escapar(nuevoNombre) + ' (se mantuvieron materias y horas).</span>';
+            }
+
             function configurarBuscador(id, selector) {
                 const buscador = document.getElementById(id);
                 if (!buscador) return;
@@ -634,13 +730,62 @@
                 configurarBuscador('buscar-docente', '.docente-item');
                 configurarBuscador('buscar-salon', '.salon-item');
 
+                if (btnCambiarDocente) {
+                    btnCambiarDocente.addEventListener('click', function () {
+                        if (!seleccion.materia) return;
+                        const idDocenteAsignado = docenteDeMateria(seleccion.materia.dataset.id);
+                        if (idDocenteAsignado === null) return;
+                        cambiandoDocente = !cambiandoDocente;
+                        actualizarDisponibilidadSelector();
+                        actualizarAccionesHorario();
+                        if (cambiandoDocente) {
+                            resumen.innerHTML = '<span class="resumen-alerta">Modo cambio de docente: selecciona otro docente permitido para reasignar todas las horas de esta materia.</span>';
+                        } else {
+                            actualizarResumen();
+                        }
+                    });
+                }
+
+                const botonLimpiar = document.getElementById('boton-limpiar-horario');
+                if (botonLimpiar) {
+                    botonLimpiar.addEventListener('click', function () {
+                        if (Object.keys(asignaciones).length === 0) {
+                            resumen.innerHTML = '<span class="resumen-alerta">El horario ya está vacío.</span>';
+                            return;
+                        }
+
+                        const confirmado = window.confirm(
+                            '¿Quitar todas las asignaciones de este horario? Después deberás guardar para aplicar el cambio.'
+                        );
+                        if (!confirmado) {
+                            return;
+                        }
+
+                        Object.keys(asignaciones).forEach(function (clave) {
+                            delete asignaciones[clave];
+                        });
+
+                        document.querySelectorAll('.materia-item, .docente-item, .salon-item').forEach(function (item) {
+                            item.classList.remove('seleccion-activo');
+                        });
+                        seleccion.materia = null;
+                        seleccion.docente = null;
+                        seleccion.salon = null;
+                        cambiandoDocente = false;
+
+                        renderCeldas();
+                        renderOcultos();
+                        actualizarContadores();
+                        actualizarDisponibilidadSelector();
+                        actualizarAccionesHorario();
+                        resumen.innerHTML = '<span class="resumen-alerta">Horario limpio. Guarda el horario para confirmar los cambios.</span>';
+                    });
+                }
+
                 document.querySelectorAll('.materia-item').forEach(function (item) {
                     item.addEventListener('click', function () {
                         const limite = Number(item.dataset.horas);
-                        if (horasUsadas(item.dataset.id) >= limite) {
-                            resumen.innerHTML = '<span class="resumen-alerta">Esta materia ya alcanzó su límite de ' + limite + ' horas. Quita una celda para poder asignarla de nuevo.</span>';
-                            return;
-                        }
+                        const materiaCompleta = horasUsadas(item.dataset.id) >= limite;
 
                         document.querySelectorAll('.materia-item').forEach(function (otro) {
                             otro.classList.remove('seleccion-activo');
@@ -648,6 +793,7 @@
                         item.classList.add('seleccion-activo');
                         seleccion.materia = item;
                         seleccion.docente = null;
+                        cambiandoDocente = false;
 
                         document.querySelectorAll('.docente-item').forEach(function (docente) {
                             docente.disabled = false;
@@ -685,6 +831,10 @@
                             renderCeldas();
                             actualizarResumen();
                         }
+                        actualizarAccionesHorario();
+                        if (materiaCompleta) {
+                            resumen.innerHTML += '<span class="resumen-alerta">Esta materia ya alcanzó su límite de ' + limite + ' horas. Puedes cambiar su docente o quitar una celda para reasignarla.</span>';
+                        }
                     });
                 });
 
@@ -694,7 +844,14 @@
 
                         const idDocenteAsignado = docenteDeMateria(seleccion.materia.dataset.id);
                         if (idDocenteAsignado !== null && Number(item.dataset.id) !== idDocenteAsignado) {
-                            resumen.innerHTML = '<span class="resumen-alerta">Esta materia ya tiene un docente asignado en este horario. Quita sus celdas para cambiarlo.</span>';
+                            if (cambiandoDocente) {
+                                const idMateria = Number(seleccion.materia.dataset.id);
+                                const confirmado = window.confirm('¿Cambiar el docente de esta materia en todas sus horas asignadas? Las materias y horas se mantendrán.');
+                                if (!confirmado) return;
+                                reasignarDocenteMateria(idMateria, item);
+                                return;
+                            }
+                            resumen.innerHTML = '<span class="resumen-alerta">Esta materia ya tiene un docente asignado en este horario. Usa "Cambiar docente de la materia" para reasignarlo.</span>';
                             return;
                         }
 

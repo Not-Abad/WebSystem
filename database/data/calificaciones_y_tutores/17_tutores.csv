@@ -1,0 +1,1722 @@
+﻿id_tutor,nombre,apellido_paterno,apellido_materno,parentesco,correo,telefono,usuario,contrasena,num_alumnos_a_cargo,matriculas_alumnos_a_cargo
+TUT-0001,Rocío,Rodríguez,López,Madre,rocio.rodriguez68@gmail.com,2723669660,t.rrodriguez438,vj1sn15#tOA,1,202600001
+TUT-0002,Kevin,Álvarez,González,Padre,kevin.alvarez92@yahoo.com.mx,2791273176,t.kalvarez374,V6umyl7V%b8,1,202600001
+TUT-0003,Marco,Ríos,Delgado,Padre,marco.rios30@hotmail.com,2283571926,t.mrios145,N5ujd34Kl!c,1,202600002
+TUT-0004,Zoe,Ibarra,Ibáñez,Madre,zoe.ibarra36@yahoo.com.mx,2282263176,t.zibarra912,dI0W1jm1t&y,1,202600002
+TUT-0005,Ricardo,Pérez,Morales,Padre,ricardo.perez79@gmail.com,2799294698,t.rperez648,*pyiIgb33N1,1,202600003
+TUT-0006,Citlali,Zepeda,Vázquez,Madre,citlali.zepeda33@hotmail.com,2794111520,t.czepeda332,w42U!wxjf1T,1,202600003
+TUT-0007,Diego,Ruiz,Tapia,Padre,diego.ruiz15@gmail.com,2283691469,t.druiz400,g1#7ofe1SdZ,1,202600004
+TUT-0008,Citlali,Vargas,Vargas,Madre,citlali.vargas50@gmail.com,2296749823,t.cvargas379,c7NyV%l00me,1,202600004
+TUT-0009,Sandra,Zepeda,Aguirre,Madre,sandra.zepeda11@yahoo.com.mx,2286926286,t.szepeda719,aaD1ug%S8v0,1,202600005
+TUT-0010,Ofelia,García,Navarro,Madre,ofelia.garcia14@gmail.com,2795184856,t.ogarcia642,ywmC1j%9o3L,1,202600006
+TUT-0011,Pablo,Gutiérrez,Torres,Padre,pablo.gutierrez86@gmail.com,2297509508,t.pgutierrez220,m%o02k6eLzP,1,202600006
+TUT-0012,Andrea,Morales,Aguirre,Abuela,andrea.morales52@gmail.com,2792907522,t.amorales567,tBpdy82!vB6,3,202600006; 202600018; 202600022
+TUT-0013,Lucía,Luna,Romero,Madre,lucia.luna83@gmail.com,2288154271,t.lluna817,21tG7p#aMfi,1,202600007
+TUT-0014,Jimena,Ruiz,Orozco,Madre,jimena.ruiz88@outlook.com,2289817101,t.jruiz765,hhR1bpOh40$,1,202600008
+TUT-0015,Antonio,Villegas,Morales,Padre,antonio.villegas48@gmail.com,2288003487,t.avillegas397,5!Glni4gKl3,1,202600008
+TUT-0016,Ofelia,Báez,Cervantes,Madre,ofelia.baez40@outlook.com,2289636129,t.obaez355,un41o%FbI1w,1,202600009
+TUT-0017,Eduardo,Maldonado,Solís,Padre,eduardo.maldonado76@gmail.com,2283183539,t.emaldonado191,U59hniZy4!w,1,202600009
+TUT-0018,Yaretzi,Ruiz,Uscanga,Hermana mayor,yaretzi.ruiz83@outlook.com,2283498085,t.yruiz268,jo?3w8HA2rx,3,202600009; 202600038; 202500436
+TUT-0019,Helena,García,Pérez,Madre,helena.garcia80@outlook.com,2289121226,t.hgarcia660,I?vyvR55zr7,1,202600010
+TUT-0020,Ricardo,Hurtado,Escobar,Padre,ricardo.hurtado35@hotmail.com,2722773743,t.rhurtado440,JN9&bdg28yj,1,202600010
+TUT-0021,Gabriela,Guzmán,Hernández,Tía,gabriela.guzman29@hotmail.com,2283411825,t.gguzman614,?u6uoE2kt1R,2,202600011; 202600208
+TUT-0022,Rocío,Álvarez,Tlapa,Madre,rocio.alvarez77@outlook.com,2283045509,t.ralvarez131,kRzub18f4V*,1,202600012
+TUT-0023,Fernanda,Contreras,Herrera,Madre,fernanda.contreras55@hotmail.com,2281460613,t.fcontreras124,8tf0v&e0WMk,1,202600013
+TUT-0024,Javier,Reyes,Montiel,Padre,javier.reyes39@gmail.com,2728942910,t.jreyes872,44Xj%2upOii,1,202600013
+TUT-0025,Roberto,Fuentes,Barradas,Padre,roberto.fuentes29@hotmail.com,2796955587,t.rfuentes348,Jf8Ull2i#8a,1,202600014
+TUT-0026,Sandra,Pacheco,Pacheco,Madre,sandra.pacheco53@gmail.com,2793774177,t.spacheco313,6sf4S!4Ijvu,1,202600014
+TUT-0027,Javier,Navarro,Álvarez,Padre,javier.navarro64@outlook.com,2286917434,t.jnavarro831,ec1M5pd8a!P,1,202600015
+TUT-0028,Carolina,Fuentes,Ibarra,Madre,carolina.fuentes86@gmail.com,2284669130,t.cfuentes237,w0byyf8KQ1#,1,202600015
+TUT-0029,Dulce,Moreno,Tlapa,Madre,dulce.moreno40@gmail.com,2285472830,t.dmoreno388,h#kUXax6t29,1,202600016
+TUT-0030,Jorge,Cervantes,Vargas,Padre,jorge.cervantes91@hotmail.com,2284528903,t.jcervantes661,skRQn91i%4c,1,202600016
+TUT-0031,Miguel Ángel,Morales,Báez,Abuelo,miguel.morales50@yahoo.com.mx,2723485384,t.mmorales277,8f#VAt5drx5,3,202600016; 202600042; 202600074
+TUT-0032,Ricardo,Espinosa,Franco,Padre,ricardo.espinosa25@gmail.com,2285498195,t.respinosa628,p#T76baIp8w,1,202600017
+TUT-0033,Guadalupe,Hernández,Flores,Madre,guadalupe.hernandez19@gmail.com,2281362720,t.ghernandez436,d7s7Tmc!Gq0,1,202600017
+TUT-0034,María,Ibarra,Contreras,Madre,maria.ibarra21@yahoo.com.mx,2792286891,t.mibarra732,Qjp0m0*t8tL,1,202600018
+TUT-0035,Ricardo,Ibáñez,Quiroz,Padre,ricardo.ibanez88@outlook.com,2288940975,t.ribanez789,h1%oY6je6Hj,1,202600018
+TUT-0036,Fernando,Gutiérrez,Cortés,Padre,fernando.gutierrez90@yahoo.com.mx,2295188436,t.fgutierrez868,i$P3wcqPy24,1,202600019
+TUT-0037,Jimena,Ramírez,Ibáñez,Madre,jimena.ramirez93@hotmail.com,2282633476,t.jramirez425,6OzQ4c2ls*y,1,202600019
+TUT-0038,Karla,Rangel,Solís,Madre,karla.rangel98@yahoo.com.mx,2283165715,t.krangel674,D25Drcn$p2f,1,202600020
+TUT-0039,Raúl,Ríos,Gutiérrez,Tío,raul.rios43@gmail.com,2726297861,t.rrios635,y5w7Z4!qZxl,2,202600020; 202500608
+TUT-0040,Joaquín,Contreras,García,Tío,joaquin.contreras74@hotmail.com,2728317832,t.jcontreras676,NVo8g9g%2ij,2,202600020; 202600047
+TUT-0041,Héctor,Pérez,Delgado,Padre,hector.perez31@gmail.com,2281699397,t.hperez840,Wovy9Opn8%5,1,202600021
+TUT-0042,Jesús,Aguirre,Rivera,Padre,jesus.aguirre86@outlook.com,2723035157,t.jaguirre480,67i6zMjq$pX,1,202600022
+TUT-0043,Kevin,Castro,Santiago,Padre,kevin.castro57@gmail.com,2287443517,t.kcastro769,?81mHl3bUks,1,202600023
+TUT-0044,Guadalupe,Torres,Montiel,Madre,guadalupe.torres61@outlook.com,2288524864,t.gtorres314,rR3f6Xi0gh?,1,202600024
+TUT-0045,Cristian,Ibáñez,Romero,Padre,cristian.ibanez15@yahoo.com.mx,2291537380,t.cibanez660,9$fNwg5q3Ml,1,202600024
+TUT-0046,Mariana,Lagunes,Gutiérrez,Madre,mariana.lagunes73@gmail.com,2792453484,t.mlagunes185,#8rxoh3g8OW,1,202600025
+TUT-0047,Arturo,Zamora,Ramírez,Padre,arturo.zamora34@gmail.com,2798090763,t.azamora459,e4!u9eUHb0y,1,202600025
+TUT-0048,Laura,Contreras,Guzmán,Madre,laura.contreras89@outlook.com,2299898485,t.lcontreras290,Dkl&53eEp9p,1,202600026
+TUT-0049,Gustavo,Rangel,Ibáñez,Padre,gustavo.rangel76@hotmail.com,2295015732,t.grangel224,e70#o0TnByt,1,202600027
+TUT-0050,Valeria,Quiroz,Acosta,Madre,valeria.quiroz33@gmail.com,2285425531,t.vquiroz866,6tns3AK1*op,1,202600027
+TUT-0051,Julián,Ibarra,Barradas,Padre,julian.ibarra41@outlook.com,2281267741,t.jibarra810,oP0l%K6voj0,1,202600028
+TUT-0052,Renata,Vargas,Álvarez,Madre,renata.vargas79@hotmail.com,2798870573,t.rvargas375,558plLdUs!u,1,202600028
+TUT-0053,Cristian,Aguirre,Rangel,Padre,cristian.aguirre11@gmail.com,2284881273,t.caguirre373,e1p7ig4JiH*,1,202600029
+TUT-0054,Abigail,Ramos,Gómez,Madre,abigail.ramos57@gmail.com,2282311779,t.aramos903,hDv29oq$o1P,1,202600029
+TUT-0055,Ximena,Torres,Carrillo,Abuela,ximena.torres44@hotmail.com,2289964955,t.xtorres274,n6&3mNhur6E,2,202600030; 202500441
+TUT-0056,Marco Antonio,Herrera,Martínez,Hermano mayor,marco.herrera28@gmail.com,2793056766,t.mherrera419,0!gY1hpol7W,3,202600030; 202600129; 202400894
+TUT-0057,Valeria,Luna,Espinosa,Madre,valeria.luna54@yahoo.com.mx,2296140452,t.vluna631,P&fc58wlo3B,1,202600031
+TUT-0058,Marco,Ibáñez,Castro,Padre,marco.ibanez16@outlook.com,2722932021,t.mibanez332,fSdg94z4g$G,1,202600031
+TUT-0059,Adrián,Ramos,Orozco,Hermano mayor,adrian.ramos43@yahoo.com.mx,2792176945,t.aramos430,n5Puh*pA07e,2,202600031; 202600046
+TUT-0060,Fernanda,Romero,Báez,Madre,fernanda.romero13@gmail.com,2791362350,t.fromero632,2x?4iUtIj3e,1,202600032
+TUT-0061,María José,Villa,Guzmán,Abuela,maria.villa69@gmail.com,2289755386,t.mvilla920,i!bYdCd612i,2,202600032; 202500535
+TUT-0062,Carolina,Rodríguez,Herrera,Abuela,carolina.rodriguez97@gmail.com,2289376982,t.crodriguez418,?0Kpb5Gv6ss,2,202600032; 202600034
+TUT-0063,Mónica,Espinosa,Álvarez,Madre,monica.espinosa96@gmail.com,2288216851,t.mespinosa526,h3id4lC#xJ6,1,202600033
+TUT-0064,José,Vázquez,Rivera,Padre,jose.vazquez37@outlook.com,2288251332,t.jvazquez677,#bHl4bzy21J,1,202600033
+TUT-0065,Leonardo,Trujillo,Vázquez,Abuelo,leonardo.trujillo75@gmail.com,2295192564,t.ltrujillo863,63F&4xzqtqU,2,202600033; 202600057
+TUT-0066,Hugo,Orozco,González,Padre,hugo.orozco54@gmail.com,2285255686,t.horozco274,3oh?3lNj0nV,1,202600034
+TUT-0067,Dulce,Gutiérrez,Aguirre,Madre,dulce.gutierrez73@gmail.com,2725107995,t.dgutierrez558,HZ*1m18glmd,1,202600034
+TUT-0068,Gabriela,Galván,Jiménez,Madre,gabriela.galvan88@hotmail.com,2288007053,t.ggalvan917,uc&JqQ921bv,1,202600035
+TUT-0069,Luis,Reyes,Zamora,Padre,luis.reyes66@yahoo.com.mx,2292943829,t.lreyes157,n3O02r*Qrqx,1,202600035
+TUT-0070,Eduardo,Castro,Romero,Padre,eduardo.castro56@gmail.com,2286706973,t.ecastro849,v3ielO$0vH8,1,202600036
+TUT-0071,Lucía,Pérez,Gómez,Madre,lucia.perez95@yahoo.com.mx,2297085675,t.lperez264,BLdud?3ai59,1,202600037
+TUT-0072,Valeria,Escobar,Morales,Madre,valeria.escobar54@yahoo.com.mx,2293963658,t.vescobar652,Z#qpaet65E1,1,202600038
+TUT-0073,Erick,Romero,Rojas,Padre,erick.romero42@hotmail.com,2798638182,t.eromero330,1dK7lg?ed5O,1,202600038
+TUT-0074,Erick,Trujillo,Báez,Padre,erick.trujillo62@gmail.com,2296938866,t.etrujillo666,R!kg3Ksf34n,1,202600039
+TUT-0075,Mónica,Franco,Espinosa,Madre,monica.franco85@hotmail.com,2289242906,t.mfranco172,H9wr9n8p$wG,1,202600039
+TUT-0076,Lucía,Villa,Espinosa,Madre,lucia.villa92@gmail.com,2288638309,t.lvilla312,gzY5D8m5a$j,1,202600040
+TUT-0077,Ismael,Tlapa,Guzmán,Padre,ismael.tlapa66@yahoo.com.mx,2291731278,t.itlapa764,hjVgz%t38Q4,1,202600040
+TUT-0078,Mariana,Torres,Vargas,Abuela,mariana.torres54@yahoo.com.mx,2291551861,t.mtorres408,*ka34yyG6Iv,2,202600040; 202500455
+TUT-0079,Renata,Lagunes,González,Madre,renata.lagunes80@outlook.com,2298473014,t.rlagunes288,rn00#AZrw1b,1,202600041
+TUT-0080,Gustavo,Navarro,Navarro,Padre,gustavo.navarro19@yahoo.com.mx,2794091487,t.gnavarro384,v1Tjtp22pB*,1,202600041
+TUT-0081,Citlali,Tlapa,Torres,Madre,citlali.tlapa78@yahoo.com.mx,2284154794,t.ctlapa871,Va7K44qgfa#,1,202600042
+TUT-0082,Jesús,Castro,Aguilar,Padre,jesus.castro65@outlook.com,2284268062,t.jcastro439,M91ysm8&Gkd,1,202600042
+TUT-0083,Laura,Navarro,Ibarra,Madre,laura.navarro60@outlook.com,2723409225,t.lnavarro577,0i6qz*8EfXi,1,202600043
+TUT-0084,Regina,Peña,Carrillo,Abuela,regina.pena47@gmail.com,2287819826,t.rpena997,iqBv2wV&56m,1,202600043
+TUT-0085,Julieta,Vázquez,Rodríguez,Madre,julieta.vazquez71@outlook.com,2287469576,t.jvazquez208,gz6CV36*vim,1,202600044
+TUT-0086,Natalia,Escobar,Acosta,Madre,natalia.escobar81@gmail.com,2281775949,t.nescobar339,yP7qV9s#2tb,1,202600045
+TUT-0087,Arturo,Córdoba,Tapia,Padre,arturo.cordoba23@hotmail.com,2292712290,t.acordoba780,*J6N4e5nowd,1,202600045
+TUT-0088,Natalia,Martínez,Santiago,Tía,natalia.martinez89@yahoo.com.mx,2793092498,t.nmartinez796,8xi#AJt54gm,3,202600046; 202500559; 202500576
+TUT-0089,Iván,García,Acosta,Padre,ivan.garcia59@yahoo.com.mx,2288052083,t.igarcia923,#hw19J5yDsi,1,202600047
+TUT-0090,Mariana,Sánchez,Zamora,Madre,mariana.sanchez61@outlook.com,2795224146,t.msanchez270,75gSj!lgsI8,1,202600047
+TUT-0091,Nayeli,Córdoba,Solís,Madre,nayeli.cordoba13@hotmail.com,2284512336,t.ncordoba998,T10xwJ&4zpc,1,202600048
+TUT-0092,Francisco,Navarro,Mendoza,Abuelo,francisco.navarro88@gmail.com,2725720054,t.fnavarro346,vocsC4t23I*,1,202600048
+TUT-0093,Emiliano,Sosa,Gutiérrez,Padre,emiliano.sosa63@yahoo.com.mx,2794495448,t.esosa788,fJyn%fm195N,1,202600049
+TUT-0094,Estefanía,Villegas,Ortiz,Madre,estefania.villegas85@gmail.com,2284018287,t.evillegas788,t39c%Gsj3Ly,1,202600049
+TUT-0095,Abigail,Quiroz,Orozco,Madre,abigail.quiroz93@outlook.com,2794711648,t.aquiroz393,pEWjj!6yu24,1,202600050
+TUT-0096,Luis,Soto,Escobar,Padre,luis.soto37@gmail.com,2797120234,t.lsoto860,!ypuuS5N5f7,1,202600050
+TUT-0097,Paola,Guzmán,Cervantes,Abuela,paola.guzman98@hotmail.com,2282865855,t.pguzman663,Af4vs1kb$7S,3,202600050; 202600055; 202600093
+TUT-0098,Renata,Jiménez,Cruz,Madre,renata.jimenez14@gmail.com,2287469788,t.rjimenez187,6vjiT7Y0u*p,1,202600051
+TUT-0099,Eduardo,Soto,Barradas,Padre,eduardo.soto67@hotmail.com,2727759329,t.esoto776,ztLn3Of?71w,1,202600051
+TUT-0100,Natalia,Morales,Villegas,Madre,natalia.morales93@hotmail.com,2288692239,t.nmorales911,lwsHz#H57i6,1,202600052
+TUT-0101,Sandra,Ruiz,Soto,Madre,sandra.ruiz21@yahoo.com.mx,2795071892,t.sruiz650,b7*i3p6RpwG,1,202600053
+TUT-0102,Juan,Soto,Espinosa,Padre,juan.soto83@yahoo.com.mx,2724350388,t.jsoto948,7dL9zx5xL$h,1,202600053
+TUT-0103,Valeria,Báez,Zepeda,Tía,valeria.baez58@yahoo.com.mx,2284210004,t.vbaez553,z*lI9L49ftp,2,202600053; 202600078
+TUT-0104,Ernesto,Hurtado,Castillo,Tío,ernesto.hurtado50@outlook.com,2285224759,t.ehurtado215,T6lEe%h32jf,2,202600054; 202500522
+TUT-0105,Rocío,Córdoba,Solís,Tía,rocio.cordoba36@hotmail.com,2283131607,t.rcordoba790,4&y29eyrPjU,1,202600054
+TUT-0106,Ximena,Zepeda,Romero,Madre,ximena.zepeda10@gmail.com,2288909161,t.xzepeda415,da890T#onvJ,1,202600055
+TUT-0107,Antonio,Rojas,Soto,Abuelo,antonio.rojas82@gmail.com,2287563749,t.arojas966,h20?olO4aNi,1,202600055
+TUT-0108,Abigail,Rojas,Contreras,Madre,abigail.rojas29@outlook.com,2288044602,t.arojas645,v79Hbp7lbT!,1,202600056
+TUT-0109,Samuel,Soto,Gutiérrez,Padre,samuel.soto59@gmail.com,2722345757,t.ssoto244,&Ua5Lmhe3v6,1,202600056
+TUT-0110,Fátima,Córdoba,Ríos,Madre,fatima.cordoba50@gmail.com,2283726295,t.fcordoba319,l83UolGyi?4,1,202600057
+TUT-0111,Itzel,Reyes,García,Madre,itzel.reyes17@outlook.com,2287363848,t.ireyes949,cx6?6vMlB0u,1,202600058
+TUT-0112,Ernesto,Salazar,Delgado,Padre,ernesto.salazar46@gmail.com,2799612805,t.esalazar477,g65F&6bdHst,1,202600058
+TUT-0113,Jorge,Zamora,Mora,Padre,jorge.zamora68@gmail.com,2289309830,t.jzamora955,9J5elOzyh8*,1,202600059
+TUT-0114,Elena,Delgado,Zepeda,Madre,elena.delgado39@hotmail.com,2289985734,t.edelgado234,%h0Ah1p2hdY,1,202600059
+TUT-0115,Emanuel,Pacheco,Uscanga,Abuelo,emanuel.pacheco93@gmail.com,2293772649,t.epacheco760,a%amCbv0F67,1,202600059
+TUT-0116,Verónica,Delgado,Castillo,Madre,veronica.delgado26@gmail.com,2722476916,t.vdelgado736,y*c44kXeWa2,1,202600060
+TUT-0117,Karen,Gómez,Medina,Hermana mayor,karen.gomez17@hotmail.com,2729286488,t.kgomez353,oeWhg2I2t*6,3,202600060; 202600107; 202401320
+TUT-0118,Víctor,Cruz,Ramírez,Tío,victor.cruz57@gmail.com,2793406351,t.vcruz789,Q4d32bOvf?g,1,202600060
+TUT-0119,Alejandra,Báez,García,Madre,alejandra.baez24@hotmail.com,2284935772,t.abaez250,Ha1st7P2k!x,1,202600061
+TUT-0120,Guadalupe,Hurtado,Gutiérrez,Madre,guadalupe.hurtado47@hotmail.com,2295527194,t.ghurtado883,cHhu!Va76l2,1,202600062
+TUT-0121,Ricardo,Santiago,Ruiz,Padre,ricardo.santiago47@gmail.com,2799384622,t.rsantiago644,md9U$4as3hE,1,202600062
+TUT-0122,Andrea,Domínguez,Rojas,Madre,andrea.dominguez20@yahoo.com.mx,2284284983,t.adominguez609,9NV2$5lawjl,1,202600063
+TUT-0123,Ismael,Montiel,Carrillo,Padre,ismael.montiel70@outlook.com,2285045526,t.imontiel624,r#59uZc4tSr,1,202600064
+TUT-0124,Zoe,Martínez,Uscanga,Madre,zoe.martinez25@outlook.com,2288721780,t.zmartinez557,1Ol45ggpCq%,1,202600064
+TUT-0125,Bruno,Contreras,Córdoba,Abuelo,bruno.contreras55@hotmail.com,2727449168,t.bcontreras677,q?aSsOx06x2,1,202600064
+TUT-0126,Montserrat,Álvarez,Gómez,Madre,montserrat.alvarez43@hotmail.com,2798843223,t.malvarez744,f8#5N0mJciz,1,202600065
+TUT-0127,Iván,Aguirre,Uscanga,Padre,ivan.aguirre72@gmail.com,2798910724,t.iaguirre513,h6oy2N7!Sjf,1,202600065
+TUT-0128,Ricardo,Franco,Bautista,Padre,ricardo.franco49@gmail.com,2283130786,t.rfranco570,mVt9r1r%j0M,1,202600066
+TUT-0129,Andrea,Gómez,Cházaro,Madre,andrea.gomez14@hotmail.com,2281853846,t.agomez521,Cmtrvz07$4X,1,202600066
+TUT-0130,Jesús,Sánchez,Ramírez,Padre,jesus.sanchez65@gmail.com,2288571932,t.jsanchez975,m&q4e5eP0Lw,1,202600067
+TUT-0131,Sofía,Cházaro,Sánchez,Madre,sofia.chazaro10@outlook.com,2281177855,t.schazaro126,4*pT55xlKax,1,202600067
+TUT-0132,Cristian,Zamora,Cervantes,Padre,cristian.zamora61@gmail.com,2726753142,t.czamora653,5oG$Fc5yx3s,1,202600068
+TUT-0133,Dulce,Espinosa,Ramos,Madre,dulce.espinosa83@gmail.com,2289807076,t.despinosa354,7w7auo!Qi7I,1,202600068
+TUT-0134,Rocío,Moreno,Ríos,Madre,rocio.moreno27@yahoo.com.mx,2299458050,t.rmoreno480,Gviapw6?7F2,1,202600069
+TUT-0135,Axel,Fuentes,López,Tío,axel.fuentes65@gmail.com,2284179324,t.afuentes401,ftwi*G560lZ,2,202600069; 202400864
+TUT-0136,Verónica,Martínez,Aguirre,Madre,veronica.martinez97@yahoo.com.mx,2723843631,t.vmartinez113,Vl5nS3%prt3,1,202600070
+TUT-0137,Carlos,Trujillo,Maldonado,Padre,carlos.trujillo58@gmail.com,2798689927,t.ctrujillo631,y6zKGs%6g2q,1,202600070
+TUT-0138,Natalia,Mora,Maldonado,Madre,natalia.mora55@gmail.com,2798467124,t.nmora392,ttH4C2k$zo6,1,202600071
+TUT-0139,Javier,Rodríguez,Aguirre,Padre,javier.rodriguez53@yahoo.com.mx,2294257164,t.jrodriguez304,As*uli90Gf2,1,202600071
+TUT-0140,Gustavo,Lara,Trujillo,Padre,gustavo.lara63@gmail.com,2795330490,t.glara677,N83l2!Zasiz,1,202600072
+TUT-0141,Diana,Torres,Morales,Madre,diana.torres73@gmail.com,2287459331,t.dtorres645,6hLc2pSn5r&,1,202600072
+TUT-0142,Nayeli,González,Franco,Tutor legal,nayeli.gonzalez17@hotmail.com,2285348941,t.ngonzalez395,bcWuW7&u1y8,1,202600073
+TUT-0143,Karen,Hernández,Pérez,Hermana mayor,karen.hernandez46@hotmail.com,2285229019,t.khernandez697,H1jd%86qliX,3,202600073; 202500543; 202500546
+TUT-0144,Camila,Díaz,Medina,Madre,camila.diaz51@hotmail.com,2288080100,t.cdiaz585,Y96f8zKogu$,1,202600074
+TUT-0145,Juan,Luna,Ibáñez,Padre,juan.luna25@hotmail.com,2288110631,t.jluna233,ok0d*JxhT90,1,202600074
+TUT-0146,Andrea,Santiago,Cabrera,Madre,andrea.santiago76@gmail.com,2283466270,t.asantiago466,kigLlR77*x4,1,202600075
+TUT-0147,Daniel,Tapia,García,Padre,daniel.tapia89@hotmail.com,2292286562,t.dtapia976,kgg88XKo?6f,1,202600075
+TUT-0148,Santiago,Bautista,Aguirre,Abuelo,santiago.bautista32@outlook.com,2286533119,t.sbautista361,*w0od9dNM5h,1,202600076
+TUT-0149,Montserrat,Herrera,Rivera,Tía,montserrat.herrera84@yahoo.com.mx,2289957586,t.mherrera959,hEHq19o0jm%,1,202600077
+TUT-0150,José Luis,Medina,Maldonado,Abuelo,jose.medina98@hotmail.com,2797537453,t.jmedina870,rrjY596#dnU,1,202600077
+TUT-0151,Mónica,García,Galván,Tía,monica.garcia26@gmail.com,2285135888,t.mgarcia753,zV6Nfv%6hy3,1,202600078
+TUT-0152,Abigail,Navarro,Torres,Abuela,abigail.navarro72@gmail.com,2296652882,t.anavarro292,uvS2G61u&jc,1,202600078
+TUT-0153,Alejandra,Delgado,Sánchez,Madre,alejandra.delgado13@hotmail.com,2298949001,t.adelgado212,x998LA*slhf,1,202600079
+TUT-0154,Diego,Cortés,Mora,Padre,diego.cortes66@gmail.com,2289082018,t.dcortes873,RT5l9eg0s?c,1,202600079
+TUT-0155,Daniel,Contreras,Cabrera,Abuelo,daniel.contreras61@outlook.com,2794476841,t.dcontreras885,oq!vD1c9P8p,1,202600080
+TUT-0156,Iván,Mendoza,Herrera,Hermano mayor,ivan.mendoza24@outlook.com,2285564794,t.imendoza151,ukJ3!eKo08x,2,202600080; 202500557
+TUT-0157,Gael,Rivera,Espinosa,Padre,gael.rivera96@hotmail.com,2295735676,t.grivera815,41a9mopSl#R,1,202600081
+TUT-0158,Dulce,Chávez,Lara,Tía,dulce.chavez66@gmail.com,2295764529,t.dchavez776,Rd%77tO7qlw,1,202600081
+TUT-0159,Guadalupe,Hurtado,Ramos,Madre,guadalupe.hurtado76@gmail.com,2289359167,t.ghurtado478,6!f8VitvqT2,1,202600082
+TUT-0160,Iván,Hernández,Díaz,Padre,ivan.hernandez91@hotmail.com,2283404762,t.ihernandez573,h3k$rs9XsG9,1,202600082
+TUT-0161,Ofelia,González,Morales,Madre,ofelia.gonzalez38@yahoo.com.mx,2297816588,t.ogonzalez267,gp52yKs7#Kv,1,202600083
+TUT-0162,Sandra,Espinosa,Aguilar,Madre,sandra.espinosa77@outlook.com,2798978023,t.sespinosa271,79olwZ3?Wxr,1,202600084
+TUT-0163,Emanuel,Morales,Jiménez,Padre,emanuel.morales58@gmail.com,2792035020,t.emorales674,0u$Fkq2eiW2,1,202600084
+TUT-0164,Elena,Franco,Escobar,Hermana mayor,elena.franco84@gmail.com,2288046996,t.efranco983,Nlx6s0G%hp1,2,202600084; 202600202
+TUT-0165,Mónica,Castro,Aguilar,Madre,monica.castro13@gmail.com,2286529972,t.mcastro970,38#r8rrKvYl,1,202600085
+TUT-0166,Estefanía,Contreras,González,Tía,estefania.contreras63@outlook.com,2726563789,t.econtreras622,t3Qm#vM38vp,1,202600085
+TUT-0167,Marco,Carrillo,Pacheco,Padre,marco.carrillo39@yahoo.com.mx,2282719228,t.mcarrillo227,0yCis1*6oEq,1,202600086
+TUT-0168,Brenda,Hernández,Fuentes,Madre,brenda.hernandez30@hotmail.com,2796988012,t.bhernandez393,Py$v92t2Ewu,1,202600086
+TUT-0169,Andrea,Gutiérrez,Romero,Madre,andrea.gutierrez49@gmail.com,2284309934,t.agutierrez432,FR3&stz7bo2,1,202600087
+TUT-0170,Óscar,Ortiz,Rodríguez,Padre,oscar.ortiz55@hotmail.com,2288775538,t.oortiz891,1Uf&97Qgiof,1,202600087
+TUT-0171,Rocío,Maldonado,Herrera,Tía,rocio.maldonado22@outlook.com,2724485972,t.rmaldonado997,rKkXfpi11&7,1,202600087
+TUT-0172,Fátima,Ramos,Cruz,Madre,fatima.ramos38@outlook.com,2791501969,t.framos292,&K6nf5Tmmr6,1,202600088
+TUT-0173,Pablo,Pacheco,Espinosa,Padre,pablo.pacheco89@gmail.com,2289604359,t.ppacheco499,3HOnx4er0i*,1,202600088
+TUT-0174,Axel,Aguirre,Rivera,Tío,axel.aguirre13@gmail.com,2284296405,t.aaguirre803,8zajbWBs7?7,2,202600088; 202401169
+TUT-0175,Nayeli,Santiago,Castro,Madre,nayeli.santiago27@outlook.com,2297852036,t.nsantiago810,?o3lSpr3J7q,1,202600089
+TUT-0176,Santiago,Domínguez,Salazar,Padre,santiago.dominguez68@gmail.com,2289271779,t.sdominguez148,8uzgn3Qs2X&,1,202600089
+TUT-0177,Rocío,Álvarez,Castillo,Hermana mayor,rocio.alvarez46@yahoo.com.mx,2721943525,t.ralvarez653,o*154sTbxUc,2,202600089; 202400956
+TUT-0178,Daniela,Maldonado,López,Madre,daniela.maldonado77@gmail.com,2289163294,t.dmaldonado230,Z4%7Jl5vham,1,202600090
+TUT-0179,Fernanda,Herrera,Gutiérrez,Madre,fernanda.herrera80@outlook.com,2726616025,t.fherrera880,otFu99a0c*C,1,202600091
+TUT-0180,Miguel Ángel,Córdoba,Luna,Padre,miguel.cordoba54@hotmail.com,2791280655,t.mcordoba589,s0j!x7h6vMO,1,202600091
+TUT-0181,Estefanía,Romero,Báez,Madre,estefania.romero41@yahoo.com.mx,2794628684,t.eromero298,6uspr$1Tq5T,1,202600092
+TUT-0182,Karla,Escobar,Castro,Tía,karla.escobar97@hotmail.com,2727206051,t.kescobar578,BuG539u$gkd,2,202600092; 202400925
+TUT-0183,Cristian,Romero,Montiel,Padre,cristian.romero52@outlook.com,2297276546,t.cromero126,N1Ekhdf6?e5,1,202600093
+TUT-0184,Patricia,Gómez,Franco,Madre,patricia.gomez35@yahoo.com.mx,2723648523,t.pgomez389,#bE0Uz8gk1v,1,202600093
+TUT-0185,Patricia,Medina,Pacheco,Madre,patricia.medina56@gmail.com,2288567871,t.pmedina594,9rg1l0PTtr%,1,202600094
+TUT-0186,Carolina,Soto,Torres,Madre,carolina.soto19@outlook.com,2721489941,t.csoto954,%9uBDvs8r0h,1,202600095
+TUT-0187,Hugo,Pérez,Soto,Padre,hugo.perez83@yahoo.com.mx,2289142918,t.hperez873,a1&34ZfPhjp,1,202600095
+TUT-0188,Bruno,Díaz,Maldonado,Padre,bruno.diaz20@outlook.com,2723671534,t.bdiaz370,idR3d5h?8Nk,1,202600096
+TUT-0189,Camila,Guzmán,López,Madre,camila.guzman12@outlook.com,2797409110,t.cguzman381,485kcK%zfuS,1,202600097
+TUT-0190,Javier,Castillo,Tapia,Padre,javier.castillo50@gmail.com,2288349842,t.jcastillo122,ciJ&qWx5e24,1,202600097
+TUT-0191,Dulce,Espinosa,Vázquez,Tutor legal,dulce.espinosa11@outlook.com,2288299047,t.despinosa935,v9ni!v0o6TM,1,202600097
+TUT-0192,Dulce,Mora,Aguilar,Madre,dulce.mora21@outlook.com,2287399377,t.dmora964,#g14ncliXA5,1,202600098
+TUT-0193,Montserrat,Jiménez,Mora,Madre,montserrat.jimenez98@yahoo.com.mx,2791281011,t.mjimenez693,Fmsr0bM8q7#,1,202600099
+TUT-0194,Hugo,Córdoba,Morales,Padre,hugo.cordoba25@yahoo.com.mx,2289697104,t.hcordoba666,l9?2nsOhKq3,1,202600099
+TUT-0195,Camila,Ibáñez,Ruiz,Madre,camila.ibanez71@outlook.com,2286503763,t.cibanez292,X6w$bg9nm8H,1,202600100
+TUT-0196,Raúl,Romero,Guzmán,Padre,raul.romero27@yahoo.com.mx,2292551776,t.rromero872,gu5nB%6bZm1,1,202600100
+TUT-0197,Ana Sofía,Mora,Hurtado,Tía,ana.mora29@gmail.com,2283565935,t.amora256,tv15H$bN4pa,2,202600101; 202600113
+TUT-0198,Karen,Espinosa,Trujillo,Hermana mayor,karen.espinosa76@hotmail.com,2283483532,t.kespinosa168,b$1bsxRN4x2,2,202600101; 202500558
+TUT-0199,Verónica,Santiago,Chávez,Madre,veronica.santiago47@gmail.com,2298459855,t.vsantiago843,W31tx?6qpiK,1,202600102
+TUT-0200,Antonio,Hurtado,Salazar,Padre,antonio.hurtado17@outlook.com,2286471482,t.ahurtado424,tA3rwE93r?k,1,202600102
+TUT-0201,Luis,Acosta,Lagunes,Padre,luis.acosta28@gmail.com,2727463059,t.lacosta919,$1b9oJbVwr9,1,202600103
+TUT-0202,Lucía,Rivera,Delgado,Madre,lucia.rivera83@yahoo.com.mx,2282484701,t.lrivera244,XiQd3?f6yb2,1,202600103
+TUT-0203,Manuel,Orozco,Carrillo,Tutor legal,manuel.orozco29@gmail.com,2288401333,t.morozco942,hr#R79r2rAj,1,202600103
+TUT-0204,Paola,Espinosa,Gómez,Madre,paola.espinosa43@hotmail.com,2294218843,t.pespinosa471,3mA2tB&rp4v,1,202600104
+TUT-0205,Arturo,Ramos,Vázquez,Padre,arturo.ramos65@gmail.com,2288650572,t.aramos460,&2wYPdym1m5,1,202600104
+TUT-0206,Santiago,Cabrera,Ortiz,Padre,santiago.cabrera12@outlook.com,2797821189,t.scabrera108,Ok7*rL6wtj3,1,202600105
+TUT-0207,Gustavo,Domínguez,Vargas,Tío,gustavo.dominguez12@hotmail.com,2791982592,t.gdominguez341,Ae0e?C8ea0i,1,202600105
+TUT-0208,Zoe,Navarro,Rivera,Madre,zoe.navarro93@gmail.com,2289932419,t.znavarro326,4Yudk11r%pK,1,202600106
+TUT-0209,Andrés,Mora,Tapia,Padre,andres.mora40@gmail.com,2288523504,t.amora144,7HnevqH*26a,1,202600106
+TUT-0210,Karen,González,Villegas,Madre,karen.gonzalez27@yahoo.com.mx,2297373102,t.kgonzalez302,Xd3d65yeiX?,1,202600107
+TUT-0211,Citlali,Zamora,Álvarez,Tía,citlali.zamora62@hotmail.com,2288356317,t.czamora951,bf965Nx%Dze,2,202600107; 202401296
+TUT-0212,Nayeli,Cházaro,Espinosa,Madre,nayeli.chazaro51@outlook.com,2792447220,t.nchazaro933,*r4zeW2x9Bh,1,202600108
+TUT-0213,Luis,Pacheco,Mendoza,Padre,luis.pacheco32@yahoo.com.mx,2797578835,t.lpacheco316,5$qlbNQy0q6,1,202600108
+TUT-0214,Regina,Cruz,Barradas,Madre,regina.cruz38@hotmail.com,2281049832,t.rcruz169,1d5i1%TaogH,1,202600109
+TUT-0215,Juan Carlos,García,Delgado,Tío,juan.garcia14@gmail.com,2284156987,t.jgarcia592,ny4ytT?c2M2,1,202600109
+TUT-0216,Gael,Ramos,Luna,Abuelo,gael.ramos87@yahoo.com.mx,2282675534,t.gramos133,afKd!072Bpe,2,202600110; 202600124
+TUT-0217,Camila,Cortés,Aguilar,Madre,camila.cortes36@hotmail.com,2286014942,t.ccortes604,ywiOU?qt894,1,202600111
+TUT-0218,Erick,Orozco,Cabrera,Padre,erick.orozco70@gmail.com,2281611551,t.eorozco845,Zri5yM1h0e%,1,202600111
+TUT-0219,Yaretzi,Díaz,López,Madre,yaretzi.diaz87@gmail.com,2792196986,t.ydiaz899,3bGn*ta5o0I,1,202600112
+TUT-0220,Erick,Rodríguez,Pacheco,Padre,erick.rodriguez10@yahoo.com.mx,2281865593,t.erodriguez247,d?5PC9dnsl3,1,202600112
+TUT-0221,Erick,Lara,Ortiz,Padre,erick.lara82@yahoo.com.mx,2728156467,t.elara445,q47*CdCmu6z,1,202600113
+TUT-0222,Alejandra,Gómez,Delgado,Madre,alejandra.gomez38@gmail.com,2792153710,t.agomez841,28q8y%tPdbM,1,202600113
+TUT-0223,Jimena,Córdoba,Ruiz,Madre,jimena.cordoba48@gmail.com,2283470070,t.jcordoba690,$k8zr4ddN3O,1,202600114
+TUT-0224,Jesús,Zamora,Pérez,Padre,jesus.zamora35@gmail.com,2797835857,t.jzamora818,53%okNR9xov,1,202600114
+TUT-0225,Mateo,Rojas,Lagunes,Abuelo,mateo.rojas10@hotmail.com,2286222552,t.mrojas521,$n5cmX60Ise,1,202600115
+TUT-0226,Mónica,Córdoba,Peña,Hermana mayor,monica.cordoba38@yahoo.com.mx,2281368464,t.mcordoba234,Z8j#8a8uozG,1,202600115
+TUT-0227,Julieta,Trujillo,Villa,Madre,julieta.trujillo10@hotmail.com,2799992012,t.jtrujillo985,u67S%yqJv6j,1,202600116
+TUT-0228,Ana,Ramírez,Ramírez,Abuela,ana.ramirez73@gmail.com,2723050896,t.aramirez963,9s?8Wohq5Cu,1,202600116
+TUT-0229,Francisco,Ramos,Ruiz,Padre,francisco.ramos37@gmail.com,2281962459,t.framos610,Qbl5l5fW9z?,1,202600117
+TUT-0230,Daniela,Soto,García,Madre,daniela.soto66@gmail.com,2286310797,t.dsoto787,a$v9Q4u9phR,1,202600117
+TUT-0231,Samuel,Delgado,Cervantes,Padre,samuel.delgado21@hotmail.com,2297625346,t.sdelgado438,az5gUEt5x7%,1,202600118
+TUT-0232,Daniela,Herrera,Maldonado,Madre,daniela.herrera45@gmail.com,2288430768,t.dherrera810,2s#wA72zWtg,1,202600118
+TUT-0233,Daniel,Orozco,Fuentes,Tío,daniel.orozco90@gmail.com,2285383593,t.dorozco377,c2$6Asal8wQ,1,202600118
+TUT-0234,Karla,Ríos,Castro,Madre,karla.rios85@gmail.com,2793867256,t.krios976,uf$5I38ocnT,1,202600119
+TUT-0235,Marco,Contreras,Rivera,Padre,marco.contreras90@gmail.com,2282186074,t.mcontreras408,Uhi?Bm30o0x,1,202600119
+TUT-0236,Abigail,Rangel,Espinosa,Madre,abigail.rangel87@yahoo.com.mx,2284528015,t.arangel554,6zVq2cIz5c$,1,202600120
+TUT-0237,Regina,Ramírez,Reyes,Madre,regina.ramirez24@gmail.com,2798649118,t.rramirez275,d8pJfk1f?Z2,1,202600121
+TUT-0238,Rocío,Contreras,Torres,Madre,rocio.contreras47@gmail.com,2288283661,t.rcontreras277,qi243i#TqjB,1,202600122
+TUT-0239,Daniel,García,Vargas,Padre,daniel.garcia98@gmail.com,2281615380,t.dgarcia886,4Lr4Oe6v#vm,1,202600122
+TUT-0240,Mónica,Díaz,Navarro,Madre,monica.diaz36@gmail.com,2288332257,t.mdiaz682,sk#4Dk4Hw0u,1,202600123
+TUT-0241,Jimena,García,Contreras,Madre,jimena.garcia47@yahoo.com.mx,2795149190,t.jgarcia527,cRdy#l8T86h,1,202600124
+TUT-0242,Andrés,Zepeda,Cházaro,Padre,andres.zepeda44@gmail.com,2285512496,t.azepeda551,4YkgSto34#k,1,202600124
+TUT-0243,Renata,Vázquez,Delgado,Madre,renata.vazquez29@gmail.com,2295863753,t.rvazquez535,p3$3cD1qmlN,1,202600125
+TUT-0244,Sergio,García,Barradas,Padre,sergio.garcia61@outlook.com,2797503418,t.sgarcia616,zZw0g1Eqs7*,1,202600125
+TUT-0245,Ana Sofía,Rojas,Maldonado,Madre,ana.rojas15@hotmail.com,2286294386,t.arojas609,t4lt!5a5VwQ,1,202600126
+TUT-0246,Javier,Mendoza,Cházaro,Padre,javier.mendoza48@hotmail.com,2729436847,t.jmendoza827,9#8b3CepooQ,1,202600126
+TUT-0247,Ana,Córdoba,Flores,Hermana mayor,ana.cordoba48@hotmail.com,2284402852,t.acordoba164,o2Q7czEdu5&,2,202600126; 202401291
+TUT-0248,Adrián,Villegas,Maldonado,Padre,adrian.villegas32@gmail.com,2289397442,t.avillegas553,Od5nX3fi$3g,1,202600127
+TUT-0249,Adrián,Martínez,Vázquez,Padre,adrian.martinez44@gmail.com,2287100966,t.amartinez358,V4f7%pa4oHy,1,202600128
+TUT-0250,Regina,Aguirre,Cruz,Tía,regina.aguirre54@hotmail.com,2286774573,t.raguirre416,7iZjat1a2V#,1,202600128
+TUT-0251,Rocío,Ibáñez,Jiménez,Madre,rocio.ibanez78@gmail.com,2286008616,t.ribanez347,jc&B6bB3c8g,1,202600129
+TUT-0252,Víctor,Cortés,Báez,Tío,victor.cortes37@outlook.com,2282323543,t.vcortes406,u84hjGQd*w5,1,202600129
+TUT-0253,Emanuel,Espinosa,Cabrera,Padre,emanuel.espinosa19@gmail.com,2282733309,t.eespinosa931,zcj346mxSR%,1,202600130
+TUT-0254,Sandra,Cházaro,Jiménez,Madre,sandra.chazaro33@gmail.com,2799982185,t.schazaro450,f09IbwJ0ig%,1,202600130
+TUT-0255,Camila,Torres,Zepeda,Madre,camila.torres36@outlook.com,2292437467,t.ctorres236,Zy7n#c8Die3,1,202600131
+TUT-0256,Gustavo,Mora,Rivera,Padre,gustavo.mora80@yahoo.com.mx,2288600000,t.gmora859,!Ai0i2x8xXs,1,202600131
+TUT-0257,Yaretzi,Acosta,Tlapa,Madre,yaretzi.acosta12@gmail.com,2297528156,t.yacosta430,Weoob0u6A9*,1,202600132
+TUT-0258,Adrián,Villegas,Orozco,Padre,adrian.villegas59@gmail.com,2287679593,t.avillegas441,tjg3?h4qB8I,1,202600132
+TUT-0259,Kevin,López,Cortés,Padre,kevin.lopez91@outlook.com,2792791967,t.klopez179,1#S4cdjBf2v,1,202600133
+TUT-0260,Abigail,Moreno,Sosa,Hermana mayor,abigail.moreno68@gmail.com,2793789202,t.amoreno996,3oc!I5nxX4z,2,202600133; 202500435
+TUT-0261,Helena,Gómez,Orozco,Hermana mayor,helena.gomez20@gmail.com,2292299671,t.hgomez493,$pJ36Qk0euw,1,202600133
+TUT-0262,Brenda,Pérez,Bautista,Madre,brenda.perez33@hotmail.com,2799230537,t.bperez128,!BHaf5b19ez,1,202600134
+TUT-0263,Fernanda,Espinosa,Pacheco,Abuela,fernanda.espinosa40@outlook.com,2729731470,t.fespinosa282,bz8kCc59?nK,2,202600135; 202401189
+TUT-0264,Estefanía,Vázquez,Galván,Tía,estefania.vazquez71@yahoo.com.mx,2791747704,t.evazquez902,9p1?Hsy9hpZ,2,202600135; 202400935
+TUT-0265,Samuel,Tapia,Franco,Tío,samuel.tapia18@gmail.com,2282861721,t.stapia851,#O9abqp1y8Z,1,202600135
+TUT-0266,Laura,Jiménez,Luna,Madre,laura.jimenez24@gmail.com,2297588535,t.ljimenez358,iE?4llld6N7,1,202600136
+TUT-0267,Dulce,Franco,Ramírez,Madre,dulce.franco13@yahoo.com.mx,2282068034,t.dfranco942,e3BU8grd#6b,1,202600137
+TUT-0268,Laura,Aguirre,Aguirre,Madre,laura.aguirre57@yahoo.com.mx,2799795051,t.laguirre346,B5qc3pj%Uo0,1,202600138
+TUT-0269,Carlos,Gómez,Cruz,Padre,carlos.gomez91@hotmail.com,2792995357,t.cgomez447,1jL4T5wgb&b,1,202600138
+TUT-0270,Héctor,Cruz,Peña,Padre,hector.cruz54@outlook.com,2287122459,t.hcruz951,EKson24n0&k,1,202600139
+TUT-0271,Elena,Rodríguez,Delgado,Hermana mayor,elena.rodriguez84@gmail.com,2285042063,t.erodriguez387,pQA1dm$6rz5,2,202600139; 202401051
+TUT-0272,Paola,Guzmán,López,Madre,paola.guzman41@gmail.com,2288186037,t.pguzman779,b%w4x0G7hOo,1,202600140
+TUT-0273,Ismael,Contreras,Vargas,Padre,ismael.contreras67@gmail.com,2729005412,t.icontreras575,wyme7$HH4e8,1,202600140
+TUT-0274,Karen,Castillo,Montiel,Madre,karen.castillo71@yahoo.com.mx,2727928884,t.kcastillo385,9zpD!wW25yo,1,202600141
+TUT-0275,Santiago,Martínez,Gómez,Padre,santiago.martinez50@yahoo.com.mx,2291217369,t.smartinez697,Dib14t9hq&T,1,202600141
+TUT-0276,Daniel,Gómez,López,Tío,daniel.gomez43@gmail.com,2283624547,t.dgomez563,vfr*3yN65nK,1,202600142
+TUT-0277,Gabriela,Medina,Reyes,Madre,gabriela.medina51@yahoo.com.mx,2285658603,t.gmedina511,&6Zuxw7Kl5q,1,202600143
+TUT-0278,Alejandro,Tapia,Trujillo,Padre,alejandro.tapia36@gmail.com,2286993487,t.atapia693,u5EsAtv0!c6,1,202600144
+TUT-0279,Alejandro,Galván,Guzmán,Padre,alejandro.galvan80@yahoo.com.mx,2726342694,t.agalvan300,8Tf2%jdb2bD,1,202600145
+TUT-0280,Yaretzi,Fuentes,Salazar,Madre,yaretzi.fuentes64@yahoo.com.mx,2282242954,t.yfuentes128,c1q0Zk!4jfP,1,202600145
+TUT-0281,Daniela,Vázquez,Mendoza,Hermana mayor,daniela.vazquez80@yahoo.com.mx,2729737568,t.dvazquez757,%yqwS54Yl6q,1,202600145
+TUT-0282,Dulce,Aguilar,Orozco,Tía,dulce.aguilar30@yahoo.com.mx,2295992834,t.daguilar663,Fm&wY796aiw,1,202600146
+TUT-0283,Karla,Rangel,Pacheco,Hermana mayor,karla.rangel54@outlook.com,2727831046,t.krangel194,k693s#szuDD,1,202600146
+TUT-0284,Julieta,Ramírez,Contreras,Madre,julieta.ramirez32@yahoo.com.mx,2283300923,t.jramirez817,P?Uz1d9th1s,1,202600147
+TUT-0285,Héctor,Delgado,Luna,Padre,hector.delgado52@hotmail.com,2292497295,t.hdelgado144,wjy95ZX5?ls,1,202600148
+TUT-0286,Itzel,Cabrera,González,Madre,itzel.cabrera86@gmail.com,2288674510,t.icabrera363,w4%z2nto0VF,1,202600148
+TUT-0287,María,Trujillo,Hurtado,Madre,maria.trujillo98@yahoo.com.mx,2282814225,t.mtrujillo713,pD5o?wqE25t,1,202600149
+TUT-0288,Javier,Villegas,Villegas,Padre,javier.villegas96@hotmail.com,2281140858,t.jvillegas805,u6&Cw02ngnE,1,202600149
+TUT-0289,Sofía,Lagunes,Lara,Madre,sofia.lagunes35@outlook.com,2283581285,t.slagunes998,4kjH&6gLxx3,1,202600150
+TUT-0290,Ángel,Romero,Solís,Padre,angel.romero14@outlook.com,2284092136,t.aromero870,dx$09hH8wtK,1,202600150
+TUT-0291,Emiliano,Hurtado,Luna,Tío,emiliano.hurtado14@hotmail.com,2281493380,t.ehurtado833,9yzyt!4iGP3,1,202600150
+TUT-0292,Hugo,García,Álvarez,Padre,hugo.garcia64@hotmail.com,2288166199,t.hgarcia112,$jvtMXhp064,1,202600151
+TUT-0293,Jimena,Guzmán,Mora,Madre,jimena.guzman86@gmail.com,2281732312,t.jguzman506,f0I45L?jwlu,1,202600151
+TUT-0294,Abigail,Ibáñez,Ruiz,Madre,abigail.ibanez60@outlook.com,2284919911,t.aibanez764,57*fdNewJa2,1,202600152
+TUT-0295,Ernesto,Fuentes,Hernández,Padre,ernesto.fuentes82@gmail.com,2285081850,t.efuentes223,yei3%zUlB89,1,202600152
+TUT-0296,José,González,Fuentes,Padre,jose.gonzalez24@yahoo.com.mx,2282526386,t.jgonzalez282,imYwI470nd?,1,202600153
+TUT-0297,Javier,Pacheco,Cervantes,Hermano mayor,javier.pacheco10@outlook.com,2289862448,t.jpacheco702,mWRxi0g*7q3,1,202600153
+TUT-0298,María,Rodríguez,Navarro,Madre,maria.rodriguez12@gmail.com,2286932300,t.mrodriguez134,tL1ht61%uQo,1,202600154
+TUT-0299,María,Quiroz,Castro,Madre,maria.quiroz16@gmail.com,2798404865,t.mquiroz941,37tp0TO!djs,1,202600155
+TUT-0300,Ángel,Cházaro,Barradas,Tío,angel.chazaro28@yahoo.com.mx,2286722593,t.achazaro905,c82QyL2d$ug,1,202600155
+TUT-0301,José,González,Báez,Padre,jose.gonzalez16@hotmail.com,2287474192,t.jgonzalez728,%kJz2P0mpa8,1,202600156
+TUT-0302,María,Guzmán,Franco,Madre,maria.guzman73@gmail.com,2284339806,t.mguzman642,aI!eep82vZ9,1,202600156
+TUT-0303,Adrián,Medina,Moreno,Padre,adrian.medina92@hotmail.com,2726935265,t.amedina419,tfUPjc2k83$,1,202600157
+TUT-0304,Rocío,Álvarez,Orozco,Madre,rocio.alvarez89@yahoo.com.mx,2292685132,t.ralvarez357,mk5qM3S$5ga,1,202600158
+TUT-0305,Santiago,Álvarez,Castro,Padre,santiago.alvarez96@outlook.com,2281136202,t.salvarez626,U55*gPld7ev,1,202600159
+TUT-0306,Ana Sofía,Galván,Díaz,Madre,ana.galvan66@yahoo.com.mx,2288050901,t.agalvan409,ul*o1Ll4jO0,1,202600160
+TUT-0307,Verónica,Luna,Rojas,Hermana mayor,veronica.luna57@gmail.com,2722637609,t.vluna177,?s6mX7y4Xtc,2,202600160; 202401224
+TUT-0308,Carolina,Cortés,Domínguez,Tía,carolina.cortes67@outlook.com,2289774826,t.ccortes251,gcoMCp9z&02,2,202600160; 202500542
+TUT-0309,Fátima,Montiel,Ibarra,Madre,fatima.montiel40@gmail.com,2296937044,t.fmontiel530,o634fsdC#cA,1,202600161
+TUT-0310,Ofelia,Sosa,Rodríguez,Madre,ofelia.sosa91@hotmail.com,2725993192,t.ososa558,r0p?Hxm6t4O,1,202600162
+TUT-0311,Ernesto,Peña,Martínez,Padre,ernesto.pena58@outlook.com,2796952550,t.epena405,ud!7Eod3a4O,1,202600162
+TUT-0312,Citlali,Contreras,Quiroz,Madre,citlali.contreras93@outlook.com,2281666805,t.ccontreras140,yy5hgQd*77D,1,202600163
+TUT-0313,Gustavo,Orozco,Moreno,Padre,gustavo.orozco50@yahoo.com.mx,2288669345,t.gorozco824,?3xfneB37Ne,1,202600163
+TUT-0314,Abigail,Galván,Aguilar,Madre,abigail.galvan67@hotmail.com,2286356391,t.agalvan784,*7oo1D3byPr,1,202600164
+TUT-0315,Daniel,Castro,Ibáñez,Padre,daniel.castro44@outlook.com,2282059014,t.dcastro907,ggK1x?uWe06,1,202600164
+TUT-0316,Camila,Rodríguez,Bautista,Tía,camila.rodriguez56@gmail.com,2296291443,t.crodriguez354,e&lzyn4H43M,1,202600164
+TUT-0317,Regina,Ramos,Herrera,Madre,regina.ramos63@hotmail.com,2289792313,t.rramos732,o*5vBWr1n0k,1,202600165
+TUT-0318,Rodrigo,Salazar,Contreras,Padre,rodrigo.salazar65@gmail.com,2797950844,t.rsalazar482,#CkMys4y9y2,1,202600165
+TUT-0319,Patricia,Vázquez,Maldonado,Madre,patricia.vazquez87@gmail.com,2724781114,t.pvazquez796,96auJ%ioxT9,1,202600166
+TUT-0320,Adrián,Jiménez,Salazar,Padre,adrian.jimenez27@gmail.com,2284998771,t.ajimenez636,93srubI*6eV,1,202600166
+TUT-0321,Jesús,Peña,Solís,Padre,jesus.pena62@gmail.com,2287738177,t.jpena229,lJJ1h2g3bo&,1,202600167
+TUT-0322,Fernanda,Uscanga,Ibarra,Madre,fernanda.uscanga83@hotmail.com,2283499595,t.fuscanga775,ORc&fw6q2j6,1,202600167
+TUT-0323,Hugo,Medina,Bautista,Padre,hugo.medina27@hotmail.com,2289211674,t.hmedina636,ef1tR8lk3C!,1,202600168
+TUT-0324,Paola,Cortés,Herrera,Madre,paola.cortes70@outlook.com,2293424311,t.pcortes216,$nk0Nl7qs5U,1,202600168
+TUT-0325,Eduardo,Hernández,Aguirre,Padre,eduardo.hernandez96@outlook.com,2285018416,t.ehernandez640,ia8c9G!8hjI,1,202600169
+TUT-0326,Valeria,Medina,Uscanga,Madre,valeria.medina49@gmail.com,2287149306,t.vmedina306,rF5az2zf0&F,1,202600169
+TUT-0327,Hugo,Herrera,Hurtado,Abuelo,hugo.herrera73@hotmail.com,2289888202,t.hherrera556,a09Lejwh%6Z,1,202600170
+TUT-0328,Joaquín,Castro,González,Hermano mayor,joaquin.castro63@gmail.com,2284336610,t.jcastro930,9%zKust8eQ2,2,202600170; 202500475
+TUT-0329,Miguel Ángel,Contreras,Santiago,Padre,miguel.contreras97@outlook.com,2791433572,t.mcontreras313,1fTj6u%Us3e,1,202600171
+TUT-0330,Fernanda,Jiménez,Reyes,Madre,fernanda.jimenez44@gmail.com,2286844035,t.fjimenez598,5Zhc#m63thE,1,202600171
+TUT-0331,Fernanda,Quiroz,Domínguez,Madre,fernanda.quiroz52@yahoo.com.mx,2284594447,t.fquiroz315,0Xi%2Ent5gs,1,202600172
+TUT-0332,Ricardo,Vargas,Cházaro,Padre,ricardo.vargas77@gmail.com,2283254228,t.rvargas126,z$Svh12h2Qr,1,202600172
+TUT-0333,Ángel,Flores,Martínez,Tío,angel.flores94@gmail.com,2728531978,t.aflores411,sV1Q2viwb2?,2,202600172; 202500520
+TUT-0334,Raúl,Lara,Herrera,Padre,raul.lara61@gmail.com,2291267977,t.rlara406,pJ7zv8Vr1u$,1,202600173
+TUT-0335,Montserrat,Ruiz,Ibáñez,Madre,montserrat.ruiz79@hotmail.com,2725912205,t.mruiz775,L1a$6rfB8ak,1,202600173
+TUT-0336,Paola,Santiago,Salazar,Tía,paola.santiago89@hotmail.com,2297586064,t.psantiago575,kms0Vk0y!V5,1,202600173
+TUT-0337,María José,Acosta,Maldonado,Madre,maria.acosta10@hotmail.com,2286313588,t.macosta912,5w9Zj*7hFsj,1,202600174
+TUT-0338,Julián,Zepeda,González,Padre,julian.zepeda42@gmail.com,2286263155,t.jzepeda849,0deb2G8rS%w,1,202600175
+TUT-0339,Nayeli,Báez,Escobar,Madre,nayeli.baez77@yahoo.com.mx,2727756119,t.nbaez391,siwU7Ra!a00,1,202600175
+TUT-0340,Óscar,Escobar,Espinosa,Tío,oscar.escobar34@gmail.com,2295500027,t.oescobar579,$iiY01vdB8k,1,202600175
+TUT-0341,Cristian,Navarro,Franco,Padre,cristian.navarro46@gmail.com,2288617298,t.cnavarro344,$Y90zxrwjZ1,1,202600176
+TUT-0342,Itzel,Galván,Ríos,Tía,itzel.galvan57@hotmail.com,2282245939,t.igalvan523,ix5Ii10M#fl,1,202600176
+TUT-0343,Andrés,Aguirre,Ortiz,Padre,andres.aguirre53@yahoo.com.mx,2722347912,t.aaguirre286,8E5bax5Egm?,1,202600177
+TUT-0344,Jimena,Ríos,Galván,Madre,jimena.rios45@gmail.com,2287452018,t.jrios676,ss65&YmVze4,1,202600177
+TUT-0345,Gabriela,Orozco,Mora,Madre,gabriela.orozco14@yahoo.com.mx,2797141808,t.gorozco368,ky0pT0Xbc*4,1,202600178
+TUT-0346,Roberto,Cabrera,Álvarez,Padre,roberto.cabrera96@gmail.com,2792308991,t.rcabrera866,4#EaL2yzh3s,1,202600178
+TUT-0347,Ricardo,Cervantes,Córdoba,Tío,ricardo.cervantes29@yahoo.com.mx,2791215815,t.rcervantes552,n1I?1xGanc7,1,202600178
+TUT-0348,Ofelia,Villegas,Orozco,Tutor legal,ofelia.villegas40@gmail.com,2295531282,t.ovillegas546,Htb#86py9Lo,1,202600179
+TUT-0349,Dulce,Franco,Báez,Tía,dulce.franco41@yahoo.com.mx,2792685292,t.dfranco372,n19IgxKh%t6,1,202600179
+TUT-0350,Mónica,Tapia,Franco,Hermana mayor,monica.tapia45@outlook.com,2286127470,t.mtapia281,kw6i9Vr#0Kb,2,202600179; 202400868
+TUT-0351,Estefanía,Contreras,Hurtado,Madre,estefania.contreras74@gmail.com,2726648403,t.econtreras628,lb5g%54hZHb,1,202600180
+TUT-0352,Fernando,Rangel,Fuentes,Padre,fernando.rangel57@gmail.com,2724104914,t.frangel706,8%hwuT1Gr2j,1,202600180
+TUT-0353,Alejandro,Córdoba,Cruz,Abuelo,alejandro.cordoba22@hotmail.com,2794259497,t.acordoba992,r5l&Udk2jP6,2,202600180; 202600181
+TUT-0354,Andrés,Zepeda,Contreras,Padre,andres.zepeda17@gmail.com,2794768683,t.azepeda405,tI#6pv4cmP3,1,202600181
+TUT-0355,Juan Carlos,Mendoza,Tlapa,Abuelo,juan.mendoza23@yahoo.com.mx,2294060865,t.jmendoza364,co5#08pOOls,2,202600181; 202500445
+TUT-0356,Natalia,Delgado,Castro,Madre,natalia.delgado20@gmail.com,2797562355,t.ndelgado997,r468vyuyXS&,1,202600182
+TUT-0357,Karen,Cabrera,Medina,Abuela,karen.cabrera60@gmail.com,2289769983,t.kcabrera877,?4LyuouJ34m,1,202600183
+TUT-0358,Regina,Martínez,Barradas,Tía,regina.martinez38@gmail.com,2795143451,t.rmartinez227,jcXonT0t4%9,1,202600183
+TUT-0359,Adrián,Aguirre,Ibarra,Padre,adrian.aguirre86@hotmail.com,2291726094,t.aaguirre592,Ca8xx!0q0hP,1,202600184
+TUT-0360,Itzel,García,Martínez,Madre,itzel.garcia48@outlook.com,2721349790,t.igarcia669,7na?ad1DFr7,1,202600184
+TUT-0361,Zoe,Ortiz,Lara,Madre,zoe.ortiz92@gmail.com,2283511325,t.zortiz277,myD0na8?Pz0,1,202600185
+TUT-0362,Gabriela,Hernández,Espinosa,Madre,gabriela.hernandez96@outlook.com,2285237807,t.ghernandez851,W7vxeCx?9a4,1,202600186
+TUT-0363,Gustavo,Torres,Castro,Padre,gustavo.torres61@yahoo.com.mx,2288526914,t.gtorres907,x1b%r0zY5Gg,1,202600186
+TUT-0364,Abigail,Fuentes,Orozco,Tía,abigail.fuentes39@yahoo.com.mx,2724053585,t.afuentes245,11?6QharWnn,2,202600187; 202500473
+TUT-0365,Estefanía,Herrera,Cabrera,Abuela,estefania.herrera59@gmail.com,2291263952,t.eherrera358,d25fxzWoB!9,1,202600187
+TUT-0366,Samuel,Moreno,Domínguez,Hermano mayor,samuel.moreno97@outlook.com,2285249612,t.smoreno473,SnX?0nwh9z2,1,202600187
+TUT-0367,Victoria,Luna,Navarro,Madre,victoria.luna43@yahoo.com.mx,2284098900,t.vluna602,en2X7E$3rqq,1,202600188
+TUT-0368,Diego,Hernández,Ramírez,Padre,diego.hernandez98@gmail.com,2289531442,t.dhernandez354,8pBafk$vT37,1,202600188
+TUT-0369,Pablo,Flores,Martínez,Padre,pablo.flores82@gmail.com,2298385640,t.pflores183,q&e54Vbw7oM,1,202600189
+TUT-0370,Mariana,González,Espinosa,Madre,mariana.gonzalez25@gmail.com,2282274559,t.mgonzalez864,z3zWoKl4#3r,1,202600189
+TUT-0371,Mariana,Escobar,Bautista,Abuela,mariana.escobar68@yahoo.com.mx,2281759314,t.mescobar724,kk6Kz2jI*4v,2,202600190; 202400876
+TUT-0372,Santiago,Medina,Orozco,Abuelo,santiago.medina42@gmail.com,2726496486,t.smedina613,6t9y4AueZb?,1,202600190
+TUT-0373,Patricia,Vázquez,Uscanga,Madre,patricia.vazquez49@gmail.com,2285042499,t.pvazquez245,z33?vaJ8jfN,1,202600191
+TUT-0374,Sandra,Mendoza,Rojas,Hermana mayor,sandra.mendoza11@gmail.com,2728910483,t.smendoza587,qpj7j#07gAT,1,202600191
+TUT-0375,Gabriela,Rojas,Flores,Madre,gabriela.rojas93@yahoo.com.mx,2797775647,t.grojas901,d9Cyke*v85N,1,202600192
+TUT-0376,Arturo,Sánchez,Castro,Padre,arturo.sanchez45@gmail.com,2281636368,t.asanchez822,3v1rIFx4zv*,1,202600192
+TUT-0377,Victoria,Hurtado,Cervantes,Madre,victoria.hurtado36@hotmail.com,2299644237,t.vhurtado746,mnD4Jyf%72m,1,202600193
+TUT-0378,Eduardo,Báez,Chávez,Padre,eduardo.baez82@outlook.com,2296382709,t.ebaez745,3kxlJY2u$l2,1,202600193
+TUT-0379,Rodrigo,Rodríguez,Ramírez,Padre,rodrigo.rodriguez22@yahoo.com.mx,2288494999,t.rrodriguez380,$9v5vXxcUo5,1,202600194
+TUT-0380,Paola,Ramos,Herrera,Madre,paola.ramos37@gmail.com,2285931349,t.pramos964,2xXmkw6?rI4,1,202600194
+TUT-0381,Francisco,Mendoza,Cházaro,Abuelo,francisco.mendoza42@gmail.com,2797900033,t.fmendoza264,Vk!Uh1tt6a5,1,202600195
+TUT-0382,Sandra,Pérez,Quiroz,Tía,sandra.perez83@yahoo.com.mx,2283226724,t.sperez246,&fKvbq4j6V6,1,202600195
+TUT-0383,Mateo,Zepeda,Vázquez,Padre,mateo.zepeda75@gmail.com,2281896357,t.mzepeda366,1k#l23GZazg,1,202600196
+TUT-0384,Juan Carlos,García,Báez,Padre,juan.garcia37@gmail.com,2285292085,t.jgarcia883,r59rl?Re2Za,1,202600197
+TUT-0385,Renata,Lara,Espinosa,Madre,renata.lara80@outlook.com,2288186457,t.rlara534,xDzr468#Ylm,1,202600197
+TUT-0386,Hugo,Fuentes,Contreras,Tío,hugo.fuentes36@gmail.com,2287154205,t.hfuentes394,0wu&nlcMM10,1,202600197
+TUT-0387,Isabella,Escobar,Salazar,Madre,isabella.escobar96@hotmail.com,2283375602,t.iescobar699,w6dN?F3bfs6,1,202600198
+TUT-0388,Ángel,Martínez,Herrera,Abuelo,angel.martinez93@gmail.com,2794296098,t.amartinez736,Es?4xvx3m2K,2,202600198; 202400942
+TUT-0389,Arturo,Zepeda,Villegas,Padre,arturo.zepeda20@gmail.com,2281562761,t.azepeda969,wOchc94#1Er,1,202600199
+TUT-0390,Teresa,Pacheco,Hernández,Madre,teresa.pacheco95@hotmail.com,2724462068,t.tpacheco601,Mgd97ktZu*7,1,202600199
+TUT-0391,Juan Carlos,Jiménez,Gutiérrez,Padre,juan.jimenez59@gmail.com,2791255948,t.jjimenez520,sHZ$ee7e0x9,1,202600200
+TUT-0392,Fátima,Villa,Galván,Madre,fatima.villa20@gmail.com,2285283139,t.fvilla741,1Npo6Z!r0jr,1,202600200
+TUT-0393,Diego,Díaz,Díaz,Padre,diego.diaz38@gmail.com,2289915588,t.ddiaz979,KqoK$2wof53,1,202600201
+TUT-0394,Citlali,Jiménez,Delgado,Madre,citlali.jimenez21@gmail.com,2287312637,t.cjimenez174,o5bHG9h?e9r,1,202600201
+TUT-0395,Mariana,Barradas,Rivera,Madre,mariana.barradas28@hotmail.com,2723857095,t.mbarradas925,#8kgVB5knn7,1,202600202
+TUT-0396,Héctor,Villegas,Zamora,Padre,hector.villegas44@outlook.com,2725387933,t.hvillegas341,G3$7gzeB2kx,1,202600202
+TUT-0397,Laura,Guzmán,Zepeda,Madre,laura.guzman31@yahoo.com.mx,2289002097,t.lguzman309,V&ek03D8mqe,1,202600203
+TUT-0398,Miguel,Solís,Ruiz,Padre,miguel.solis26@hotmail.com,2287573290,t.msolis768,q74ZKmk!zk0,1,202600203
+TUT-0399,Karla,Córdoba,Mora,Abuela,karla.cordoba31@outlook.com,2285448178,t.kcordoba818,0$wdSG07dze,1,202600203
+TUT-0400,Citlali,Pérez,Zepeda,Madre,citlali.perez87@outlook.com,2288608122,t.cperez366,g14cN3o!cyC,1,202600204
+TUT-0401,Héctor,Romero,Villa,Padre,hector.romero92@hotmail.com,2294276529,t.hromero754,5cyJ4z%Wo2e,1,202600204
+TUT-0402,Karen,Ríos,Cervantes,Madre,karen.rios71@gmail.com,2294899493,t.krios468,*7biW6z6Cop,1,202600205
+TUT-0403,Ricardo,Zamora,Gómez,Padre,ricardo.zamora41@yahoo.com.mx,2281994532,t.rzamora747,#Kn2lp4yx7B,1,202600205
+TUT-0404,Víctor,Flores,Castillo,Tío,victor.flores22@hotmail.com,2286467789,t.vflores209,9#Rn4z0vyGu,1,202600205
+TUT-0405,Roberto,Cházaro,Santiago,Padre,roberto.chazaro90@outlook.com,2283879681,t.rchazaro199,x81iP*ejUb8,1,202600206
+TUT-0406,Fernanda,Rodríguez,Vázquez,Madre,fernanda.rodriguez12@gmail.com,2725407849,t.frodriguez565,wqA0Mlm3?s2,1,202600206
+TUT-0407,Carolina,Tapia,Barradas,Tutor legal,carolina.tapia84@gmail.com,2284798465,t.ctapia508,gh05wC4$tUk,1,202600206
+TUT-0408,María,Navarro,Acosta,Madre,maria.navarro45@gmail.com,2799578624,t.mnavarro479,z5esu%S0X0v,1,202600207
+TUT-0409,Jesús,Tlapa,Trujillo,Padre,jesus.tlapa57@hotmail.com,2292530340,t.jtlapa696,xZ11ql#jnP8,1,202600207
+TUT-0410,Helena,Cortés,Rojas,Madre,helena.cortes12@gmail.com,2293838191,t.hcortes145,F&2Y02gvryr,1,202600208
+TUT-0411,Iván,Domínguez,Zepeda,Padre,ivan.dominguez83@gmail.com,2283046981,t.idominguez342,w?9oq9E9Yqz,1,202600208
+TUT-0412,Karla,Chávez,Ibáñez,Madre,karla.chavez11@gmail.com,2729393783,t.kchavez309,0Zc9ca4*Pzc,1,202600209
+TUT-0413,Ángel,Gómez,Sosa,Padre,angel.gomez73@gmail.com,2728294827,t.agomez277,39A0cvad#Dj,1,202600209
+TUT-0414,Itzel,Quiroz,Quiroz,Madre,itzel.quiroz22@outlook.com,2283078584,t.iquiroz396,qulZ4h&1Gr0,1,202600210
+TUT-0415,Ernesto,Navarro,López,Padre,ernesto.navarro32@yahoo.com.mx,2281508009,t.enavarro324,tGz&sG89ae0,1,202600210
+TUT-0416,Axel,Ramos,Pacheco,Tío,axel.ramos44@gmail.com,2721765268,t.aramos258,rh4rm0Iz&U2,2,202500421; 202401115
+TUT-0417,Rocío,Cervantes,Hurtado,Madre,rocio.cervantes15@yahoo.com.mx,2293333910,t.rcervantes290,yaLs2o2nS1&,1,202500422
+TUT-0418,Alejandro,Rangel,Castro,Padre,alejandro.rangel34@hotmail.com,2793884810,t.arangel713,1rjmpi&4U6B,1,202500422
+TUT-0419,Ximena,Tlapa,Cabrera,Madre,ximena.tlapa42@gmail.com,2291700379,t.xtlapa715,q0%YP43bxvp,1,202500423
+TUT-0420,Ernesto,Lagunes,Gómez,Padre,ernesto.lagunes17@hotmail.com,2291292249,t.elagunes154,Ymaq46wo5!K,1,202500423
+TUT-0421,Elena,Cabrera,Ortiz,Abuela,elena.cabrera58@yahoo.com.mx,2288049540,t.ecabrera769,!b1WDcp4nl1,2,202500424; 202500544
+TUT-0422,José Luis,Ríos,Rangel,Padre,jose.rios74@outlook.com,2296450394,t.jrios631,ni4fGq%7Ky7,1,202500425
+TUT-0423,Elena,Torres,Cortés,Madre,elena.torres46@gmail.com,2289093779,t.etorres247,2*U8yw6Zilr,1,202500426
+TUT-0424,Bruno,González,Maldonado,Padre,bruno.gonzalez79@gmail.com,2289292629,t.bgonzalez400,5Ok$Pu18vxr,1,202500426
+TUT-0425,Sofía,Cruz,Maldonado,Madre,sofia.cruz96@yahoo.com.mx,2293028514,t.scruz774,4ss91P$Mvqx,1,202500427
+TUT-0426,Citlali,Herrera,González,Abuela,citlali.herrera83@outlook.com,2286625344,t.cherrera697,oHR252te!rj,1,202500427
+TUT-0427,Citlali,Maldonado,Lagunes,Madre,citlali.maldonado94@gmail.com,2286100559,t.cmaldonado445,71ynv?I0sjD,1,202500428
+TUT-0428,Joaquín,Aguilar,Rodríguez,Padre,joaquin.aguilar54@outlook.com,2293717071,t.jaguilar389,hEr3fzp7K?7,1,202500428
+TUT-0429,Sandra,Montiel,López,Madre,sandra.montiel62@outlook.com,2282418790,t.smontiel249,8Q6rHjvgp&7,1,202500429
+TUT-0430,Eduardo,Rivera,Sosa,Padre,eduardo.rivera87@hotmail.com,2721051399,t.erivera116,F!7tjewN56o,1,202500429
+TUT-0431,Pablo,Peña,Zepeda,Padre,pablo.pena58@yahoo.com.mx,2286085094,t.ppena181,2az?E28ociC,1,202500430
+TUT-0432,Fátima,Solís,Ortiz,Madre,fatima.solis79@hotmail.com,2284682268,t.fsolis989,1juX5ig3U#l,1,202500430
+TUT-0433,Karen,Galván,Ibarra,Madre,karen.galvan55@gmail.com,2288360761,t.kgalvan541,$vQt7eWf4q8,1,202500431
+TUT-0434,Leonardo,Rodríguez,Santiago,Tío,leonardo.rodriguez67@yahoo.com.mx,2727713322,t.lrodriguez323,hd4R44&xNav,3,202500431; 202500478; 202500500
+TUT-0435,Dulce,Contreras,Pacheco,Madre,dulce.contreras54@yahoo.com.mx,2286707315,t.dcontreras266,Yd1$5rb3nzG,1,202500432
+TUT-0436,Gustavo,Gómez,Ramírez,Hermano mayor,gustavo.gomez49@hotmail.com,2796905562,t.ggomez675,#fn9v6Rbl2B,1,202500432
+TUT-0437,Rodrigo,Espinosa,Hernández,Abuelo,rodrigo.espinosa65@hotmail.com,2285830554,t.respinosa128,t#1h5vH5krC,1,202500432
+TUT-0438,Luis,Medina,Franco,Padre,luis.medina68@gmail.com,2293941216,t.lmedina344,s%q813nnmBS,1,202500433
+TUT-0439,Montserrat,Córdoba,García,Madre,montserrat.cordoba85@yahoo.com.mx,2728979013,t.mcordoba840,i3Ehyz87xI$,1,202500433
+TUT-0440,Karla,Mendoza,Santiago,Madre,karla.mendoza98@hotmail.com,2725890703,t.kmendoza394,wpn?eV77O2z,1,202500434
+TUT-0441,Ángel,Santiago,Castillo,Padre,angel.santiago49@gmail.com,2294330978,t.asantiago688,w4wZ?Aqfd65,1,202500434
+TUT-0442,Natalia,Ortiz,Rojas,Madre,natalia.ortiz54@outlook.com,2282267831,t.nortiz729,E9lit#lp2Q2,1,202500435
+TUT-0443,Miguel,Delgado,Acosta,Padre,miguel.delgado45@gmail.com,2288268093,t.mdelgado419,m7ZWx32%hfd,1,202500435
+TUT-0444,María Fernanda,García,Espinosa,Madre,maria.garcia43@hotmail.com,2291074320,t.mgarcia353,KD*2hvc0hs3,1,202500436
+TUT-0445,Raúl,López,Ibarra,Padre,raul.lopez47@outlook.com,2285224252,t.rlopez858,Cmeb4t#o52W,1,202500436
+TUT-0446,Ximena,Torres,Herrera,Madre,ximena.torres75@gmail.com,2792576069,t.xtorres622,i&9i1aZk3Bv,1,202500437
+TUT-0447,Yaretzi,Fuentes,Mendoza,Madre,yaretzi.fuentes23@gmail.com,2797782672,t.yfuentes305,LM81l4tivo$,1,202500438
+TUT-0448,Óscar,Peña,Sánchez,Padre,oscar.pena80@gmail.com,2793197644,t.opena698,mN5o&jiC4g8,1,202500438
+TUT-0449,Carlos,López,Soto,Hermano mayor,carlos.lopez68@gmail.com,2293704297,t.clopez166,rd9I5e&kfL5,1,202500438
+TUT-0450,Nayeli,Quiroz,Cabrera,Madre,nayeli.quiroz72@yahoo.com.mx,2294431513,t.nquiroz996,6O6kU#t6yvt,1,202500439
+TUT-0451,Citlali,Franco,Peña,Madre,citlali.franco28@hotmail.com,2792060518,t.cfranco327,?r25kiBM0hr,1,202500440
+TUT-0452,Óscar,Zepeda,Montiel,Padre,oscar.zepeda29@outlook.com,2727113766,t.ozepeda928,6Cmm1!asC6z,1,202500440
+TUT-0453,Gustavo,Villegas,Zepeda,Hermano mayor,gustavo.villegas23@gmail.com,2289130955,t.gvillegas510,89z5%lgvySK,1,202500440
+TUT-0454,Javier,Castillo,Villa,Padre,javier.castillo64@gmail.com,2286257940,t.jcastillo846,5Iz9oW?hty9,1,202500441
+TUT-0455,Antonio,Galván,Herrera,Abuelo,antonio.galvan53@yahoo.com.mx,2286891840,t.agalvan577,4?n3tcB1fdV,2,202500441; 202400879
+TUT-0456,Hugo,Díaz,Salazar,Padre,hugo.diaz12@outlook.com,2284143408,t.hdiaz652,9&tnB10Bxrv,1,202500442
+TUT-0457,Fernando,Trujillo,Ramos,Hermano mayor,fernando.trujillo46@yahoo.com.mx,2729596940,t.ftrujillo170,Uhvg1pr5#1A,1,202500442
+TUT-0458,Sergio,Rangel,Guzmán,Padre,sergio.rangel49@outlook.com,2286476212,t.srangel711,%8Ivkm7r7No,1,202500443
+TUT-0459,Patricia,Domínguez,González,Madre,patricia.dominguez48@outlook.com,2793913557,t.pdominguez986,omh79KI4q*m,1,202500443
+TUT-0460,Montserrat,Aguilar,Cervantes,Madre,montserrat.aguilar25@yahoo.com.mx,2295921209,t.maguilar193,lwFqxl&473C,1,202500444
+TUT-0461,Iván,Castro,Rojas,Padre,ivan.castro60@outlook.com,2725376100,t.icastro722,0sXx!dj22kS,1,202500444
+TUT-0462,Ángel,Escobar,Flores,Padre,angel.escobar27@outlook.com,2293866267,t.aescobar670,3ymwm3HX$8b,1,202500445
+TUT-0463,Estefanía,Franco,Zepeda,Madre,estefania.franco47@gmail.com,2722176741,t.efranco791,2o4t3vG!yJb,1,202500445
+TUT-0464,Francisco,Reyes,Cervantes,Padre,francisco.reyes62@yahoo.com.mx,2285100995,t.freyes903,B9cmJsy%9b8,1,202500446
+TUT-0465,Yaretzi,Montiel,Tlapa,Madre,yaretzi.montiel13@yahoo.com.mx,2295139487,t.ymontiel244,yo!1iM71mQd,1,202500446
+TUT-0466,Joaquín,Villegas,Barradas,Padre,joaquin.villegas75@yahoo.com.mx,2793001388,t.jvillegas414,U8ay4Uxn*2a,1,202500447
+TUT-0467,Rocío,Delgado,Santiago,Madre,rocio.delgado97@hotmail.com,2284420885,t.rdelgado320,U5luC32xna$,1,202500448
+TUT-0468,José,Mendoza,Tapia,Padre,jose.mendoza52@hotmail.com,2293878888,t.jmendoza804,lC6mf1g7!lD,1,202500448
+TUT-0469,Camila,Quiroz,Cházaro,Madre,camila.quiroz30@hotmail.com,2282314375,t.cquiroz833,cJtJ25zfq%1,1,202500449
+TUT-0470,Iván,Salazar,Navarro,Abuelo,ivan.salazar34@outlook.com,2724752986,t.isalazar987,wCzsBr3e6?4,1,202500449
+TUT-0471,Paola,Cházaro,Castillo,Hermana mayor,paola.chazaro94@outlook.com,2795796572,t.pchazaro960,sQaN27vo8%q,1,202500449
+TUT-0472,Ivonne,Rojas,Rivera,Madre,ivonne.rojas29@outlook.com,2793230147,t.irojas200,Yk93$ncoe3G,1,202500450
+TUT-0473,Diego,Díaz,Navarro,Padre,diego.diaz40@outlook.com,2283659297,t.ddiaz902,j&8v5i1vvYL,1,202500450
+TUT-0474,José,Galván,Acosta,Padre,jose.galvan62@hotmail.com,2727399454,t.jgalvan461,5Cv7weeA8r&,1,202500451
+TUT-0475,Rocío,Villa,Ruiz,Madre,rocio.villa53@gmail.com,2295289495,t.rvilla799,9#Px1b8pqKv,1,202500451
+TUT-0476,Zoe,Herrera,Soto,Tutor legal,zoe.herrera23@gmail.com,2281052076,t.zherrera886,w%9Y6Aszzd8,1,202500451
+TUT-0477,Alejandra,Díaz,Aguilar,Madre,alejandra.diaz54@gmail.com,2284069015,t.adiaz519,gj85yiTT$8k,1,202500452
+TUT-0478,José Luis,Gutiérrez,Ruiz,Padre,jose.gutierrez43@hotmail.com,2797770480,t.jgutierrez607,Hkuk3fi*L05,1,202500452
+TUT-0479,Helena,Herrera,Bautista,Madre,helena.herrera62@hotmail.com,2292197364,t.hherrera249,9ilEke5s8%X,1,202500453
+TUT-0480,Arturo,Quiroz,Bautista,Padre,arturo.quiroz33@gmail.com,2282218854,t.aquiroz354,N5p6n1yb?Fo,1,202500453
+TUT-0481,Mateo,Villegas,Rojas,Padre,mateo.villegas96@yahoo.com.mx,2725959482,t.mvillegas764,cZj8s6se5M$,1,202500454
+TUT-0482,Mariana,Tapia,Lagunes,Madre,mariana.tapia68@gmail.com,2791790050,t.mtapia363,L&oa9ypMh37,1,202500454
+TUT-0483,Rocío,Tlapa,Lara,Tía,rocio.tlapa35@hotmail.com,2293972798,t.rtlapa643,Bn3Odzu&48z,1,202500454
+TUT-0484,Karla,Bautista,Villegas,Madre,karla.bautista37@gmail.com,2794871057,t.kbautista835,k2g*1J4sipS,1,202500455
+TUT-0485,Mariana,Quiroz,Herrera,Abuela,mariana.quiroz56@hotmail.com,2793035376,t.mquiroz924,Crs1n6r2qM!,3,202500455; 202500612; 202500621
+TUT-0486,Isabella,Navarro,Domínguez,Madre,isabella.navarro24@gmail.com,2299958038,t.inavarro270,EI0rby1o*t7,1,202500456
+TUT-0487,Ricardo,Díaz,Romero,Hermano mayor,ricardo.diaz26@yahoo.com.mx,2281216078,t.rdiaz802,urt641HEay*,2,202500456; 202400983
+TUT-0488,Gabriel,Contreras,Ríos,Padre,gabriel.contreras36@outlook.com,2281848364,t.gcontreras376,H7%vqt8e0Bs,1,202500457
+TUT-0489,Carolina,Rodríguez,Rivera,Abuela,carolina.rodriguez42@outlook.com,2794025944,t.crodriguez932,?zc0m0tM2mT,1,202500457
+TUT-0490,Patricia,Flores,Domínguez,Madre,patricia.flores12@hotmail.com,2294812788,t.pflores352,rRd40fW#sm1,1,202500458
+TUT-0491,Erick,Tlapa,Acosta,Padre,erick.tlapa75@outlook.com,2296158300,t.etlapa107,podCxC#b627,1,202500458
+TUT-0492,Mateo,Tapia,Mendoza,Hermano mayor,mateo.tapia21@yahoo.com.mx,2722719480,t.mtapia230,2shs0$PqpB1,1,202500458
+TUT-0493,Gustavo,Gómez,Moreno,Padre,gustavo.gomez43@gmail.com,2284244247,t.ggomez479,g&5hzw6g3VN,1,202500459
+TUT-0494,Luz María,Sánchez,Pérez,Madre,luz.sanchez97@yahoo.com.mx,2795291622,t.lsanchez285,k%VuTq9lf36,1,202500459
+TUT-0495,Valeria,Maldonado,Rivera,Tía,valeria.maldonado80@yahoo.com.mx,2724804231,t.vmaldonado672,oy9G89C&omw,1,202500460
+TUT-0496,Karen,Cházaro,Tapia,Madre,karen.chazaro49@gmail.com,2282729749,t.kchazaro383,mk1s9XEh*9e,1,202500461
+TUT-0497,Héctor,Cházaro,López,Padre,hector.chazaro40@gmail.com,2289385662,t.hchazaro935,ZcPg!20z3ft,1,202500461
+TUT-0498,Víctor,Montiel,Jiménez,Padre,victor.montiel72@hotmail.com,2281246002,t.vmontiel279,WE6s8x*2joc,1,202500462
+TUT-0499,Sandra,Tapia,Chávez,Madre,sandra.tapia98@yahoo.com.mx,2286697221,t.stapia645,8pijPTg#3d9,1,202500462
+TUT-0500,Karla,Guzmán,Álvarez,Tía,karla.guzman65@gmail.com,2291353423,t.kguzman650,yh60WTnq8?t,1,202500463
+TUT-0501,Ernesto,Rodríguez,Ortiz,Hermano mayor,ernesto.rodriguez59@hotmail.com,2281006306,t.erodriguez226,ufa9yUtZ67%,3,202500463; 202500476; 202500525
+TUT-0502,Antonio,Córdoba,Gómez,Tutor legal,antonio.cordoba39@yahoo.com.mx,2795920805,t.acordoba492,8uSag7%8eEm,1,202500463
+TUT-0503,Julieta,Maldonado,Sánchez,Madre,julieta.maldonado57@gmail.com,2283464697,t.jmaldonado561,4bnC4yp$bN1,1,202500464
+TUT-0504,Yaretzi,Moreno,Ríos,Madre,yaretzi.moreno31@hotmail.com,2282837144,t.ymoreno792,PmIx4cu!2k5,1,202500465
+TUT-0505,Eduardo,Lara,Ibáñez,Padre,eduardo.lara58@gmail.com,2799727367,t.elara947,Gj7c%2wxyM7,1,202500465
+TUT-0506,Camila,Trujillo,Ruiz,Madre,camila.trujillo48@outlook.com,2726989661,t.ctrujillo215,h60gqj!KsN1,1,202500466
+TUT-0507,Francisco,Castro,Ibáñez,Padre,francisco.castro68@yahoo.com.mx,2289426403,t.fcastro831,%oKh4p7riM9,1,202500466
+TUT-0508,Miguel Ángel,Sánchez,Villa,Padre,miguel.sanchez56@gmail.com,2287991757,t.msanchez512,$7rVlz8Mj5q,1,202500467
+TUT-0509,Fátima,Moreno,Ibarra,Madre,fatima.moreno46@outlook.com,2284865490,t.fmoreno637,4iM91esgK$m,1,202500467
+TUT-0510,Teresa,Rangel,Salazar,Madre,teresa.rangel45@yahoo.com.mx,2284767192,t.trangel632,ios1Zz2E#4u,1,202500468
+TUT-0511,Mariana,Aguilar,Reyes,Madre,mariana.aguilar71@hotmail.com,2797940878,t.maguilar305,ry1cH$x94Cu,1,202500469
+TUT-0512,Fernando,Guzmán,Mora,Abuelo,fernando.guzman37@gmail.com,2289738884,t.fguzman793,e8x*kZ06Gif,1,202500469
+TUT-0513,Diego,Cabrera,Ibarra,Padre,diego.cabrera86@outlook.com,2288213821,t.dcabrera650,l0F1$1kHlcm,1,202500470
+TUT-0514,Óscar,Navarro,Acosta,Padre,oscar.navarro18@outlook.com,2795335286,t.onavarro341,6aoA!vj03qV,1,202500471
+TUT-0515,Emiliano,Espinosa,Tlapa,Hermano mayor,emiliano.espinosa68@yahoo.com.mx,2793677292,t.eespinosa972,4vIV6%wna7h,1,202500471
+TUT-0516,Emiliano,Ramírez,Cortés,Padre,emiliano.ramirez97@outlook.com,2725805978,t.eramirez461,c9Na63x$Tpu,1,202500472
+TUT-0517,Montserrat,Vázquez,Maldonado,Madre,montserrat.vazquez42@gmail.com,2296714542,t.mvazquez198,owE5dxA5!6z,1,202500472
+TUT-0518,Citlali,Contreras,Ruiz,Madre,citlali.contreras40@gmail.com,2286304946,t.ccontreras611,3zIo7R#ur0f,1,202500473
+TUT-0519,Manuel,Escobar,Sosa,Padre,manuel.escobar10@hotmail.com,2287512983,t.mescobar752,Pzt2x4x?q3H,1,202500473
+TUT-0520,Camila,Delgado,Morales,Madre,camila.delgado45@gmail.com,2281855316,t.cdelgado435,56Ddfn!O5li,1,202500474
+TUT-0521,Gustavo,Vázquez,Soto,Padre,gustavo.vazquez53@gmail.com,2294900889,t.gvazquez394,n8bwj8?KmE7,1,202500474
+TUT-0522,Ismael,Castro,Cortés,Hermano mayor,ismael.castro78@outlook.com,2792794534,t.icastro312,m6%G5Emqqs3,2,202500474; 202401190
+TUT-0523,Julián,Vargas,Acosta,Padre,julian.vargas57@gmail.com,2294667894,t.jvargas798,tIx?vnX16i1,1,202500475
+TUT-0524,Verónica,Ibarra,Sosa,Madre,veronica.ibarra64@hotmail.com,2285975400,t.vibarra931,d#Glp3ye2X8,1,202500475
+TUT-0525,Guadalupe,Navarro,Solís,Madre,guadalupe.navarro11@gmail.com,2285194739,t.gnavarro521,Tp7y0stBi*4,1,202500476
+TUT-0526,Kevin,Uscanga,Villegas,Padre,kevin.uscanga75@outlook.com,2724945029,t.kuscanga958,3W1osp&3lkB,1,202500476
+TUT-0527,Nayeli,Contreras,Rivera,Madre,nayeli.contreras37@outlook.com,2282622357,t.ncontreras712,5Ns*cSa8gd4,1,202500477
+TUT-0528,Andrés,Solís,Quiroz,Padre,andres.solis11@hotmail.com,2794057226,t.asolis530,!16raKoOb3g,1,202500477
+TUT-0529,Jorge,Luna,Delgado,Padre,jorge.luna45@hotmail.com,2724152128,t.jluna140,1W7c4pO?rwf,1,202500478
+TUT-0530,Dulce,Báez,Santiago,Madre,dulce.baez72@outlook.com,2281076594,t.dbaez664,6q54h!XlypI,1,202500478
+TUT-0531,Victoria,Pérez,Acosta,Madre,victoria.perez29@gmail.com,2791407483,t.vperez787,3jGx1u!lMl2,1,202500479
+TUT-0532,Gustavo,Castillo,Álvarez,Padre,gustavo.castillo45@hotmail.com,2288084780,t.gcastillo729,LtmrQtu4#66,1,202500479
+TUT-0533,María Fernanda,Vázquez,Cruz,Madre,maria.vazquez54@yahoo.com.mx,2286523348,t.mvazquez876,ig69BbrFv0#,1,202500480
+TUT-0534,Fernando,Reyes,Jiménez,Padre,fernando.reyes94@gmail.com,2796221724,t.freyes430,f*2ppIuJ0k7,1,202500480
+TUT-0535,Julieta,Guzmán,Gómez,Hermana mayor,julieta.guzman94@gmail.com,2795941592,t.jguzman382,tftF0Z!46gr,1,202500480
+TUT-0536,Karla,Fuentes,Gómez,Madre,karla.fuentes15@gmail.com,2798719638,t.kfuentes136,K&jrRa3o66w,1,202500481
+TUT-0537,Ángel,Ríos,Pérez,Padre,angel.rios74@outlook.com,2727625498,t.arios589,kn4G9eG1n%m,1,202500482
+TUT-0538,Nayeli,Tlapa,Moreno,Madre,nayeli.tlapa48@hotmail.com,2292509487,t.ntlapa633,0uqgta*O5Y2,1,202500483
+TUT-0539,Kevin,Ibarra,Carrillo,Padre,kevin.ibarra31@yahoo.com.mx,2795550401,t.kibarra664,?5o0DUk9jrx,1,202500483
+TUT-0540,Camila,Zepeda,Villa,Madre,camila.zepeda61@gmail.com,2282534164,t.czepeda548,Z!gno45Lt2e,1,202500484
+TUT-0541,Bruno,Sánchez,Rodríguez,Padre,bruno.sanchez49@yahoo.com.mx,2282572723,t.bsanchez374,!p1tOp6t2uU,1,202500484
+TUT-0542,Ricardo,Martínez,Báez,Padre,ricardo.martinez92@gmail.com,2795986267,t.rmartinez330,*W6fkkGrd28,1,202500485
+TUT-0543,Renata,Gómez,Gómez,Madre,renata.gomez63@yahoo.com.mx,2289016217,t.rgomez492,r#CmgGs32m2,1,202500485
+TUT-0544,Rocío,Aguilar,Hurtado,Tutor legal,rocio.aguilar84@outlook.com,2285558765,t.raguilar377,qnH8vo8*Le1,1,202500486
+TUT-0545,Elena,Ruiz,Cortés,Hermana mayor,elena.ruiz71@gmail.com,2726328301,t.eruiz640,vd3Dji&X1w9,1,202500486
+TUT-0546,María José,Herrera,Galván,Madre,maria.herrera91@yahoo.com.mx,2721187915,t.mherrera110,dRUrhh0%68o,1,202500487
+TUT-0547,Francisco,Vázquez,Gutiérrez,Padre,francisco.vazquez49@outlook.com,2795452790,t.fvazquez263,vp4Ia07!Ztz,1,202500487
+TUT-0548,José,Ortiz,Sánchez,Padre,jose.ortiz34@hotmail.com,2289818121,t.jortiz652,m5s7O!aR6gj,1,202500488
+TUT-0549,Mónica,Ríos,Lara,Madre,monica.rios28@yahoo.com.mx,2291212082,t.mrios980,y2C4ze&6iJz,1,202500488
+TUT-0550,Victoria,Sosa,Gutiérrez,Abuela,victoria.sosa53@yahoo.com.mx,2728049826,t.vsosa533,8Yhhh01ooC&,1,202500488
+TUT-0551,Jorge,Zepeda,Quiroz,Padre,jorge.zepeda71@yahoo.com.mx,2293805736,t.jzepeda967,o&mY4hwT8k5,1,202500489
+TUT-0552,Lucía,Morales,Luna,Madre,lucia.morales86@hotmail.com,2288595779,t.lmorales611,7pSmoVt%62a,1,202500490
+TUT-0553,Daniel,Moreno,Cortés,Padre,daniel.moreno53@outlook.com,2288263444,t.dmoreno513,ebh03CgF$z8,1,202500490
+TUT-0554,María José,Uscanga,Rivera,Madre,maria.uscanga67@gmail.com,2288419101,t.muscanga876,dXNd#3z0zk3,1,202500491
+TUT-0555,Mateo,Trujillo,Acosta,Padre,mateo.trujillo53@yahoo.com.mx,2723494108,t.mtrujillo600,iWtR8g89&jx,1,202500491
+TUT-0556,Eduardo,Uscanga,Pérez,Padre,eduardo.uscanga98@gmail.com,2793729746,t.euscanga274,ltn?u6V4dY8,1,202500492
+TUT-0557,Dulce,Navarro,Díaz,Madre,dulce.navarro76@gmail.com,2722074358,t.dnavarro856,45jd7ynuW%V,1,202500492
+TUT-0558,Carolina,Moreno,Espinosa,Madre,carolina.moreno23@outlook.com,2724237929,t.cmoreno168,q0L5#Yaie2x,1,202500493
+TUT-0559,María José,Ruiz,Pacheco,Hermana mayor,maria.ruiz74@gmail.com,2723588864,t.mruiz916,%A46iQxtf0l,1,202500493
+TUT-0560,Nayeli,Cortés,Galván,Madre,nayeli.cortes79@gmail.com,2292728489,t.ncortes272,smkH%p451zR,1,202500494
+TUT-0561,Adrián,Herrera,Tapia,Padre,adrian.herrera54@gmail.com,2286096192,t.aherrera989,8v5Cu!nIsf1,1,202500494
+TUT-0562,Adrián,Trujillo,Escobar,Padre,adrian.trujillo21@hotmail.com,2722259889,t.atrujillo296,i1z4da2Y#Nm,1,202500495
+TUT-0563,Gabriela,Ibarra,Gutiérrez,Madre,gabriela.ibarra13@outlook.com,2281661770,t.gibarra814,0g4lUk&2zaQ,1,202500495
+TUT-0564,Sandra,Chávez,Ortiz,Madre,sandra.chavez72@hotmail.com,2792627752,t.schavez161,k$jAs0S6ny5,1,202500496
+TUT-0565,Iván,Vázquez,Ortiz,Padre,ivan.vazquez60@outlook.com,2291583584,t.ivazquez124,uVJ3dnqw?96,1,202500497
+TUT-0566,Guadalupe,Contreras,González,Madre,guadalupe.contreras91@yahoo.com.mx,2287163277,t.gcontreras807,vHqD?1h3ar6,1,202500497
+TUT-0567,Valeria,Espinosa,Pacheco,Madre,valeria.espinosa24@gmail.com,2283975802,t.vespinosa893,Yn4J0ib&xl4,1,202500498
+TUT-0568,Jimena,Córdoba,Gutiérrez,Madre,jimena.cordoba98@outlook.com,2728270733,t.jcordoba229,m8g61G%pTde,1,202500499
+TUT-0569,Erick,Bautista,Flores,Padre,erick.bautista25@gmail.com,2286157313,t.ebautista316,pZc8jWym36%,1,202500499
+TUT-0570,Luis,Orozco,Aguirre,Tutor legal,luis.orozco40@outlook.com,2283990935,t.lorozco359,d$0d6ecBp2X,2,202500499; 202500570
+TUT-0571,Sandra,Rangel,Delgado,Madre,sandra.rangel47@hotmail.com,2729971830,t.srangel442,Jzzw6o8q5*G,1,202500500
+TUT-0572,Iván,Uscanga,Ramos,Padre,ivan.uscanga55@outlook.com,2293322230,t.iuscanga437,1dpQUt25#sn,1,202500501
+TUT-0573,Brenda,Vázquez,Villegas,Madre,brenda.vazquez47@gmail.com,2723806127,t.bvazquez455,43uKg6hcLt$,1,202500501
+TUT-0574,Raúl,Ramírez,Ramírez,Abuelo,raul.ramirez94@yahoo.com.mx,2289116252,t.rramirez173,x9nt*QoI6b2,1,202500501
+TUT-0575,Luis,Bautista,Morales,Padre,luis.bautista89@outlook.com,2726208051,t.lbautista603,H3ewlG!fp30,1,202500502
+TUT-0576,Mariana,Ruiz,Cabrera,Madre,mariana.ruiz39@yahoo.com.mx,2281579153,t.mruiz250,g?G9lfw9zM5,1,202500502
+TUT-0577,Alejandra,Torres,Cortés,Madre,alejandra.torres15@gmail.com,2291811102,t.atorres660,7lBoq#3L0xo,1,202500503
+TUT-0578,Víctor,Rangel,Reyes,Padre,victor.rangel66@outlook.com,2797491810,t.vrangel411,8S8&twguQ7v,1,202500503
+TUT-0579,Jesús,Montiel,Fuentes,Padre,jesus.montiel97@gmail.com,2795043194,t.jmontiel985,l0csJFqj7%2,1,202500504
+TUT-0580,Fátima,Morales,Flores,Madre,fatima.morales63@outlook.com,2286763583,t.fmorales862,zvAy6#ew22U,1,202500504
+TUT-0581,Ximena,Rangel,Castro,Madre,ximena.rangel86@outlook.com,2287353973,t.xrangel357,4gQK!y6ahd5,1,202500505
+TUT-0582,Diego,Díaz,Álvarez,Padre,diego.diaz62@gmail.com,2295198687,t.ddiaz541,q7&nY7mjcY8,1,202500505
+TUT-0583,Diego,Báez,Espinosa,Abuelo,diego.baez57@yahoo.com.mx,2287427973,t.dbaez485,6?j5AkCq8ex,1,202500505
+TUT-0584,Lucía,Cortés,Ortiz,Madre,lucia.cortes39@yahoo.com.mx,2725228574,t.lcortes217,x5tZ2oa%hY6,1,202500506
+TUT-0585,Manuel,Flores,Vázquez,Padre,manuel.flores21@hotmail.com,2286539050,t.mflores371,e59Gvq#xi8C,1,202500507
+TUT-0586,María,Pacheco,García,Madre,maria.pacheco73@gmail.com,2295600495,t.mpacheco169,u!ibn9eG20C,1,202500507
+TUT-0587,Citlali,Ruiz,Bautista,Madre,citlali.ruiz50@yahoo.com.mx,2794533695,t.cruiz307,t*Ez4g4a5qN,1,202500508
+TUT-0588,Adrián,Rangel,Fuentes,Padre,adrian.rangel58@gmail.com,2294185792,t.arangel895,q03pheT?1Gs,1,202500508
+TUT-0589,Carlos,Torres,Galván,Padre,carlos.torres77@yahoo.com.mx,2289389400,t.ctorres880,tU2zb1Dt2%x,1,202500509
+TUT-0590,Daniela,Salazar,García,Madre,daniela.salazar45@gmail.com,2287189527,t.dsalazar590,xh7V5v3b%Lc,1,202500509
+TUT-0591,Carolina,Rodríguez,Franco,Tía,carolina.rodriguez80@yahoo.com.mx,2285143357,t.crodriguez570,7j8zOstn#B1,1,202500509
+TUT-0592,Elena,Ibáñez,Reyes,Madre,elena.ibanez52@gmail.com,2286124358,t.eibanez167,&UjN9pky06g,1,202500510
+TUT-0593,Sandra,Trujillo,Fuentes,Madre,sandra.trujillo24@hotmail.com,2289561640,t.strujillo990,N6q67aoYa%k,1,202500511
+TUT-0594,Javier,Ríos,Pacheco,Padre,javier.rios77@hotmail.com,2287821030,t.jrios207,x3o%46qzFtU,1,202500511
+TUT-0595,Ximena,Aguilar,Domínguez,Madre,ximena.aguilar57@hotmail.com,2297196874,t.xaguilar554,q6uPc4q!1Qg,1,202500512
+TUT-0596,Emanuel,Moreno,Maldonado,Padre,emanuel.moreno41@yahoo.com.mx,2287569449,t.emoreno315,fdl24jA3xG%,1,202500512
+TUT-0597,Diego,Sosa,Villegas,Abuelo,diego.sosa85@outlook.com,2286596946,t.dsosa920,hc?8sI7xr0M,1,202500513
+TUT-0598,Jesús,Vázquez,Villa,Tío,jesus.vazquez45@yahoo.com.mx,2726631431,t.jvazquez149,L3P2wwx&zy8,1,202500513
+TUT-0599,Fátima,Gutiérrez,Delgado,Madre,fatima.gutierrez67@gmail.com,2729509106,t.fgutierrez289,b3&qwJ97cUd,1,202500514
+TUT-0600,Emanuel,Ortiz,Villegas,Padre,emanuel.ortiz50@gmail.com,2283254794,t.eortiz961,Zyn#Sq81pn0,1,202500515
+TUT-0601,Teresa,Guzmán,Santiago,Madre,teresa.guzman65@yahoo.com.mx,2282065190,t.tguzman813,gGc!5vokB46,1,202500515
+TUT-0602,María,Franco,Quiroz,Tutor legal,maria.franco87@hotmail.com,2288016391,t.mfranco269,784aqeQ#uGi,1,202500516
+TUT-0603,Valeria,Morales,Ruiz,Madre,valeria.morales94@hotmail.com,2284575176,t.vmorales993,&74pfEnku2Z,1,202500517
+TUT-0604,Daniela,Galván,Tlapa,Madre,daniela.galvan74@gmail.com,2723421447,t.dgalvan354,7eMh#6Mxf2p,1,202500518
+TUT-0605,Diego,Ibarra,Galván,Padre,diego.ibarra16@outlook.com,2722411806,t.dibarra232,5Viudg#2f7U,1,202500518
+TUT-0606,Abigail,Flores,Sosa,Tutor legal,abigail.flores70@gmail.com,2284629551,t.aflores575,Z1uwcw93Bd#,1,202500518
+TUT-0607,Luis,Jiménez,Jiménez,Padre,luis.jimenez11@yahoo.com.mx,2295587989,t.ljimenez852,wrLio2%A8z5,1,202500519
+TUT-0608,Mariana,Tlapa,Trujillo,Madre,mariana.tlapa35@gmail.com,2297994359,t.mtlapa100,ov1d3s8$EoB,1,202500519
+TUT-0609,Gael,Rangel,Espinosa,Tutor legal,gael.rangel86@outlook.com,2294427874,t.grangel369,L9!9de6kMjc,1,202500519
+TUT-0610,Eduardo,Hurtado,Cházaro,Padre,eduardo.hurtado45@outlook.com,2299541865,t.ehurtado697,3C7H5$xyhba,1,202500520
+TUT-0611,Estefanía,Gutiérrez,Acosta,Madre,estefania.gutierrez28@gmail.com,2291435718,t.egutierrez963,w8q35!uniXN,1,202500520
+TUT-0612,Sandra,Montiel,Ibáñez,Tía,sandra.montiel52@outlook.com,2295524507,t.smontiel879,#Ng5J8tybe0,1,202500521
+TUT-0613,Leonardo,Mendoza,Chávez,Abuelo,leonardo.mendoza17@hotmail.com,2289532956,t.lmendoza369,uhjDMjm#609,2,202500521; 202401075
+TUT-0614,Joaquín,Medina,Sosa,Tutor legal,joaquin.medina12@hotmail.com,2799185727,t.jmedina248,vv65e*rT5xD,1,202500521
+TUT-0615,Diana,Luna,Chávez,Madre,diana.luna55@gmail.com,2291951837,t.dluna307,E5Jx7i0lm*p,1,202500522
+TUT-0616,Ernesto,Vargas,Trujillo,Padre,ernesto.vargas26@gmail.com,2282101729,t.evargas645,o0V3Kbxrj1?,1,202500522
+TUT-0617,Zoe,Galván,Flores,Madre,zoe.galvan54@outlook.com,2288957364,t.zgalvan910,ac!75AnF5pr,1,202500523
+TUT-0618,Daniela,Rodríguez,Uscanga,Madre,daniela.rodriguez73@hotmail.com,2286251728,t.drodriguez628,boZ3h6$5Daq,1,202500524
+TUT-0619,Óscar,Villa,Maldonado,Padre,oscar.villa80@outlook.com,2287096741,t.ovilla387,Blz%a46h8mQ,1,202500524
+TUT-0620,Luis,Lagunes,García,Padre,luis.lagunes55@gmail.com,2721699954,t.llagunes705,YhmdS&909tf,1,202500525
+TUT-0621,Nayeli,Aguirre,Ríos,Madre,nayeli.aguirre82@gmail.com,2282501457,t.naguirre922,X#nRnwl02f2,1,202500525
+TUT-0622,Karen,Carrillo,Jiménez,Madre,karen.carrillo95@yahoo.com.mx,2792834904,t.kcarrillo883,#9VzI7a3lez,1,202500526
+TUT-0623,Sandra,Cervantes,Herrera,Madre,sandra.cervantes93@outlook.com,2281270898,t.scervantes722,pYc!w75Nok8,1,202500527
+TUT-0624,Arturo,Gómez,Peña,Padre,arturo.gomez96@gmail.com,2285849560,t.agomez578,jnd%e7d9JX7,1,202500528
+TUT-0625,Karla,Ibarra,Delgado,Madre,karla.ibarra31@outlook.com,2299877718,t.kibarra996,8Z7W!t8fewg,1,202500528
+TUT-0626,Fernando,Gómez,Soto,Tutor legal,fernando.gomez63@gmail.com,2284987967,t.fgomez544,Wvu89qT!t5n,1,202500528
+TUT-0627,Óscar,Báez,Franco,Tío,oscar.baez53@hotmail.com,2797100122,t.obaez685,tU#e9u0uT0u,1,202500529
+TUT-0628,Luz María,Villegas,López,Hermana mayor,luz.villegas45@gmail.com,2294280625,t.lvillegas997,#sE8bi9hM6r,1,202500529
+TUT-0629,Ofelia,González,Aguirre,Madre,ofelia.gonzalez69@hotmail.com,2286746914,t.ogonzalez912,T2Hfl!qq5r2,1,202500530
+TUT-0630,Fernando,Luna,Villa,Padre,fernando.luna67@yahoo.com.mx,2289600981,t.fluna880,v38f5#NdqgQ,1,202500530
+TUT-0631,Ofelia,Aguirre,Mendoza,Abuela,ofelia.aguirre73@gmail.com,2282300309,t.oaguirre916,t%50e8nTHwb,2,202500530; 202400965
+TUT-0632,Javier,Franco,Chávez,Padre,javier.franco61@yahoo.com.mx,2288146672,t.jfranco488,5Cq4Dx!oxg8,1,202500531
+TUT-0633,Andrea,Villegas,Escobar,Madre,andrea.villegas76@gmail.com,2791680701,t.avillegas514,v8pI%xe2g3M,1,202500532
+TUT-0634,Víctor,Cortés,Cházaro,Padre,victor.cortes34@outlook.com,2283280659,t.vcortes860,5xkjJh*9vZ2,1,202500532
+TUT-0635,Carolina,Villa,Moreno,Madre,carolina.villa51@outlook.com,2798865289,t.cvilla749,z7z0w3Gs#Hh,1,202500533
+TUT-0636,Rodrigo,Martínez,Pacheco,Padre,rodrigo.martinez69@outlook.com,2283975812,t.rmartinez337,RhF?ya653wb,1,202500533
+TUT-0637,Fátima,Lagunes,López,Madre,fatima.lagunes48@hotmail.com,2281650925,t.flagunes870,1Ty$jm0vYm0,1,202500534
+TUT-0638,Jorge,Villa,Cházaro,Padre,jorge.villa70@gmail.com,2722238521,t.jvilla231,OGxo&00bm4t,1,202500534
+TUT-0639,Fernando,Acosta,Delgado,Padre,fernando.acosta39@yahoo.com.mx,2288172192,t.facosta598,a7EH9jdrf!9,1,202500535
+TUT-0640,Zoe,López,Rangel,Madre,zoe.lopez76@hotmail.com,2287187808,t.zlopez523,cEg9Ewd3e*5,1,202500536
+TUT-0641,María Fernanda,Ramos,Villa,Madre,maria.ramos78@outlook.com,2287749605,t.mramos175,Ko3ku9%G5gh,1,202500537
+TUT-0642,Marco Antonio,Díaz,Rangel,Padre,marco.diaz84@yahoo.com.mx,2295357060,t.mdiaz665,8rpq2%Qw8Zv,1,202500537
+TUT-0643,Karla,Díaz,Uscanga,Madre,karla.diaz22@gmail.com,2286448126,t.kdiaz898,807bSn&ilhR,1,202500538
+TUT-0644,Natalia,Domínguez,Ibáñez,Madre,natalia.dominguez43@yahoo.com.mx,2728191111,t.ndominguez408,esxc272%KXj,1,202500539
+TUT-0645,Víctor,Delgado,Montiel,Padre,victor.delgado61@yahoo.com.mx,2284184518,t.vdelgado926,&8dNuw9qV0u,1,202500539
+TUT-0646,Gael,Báez,Quiroz,Padre,gael.baez97@gmail.com,2292893658,t.gbaez170,Swsv&861doI,1,202500540
+TUT-0647,Julieta,Moreno,Ríos,Madre,julieta.moreno11@gmail.com,2294945683,t.jmoreno499,6kb91DwqmY$,1,202500541
+TUT-0648,Rodrigo,Maldonado,Franco,Padre,rodrigo.maldonado63@gmail.com,2288588707,t.rmaldonado576,zuv2z%lV64C,1,202500541
+TUT-0649,Itzel,Pérez,Ruiz,Madre,itzel.perez97@gmail.com,2796679960,t.iperez625,&3d9POaid1e,1,202500542
+TUT-0650,Alejandro,Chávez,Jiménez,Padre,alejandro.chavez41@gmail.com,2793411333,t.achavez229,4uWhij9h9?H,1,202500542
+TUT-0651,Sandra,Ortiz,Lara,Madre,sandra.ortiz31@outlook.com,2791628006,t.sortiz948,a&Ry54z2xAk,1,202500543
+TUT-0652,Adrián,Quiroz,Contreras,Padre,adrian.quiroz56@hotmail.com,2291198577,t.aquiroz455,lStHot60#5t,1,202500543
+TUT-0653,Camila,Luna,Espinosa,Madre,camila.luna38@gmail.com,2298944123,t.cluna487,kIb*0r29qWl,1,202500544
+TUT-0654,Carlos,Fuentes,Aguirre,Padre,carlos.fuentes30@gmail.com,2285058030,t.cfuentes589,D*9Kjoe68ae,1,202500544
+TUT-0655,Ricardo,Contreras,Navarro,Padre,ricardo.contreras27@gmail.com,2284393920,t.rcontreras144,i3qiuK71t&G,1,202500545
+TUT-0656,Julieta,Moreno,Tapia,Madre,julieta.moreno38@hotmail.com,2284940649,t.jmoreno224,o!bye4o4R1Y,1,202500545
+TUT-0657,Gabriela,Rojas,Fuentes,Madre,gabriela.rojas47@outlook.com,2283265631,t.grojas740,d6mm8Xrz5R&,1,202500546
+TUT-0658,Miguel Ángel,Báez,Soto,Padre,miguel.baez22@gmail.com,2281232735,t.mbaez411,7CWq6fn&dg1,1,202500546
+TUT-0659,Renata,Rivera,Hernández,Tía,renata.rivera93@gmail.com,2791460404,t.rrivera260,vBfE4o7e&z8,3,202500547; 202400842; 202400913
+TUT-0660,Ximena,Ramos,Pérez,Madre,ximena.ramos25@yahoo.com.mx,2282658304,t.xramos510,39w2KiZh?zp,1,202500548
+TUT-0661,Marco Antonio,Navarro,Díaz,Padre,marco.navarro66@hotmail.com,2283715052,t.mnavarro208,0pp!z2bU2Rc,1,202500548
+TUT-0662,Sofía,Cortés,Ruiz,Tutor legal,sofia.cortes51@yahoo.com.mx,2281744797,t.scortes110,Z5n5fo$Xdj5,1,202500548
+TUT-0663,Raúl,Zamora,Carrillo,Padre,raul.zamora87@yahoo.com.mx,2793094394,t.rzamora998,ny74bEp$1Xx,1,202500549
+TUT-0664,Laura,Ruiz,Montiel,Madre,laura.ruiz34@hotmail.com,2285520448,t.lruiz639,Z2&72wxuxoA,1,202500549
+TUT-0665,Abigail,López,Castillo,Madre,abigail.lopez19@yahoo.com.mx,2799467217,t.alopez747,!rUN4co74sh,1,202500550
+TUT-0666,Diego,Ruiz,Bautista,Padre,diego.ruiz44@gmail.com,2282977173,t.druiz986,vA7#arw88dR,1,202500550
+TUT-0667,Mateo,Flores,Aguirre,Hermano mayor,mateo.flores47@outlook.com,2294556024,t.mflores3736,Z*lU3daz3a0,1,202500550
+TUT-0668,Julieta,Mendoza,Domínguez,Tía,julieta.mendoza75@gmail.com,2282059286,t.jmendoza231,L1dWrh44f!p,1,202500551
+TUT-0669,Nayeli,Hurtado,Cabrera,Madre,nayeli.hurtado11@outlook.com,2794345953,t.nhurtado361,t!5Idv72wtR,1,202500552
+TUT-0670,Estefanía,Uscanga,Solís,Madre,estefania.uscanga57@hotmail.com,2289709164,t.euscanga612,ab9p6HGbr#7,1,202500553
+TUT-0671,Jorge,Domínguez,Castro,Padre,jorge.dominguez24@hotmail.com,2282065047,t.jdominguez186,pdoX5o88Vf#,1,202500553
+TUT-0672,Alejandra,Rodríguez,Uscanga,Madre,alejandra.rodriguez19@gmail.com,2286219728,t.arodriguez745,o7PTlo%1uw9,1,202500554
+TUT-0673,Fátima,Rivera,Barradas,Madre,fatima.rivera88@gmail.com,2283313523,t.frivera561,8$ShYpvz13d,1,202500555
+TUT-0674,Eduardo,Castillo,Gómez,Padre,eduardo.castillo16@gmail.com,2793883622,t.ecastillo154,I$9ut7thOo7,1,202500555
+TUT-0675,Zoe,Lagunes,López,Madre,zoe.lagunes14@yahoo.com.mx,2282316926,t.zlagunes743,4*aF77Jpxnz,1,202500556
+TUT-0676,José Luis,Chávez,Domínguez,Padre,jose.chavez58@yahoo.com.mx,2295645335,t.jchavez876,RNgayb140j#,1,202500556
+TUT-0677,Samuel,Herrera,Vargas,Padre,samuel.herrera58@hotmail.com,2283475219,t.sherrera355,lq63*7njOEo,1,202500557
+TUT-0678,Isabella,Peña,Rangel,Madre,isabella.pena49@gmail.com,2297998448,t.ipena703,7u?wHe65fPw,1,202500557
+TUT-0679,Fátima,Barradas,Chávez,Madre,fatima.barradas88@outlook.com,2294463977,t.fbarradas788,oh6x4rbN2%Z,1,202500558
+TUT-0680,Gabriel,Morales,González,Padre,gabriel.morales83@gmail.com,2295028263,t.gmorales875,8g1Dnhxy?Y9,1,202500558
+TUT-0681,Javier,Herrera,Uscanga,Padre,javier.herrera84@gmail.com,2793350162,t.jherrera873,jKyhn!x3V39,1,202500559
+TUT-0682,Erick,Romero,Barradas,Padre,erick.romero28@gmail.com,2796494588,t.eromero855,v!942IFpriy,1,202500560
+TUT-0683,Héctor,Soto,Reyes,Padre,hector.soto38@yahoo.com.mx,2288821790,t.hsoto564,A5h8e!hLd4q,1,202500561
+TUT-0684,Valeria,Salazar,Delgado,Madre,valeria.salazar24@hotmail.com,2728458216,t.vsalazar934,!6ps6pxM6Zt,1,202500561
+TUT-0685,Mateo,Álvarez,Uscanga,Tío,mateo.alvarez90@outlook.com,2725203747,t.malvarez111,Uh4m1a3Ok#s,1,202500561
+TUT-0686,Sofía,Castro,Trujillo,Madre,sofia.castro10@hotmail.com,2287232180,t.scastro870,1aqSQr1q$3b,1,202500562
+TUT-0687,Julián,Gómez,Soto,Padre,julian.gomez84@hotmail.com,2792968975,t.jgomez819,i5&wS4Pr7au,1,202500562
+TUT-0688,Nayeli,Ibarra,Cervantes,Madre,nayeli.ibarra56@gmail.com,2297461303,t.nibarra974,RM&hl817sey,1,202500563
+TUT-0689,Diana,Trujillo,Castillo,Tía,diana.trujillo59@hotmail.com,2286709843,t.dtrujillo214,fjXs5u51E#a,1,202500563
+TUT-0690,Manuel,Zamora,Reyes,Padre,manuel.zamora27@outlook.com,2299551639,t.mzamora382,9Wn6le#5iYx,1,202500564
+TUT-0691,Elena,Castillo,Franco,Madre,elena.castillo74@hotmail.com,2285114291,t.ecastillo211,aco5X!30btA,1,202500564
+TUT-0692,Rocío,Sosa,Morales,Madre,rocio.sosa10@hotmail.com,2795347376,t.rsosa540,pe?1J3y5wFs,1,202500565
+TUT-0693,José,Lara,Tlapa,Padre,jose.lara65@gmail.com,2793347524,t.jlara293,dI22hpM4n!q,1,202500565
+TUT-0694,Helena,Luna,García,Madre,helena.luna81@outlook.com,2286412967,t.hluna815,vJaQ000ylr%,1,202500566
+TUT-0695,Nayeli,Bautista,Galván,Madre,nayeli.bautista37@gmail.com,2289339604,t.nbautista901,Gu6k8!L8fxt,1,202500567
+TUT-0696,Manuel,Soto,Ramírez,Padre,manuel.soto75@outlook.com,2285635984,t.msoto343,J6hx$m0uh0V,1,202500568
+TUT-0697,Mariana,Santiago,Soto,Madre,mariana.santiago42@gmail.com,2286911042,t.msantiago551,jrCeNfy093&,1,202500568
+TUT-0698,Elena,Tlapa,Luna,Madre,elena.tlapa65@gmail.com,2288582315,t.etlapa828,e90zyRN&iq0,1,202500569
+TUT-0699,Pablo,Mendoza,Cortés,Padre,pablo.mendoza59@gmail.com,2284087826,t.pmendoza902,iK!04svag6D,1,202500569
+TUT-0700,Rodrigo,Jiménez,Carrillo,Tutor legal,rodrigo.jimenez22@gmail.com,2281082904,t.rjimenez171,5JeljG9rl#2,2,202500569; 202400921
+TUT-0701,Ximena,Martínez,Ramos,Tía,ximena.martinez92@gmail.com,2285607929,t.xmartinez792,b6R5vmkSu?1,1,202500570
+TUT-0702,Gael,Ríos,Herrera,Hermano mayor,gael.rios69@outlook.com,2725764453,t.grios222,t6kY#8gErr8,1,202500570
+TUT-0703,Jimena,Franco,Aguirre,Madre,jimena.franco74@hotmail.com,2286732963,t.jfranco734,kjy4*90cKPu,1,202500571
+TUT-0704,Gustavo,Cortés,Acosta,Padre,gustavo.cortes56@gmail.com,2724531434,t.gcortes884,i$ko5GeL9d8,1,202500571
+TUT-0705,Abigail,Rojas,Rangel,Madre,abigail.rojas75@outlook.com,2285481327,t.arojas947,41$pzgKc4mV,1,202500572
+TUT-0706,Sergio,Rodríguez,Sánchez,Padre,sergio.rodriguez22@outlook.com,2723608888,t.srodriguez602,f1q3e%LbxR1,1,202500572
+TUT-0707,Diego,Chávez,Espinosa,Padre,diego.chavez90@gmail.com,2794064206,t.dchavez554,fy9n6#Ck6hC,1,202500573
+TUT-0708,Citlali,Gómez,Trujillo,Madre,citlali.gomez91@gmail.com,2289242375,t.cgomez685,&d2phRx06gA,1,202500573
+TUT-0709,Zoe,Mora,Mendoza,Tía,zoe.mora90@hotmail.com,2794812139,t.zmora248,6Hav8kP4u$v,1,202500573
+TUT-0710,Carlos,Guzmán,Rodríguez,Padre,carlos.guzman66@gmail.com,2727968820,t.cguzman615,y19%9SrpgFk,1,202500574
+TUT-0711,Brenda,Rodríguez,Torres,Madre,brenda.rodriguez22@yahoo.com.mx,2725274386,t.brodriguez576,8v3?Pa4Hgnp,1,202500574
+TUT-0712,Gabriel,Herrera,Maldonado,Tío,gabriel.herrera92@outlook.com,2291791826,t.gherrera254,b94wb9#rHdI,1,202500574
+TUT-0713,Jesús,Escobar,Pérez,Padre,jesus.escobar93@gmail.com,2296036312,t.jescobar527,0vbmx86KX!u,1,202500575
+TUT-0714,Patricia,Uscanga,Domínguez,Madre,patricia.uscanga18@gmail.com,2726025620,t.puscanga789,2La0?nrA4ul,1,202500576
+TUT-0715,Daniel,Vázquez,Maldonado,Padre,daniel.vazquez96@yahoo.com.mx,2728030037,t.dvazquez356,PIhw2n5c5r&,1,202500576
+TUT-0716,Zoe,Jiménez,Uscanga,Madre,zoe.jimenez63@yahoo.com.mx,2728283798,t.zjimenez522,R8%2x4juKqw,1,202500577
+TUT-0717,Paola,Santiago,Díaz,Abuela,paola.santiago97@gmail.com,2288549631,t.psantiago320,4iR*Uoyo2v1,1,202500578
+TUT-0718,Julieta,Aguilar,Orozco,Tía,julieta.aguilar75@gmail.com,2796186878,t.jaguilar388,8$qxmzv20IZ,1,202500578
+TUT-0719,Miguel,González,Guzmán,Padre,miguel.gonzalez11@outlook.com,2295833549,t.mgonzalez133,onqiX&Pd018,1,202500579
+TUT-0720,Verónica,Ibarra,Villegas,Madre,veronica.ibarra83@hotmail.com,2727925672,t.vibarra478,8lpq4V*Uys5,1,202500579
+TUT-0721,Axel,Gutiérrez,García,Padre,axel.gutierrez65@gmail.com,2289917478,t.agutierrez532,vnT9ek?W12c,1,202500580
+TUT-0722,Guadalupe,Carrillo,Lagunes,Madre,guadalupe.carrillo56@gmail.com,2283019912,t.gcarrillo960,1yzrMd20!qT,1,202500580
+TUT-0723,Mariana,González,González,Madre,mariana.gonzalez28@gmail.com,2799154975,t.mgonzalez611,7Mar6d!yJ6m,1,202500581
+TUT-0724,Gabriela,Rivera,Luna,Madre,gabriela.rivera86@hotmail.com,2285934742,t.grivera169,*GMpf6o0r2l,1,202500582
+TUT-0725,Emanuel,Hernández,Luna,Padre,emanuel.hernandez27@yahoo.com.mx,2727203658,t.ehernandez695,J1yjb0%5Hag,1,202500582
+TUT-0726,Estefanía,Gutiérrez,Aguirre,Madre,estefania.gutierrez21@gmail.com,2283734113,t.egutierrez324,flZ28O?fv7f,1,202500583
+TUT-0727,Emanuel,Santiago,Cervantes,Padre,emanuel.santiago87@yahoo.com.mx,2727051998,t.esantiago391,?Wo4blxY8z3,1,202500583
+TUT-0728,Karen,Vázquez,Sánchez,Madre,karen.vazquez13@gmail.com,2283513175,t.kvazquez246,lB2R0o!b7ts,1,202500584
+TUT-0729,Regina,Carrillo,Mendoza,Tía,regina.carrillo28@outlook.com,2288528645,t.rcarrillo432,7eylm4D8t!P,1,202500584
+TUT-0730,Víctor,Hernández,Luna,Padre,victor.hernandez83@gmail.com,2293928138,t.vhernandez863,ri!5v1I7izL,1,202500585
+TUT-0731,Diana,Moreno,Peña,Madre,diana.moreno84@gmail.com,2798048984,t.dmoreno280,w&01ySke1Vm,1,202500586
+TUT-0732,Antonio,Santiago,Romero,Padre,antonio.santiago60@outlook.com,2793966181,t.asantiago953,M75Wutr5vp!,1,202500586
+TUT-0733,Ana Sofía,Uscanga,Soto,Madre,ana.uscanga25@hotmail.com,2288240451,t.auscanga787,0Uew2fOcn9?,1,202500587
+TUT-0734,Gael,Díaz,Martínez,Padre,gael.diaz28@gmail.com,2288155051,t.gdiaz138,r?5Ez8Til0e,1,202500587
+TUT-0735,Carolina,Navarro,López,Madre,carolina.navarro36@outlook.com,2282138825,t.cnavarro169,$8Cv3X4jjgj,1,202500588
+TUT-0736,Guadalupe,Ibarra,Pérez,Hermana mayor,guadalupe.ibarra90@outlook.com,2284589498,t.gibarra952,n8VrRxw5t%7,1,202500588
+TUT-0737,Victoria,Ríos,Villa,Madre,victoria.rios50@gmail.com,2284358412,t.vrios288,z87W3heqWm$,1,202500589
+TUT-0738,Andrea,Orozco,Navarro,Madre,andrea.orozco91@hotmail.com,2282131591,t.aorozco181,8AvgW*uc6n0,1,202500590
+TUT-0739,Patricia,Galván,Zamora,Madre,patricia.galvan74@yahoo.com.mx,2282781269,t.pgalvan638,mv?0FQio16q,1,202500591
+TUT-0740,Karla,Santiago,Espinosa,Madre,karla.santiago16@gmail.com,2797207428,t.ksantiago174,wjTdpf17C?9,1,202500592
+TUT-0741,Juan Carlos,Ríos,Reyes,Padre,juan.rios78@gmail.com,2793834254,t.jrios559,edRqx*60Y1m,1,202500592
+TUT-0742,José Luis,Ibarra,Aguilar,Padre,jose.ibarra97@gmail.com,2725198162,t.jibarra754,dkEc1N9on&8,1,202500593
+TUT-0743,Ivonne,Medina,Gutiérrez,Madre,ivonne.medina97@outlook.com,2285956737,t.imedina542,ul#5N4az6eB,1,202500594
+TUT-0744,Víctor,Mora,Peña,Padre,victor.mora13@gmail.com,2288835710,t.vmora621,?w1HdvF83qz,1,202500594
+TUT-0745,Rocío,Gómez,Hurtado,Madre,rocio.gomez27@gmail.com,2797103526,t.rgomez673,V3d2xn!Cy4u,1,202500595
+TUT-0746,Raúl,Guzmán,Cervantes,Padre,raul.guzman55@outlook.com,2287516026,t.rguzman887,0vzGc!2vk6G,1,202500595
+TUT-0747,Bruno,Cortés,Cházaro,Padre,bruno.cortes42@gmail.com,2727663643,t.bcortes388,cb!5zHxm5M9,1,202500596
+TUT-0748,Natalia,Villegas,Pacheco,Madre,natalia.villegas30@yahoo.com.mx,2796768610,t.nvillegas474,Vkhq&8yD7c9,1,202500597
+TUT-0749,Marco Antonio,Ramírez,Cervantes,Tío,marco.ramirez42@yahoo.com.mx,2283672106,t.mramirez744,kbE*H18dq1o,1,202500598
+TUT-0750,Julián,Ortiz,Ruiz,Tío,julian.ortiz94@yahoo.com.mx,2287009341,t.jortiz895,I38lv1j$Vet,2,202500598; 202400984
+TUT-0751,Camila,Lagunes,Montiel,Madre,camila.lagunes10@gmail.com,2282762560,t.clagunes179,mzid&X87C5f,1,202500599
+TUT-0752,Cristian,Hernández,Rangel,Padre,cristian.hernandez65@yahoo.com.mx,2722307658,t.chernandez144,!ErT1p0fpj1,1,202500599
+TUT-0753,Mónica,Uscanga,Medina,Madre,monica.uscanga77@yahoo.com.mx,2285513403,t.muscanga248,c9Cf#zUml19,1,202500600
+TUT-0754,Hugo,Villa,Rodríguez,Padre,hugo.villa81@hotmail.com,2289975454,t.hvilla162,ws66Dd%Qvw0,1,202500600
+TUT-0755,Mónica,Gómez,Morales,Madre,monica.gomez58@yahoo.com.mx,2728324561,t.mgomez540,upk7y0#Y4bI,1,202500601
+TUT-0756,Axel,Romero,Cruz,Padre,axel.romero96@gmail.com,2284412987,t.aromero624,s1Ceb$42qsS,1,202500601
+TUT-0757,Paola,Salazar,Rivera,Madre,paola.salazar36@hotmail.com,2791488275,t.psalazar517,Ix7X39*crmn,1,202500602
+TUT-0758,Daniel,Acosta,Cházaro,Padre,daniel.acosta85@outlook.com,2729715678,t.dacosta702,oDwhw6R9c*9,1,202500602
+TUT-0759,Kevin,Acosta,Gutiérrez,Padre,kevin.acosta62@gmail.com,2288720315,t.kacosta879,n5q$pE87bQc,1,202500603
+TUT-0760,Isabella,Hurtado,Luna,Madre,isabella.hurtado29@gmail.com,2797778041,t.ihurtado705,myw3F0N*uz2,1,202500603
+TUT-0761,Paola,Fuentes,Escobar,Madre,paola.fuentes93@yahoo.com.mx,2288345526,t.pfuentes500,I5e?11rbxNs,1,202500604
+TUT-0762,Óscar,Cabrera,Zepeda,Padre,oscar.cabrera86@gmail.com,2299738538,t.ocabrera720,gZek6pO7z6!,1,202500604
+TUT-0763,Luz,Pérez,Rojas,Madre,luz.perez32@yahoo.com.mx,2286899425,t.lperez968,qf5e2x#mGT0,1,202500605
+TUT-0764,Joaquín,Cervantes,Navarro,Padre,joaquin.cervantes13@yahoo.com.mx,2794999334,t.jcervantes672,996b*alZOsd,1,202500605
+TUT-0765,Natalia,Mendoza,Herrera,Madre,natalia.mendoza10@hotmail.com,2282995422,t.nmendoza665,gpbxF5D#27f,1,202500606
+TUT-0766,Iván,Cervantes,Romero,Padre,ivan.cervantes46@hotmail.com,2286076058,t.icervantes821,tx9DVit8!r0,1,202500606
+TUT-0767,Emanuel,Franco,Delgado,Padre,emanuel.franco73@outlook.com,2287276271,t.efranco622,vSk?o9bU22o,1,202500607
+TUT-0768,Mariana,Tlapa,Córdoba,Madre,mariana.tlapa41@gmail.com,2284393081,t.mtlapa243,Y4lt!vKp1n3,1,202500607
+TUT-0769,Verónica,Aguilar,Espinosa,Madre,veronica.aguilar29@gmail.com,2798385273,t.vaguilar567,3XA1rsdwr%4,1,202500608
+TUT-0770,Manuel,Ruiz,Ramírez,Padre,manuel.ruiz48@hotmail.com,2729419241,t.mruiz676,dMxo9m4#Zo1,1,202500608
+TUT-0771,Montserrat,Díaz,Vargas,Madre,montserrat.diaz75@yahoo.com.mx,2282664186,t.mdiaz607,t1%de78XSvb,1,202500609
+TUT-0772,Diego,Rodríguez,Peña,Padre,diego.rodriguez73@gmail.com,2282867761,t.drodriguez791,3L!tadG6j2e,1,202500609
+TUT-0773,María,Gutiérrez,Montiel,Madre,maria.gutierrez75@gmail.com,2721979708,t.mgutierrez462,9mXjqwl25G&,1,202500610
+TUT-0774,Gael,Hurtado,Contreras,Padre,gael.hurtado22@yahoo.com.mx,2287555689,t.ghurtado905,$hxtza807EI,1,202500610
+TUT-0775,Ana,Bautista,González,Madre,ana.bautista12@hotmail.com,2799796019,t.abautista814,W9b!pfvuG78,1,202500611
+TUT-0776,Héctor,Acosta,Tapia,Padre,hector.acosta85@yahoo.com.mx,2291770713,t.hacosta889,Z0ss9ufcL#1,1,202500611
+TUT-0777,Sandra,Zepeda,Torres,Madre,sandra.zepeda50@yahoo.com.mx,2298070842,t.szepeda986,y3h2bll&BQ3,1,202500612
+TUT-0778,Kevin,Cruz,Vargas,Padre,kevin.cruz87@gmail.com,2721403556,t.kcruz608,%gW4fl70uSo,1,202500612
+TUT-0779,Valeria,González,Herrera,Madre,valeria.gonzalez38@outlook.com,2288886932,t.vgonzalez499,BvgJ73v&e9e,1,202500613
+TUT-0780,Lucía,Escobar,Quiroz,Madre,lucia.escobar70@yahoo.com.mx,2283744738,t.lescobar492,alcq7*V9Gu5,1,202500614
+TUT-0781,Emanuel,Tlapa,Chávez,Padre,emanuel.tlapa60@gmail.com,2285673966,t.etlapa845,m8*t8teLk4Z,1,202500614
+TUT-0782,Arturo,Ortiz,Rivera,Tío,arturo.ortiz16@yahoo.com.mx,2795855928,t.aortiz192,h04ue0SS%qp,2,202500614; 202401066
+TUT-0783,Rodrigo,Bautista,Cruz,Padre,rodrigo.bautista74@hotmail.com,2289323402,t.rbautista405,9xeM7wuh#2W,1,202500615
+TUT-0784,Cristian,Contreras,Castillo,Tío,cristian.contreras62@hotmail.com,2287860446,t.ccontreras499,F9l4kbhO1g$,1,202500615
+TUT-0785,Bruno,Romero,Cházaro,Padre,bruno.romero25@gmail.com,2294901340,t.bromero766,6Fh1o#V9xon,1,202500616
+TUT-0786,Diana,Rodríguez,Romero,Madre,diana.rodriguez41@gmail.com,2285184995,t.drodriguez137,9pgm66P*yYi,1,202500616
+TUT-0787,Ofelia,Castro,Luna,Hermana mayor,ofelia.castro28@gmail.com,2727959515,t.ocastro269,qYSqd3g#0w7,1,202500616
+TUT-0788,Abigail,Aguirre,Zepeda,Madre,abigail.aguirre38@outlook.com,2298596831,t.aaguirre246,up&r6B12wGi,1,202500617
+TUT-0789,Luz,Ibarra,Córdoba,Madre,luz.ibarra62@gmail.com,2289823545,t.libarra720,aBtjz8Nn&78,1,202500618
+TUT-0790,Francisco,Sosa,Cortés,Padre,francisco.sosa84@yahoo.com.mx,2295412573,t.fsosa989,Ito82wRx!3d,1,202500618
+TUT-0791,Gabriela,Gómez,Bautista,Madre,gabriela.gomez12@gmail.com,2286530483,t.ggomez331,8*Lftw3R0wl,1,202500619
+TUT-0792,Camila,Reyes,Tapia,Madre,camila.reyes80@outlook.com,2793839952,t.creyes952,yMt5tgE5b#3,1,202500620
+TUT-0793,Santiago,Chávez,Rivera,Padre,santiago.chavez82@yahoo.com.mx,2283247828,t.schavez360,36l0Sd?iveC,1,202500620
+TUT-0794,Carlos,Navarro,Cortés,Padre,carlos.navarro13@gmail.com,2286002223,t.cnavarro178,$v6keV3Wj2p,1,202500621
+TUT-0795,Isabella,Córdoba,Hurtado,Madre,isabella.cordoba79@gmail.com,2286282884,t.icordoba746,oSmk55&8aIi,1,202500622
+TUT-0796,Carlos,Sánchez,Ramírez,Padre,carlos.sanchez23@outlook.com,2286765558,t.csanchez338,av2qG0Utn!4,1,202500622
+TUT-0797,Sofía,Barradas,Báez,Hermana mayor,sofia.barradas53@gmail.com,2293205911,t.sbarradas524,a0xRca6*p9H,1,202500622
+TUT-0798,Arturo,Rojas,Ríos,Padre,arturo.rojas55@yahoo.com.mx,2287858855,t.arojas154,xn%c2Zm13Hx,1,202500623
+TUT-0799,Yaretzi,Montiel,Rojas,Madre,yaretzi.montiel73@yahoo.com.mx,2728745020,t.ymontiel800,o5&PmrRs2n8,1,202500624
+TUT-0800,Gael,Uscanga,Romero,Padre,gael.uscanga44@outlook.com,2796001842,t.guscanga430,0ml?0c7SHub,1,202500624
+TUT-0801,Emanuel,Orozco,Sosa,Padre,emanuel.orozco51@hotmail.com,2296714441,t.eorozco278,lTK2yn78sp!,1,202500625
+TUT-0802,Axel,Soto,Bautista,Padre,axel.soto65@yahoo.com.mx,2282664265,t.asoto286,1qb9tQy2k!E,1,202500626
+TUT-0803,Fernanda,Castro,Chávez,Madre,fernanda.castro29@gmail.com,2285596346,t.fcastro251,zll83u*IL1p,1,202500626
+TUT-0804,María José,Ramírez,Hurtado,Madre,maria.ramirez30@outlook.com,2794359627,t.mramirez361,scDl2nW2?4l,1,202500627
+TUT-0805,Julieta,Flores,Galván,Hermana mayor,julieta.flores96@yahoo.com.mx,2288513655,t.jflores940,8?gd5Jv5mhM,2,202500627; 202401319
+TUT-0806,Citlali,Trujillo,Hurtado,Madre,citlali.trujillo97@yahoo.com.mx,2283554773,t.ctrujillo884,7z*k4zAl5Sf,1,202500628
+TUT-0807,Patricia,Villegas,Franco,Tía,patricia.villegas23@gmail.com,2294847800,t.pvillegas748,1y?SH8oda1d,1,202500628
+TUT-0808,Axel,Montiel,Jiménez,Padre,axel.montiel88@gmail.com,2284236386,t.amontiel312,B4ee#1Dom4v,1,202500629
+TUT-0809,Luz María,Lara,Pacheco,Madre,luz.lara68@hotmail.com,2724821944,t.llara686,ur6Fi$4y6sK,1,202500629
+TUT-0810,Emiliano,Torres,Aguirre,Padre,emiliano.torres62@hotmail.com,2294752251,t.etorres698,jh*1VAhx14w,1,202500630
+TUT-0811,Regina,Zepeda,Rodríguez,Madre,regina.zepeda96@outlook.com,2795444243,t.rzepeda293,o2t*AzH1pk1,1,202400841
+TUT-0812,Juan,Hurtado,Díaz,Padre,juan.hurtado87@gmail.com,2291671214,t.jhurtado122,&vh9Hm00Axm,1,202400841
+TUT-0813,Sofía,Orozco,Vargas,Madre,sofia.orozco23@hotmail.com,2284649540,t.sorozco538,60kgLpp%R9z,1,202400842
+TUT-0814,José,Gómez,Orozco,Padre,jose.gomez47@gmail.com,2288763357,t.jgomez252,RkwAvq2&72o,1,202400842
+TUT-0815,Gabriela,Bautista,Reyes,Madre,gabriela.bautista29@gmail.com,2289195120,t.gbautista712,J&Qe25dd3rq,1,202400843
+TUT-0816,Emanuel,Delgado,Rodríguez,Padre,emanuel.delgado27@gmail.com,2288253128,t.edelgado884,B6kuadDo5?1,1,202400843
+TUT-0817,Diego,Maldonado,Sánchez,Padre,diego.maldonado14@yahoo.com.mx,2725153076,t.dmaldonado315,0$Ss3nonSp2,1,202400844
+TUT-0818,Ivonne,Gómez,Rodríguez,Madre,ivonne.gomez90@gmail.com,2792752675,t.igomez291,nx3W9Z$u3at,1,202400844
+TUT-0819,Javier,García,Franco,Padre,javier.garcia20@gmail.com,2293261661,t.jgarcia441,f4&nhI83Eiw,1,202400845
+TUT-0820,Sandra,Carrillo,Ibarra,Madre,sandra.carrillo33@gmail.com,2796217230,t.scarrillo395,46!Ua8nomDd,1,202400845
+TUT-0821,Ricardo,Cabrera,Quiroz,Abuelo,ricardo.cabrera54@gmail.com,2725851693,t.rcabrera872,U6g%9zubFs6,1,202400846
+TUT-0822,Yaretzi,Zepeda,Cabrera,Tía,yaretzi.zepeda69@gmail.com,2289883774,t.yzepeda251,lzo44SEjt$5,3,202400846; 202400875; 202401231
+TUT-0823,Andrea,Martínez,Rangel,Madre,andrea.martinez75@gmail.com,2795769910,t.amartinez793,Pa9bMc16o*f,1,202400847
+TUT-0824,María,López,Montiel,Abuela,maria.lopez77@gmail.com,2727542803,t.mlopez227,w0YB7!jk8qn,1,202400847
+TUT-0825,Zoe,Vázquez,Córdoba,Tutor legal,zoe.vazquez97@gmail.com,2284443272,t.zvazquez732,yQw3uz*Og38,1,202400848
+TUT-0826,Sofía,Peña,Ortiz,Madre,sofia.pena92@hotmail.com,2791554018,t.spena717,Q6ck5!j6kfQ,1,202400849
+TUT-0827,Gustavo,Vázquez,Tapia,Padre,gustavo.vazquez45@hotmail.com,2285363460,t.gvazquez590,J6?g1oEbqb3,1,202400849
+TUT-0828,Hugo,Morales,Galván,Padre,hugo.morales74@gmail.com,2297871568,t.hmorales208,pF95xs9Av!h,1,202400850
+TUT-0829,María José,Lara,Jiménez,Madre,maria.lara11@gmail.com,2797809660,t.mlara464,z!l5s8kjR8W,1,202400850
+TUT-0830,Diana,Aguilar,Franco,Hermana mayor,diana.aguilar78@yahoo.com.mx,2794093334,t.daguilar739,mkum?1dE7S8,1,202400850
+TUT-0831,Axel,Guzmán,Rojas,Padre,axel.guzman69@hotmail.com,2284001766,t.aguzman533,G94h#odJl6t,1,202400851
+TUT-0832,Santiago,Díaz,Cházaro,Padre,santiago.diaz33@hotmail.com,2727529076,t.sdiaz244,tgv#OkP46v0,1,202400852
+TUT-0833,Camila,Barradas,Villegas,Madre,camila.barradas88@gmail.com,2723972587,t.cbarradas532,c16HlE*ek2x,1,202400852
+TUT-0834,Guadalupe,García,Gutiérrez,Madre,guadalupe.garcia78@outlook.com,2794796440,t.ggarcia271,mvB63bjz?B0,1,202400853
+TUT-0835,Francisco,Rojas,Cabrera,Padre,francisco.rojas59@outlook.com,2284318449,t.frojas485,c1m2jK!miS2,1,202400853
+TUT-0836,Leonardo,Ibarra,Ortiz,Padre,leonardo.ibarra10@hotmail.com,2285056852,t.libarra8726,qzz3h!L91Bh,1,202400854
+TUT-0837,Elena,Navarro,Castro,Madre,elena.navarro61@yahoo.com.mx,2729224770,t.enavarro340,?uItAr42l4u,1,202400854
+TUT-0838,Karla,Díaz,Tlapa,Tía,karla.diaz50@yahoo.com.mx,2798031345,t.kdiaz390,rk3m77T#tPn,1,202400855
+TUT-0839,Fátima,Ríos,Aguilar,Hermana mayor,fatima.rios91@gmail.com,2283487235,t.frios194,xG8U6o2&eiz,1,202400855
+TUT-0840,Sofía,Trujillo,Trujillo,Madre,sofia.trujillo84@hotmail.com,2284837806,t.strujillo293,kwe9N8s*mB8,1,202400856
+TUT-0841,Axel,Ramos,Rivera,Padre,axel.ramos34@yahoo.com.mx,2724298113,t.aramos680,$1P4eLvo3lg,1,202400856
+TUT-0842,Estefanía,Ortiz,Galván,Madre,estefania.ortiz16@outlook.com,2283795114,t.eortiz599,66inS4vzr&C,1,202400857
+TUT-0843,Francisco,Cházaro,Tapia,Padre,francisco.chazaro94@hotmail.com,2286209472,t.fchazaro135,Ax6*jzZ5vb9,1,202400857
+TUT-0844,Daniela,Moreno,Maldonado,Madre,daniela.moreno27@yahoo.com.mx,2798384692,t.dmoreno328,5b6LT2sj!si,1,202400858
+TUT-0845,Kevin,Ibarra,Cruz,Padre,kevin.ibarra82@yahoo.com.mx,2797224773,t.kibarra385,q#hUm228Bqq,1,202400858
+TUT-0846,Sergio,Bautista,Medina,Padre,sergio.bautista21@outlook.com,2792322155,t.sbautista509,5iVtoQh71t#,1,202400859
+TUT-0847,Julieta,Salazar,Cervantes,Madre,julieta.salazar20@gmail.com,2282802272,t.jsalazar362,#yfm6s07uZI,1,202400860
+TUT-0848,Bruno,Sosa,Rojas,Tío,bruno.sosa98@yahoo.com.mx,2299317993,t.bsosa726,kG1r?uc2a5N,1,202400860
+TUT-0849,Gael,Peña,Barradas,Padre,gael.pena28@hotmail.com,2288590483,t.gpena256,pqqkEt1?6A5,1,202400861
+TUT-0850,Diana,Ramos,Lara,Madre,diana.ramos76@outlook.com,2282665462,t.dramos410,k7o!xSy88Dq,1,202400861
+TUT-0851,Natalia,Rivera,Galván,Madre,natalia.rivera77@hotmail.com,2288940149,t.nrivera777,i3Dk99kbCo*,1,202400862
+TUT-0852,Alejandro,Delgado,Pacheco,Padre,alejandro.delgado34@gmail.com,2798635722,t.adelgado858,ZV3ugcdn23!,1,202400862
+TUT-0853,Andrea,López,Medina,Madre,andrea.lopez18@yahoo.com.mx,2792589979,t.alopez517,pinY8#0hyU2,1,202400863
+TUT-0854,Iván,Jiménez,López,Padre,ivan.jimenez47@hotmail.com,2284238503,t.ijimenez992,16ZeoR$5vwo,1,202400863
+TUT-0855,Rocío,Castro,Navarro,Madre,rocio.castro43@gmail.com,2287772246,t.rcastro362,Q&wWo4zz06u,1,202400864
+TUT-0856,Javier,López,Rivera,Padre,javier.lopez93@hotmail.com,2286721061,t.jlopez700,l72vGs*l5Va,1,202400864
+TUT-0857,Teresa,Villa,Zepeda,Madre,teresa.villa28@yahoo.com.mx,2792677613,t.tvilla319,8!Bob7owe2S,1,202400865
+TUT-0858,Luis,Ramos,Romero,Padre,luis.ramos21@hotmail.com,2282604527,t.lramos254,3ly#3Ffb8Hc,1,202400865
+TUT-0859,Citlali,Acosta,Romero,Madre,citlali.acosta53@outlook.com,2286034417,t.cacosta387,vZEhk#g10f5,1,202400866
+TUT-0860,Óscar,Mendoza,Medina,Padre,oscar.mendoza66@hotmail.com,2793614116,t.omendoza798,Xnu%Q0vqb41,1,202400866
+TUT-0861,Rodrigo,Cabrera,Espinosa,Padre,rodrigo.cabrera58@outlook.com,2284021633,t.rcabrera367,h!kr3XKy74o,1,202400867
+TUT-0862,Karla,Lagunes,Cruz,Tía,karla.lagunes82@hotmail.com,2298055293,t.klagunes993,b3$Vxp8ohS0,1,202400868
+TUT-0863,Javier,Cabrera,Aguilar,Abuelo,javier.cabrera96@outlook.com,2296666002,t.jcabrera963,w3cXm35ut$B,1,202400868
+TUT-0864,Carlos,Zamora,Villa,Padre,carlos.zamora40@gmail.com,2287549991,t.czamora795,60U5amF$pzk,1,202400869
+TUT-0865,Héctor,Solís,Lara,Padre,hector.solis44@gmail.com,2283263824,t.hsolis771,#6bwaz14WwM,1,202400870
+TUT-0866,Zoe,Cabrera,Vargas,Madre,zoe.cabrera69@outlook.com,2296006196,t.zcabrera472,1xozP!8cv9L,1,202400870
+TUT-0867,Iván,Rodríguez,Tlapa,Tutor legal,ivan.rodriguez39@gmail.com,2283236181,t.irodriguez470,atjB111q!yM,1,202400870
+TUT-0868,Sofía,Domínguez,Álvarez,Madre,sofia.dominguez33@outlook.com,2288423894,t.sdominguez214,l9gD1Tfh?3z,1,202400871
+TUT-0869,Samuel,Zepeda,Contreras,Padre,samuel.zepeda71@outlook.com,2293726921,t.szepeda533,L9e%hBky5t5,1,202400871
+TUT-0870,Samuel,Martínez,Tlapa,Tío,samuel.martinez17@gmail.com,2724689604,t.smartinez378,E?j5gg6oeL7,1,202400871
+TUT-0871,Regina,Romero,Trujillo,Tía,regina.romero28@yahoo.com.mx,2282595987,t.rromero868,Kbl92by9%Ho,1,202400872
+TUT-0872,Karla,Pérez,González,Madre,karla.perez57@yahoo.com.mx,2281431266,t.kperez418,34sjue$WIb8,1,202400873
+TUT-0873,Gustavo,Orozco,Herrera,Padre,gustavo.orozco53@hotmail.com,2286480415,t.gorozco865,7jrZcw%6G8v,1,202400873
+TUT-0874,Lucía,Martínez,Cruz,Madre,lucia.martinez75@gmail.com,2723291702,t.lmartinez208,0*bpya7i7BI,1,202400874
+TUT-0875,Leonardo,Ibáñez,Carrillo,Padre,leonardo.ibanez92@yahoo.com.mx,2729686632,t.libanez498,0Ls#rPup3t9,1,202400874
+TUT-0876,Itzel,Santiago,Tlapa,Madre,itzel.santiago67@yahoo.com.mx,2284970566,t.isantiago740,e296mqNgY$l,1,202400875
+TUT-0877,Patricia,Romero,Díaz,Abuela,patricia.romero89@yahoo.com.mx,2727689262,t.promero796,$2ZoPw44hbg,1,202400875
+TUT-0878,Julián,Mendoza,Báez,Padre,julian.mendoza93@hotmail.com,2791111565,t.jmendoza923,$bfGg944peV,1,202400876
+TUT-0879,Daniela,Castro,Pérez,Madre,daniela.castro64@gmail.com,2283933383,t.dcastro392,pa27If4Bl*l,1,202400876
+TUT-0880,Bruno,Vázquez,Hernández,Padre,bruno.vazquez61@yahoo.com.mx,2289670148,t.bvazquez558,*03mpP8Qryw,1,202400877
+TUT-0881,Renata,Pérez,Salazar,Abuela,renata.perez13@yahoo.com.mx,2296487936,t.rperez373,qFj$d8i3w5V,2,202400878; 202401001
+TUT-0882,Camila,Acosta,Rodríguez,Tía,camila.acosta94@gmail.com,2281279087,t.cacosta982,4bj17EN*lug,1,202400878
+TUT-0883,Abigail,Trujillo,Soto,Madre,abigail.trujillo38@gmail.com,2794341554,t.atrujillo714,mo$VNwl79q3,1,202400879
+TUT-0884,Daniel,Romero,Escobar,Padre,daniel.romero56@yahoo.com.mx,2792980393,t.dromero260,vds98dC1*bX,1,202400879
+TUT-0885,María,Jiménez,Villegas,Madre,maria.jimenez46@yahoo.com.mx,2721429484,t.mjimenez285,Ism5p1#B8ak,1,202400880
+TUT-0886,Santiago,Aguirre,Cervantes,Padre,santiago.aguirre81@yahoo.com.mx,2286270734,t.saguirre640,Yt&I8p81yuc,1,202400880
+TUT-0887,Itzel,Acosta,Ortiz,Madre,itzel.acosta59@hotmail.com,2283229937,t.iacosta957,!5gOovHih28,1,202400881
+TUT-0888,Gabriel,Trujillo,Franco,Padre,gabriel.trujillo95@yahoo.com.mx,2282824319,t.gtrujillo458,33p&lNiba4J,1,202400881
+TUT-0889,Valeria,Galván,Álvarez,Madre,valeria.galvan39@gmail.com,2288944306,t.vgalvan456,sJ36d%Z4jpp,1,202400882
+TUT-0890,Óscar,Cruz,Rangel,Tío,oscar.cruz61@gmail.com,2299677859,t.ocruz898,f#91vx6TzdW,1,202400882
+TUT-0891,Axel,Báez,Hernández,Tutor legal,axel.baez21@outlook.com,2722889343,t.abaez601,3?pbz2Sdz2Y,1,202400882
+TUT-0892,Mariana,Lara,Domínguez,Madre,mariana.lara57@hotmail.com,2281762693,t.mlara130,8Oj?Vbzr28r,1,202400883
+TUT-0893,Natalia,Quiroz,Carrillo,Abuela,natalia.quiroz20@gmail.com,2792354251,t.nquiroz615,080iuboO&Gb,1,202400883
+TUT-0894,Victoria,Soto,Bautista,Madre,victoria.soto73@gmail.com,2286227557,t.vsoto757,7ZHqjtr&83e,1,202400884
+TUT-0895,Samuel,Mendoza,López,Padre,samuel.mendoza71@yahoo.com.mx,2281816817,t.smendoza467,t!Wt53V5fkf,1,202400884
+TUT-0896,Leonardo,Galván,Villa,Padre,leonardo.galvan57@gmail.com,2289064690,t.lgalvan575,4k9m7yyJS*x,1,202400885
+TUT-0897,Brenda,Díaz,Navarro,Madre,brenda.diaz66@gmail.com,2283155432,t.bdiaz424,ilr8ATf5m3$,1,202400885
+TUT-0898,Abigail,Trujillo,Lara,Madre,abigail.trujillo43@outlook.com,2721937471,t.atrujillo637,94n%tH3Erax,1,202400886
+TUT-0899,Ángel,Sánchez,Villa,Padre,angel.sanchez38@outlook.com,2283276584,t.asanchez412,Z6xf6czs$D2,1,202400887
+TUT-0900,Carolina,Zamora,Ruiz,Tutor legal,carolina.zamora22@outlook.com,2722445684,t.czamora912,9Gqz22Be%km,1,202400888
+TUT-0901,Karla,Rodríguez,Lara,Abuela,karla.rodriguez37@gmail.com,2285775088,t.krodriguez319,9w?dOgfo7Z3,2,202400888; 202401027
+TUT-0902,Carolina,Martínez,Acosta,Madre,carolina.martinez17@hotmail.com,2292577092,t.cmartinez990,zgj$YKta077,1,202400889
+TUT-0903,Emiliano,Peña,Rodríguez,Abuelo,emiliano.pena27@yahoo.com.mx,2284625797,t.epena665,6*fjtcDz44N,1,202400889
+TUT-0904,Adrián,Chávez,Rojas,Hermano mayor,adrian.chavez91@gmail.com,2287647677,t.achavez136,r1bmE2%kV8k,1,202400889
+TUT-0905,Alejandra,Medina,Córdoba,Madre,alejandra.medina25@hotmail.com,2797332348,t.amedina652,6p*0bplXHy0,1,202400890
+TUT-0906,Jesús,Villegas,Zepeda,Padre,jesus.villegas58@gmail.com,2289568160,t.jvillegas958,09igVj9&oiH,1,202400890
+TUT-0907,Brenda,Moreno,Maldonado,Madre,brenda.moreno43@yahoo.com.mx,2284763120,t.bmoreno507,5vv#nWGp3n5,1,202400891
+TUT-0908,Ximena,Castillo,Lagunes,Hermana mayor,ximena.castillo73@outlook.com,2285928908,t.xcastillo997,e7pr*T7Lde6,1,202400891
+TUT-0909,Daniel,Álvarez,Ramos,Padre,daniel.alvarez58@gmail.com,2297703129,t.dalvarez695,38DH*tfjnp7,1,202400892
+TUT-0910,Leonardo,Delgado,Flores,Padre,leonardo.delgado51@hotmail.com,2292871999,t.ldelgado932,&YxSbu7m7j9,1,202400893
+TUT-0911,Carolina,Uscanga,Morales,Madre,carolina.uscanga12@yahoo.com.mx,2283335592,t.cuscanga147,0kV&j5Mao0e,1,202400893
+TUT-0912,Karla,Tapia,Contreras,Madre,karla.tapia22@outlook.com,2281465428,t.ktapia193,lKg8xc5hH$9,1,202400894
+TUT-0913,Héctor,Soto,Espinosa,Padre,hector.soto95@outlook.com,2288100391,t.hsoto637,yu0vX3wX!7x,1,202400894
+TUT-0914,Sofía,Cabrera,Uscanga,Madre,sofia.cabrera34@yahoo.com.mx,2724313097,t.scabrera157,i%o23sIu1Uh,1,202400895
+TUT-0915,Emanuel,Hernández,Barradas,Padre,emanuel.hernandez78@gmail.com,2723693125,t.ehernandez423,o4c*01jhQsK,1,202400895
+TUT-0916,Marco,Bautista,Zepeda,Hermano mayor,marco.bautista91@hotmail.com,2793719422,t.mbautista594,8j4Rtk*o2cG,2,202400895; 202400961
+TUT-0917,Manuel,Santiago,Tlapa,Abuelo,manuel.santiago28@yahoo.com.mx,2795296063,t.msantiago609,1dw5tML$iy1,1,202400896
+TUT-0918,Gael,Villegas,Medina,Abuelo,gael.villegas62@yahoo.com.mx,2286012917,t.gvillegas853,hs9l1d?mOQ4,1,202400896
+TUT-0919,Santiago,González,Ortiz,Padre,santiago.gonzalez94@gmail.com,2288866512,t.sgonzalez322,XuOh536!hve,1,202400897
+TUT-0920,Jimena,Ruiz,Franco,Madre,jimena.ruiz30@hotmail.com,2281857109,t.jruiz334,El*iV19u3hd,1,202400897
+TUT-0921,Daniela,Ortiz,Peña,Madre,daniela.ortiz49@gmail.com,2281996711,t.dortiz633,vj%24qAaE9x,1,202400898
+TUT-0922,Zoe,Cervantes,Zamora,Madre,zoe.cervantes33@yahoo.com.mx,2799792665,t.zcervantes749,3B6N7?refso,1,202400899
+TUT-0923,Rocío,Hernández,Chávez,Hermana mayor,rocio.hernandez12@gmail.com,2796177795,t.rhernandez139,5K3aztj&0wN,1,202400899
+TUT-0924,Adrián,Romero,Carrillo,Padre,adrian.romero17@gmail.com,2288324695,t.aromero109,p0kupaE4$A8,1,202400900
+TUT-0925,Dulce,Lagunes,Medina,Madre,dulce.lagunes52@outlook.com,2729824126,t.dlagunes136,6k18Gk&oIwm,1,202400901
+TUT-0926,Isabella,Romero,Uscanga,Madre,isabella.romero94@hotmail.com,2288923868,t.iromero193,HRas5j70yo&,1,202400902
+TUT-0927,Ivonne,Sánchez,Tlapa,Madre,ivonne.sanchez47@hotmail.com,2722529588,t.isanchez596,nbc16e*CH2y,1,202400903
+TUT-0928,Andrés,Rojas,Ortiz,Padre,andres.rojas33@outlook.com,2295801842,t.arojas397,gc7h0HhKm4&,1,202400903
+TUT-0929,Regina,Bautista,Aguilar,Madre,regina.bautista14@yahoo.com.mx,2727602660,t.rbautista467,vq0&s8mfHI4,1,202400904
+TUT-0930,Raúl,Castro,Aguirre,Padre,raul.castro62@gmail.com,2294056510,t.rcastro774,Y80sxb7H?fk,1,202400904
+TUT-0931,Sandra,Orozco,Mendoza,Madre,sandra.orozco61@gmail.com,2286057623,t.sorozco405,$fzB1R9eez2,1,202400905
+TUT-0932,Samuel,Tlapa,Ibarra,Padre,samuel.tlapa55@gmail.com,2297750725,t.stlapa729,qiW5$0c1ppC,1,202400905
+TUT-0933,Diego,Bautista,Gutiérrez,Padre,diego.bautista17@outlook.com,2798771981,t.dbautista931,#4njxzO0Pl6,1,202400906
+TUT-0934,Regina,López,González,Madre,regina.lopez83@gmail.com,2729683762,t.rlopez148,rO%D5iuqc59,1,202400906
+TUT-0935,Julieta,Gutiérrez,Gutiérrez,Madre,julieta.gutierrez60@outlook.com,2799287479,t.jgutierrez292,r6*xUn53yCm,1,202400907
+TUT-0936,Emiliano,Rangel,Gómez,Padre,emiliano.rangel42@yahoo.com.mx,2285286074,t.erangel191,c*e5A7kEs3q,1,202400907
+TUT-0937,Guadalupe,Escobar,Rangel,Abuela,guadalupe.escobar78@outlook.com,2282333608,t.gescobar694,1xi3v&Rcm0S,1,202400907
+TUT-0938,Regina,Carrillo,Maldonado,Madre,regina.carrillo13@outlook.com,2281650241,t.rcarrillo377,sBo4*9opg0C,1,202400908
+TUT-0939,Antonio,Morales,Jiménez,Padre,antonio.morales16@gmail.com,2284789405,t.amorales445,pbu8H6s6*iI,1,202400908
+TUT-0940,Montserrat,Salazar,Orozco,Tía,montserrat.salazar63@gmail.com,2284040386,t.msalazar727,oOe0dZj47%w,1,202400909
+TUT-0941,Pablo,Quiroz,Castillo,Tío,pablo.quiroz62@yahoo.com.mx,2285946568,t.pquiroz570,670t*mRsOkt,1,202400909
+TUT-0942,Víctor,Gómez,Galván,Padre,victor.gomez65@outlook.com,2284622371,t.vgomez807,z17lH3swWn%,1,202400910
+TUT-0943,Sandra,Luna,Salazar,Madre,sandra.luna97@hotmail.com,2283068616,t.sluna138,10bK9uscn#W,1,202400910
+TUT-0944,Karen,Maldonado,Chávez,Madre,karen.maldonado76@hotmail.com,2793864750,t.kmaldonado857,yVs3wrx$80S,1,202400911
+TUT-0945,Manuel,González,Orozco,Padre,manuel.gonzalez61@gmail.com,2724886673,t.mgonzalez856,K2#u7zuOjd6,1,202400911
+TUT-0946,Laura,Romero,Santiago,Tutor legal,laura.romero20@hotmail.com,2289539985,t.lromero961,3LjM5en2#vz,1,202400911
+TUT-0947,Laura,Galván,Espinosa,Madre,laura.galvan30@outlook.com,2282021264,t.lgalvan547,4vte6D&Xbg4,1,202400912
+TUT-0948,Fernanda,Acosta,Cervantes,Hermana mayor,fernanda.acosta89@yahoo.com.mx,2282742746,t.facosta587,h&v68DdA3bj,3,202400912; 202400952; 202401045
+TUT-0949,Eduardo,Ramírez,Flores,Padre,eduardo.ramirez43@gmail.com,2298508275,t.eramirez266,uP06mPj*5in,1,202400913
+TUT-0950,Jimena,Galván,Córdoba,Madre,jimena.galvan91@gmail.com,2284296432,t.jgalvan752,nqVh97cR*f8,1,202400913
+TUT-0951,Fátima,Moreno,Maldonado,Madre,fatima.moreno43@gmail.com,2284254982,t.fmoreno401,se2wK#iO6b7,1,202400914
+TUT-0952,Cristian,Lara,López,Padre,cristian.lara75@outlook.com,2298082907,t.clara883,hoS6h%9Dfa5,1,202400914
+TUT-0953,Abigail,Domínguez,Lara,Madre,abigail.dominguez61@outlook.com,2282398259,t.adominguez856,&3Edmr74qYl,1,202400915
+TUT-0954,Estefanía,Montiel,Gómez,Hermana mayor,estefania.montiel14@yahoo.com.mx,2729392077,t.emontiel258,$x0Za6i3ycX,1,202400915
+TUT-0955,Renata,Báez,Reyes,Abuela,renata.baez48@yahoo.com.mx,2284369088,t.rbaez238,cJ2Wd8m$oo7,1,202400915
+TUT-0956,Juan,Cortés,Bautista,Padre,juan.cortes75@gmail.com,2298657684,t.jcortes282,f4lG6a9Id!m,1,202400916
+TUT-0957,Helena,Rangel,Sosa,Madre,helena.rangel75@yahoo.com.mx,2729897056,t.hrangel995,ZpAi2w2h9!j,1,202400916
+TUT-0958,Montserrat,Pacheco,López,Tía,montserrat.pacheco55@gmail.com,2283092383,t.mpacheco925,Hwbo3S4by$0,1,202400916
+TUT-0959,Brenda,Aguilar,Mora,Madre,brenda.aguilar77@hotmail.com,2288937212,t.baguilar103,NfA5v#h2y0v,1,202400917
+TUT-0960,Francisco,García,Tapia,Padre,francisco.garcia94@gmail.com,2283424252,t.fgarcia397,2B8&nhn1Nbk,1,202400917
+TUT-0961,Karla,Pacheco,Hurtado,Madre,karla.pacheco82@gmail.com,2288387210,t.kpacheco480,Ndz2m2nXq$0,1,202400918
+TUT-0962,Mateo,Acosta,Mora,Padre,mateo.acosta16@hotmail.com,2285745814,t.macosta253,8#aXo6Bah0i,1,202400918
+TUT-0963,Roberto,Castro,Báez,Tutor legal,roberto.castro74@outlook.com,2296582709,t.rcastro866,m93tWu0c*Oh,1,202400918
+TUT-0964,Óscar,Ruiz,Villa,Padre,oscar.ruiz80@yahoo.com.mx,2726010719,t.oruiz547,?lE3b3s3deV,1,202400919
+TUT-0965,Ximena,Lagunes,Cabrera,Madre,ximena.lagunes58@gmail.com,2727833776,t.xlagunes504,Hrb71soC6?x,1,202400919
+TUT-0966,Óscar,Salazar,Rojas,Padre,oscar.salazar56@gmail.com,2281116123,t.osalazar684,2*m4yos3LKv,1,202400920
+TUT-0967,Javier,Herrera,Pacheco,Padre,javier.herrera55@gmail.com,2723608799,t.jherrera832,3H9dw5te$Vv,1,202400921
+TUT-0968,Zoe,Moreno,Cervantes,Madre,zoe.moreno60@yahoo.com.mx,2799929576,t.zmoreno691,x#D3Fcp5u9r,1,202400921
+TUT-0969,Brenda,Herrera,Sosa,Madre,brenda.herrera88@outlook.com,2296641461,t.bherrera361,$6c4A4Urkzj,1,202400922
+TUT-0970,Emanuel,Aguilar,Sosa,Padre,emanuel.aguilar45@gmail.com,2793363326,t.eaguilar785,fsjrw90MP8%,1,202400922
+TUT-0971,Guadalupe,Rangel,Contreras,Tía,guadalupe.rangel57@yahoo.com.mx,2281705967,t.grangel123,OwxeQ36%w2g,1,202400922
+TUT-0972,Ricardo,Escobar,Mendoza,Padre,ricardo.escobar17@outlook.com,2286929336,t.rescobar850,r64zB5f&dTo,1,202400923
+TUT-0973,María José,Álvarez,Delgado,Madre,maria.alvarez86@hotmail.com,2281806736,t.malvarez210,r%GD15quc3o,1,202400923
+TUT-0974,Fernando,Delgado,Castro,Padre,fernando.delgado59@hotmail.com,2281520180,t.fdelgado947,3lD4bbHh#f3,1,202400924
+TUT-0975,Renata,Chávez,Cervantes,Madre,renata.chavez46@hotmail.com,2289551270,t.rchavez790,0Mo*ethw15T,1,202400924
+TUT-0976,Sergio,Zepeda,Ríos,Tutor legal,sergio.zepeda37@gmail.com,2284925802,t.szepeda452,!tSrt45rd7R,1,202400925
+TUT-0977,Alejandro,Franco,Escobar,Hermano mayor,alejandro.franco39@gmail.com,2288748006,t.afranco195,kcm#q0lU6S0,1,202400925
+TUT-0978,Miguel Ángel,Soto,Solís,Padre,miguel.soto62@hotmail.com,2283055905,t.msoto645,vYdBgsn9?15,1,202400926
+TUT-0979,Sofía,Pérez,Orozco,Madre,sofia.perez87@yahoo.com.mx,2285206129,t.sperez462,y3us1*amV9D,1,202400926
+TUT-0980,Carlos,Herrera,Maldonado,Padre,carlos.herrera74@gmail.com,2285684212,t.cherrera108,Fy4kqs25x#X,1,202400927
+TUT-0981,José Luis,Luna,Tapia,Padre,jose.luna20@hotmail.com,2289674830,t.jluna172,jJ8W#7lis2i,1,202400928
+TUT-0982,Daniela,Morales,Herrera,Madre,daniela.morales96@gmail.com,2292993732,t.dmorales569,Gt?79jOsi6c,1,202400928
+TUT-0983,Elena,Quiroz,Medina,Madre,elena.quiroz10@yahoo.com.mx,2287939474,t.equiroz489,2J?8j5Lxchk,1,202400929
+TUT-0984,Daniel,Ibarra,Medina,Padre,daniel.ibarra76@yahoo.com.mx,2792767588,t.dibarra701,lKv38E6$jag,1,202400929
+TUT-0985,Helena,Solís,Cruz,Tía,helena.solis44@outlook.com,2294888441,t.hsolis594,Ywqiw89bI5!,1,202400929
+TUT-0986,Francisco,Tapia,Reyes,Padre,francisco.tapia64@hotmail.com,2288991427,t.ftapia950,8tQjhgVw49#,1,202400930
+TUT-0987,Sofía,Guzmán,Sosa,Madre,sofia.guzman70@outlook.com,2283281170,t.sguzman624,xtZ0Dy2w0#q,1,202400930
+TUT-0988,Jimena,Bautista,Rangel,Madre,jimena.bautista46@hotmail.com,2289869668,t.jbautista354,CzMnf26&ek5,1,202400931
+TUT-0989,Yaretzi,Álvarez,Aguirre,Madre,yaretzi.alvarez81@yahoo.com.mx,2797949760,t.yalvarez365,s78ackAV2k!,1,202400932
+TUT-0990,Héctor,Díaz,Chávez,Padre,hector.diaz40@outlook.com,2282709349,t.hdiaz176,73V1f?zrkeJ,1,202400932
+TUT-0991,Karen,Vázquez,Lagunes,Madre,karen.vazquez70@gmail.com,2721971946,t.kvazquez852,crV$1v1Nlf6,1,202400933
+TUT-0992,Axel,Rangel,Vázquez,Padre,axel.rangel63@yahoo.com.mx,2283225426,t.arangel993,l#nzxv0S01H,1,202400934
+TUT-0993,Lucía,Aguilar,Delgado,Madre,lucia.aguilar67@gmail.com,2297753974,t.laguilar705,htcNp?c046Z,1,202400935
+TUT-0994,Samuel,Santiago,Galván,Padre,samuel.santiago98@yahoo.com.mx,2795029706,t.ssantiago921,H7?8ioj1jmG,1,202400935
+TUT-0995,Miguel Ángel,Pérez,Aguirre,Padre,miguel.perez47@outlook.com,2795138701,t.mperez975,*06aio9YZxq,1,202400936
+TUT-0996,Ana,Cházaro,Hurtado,Madre,ana.chazaro85@hotmail.com,2287489112,t.achazaro981,VQriu#46d7y,1,202400936
+TUT-0997,Ana,Bautista,Quiroz,Madre,ana.bautista13@gmail.com,2289253860,t.abautista428,9do9?aSiFq9,1,202400937
+TUT-0998,Cristian,Cervantes,Ibarra,Padre,cristian.cervantes76@yahoo.com.mx,2289310819,t.ccervantes494,8!qx9xPvyZ1,1,202400937
+TUT-0999,Luz María,Aguilar,Morales,Tutor legal,luz.aguilar15@gmail.com,2795676399,t.laguilar980,l9G6G3rcd$c,1,202400938
+TUT-1000,Abigail,Álvarez,Mendoza,Madre,abigail.alvarez91@outlook.com,2798823743,t.aalvarez619,VvOeb8b5#u8,1,202400939
+TUT-1001,Mónica,Moreno,Vázquez,Madre,monica.moreno39@hotmail.com,2799734723,t.mmoreno247,h6?4nU2Awsk,1,202400940
+TUT-1002,Bruno,Rangel,Romero,Padre,bruno.rangel16@outlook.com,2288170754,t.brangel400,Oq1v#Mmqj71,1,202400941
+TUT-1003,Camila,Ortiz,Cruz,Madre,camila.ortiz67@gmail.com,2289863671,t.cortiz553,X3ml?c68quY,1,202400941
+TUT-1004,Miguel Ángel,González,Cervantes,Tutor legal,miguel.gonzalez36@gmail.com,2725199307,t.mgonzalez553,K10zo2#zvWg,1,202400941
+TUT-1005,Mateo,Galván,Jiménez,Tío,mateo.galvan87@hotmail.com,2287948992,t.mgalvan667,y3H&wOnh3v8,1,202400942
+TUT-1006,Andrés,Delgado,Romero,Tío,andres.delgado96@yahoo.com.mx,2285496966,t.adelgado162,rb#jw5YD99i,1,202400942
+TUT-1007,Adrián,Villegas,Pacheco,Padre,adrian.villegas73@outlook.com,2284978611,t.avillegas290,f!AQooa966k,1,202400943
+TUT-1008,Verónica,Flores,Peña,Madre,veronica.flores67@hotmail.com,2288898726,t.vflores629,MwS95*np0sn,1,202400943
+TUT-1009,Mariana,Cabrera,Chávez,Madre,mariana.cabrera87@gmail.com,2288659318,t.mcabrera669,!J65mie8Pqk,1,202400944
+TUT-1010,Emiliano,Santiago,Cházaro,Padre,emiliano.santiago13@yahoo.com.mx,2296512954,t.esantiago224,cy8!ev5C4No,1,202400944
+TUT-1011,Victoria,Díaz,Tapia,Tía,victoria.diaz69@gmail.com,2281429172,t.vdiaz997,139hTv&iMky,1,202400944
+TUT-1012,Mónica,Aguilar,Cházaro,Madre,monica.aguilar54@yahoo.com.mx,2721059135,t.maguilar344,ua5hx0Ps!D9,1,202400945
+TUT-1013,Julián,Ruiz,Villegas,Padre,julian.ruiz75@hotmail.com,2725355627,t.jruiz266,1E1&5vkuiLw,1,202400945
+TUT-1014,Antonio,Chávez,Carrillo,Padre,antonio.chavez38@yahoo.com.mx,2286088912,t.achavez191,ULy4j3la9#w,1,202400946
+TUT-1015,Brenda,Trujillo,Navarro,Madre,brenda.trujillo11@gmail.com,2289090793,t.btrujillo304,5gZy%Pctu63,1,202400946
+TUT-1016,Javier,Torres,Uscanga,Padre,javier.torres60@outlook.com,2287702955,t.jtorres124,kwT0v82&pUg,1,202400947
+TUT-1017,Ernesto,Ibáñez,Cházaro,Padre,ernesto.ibanez13@gmail.com,2281783053,t.eibanez792,c8Ktk56$Pmo,1,202400948
+TUT-1018,Elena,Carrillo,Zepeda,Madre,elena.carrillo93@gmail.com,2728545789,t.ecarrillo237,6s21cTkghU%,1,202400949
+TUT-1019,Arturo,Córdoba,Mendoza,Padre,arturo.cordoba25@outlook.com,2288301425,t.acordoba132,me0f5ZJ1xy!,1,202400949
+TUT-1020,Luis,Pérez,Tlapa,Padre,luis.perez26@outlook.com,2287142084,t.lperez326,6Y!bj4gdT8g,1,202400950
+TUT-1021,Teresa,Luna,Escobar,Madre,teresa.luna50@gmail.com,2287937838,t.tluna984,0f%XitIn5z0,1,202400950
+TUT-1022,Karen,Domínguez,Trujillo,Madre,karen.dominguez48@gmail.com,2725707533,t.kdominguez833,!dmsR9z3sG1,1,202400951
+TUT-1023,Ernesto,Reyes,Trujillo,Padre,ernesto.reyes89@hotmail.com,2285125658,t.ereyes348,g0lnBD&h6c4,1,202400951
+TUT-1024,Gustavo,Rodríguez,Rojas,Padre,gustavo.rodriguez67@hotmail.com,2725396250,t.grodriguez724,DRhd4uk2*d4,1,202400952
+TUT-1025,Sandra,Gómez,Cházaro,Madre,sandra.gomez39@gmail.com,2297410446,t.sgomez189,i7!gusZaT73,1,202400952
+TUT-1026,Sofía,Ortiz,Vázquez,Madre,sofia.ortiz48@outlook.com,2797841284,t.sortiz672,xzKl4!O0lj0,1,202400953
+TUT-1027,Ricardo,Rangel,Espinosa,Padre,ricardo.rangel89@outlook.com,2288983555,t.rrangel216,nB24u7q*Alb,1,202400953
+TUT-1028,Eduardo,Rivera,López,Padre,eduardo.rivera48@gmail.com,2289476127,t.erivera952,2u8YUho$4pj,1,202400954
+TUT-1029,Abigail,Maldonado,Moreno,Madre,abigail.maldonado20@hotmail.com,2293798619,t.amaldonado384,wYlO6?6fmw7,1,202400954
+TUT-1030,María Fernanda,Barradas,Córdoba,Madre,maria.barradas87@outlook.com,2289802799,t.mbarradas238,&Mdq9ohJ99x,1,202400955
+TUT-1031,Diego,Castro,Carrillo,Padre,diego.castro28@gmail.com,2793695390,t.dcastro360,uJA0s7f&lb1,1,202400955
+TUT-1032,Eduardo,Uscanga,Cházaro,Padre,eduardo.uscanga73@gmail.com,2288020759,t.euscanga705,h1paOu12*Nb,1,202400956
+TUT-1033,Victoria,Solís,Aguirre,Madre,victoria.solis42@hotmail.com,2287779332,t.vsolis374,9lsDOc3e%6q,1,202400956
+TUT-1034,Fátima,Jiménez,Barradas,Madre,fatima.jimenez66@gmail.com,2281897654,t.fjimenez537,55mY7dKp#vm,1,202400957
+TUT-1035,Natalia,Cervantes,Medina,Tía,natalia.cervantes22@outlook.com,2725012611,t.ncervantes149,zq%v3D6v4Sx,1,202400957
+TUT-1036,Gustavo,Salazar,Villegas,Padre,gustavo.salazar23@gmail.com,2793642911,t.gsalazar671,U2!2jsa5Amj,1,202400958
+TUT-1037,Diana,Cortés,Jiménez,Madre,diana.cortes32@yahoo.com.mx,2287427935,t.dcortes300,%joU10w0mkY,1,202400958
+TUT-1038,Kevin,Villa,Escobar,Padre,kevin.villa89@gmail.com,2289429546,t.kvilla270,C$9cVky1u5o,1,202400959
+TUT-1039,Guadalupe,Lagunes,Galván,Madre,guadalupe.lagunes23@gmail.com,2284374617,t.glagunes128,6Krml8%fy7Q,1,202400959
+TUT-1040,Jorge,Pérez,Rangel,Padre,jorge.perez54@yahoo.com.mx,2799393218,t.jperez257,N4z9gAdhs*6,1,202400960
+TUT-1041,Ana Sofía,Trujillo,Montiel,Abuela,ana.trujillo81@outlook.com,2286040552,t.atrujillo936,8?6X0bugyjJ,1,202400960
+TUT-1042,Montserrat,Jiménez,Castro,Madre,montserrat.jimenez17@outlook.com,2721662434,t.mjimenez735,t5Uok3!0eKd,1,202400961
+TUT-1043,Pablo,Sánchez,Ríos,Padre,pablo.sanchez64@yahoo.com.mx,2727515922,t.psanchez329,y1x4j0UN&xf,1,202400961
+TUT-1044,Verónica,Aguilar,Morales,Madre,veronica.aguilar17@yahoo.com.mx,2284914991,t.vaguilar241,#dla77X7Dqb,1,202400962
+TUT-1045,Fernando,Castro,Sosa,Padre,fernando.castro86@outlook.com,2286606240,t.fcastro930,&o1xh9zQiC7,1,202400962
+TUT-1046,Dulce,Montiel,Cortés,Tutor legal,dulce.montiel84@hotmail.com,2292936436,t.dmontiel547,*b0Lkd5ywW5,1,202400962
+TUT-1047,Julieta,Moreno,Montiel,Madre,julieta.moreno68@gmail.com,2285981751,t.jmoreno773,keaTd92D2z&,1,202400963
+TUT-1048,Ofelia,Montiel,Ruiz,Madre,ofelia.montiel62@gmail.com,2288717585,t.omontiel425,eoX2R9*1tws,1,202400964
+TUT-1049,Rodrigo,Franco,López,Padre,rodrigo.franco19@yahoo.com.mx,2728449553,t.rfranco351,2DL5i#s9aas,1,202400964
+TUT-1050,Jorge,Reyes,Barradas,Tío,jorge.reyes93@gmail.com,2283496789,t.jreyes890,AY1n*7s8qit,1,202400964
+TUT-1051,Carlos,Pérez,Chávez,Padre,carlos.perez49@gmail.com,2794837733,t.cperez816,8y!s9Hr6hWl,1,202400965
+TUT-1052,Yaretzi,Maldonado,Galván,Madre,yaretzi.maldonado97@gmail.com,2289686686,t.ymaldonado770,xxlo88G6h*Q,1,202400965
+TUT-1053,Ximena,Castro,Barradas,Madre,ximena.castro70@hotmail.com,2724578188,t.xcastro299,lMnw6?g2Uf1,1,202400966
+TUT-1054,Javier,Tlapa,Jiménez,Padre,javier.tlapa14@yahoo.com.mx,2285178366,t.jtlapa522,0roiHa25G&z,1,202400967
+TUT-1055,Itzel,Ibáñez,Medina,Madre,itzel.ibanez93@hotmail.com,2287834476,t.iibanez588,z&1w3xn9XMf,1,202400967
+TUT-1056,Ofelia,Sosa,Acosta,Madre,ofelia.sosa14@gmail.com,2795763627,t.ososa636,L%wf8tlO7v7,1,202400968
+TUT-1057,Héctor,Jiménez,Guzmán,Padre,hector.jimenez85@gmail.com,2284784797,t.hjimenez665,v4y1vXY&zs9,1,202400968
+TUT-1058,Jesús,Ortiz,Ríos,Padre,jesus.ortiz16@outlook.com,2721190803,t.jortiz722,2fp6%Dq7dmT,1,202400969
+TUT-1059,Verónica,Medina,Lagunes,Madre,veronica.medina11@gmail.com,2299260340,t.vmedina468,?l834sFPbbb,1,202400969
+TUT-1060,Elena,Chávez,Rangel,Madre,elena.chavez94@gmail.com,2287871770,t.echavez622,*Foa1t5hd5J,1,202400970
+TUT-1061,Kevin,Navarro,Escobar,Hermano mayor,kevin.navarro22@outlook.com,2283350582,t.knavarro744,&niz2O93Gxd,2,202400970; 202401273
+TUT-1062,Ivonne,Mora,Álvarez,Madre,ivonne.mora95@gmail.com,2289816754,t.imora854,7tp0!ZMb8jc,1,202400971
+TUT-1063,Santiago,Lara,Uscanga,Tío,santiago.lara80@yahoo.com.mx,2285112947,t.slara452,oT%rlWza533,1,202400971
+TUT-1064,Regina,García,Cházaro,Madre,regina.garcia76@gmail.com,2796928094,t.rgarcia354,48whX#cxsR4,1,202400972
+TUT-1065,Kevin,López,Romero,Padre,kevin.lopez30@hotmail.com,2791597673,t.klopez821,3WEwyrwt39$,1,202400972
+TUT-1066,Sandra,Zamora,Vázquez,Madre,sandra.zamora77@yahoo.com.mx,2725423531,t.szamora518,9bPHi6zi&3u,1,202400973
+TUT-1067,Patricia,Romero,Gutiérrez,Abuela,patricia.romero97@outlook.com,2298897838,t.promero360,C09a3tuMcp&,2,202400973; 202401310
+TUT-1068,Luis,Moreno,Zepeda,Abuelo,luis.moreno77@yahoo.com.mx,2293078592,t.lmoreno859,trxHx81*fZ0,1,202400974
+TUT-1069,Samuel,Montiel,Pacheco,Tío,samuel.montiel31@gmail.com,2728352561,t.smontiel771,DNmfv47nw%9,1,202400975
+TUT-1070,Bruno,Escobar,Rivera,Abuelo,bruno.escobar82@gmail.com,2728464260,t.bescobar506,1Aq#wukX3w6,2,202400975; 202401180
+TUT-1071,Ángel,Orozco,Torres,Abuelo,angel.orozco23@gmail.com,2284931408,t.aorozco238,lY*vqu4E12k,1,202400975
+TUT-1072,Renata,Luna,Uscanga,Madre,renata.luna90@hotmail.com,2285358674,t.rluna320,GW2wli?7c6j,1,202400976
+TUT-1073,Diego,Pérez,Torres,Padre,diego.perez17@outlook.com,2721250306,t.dperez579,B8vf$80Yjgs,1,202400976
+TUT-1074,Mónica,Álvarez,Tlapa,Madre,monica.alvarez78@hotmail.com,2299537600,t.malvarez422,kPb5w?a48Zz,1,202400977
+TUT-1075,Ximena,Cervantes,Uscanga,Madre,ximena.cervantes75@gmail.com,2292167299,t.xcervantes136,A%4ry26cxdB,1,202400978
+TUT-1076,Francisco,Cervantes,Lagunes,Padre,francisco.cervantes19@outlook.com,2284282725,t.fcervantes811,7CM6w!2siaq,1,202400978
+TUT-1077,Alejandra,Cervantes,Zamora,Madre,alejandra.cervantes40@gmail.com,2726027430,t.acervantes703,6Zw%j0uhk8P,1,202400979
+TUT-1078,Ernesto,Vázquez,Cervantes,Padre,ernesto.vazquez53@gmail.com,2288597257,t.evazquez956,a?91n4zHtMl,1,202400979
+TUT-1079,Brenda,Zepeda,Cruz,Madre,brenda.zepeda42@hotmail.com,2281246909,t.bzepeda560,yf0yA#xw66B,1,202400980
+TUT-1080,Itzel,Soto,Medina,Madre,itzel.soto14@outlook.com,2282784623,t.isoto421,kUOji*bd314,1,202400981
+TUT-1081,Juan Carlos,Báez,Cruz,Tío,juan.baez94@gmail.com,2281857244,t.jbaez206,0jb4dKV!r9m,1,202400981
+TUT-1082,Estefanía,Maldonado,Vázquez,Madre,estefania.maldonado81@hotmail.com,2285587148,t.emaldonado336,5ov$1dG6Cja,1,202400982
+TUT-1083,Kevin,Rangel,Zepeda,Padre,kevin.rangel20@hotmail.com,2281048014,t.krangel471,u7*9Fc3jkHs,1,202400982
+TUT-1084,Camila,Bautista,Lagunes,Madre,camila.bautista80@yahoo.com.mx,2288669651,t.cbautista488,3pX!4iep8wP,1,202400983
+TUT-1085,Andrea,Galván,Herrera,Madre,andrea.galvan34@hotmail.com,2726276502,t.agalvan997,Pv0#ytXr7d8,1,202400984
+TUT-1086,Antonio,Ramírez,Ibáñez,Padre,antonio.ramirez24@hotmail.com,2287165299,t.aramirez903,u8I$mb2E6qh,1,202400984
+TUT-1087,Valeria,Aguilar,Córdoba,Madre,valeria.aguilar22@gmail.com,2293567367,t.vaguilar584,ywpBj!e5S45,1,202400985
+TUT-1088,Daniela,Torres,Sosa,Madre,daniela.torres30@gmail.com,2796503093,t.dtorres123,ro7iWt66c!O,1,202400986
+TUT-1089,Fernando,Castillo,Sánchez,Padre,fernando.castillo74@gmail.com,2796795734,t.fcastillo765,isrbP43R%g6,1,202400986
+TUT-1090,Fernanda,Salazar,Galván,Madre,fernanda.salazar70@gmail.com,2281879636,t.fsalazar240,gf&12zXvM5v,1,202400987
+TUT-1091,Andrés,Torres,Díaz,Padre,andres.torres32@hotmail.com,2288047103,t.atorres463,&Ie23Wqn3qg,1,202400987
+TUT-1092,Luis,Zepeda,Delgado,Padre,luis.zepeda69@hotmail.com,2725853583,t.lzepeda484,Eid3tE#zf96,1,202400988
+TUT-1093,Rocío,Cruz,Ramírez,Madre,rocio.cruz96@hotmail.com,2724273912,t.rcruz115,ne51MvjM&c3,1,202400988
+TUT-1094,Javier,Aguirre,Gómez,Padre,javier.aguirre95@outlook.com,2794000411,t.jaguirre322,&4i9PE5ruee,1,202400989
+TUT-1095,Camila,Vargas,Domínguez,Madre,camila.vargas20@gmail.com,2291041887,t.cvargas783,8*V2tgp8Exg,1,202400989
+TUT-1096,Leonardo,Gutiérrez,Trujillo,Padre,leonardo.gutierrez52@hotmail.com,2295811368,t.lgutierrez515,98$hyOkSg6g,1,202400990
+TUT-1097,Karen,Mora,Rangel,Madre,karen.mora90@yahoo.com.mx,2285624618,t.kmora403,af?7cQh8E8o,1,202400990
+TUT-1098,María,Tlapa,Cabrera,Tía,maria.tlapa87@yahoo.com.mx,2296492038,t.mtlapa600,Up$1zs6kFd4,1,202400990
+TUT-1099,Ernesto,Ruiz,Domínguez,Padre,ernesto.ruiz90@gmail.com,2299732382,t.eruiz560,u0p?R1Gmdg6,1,202400991
+TUT-1100,María,Bautista,Aguilar,Madre,maria.bautista84@hotmail.com,2288217890,t.mbautista329,eR%1b6dL9mt,1,202400991
+TUT-1101,Estefanía,Zamora,Romero,Madre,estefania.zamora27@gmail.com,2284302763,t.ezamora702,%AF99v4fzpw,1,202400992
+TUT-1102,Rodrigo,Vázquez,Trujillo,Padre,rodrigo.vazquez12@gmail.com,2294768451,t.rvazquez865,c0q&3mI3Ngc,1,202400993
+TUT-1103,Ana Sofía,Ibáñez,Zepeda,Madre,ana.ibanez81@yahoo.com.mx,2283180127,t.aibanez125,m57?R9kybKe,1,202400993
+TUT-1104,Ismael,Ramos,Acosta,Padre,ismael.ramos75@outlook.com,2288643576,t.iramos650,#Jq3aV42tnq,1,202400994
+TUT-1105,Lucía,Villegas,Castillo,Madre,lucia.villegas97@gmail.com,2295023032,t.lvillegas813,Cowy*iI4f99,1,202400994
+TUT-1106,Isabella,Contreras,Escobar,Madre,isabella.contreras46@yahoo.com.mx,2288679925,t.icontreras882,lm397UdF#tc,1,202400995
+TUT-1107,Gael,Navarro,Ibáñez,Padre,gael.navarro43@gmail.com,2282524115,t.gnavarro439,kb7u6oUk%5E,1,202400995
+TUT-1108,Gustavo,Lagunes,Acosta,Tío,gustavo.lagunes68@hotmail.com,2288174630,t.glagunes717,%Xxko14aM2c,1,202400995
+TUT-1109,Sandra,Tapia,Salazar,Madre,sandra.tapia27@outlook.com,2296102750,t.stapia764,9h$Enr5B7kb,1,202400996
+TUT-1110,Gustavo,Quiroz,López,Padre,gustavo.quiroz85@gmail.com,2284002997,t.gquiroz250,?kzBuk1w17L,1,202400996
+TUT-1111,Víctor,Córdoba,Morales,Abuelo,victor.cordoba37@yahoo.com.mx,2792701802,t.vcordoba334,z43Ha?v1nId,1,202400996
+TUT-1112,Ivonne,Pérez,Uscanga,Madre,ivonne.perez39@gmail.com,2281795456,t.iperez240,gSMiv$4g4t8,1,202400997
+TUT-1113,Elena,Maldonado,Rangel,Madre,elena.maldonado61@hotmail.com,2793473553,t.emaldonado348,A3mk&w2Qdm3,1,202400998
+TUT-1114,Victoria,Castillo,Bautista,Madre,victoria.castillo63@gmail.com,2727449349,t.vcastillo537,9Do2j!Qbnt7,1,202400999
+TUT-1115,Axel,Rivera,Cházaro,Padre,axel.rivera56@gmail.com,2723914927,t.arivera324,0y83ykk#uAV,1,202400999
+TUT-1116,Verónica,Montiel,Pacheco,Abuela,veronica.montiel22@gmail.com,2793735471,t.vmontiel678,7qS8di5*tLa,1,202401000
+TUT-1117,Ofelia,Gutiérrez,Cortés,Tía,ofelia.gutierrez68@outlook.com,2793953578,t.ogutierrez763,Uv*q4rlQ8p7,1,202401000
+TUT-1118,Eduardo,González,Salazar,Padre,eduardo.gonzalez13@gmail.com,2798063512,t.egonzalez414,Bts214u#Swd,1,202401001
+TUT-1119,Verónica,Lagunes,Lagunes,Madre,veronica.lagunes67@hotmail.com,2724954236,t.vlagunes598,4c*dqQGq4q0,1,202401001
+TUT-1120,Mónica,Carrillo,Lagunes,Madre,monica.carrillo24@yahoo.com.mx,2288605539,t.mcarrillo827,0Oa3wGh6*xt,1,202401002
+TUT-1121,Ana Sofía,Ibarra,Moreno,Madre,ana.ibarra45@yahoo.com.mx,2288958949,t.aibarra540,bq2g38%FtIe,1,202401003
+TUT-1122,Camila,Castro,Villegas,Madre,camila.castro62@gmail.com,2723940597,t.ccastro747,bmvE5wH1e3#,1,202401004
+TUT-1123,Marco,Trujillo,Carrillo,Tío,marco.trujillo27@gmail.com,2281761871,t.mtrujillo444,nIoPd6v0q%5,1,202401004
+TUT-1124,Alejandra,Ibarra,Báez,Tutor legal,alejandra.ibarra87@gmail.com,2289682405,t.aibarra634,f53e*1SuSaf,1,202401004
+TUT-1125,Zoe,Soto,Salazar,Madre,zoe.soto80@hotmail.com,2797498554,t.zsoto831,D30elnuP%7w,1,202401005
+TUT-1126,Marco Antonio,Domínguez,Jiménez,Padre,marco.dominguez53@hotmail.com,2287498122,t.mdominguez227,R!65Eadjv6e,1,202401005
+TUT-1127,Regina,Cabrera,Acosta,Abuela,regina.cabrera57@hotmail.com,2288227592,t.rcabrera365,o?P3V9ads9u,2,202401005; 202401057
+TUT-1128,Fátima,Peña,Romero,Madre,fatima.pena75@yahoo.com.mx,2724720267,t.fpena804,?jut5cLE30a,1,202401006
+TUT-1129,Ismael,Rojas,Aguirre,Padre,ismael.rojas60@gmail.com,2727020823,t.irojas875,46*ExnKs8kc,1,202401007
+TUT-1130,Paola,Medina,Franco,Madre,paola.medina33@hotmail.com,2287889934,t.pmedina349,!6nch2riED4,1,202401007
+TUT-1131,Alejandro,Zepeda,Cervantes,Padre,alejandro.zepeda79@yahoo.com.mx,2285880724,t.azepeda485,k5V6kBip!q2,1,202401008
+TUT-1132,Paola,Castillo,Zamora,Madre,paola.castillo10@yahoo.com.mx,2299084848,t.pcastillo394,4Bw3#zSd6wn,1,202401009
+TUT-1133,Emiliano,Espinosa,Uscanga,Padre,emiliano.espinosa35@yahoo.com.mx,2285998332,t.eespinosa953,uP!jhL45rk6,1,202401009
+TUT-1134,Emiliano,Chávez,Castillo,Padre,emiliano.chavez23@gmail.com,2729129650,t.echavez285,F8b9iN?9vij,1,202401010
+TUT-1135,Andrés,Cházaro,Rojas,Tío,andres.chazaro19@gmail.com,2288602131,t.achazaro305,tou46WxtN#3,1,202401010
+TUT-1136,Pablo,García,Herrera,Padre,pablo.garcia29@outlook.com,2299959899,t.pgarcia833,mjuu70$LO8g,1,202401011
+TUT-1137,Dulce,Chávez,González,Madre,dulce.chavez62@gmail.com,2284931074,t.dchavez904,llGw3vJ5&h6,1,202401011
+TUT-1138,Julieta,Lara,Villegas,Madre,julieta.lara22@outlook.com,2284574882,t.jlara445,omPb*55fZu5,1,202401012
+TUT-1139,Antonio,Zepeda,Ramos,Hermano mayor,antonio.zepeda74@hotmail.com,2297597082,t.azepeda806,b%20IhypMt7,1,202401012
+TUT-1140,Teresa,Domínguez,Castro,Madre,teresa.dominguez68@yahoo.com.mx,2797182042,t.tdominguez722,E!0A1j3aohq,1,202401013
+TUT-1141,Francisco,Ramírez,Franco,Padre,francisco.ramirez23@gmail.com,2286939209,t.framirez429,dRlul#364Xa,1,202401013
+TUT-1142,Julián,Martínez,Sánchez,Abuelo,julian.martinez28@yahoo.com.mx,2295334364,t.jmartinez930,3H4r#xhH8pq,1,202401014
+TUT-1143,Andrés,Barradas,Escobar,Hermano mayor,andres.barradas21@gmail.com,2285795072,t.abarradas267,?uEu7x8zcD9,1,202401014
+TUT-1144,Santiago,Mendoza,Lagunes,Padre,santiago.mendoza37@outlook.com,2798604685,t.smendoza710,V3$axB7x3tm,1,202401015
+TUT-1145,Helena,Franco,Tapia,Madre,helena.franco89@yahoo.com.mx,2728405035,t.hfranco507,!zq5ok84qPQ,1,202401016
+TUT-1146,Diego,Mora,Díaz,Padre,diego.mora84@hotmail.com,2289907356,t.dmora733,uxFr1F4i!0o,1,202401016
+TUT-1147,Rocío,Ibáñez,Guzmán,Madre,rocio.ibanez80@gmail.com,2792836291,t.ribanez922,7X2?b3ixwVh,1,202401017
+TUT-1148,Miguel,Herrera,González,Padre,miguel.herrera50@gmail.com,2284703847,t.mherrera903,6*pu3HbbSv4,1,202401018
+TUT-1149,Renata,Ruiz,Castro,Madre,renata.ruiz43@outlook.com,2723405367,t.rruiz396,vcEYg%d55x0,1,202401018
+TUT-1150,Iván,Trujillo,Escobar,Tío,ivan.trujillo41@gmail.com,2726718910,t.itrujillo459,tv9i5?SgGa9,1,202401018
+TUT-1151,Abigail,Álvarez,Cervantes,Madre,abigail.alvarez68@gmail.com,2281659337,t.aalvarez826,bi*oLCg56z5,1,202401019
+TUT-1152,Rodrigo,Romero,Rojas,Padre,rodrigo.romero56@gmail.com,2282795927,t.rromero692,#EhHj75ij2l,1,202401019
+TUT-1153,Marco,Barradas,Córdoba,Padre,marco.barradas73@yahoo.com.mx,2293392354,t.mbarradas110,8mJ%4flUxz1,1,202401020
+TUT-1154,Karen,Morales,Herrera,Madre,karen.morales66@yahoo.com.mx,2288016033,t.kmorales852,O?651jsdBdu,1,202401020
+TUT-1155,Citlali,Ortiz,Bautista,Madre,citlali.ortiz62@outlook.com,2285024655,t.cortiz369,xm$hk2H3hX1,1,202401021
+TUT-1156,Manuel,Maldonado,Ramos,Padre,manuel.maldonado54@gmail.com,2287267163,t.mmaldonado958,k#6yFL2x4ue,1,202401021
+TUT-1157,Teresa,Solís,Hernández,Tutor legal,teresa.solis72@hotmail.com,2794949992,t.tsolis294,IuPhc3w8r!6,1,202401021
+TUT-1158,Citlali,Tapia,Villegas,Madre,citlali.tapia22@gmail.com,2288559797,t.ctapia593,Vq$1fm2T9fi,1,202401022
+TUT-1159,Francisco,Franco,Pérez,Padre,francisco.franco69@outlook.com,2282465763,t.ffranco418,en92Spb5Qx&,1,202401022
+TUT-1160,Eduardo,Cabrera,Tapia,Abuelo,eduardo.cabrera49@hotmail.com,2799276384,t.ecabrera598,eC?lvtGx678,1,202401022
+TUT-1161,Emanuel,Luna,Luna,Padre,emanuel.luna96@hotmail.com,2721330584,t.eluna308,3qU0s7jLu%k,1,202401023
+TUT-1162,Rocío,Santiago,Ruiz,Madre,rocio.santiago95@outlook.com,2795838386,t.rsantiago123,x73rqxB2%eO,1,202401023
+TUT-1163,Julieta,Gutiérrez,Barradas,Madre,julieta.gutierrez16@outlook.com,2294862021,t.jgutierrez872,n&jquAa4H12,1,202401024
+TUT-1164,Ricardo,Ríos,González,Padre,ricardo.rios94@gmail.com,2795712505,t.rrios870,8kx0!pt2lLN,1,202401024
+TUT-1165,Victoria,Franco,Báez,Madre,victoria.franco80@hotmail.com,2283126854,t.vfranco890,aq8$v82RaTh,1,202401025
+TUT-1166,Samuel,Maldonado,Solís,Padre,samuel.maldonado90@yahoo.com.mx,2294201153,t.smaldonado325,bw*70TYwr8e,1,202401025
+TUT-1167,Brenda,Díaz,Soto,Madre,brenda.diaz90@outlook.com,2281084919,t.bdiaz687,q88t&JAk8nm,1,202401026
+TUT-1168,Pablo,Ruiz,Ibáñez,Padre,pablo.ruiz78@gmail.com,2282057771,t.pruiz698,lO25aM#ghq2,1,202401026
+TUT-1169,Helena,Hurtado,Salazar,Madre,helena.hurtado30@gmail.com,2284357473,t.hhurtado167,3j4lc*0zXIe,1,202401027
+TUT-1170,Raúl,Salazar,Díaz,Padre,raul.salazar48@yahoo.com.mx,2282778099,t.rsalazar400,0*e1o3sRvMi,1,202401027
+TUT-1171,Héctor,Guzmán,Rojas,Padre,hector.guzman80@outlook.com,2791823865,t.hguzman432,j5f8i*6PqRl,1,202401028
+TUT-1172,Daniel,González,Orozco,Hermano mayor,daniel.gonzalez21@yahoo.com.mx,2282311350,t.dgonzalez329,nfe52HH?r1x,1,202401028
+TUT-1173,Manuel,Ibáñez,Fuentes,Abuelo,manuel.ibanez59@gmail.com,2299987925,t.mibanez235,d12REo4lsv!,1,202401028
+TUT-1174,Ricardo,Cruz,Tapia,Padre,ricardo.cruz15@gmail.com,2288640915,t.rcruz479,smX1$Wg4vt6,1,202401029
+TUT-1175,Isabella,Quiroz,Lagunes,Madre,isabella.quiroz12@yahoo.com.mx,2288810092,t.iquiroz664,?20rwsAwFj2,1,202401029
+TUT-1176,Alejandra,Mendoza,Báez,Madre,alejandra.mendoza69@hotmail.com,2724972935,t.amendoza803,F5Vrk91s#zi,1,202401030
+TUT-1177,Mateo,Domínguez,Moreno,Padre,mateo.dominguez34@gmail.com,2291456555,t.mdominguez705,&No8sH4x8qr,1,202401030
+TUT-1178,Teresa,Aguilar,Cortés,Madre,teresa.aguilar35@outlook.com,2284029080,t.taguilar464,qAz?0Ioj30o,1,202401031
+TUT-1179,Fernanda,Ibarra,Quiroz,Abuela,fernanda.ibarra17@hotmail.com,2282719950,t.fibarra100,cu39qM?6znN,1,202401031
+TUT-1180,Gabriel,Orozco,Bautista,Padre,gabriel.orozco11@gmail.com,2287846359,t.gorozco757,bo61n?w0GzX,1,202401032
+TUT-1181,Mariana,Galván,Espinosa,Madre,mariana.galvan54@yahoo.com.mx,2721697654,t.mgalvan133,nl?78Rd4eqU,1,202401033
+TUT-1182,Lucía,Moreno,Orozco,Madre,lucia.moreno33@gmail.com,2282221811,t.lmoreno774,8Ovr6O!r9lq,1,202401034
+TUT-1183,Juan Carlos,Zepeda,Pacheco,Tío,juan.zepeda31@gmail.com,2284905969,t.jzepeda385,bVhkH2x&8v5,1,202401035
+TUT-1184,Andrea,Ortiz,Uscanga,Tía,andrea.ortiz52@gmail.com,2798766799,t.aortiz373,e5vl4L8Kg*e,2,202401035; 202401062
+TUT-1185,Renata,Domínguez,Rangel,Madre,renata.dominguez88@hotmail.com,2291471241,t.rdominguez555,W7afP38ywe*,1,202401036
+TUT-1186,Carlos,Jiménez,Flores,Padre,carlos.jimenez65@gmail.com,2298536807,t.cjimenez394,BykMel1!e04,1,202401037
+TUT-1187,Dulce,Tlapa,Rodríguez,Abuela,dulce.tlapa42@hotmail.com,2295511632,t.dtlapa739,$ZX6kl5uj4j,1,202401037
+TUT-1188,Laura,Maldonado,Hernández,Madre,laura.maldonado12@gmail.com,2287474905,t.lmaldonado417,AouCa4*d08w,1,202401038
+TUT-1189,Mateo,Flores,Bautista,Padre,mateo.flores46@yahoo.com.mx,2299509888,t.mflores164,8F8c9q*bwNt,1,202401038
+TUT-1190,Teresa,Galván,Chávez,Abuela,teresa.galvan57@outlook.com,2724142088,t.tgalvan397,rxM7S&8rro6,1,202401039
+TUT-1191,Karla,Ramírez,Chávez,Abuela,karla.ramirez77@hotmail.com,2798737990,t.kramirez959,gK26yxg!cL6,1,202401039
+TUT-1192,Francisco,Jiménez,Torres,Padre,francisco.jimenez58@outlook.com,2727185370,t.fjimenez729,8#RpNed2ed0,1,202401040
+TUT-1193,Patricia,Luna,Mora,Tía,patricia.luna37@yahoo.com.mx,2791629968,t.pluna722,2dU&qx0uu0H,1,202401041
+TUT-1194,Gael,Rojas,Galván,Hermano mayor,gael.rojas69@outlook.com,2283496441,t.grojas921,c8cQOdkw47&,1,202401041
+TUT-1195,Ángel,Lagunes,Villa,Hermano mayor,angel.lagunes60@gmail.com,2287668364,t.alagunes360,y03slG0&zOm,1,202401041
+TUT-1196,Ofelia,Guzmán,Ramos,Madre,ofelia.guzman19@gmail.com,2798878943,t.oguzman580,VT1ow8&xgc3,1,202401042
+TUT-1197,José Luis,Fuentes,Álvarez,Padre,jose.fuentes51@gmail.com,2289161997,t.jfuentes172,2Zyww99kg#Q,1,202401043
+TUT-1198,Sandra,Orozco,Orozco,Madre,sandra.orozco53@hotmail.com,2282789042,t.sorozco334,mS7*3vj1iBo,1,202401043
+TUT-1199,Teresa,Guzmán,Mora,Madre,teresa.guzman77@gmail.com,2726630276,t.tguzman464,d!Vyf4Qa56x,1,202401044
+TUT-1200,Héctor,Vázquez,Herrera,Padre,hector.vazquez87@outlook.com,2284928483,t.hvazquez692,6$Tr4pTx3ca,1,202401044
+TUT-1201,Daniel,Barradas,Gutiérrez,Padre,daniel.barradas85@outlook.com,2282352977,t.dbarradas994,KEuyen$r228,1,202401045
+TUT-1202,Ofelia,Galván,Salazar,Madre,ofelia.galvan75@outlook.com,2725246196,t.ogalvan868,%939vXpcjsY,1,202401045
+TUT-1203,Santiago,Rojas,Aguirre,Padre,santiago.rojas70@yahoo.com.mx,2296297322,t.srojas340,Kk3?Qmax3b9,1,202401046
+TUT-1204,Carlos,Torres,Medina,Padre,carlos.torres10@gmail.com,2286667975,t.ctorres279,#f9f5GxjoZ2,1,202401047
+TUT-1205,Ximena,Martínez,Peña,Madre,ximena.martinez81@outlook.com,2289721871,t.xmartinez454,6K7qeR#3wbc,1,202401047
+TUT-1206,Carolina,Delgado,Franco,Madre,carolina.delgado61@gmail.com,2294422122,t.cdelgado293,aa74exnI?3W,1,202401048
+TUT-1207,Patricia,Hernández,Tlapa,Abuela,patricia.hernandez37@yahoo.com.mx,2287853129,t.phernandez459,W3xaz!Yd41j,1,202401049
+TUT-1208,Andrés,Cruz,Soto,Padre,andres.cruz55@yahoo.com.mx,2799992269,t.acruz261,nG7&ik4j0Gp,1,202401050
+TUT-1209,Rocío,Ríos,Quiroz,Madre,rocio.rios44@gmail.com,2289104417,t.rrios768,V0jRo6h#q6y,1,202401051
+TUT-1210,Carlos,Báez,Báez,Padre,carlos.baez61@hotmail.com,2288931401,t.cbaez168,xDG&i9g85pw,1,202401051
+TUT-1211,Abigail,Vázquez,Moreno,Madre,abigail.vazquez98@yahoo.com.mx,2295894928,t.avazquez442,0uoK4skJe*3,1,202401052
+TUT-1212,Raúl,Castro,García,Padre,raul.castro58@outlook.com,2282389536,t.rcastro560,x21pjtVv3M%,1,202401052
+TUT-1213,Karla,Barradas,Ortiz,Madre,karla.barradas64@gmail.com,2281425051,t.kbarradas898,56eMkAp!mf2,1,202401053
+TUT-1214,Jorge,Díaz,González,Padre,jorge.diaz82@hotmail.com,2723572813,t.jdiaz933,pUGm7%7yix5,1,202401053
+TUT-1215,Laura,Cortés,Báez,Madre,laura.cortes33@outlook.com,2791277889,t.lcortes693,Qi72y?Ic7go,1,202401054
+TUT-1216,Hugo,Sosa,Reyes,Padre,hugo.sosa71@outlook.com,2293425843,t.hsosa763,jjr*h847DAs,1,202401054
+TUT-1217,Valeria,Uscanga,Salazar,Madre,valeria.uscanga70@outlook.com,2291448319,t.vuscanga125,q60ln$1kWUn,1,202401055
+TUT-1218,Eduardo,Zepeda,Romero,Padre,eduardo.zepeda88@gmail.com,2299309029,t.ezepeda755,6nKwi4Oz%9p,1,202401055
+TUT-1219,Andrea,Torres,Mendoza,Tía,andrea.torres33@hotmail.com,2284736291,t.atorres218,v7qiu1Fi#6H,1,202401055
+TUT-1220,Victoria,Solís,Hernández,Madre,victoria.solis11@hotmail.com,2723640150,t.vsolis974,IyFr78ihm6*,1,202401056
+TUT-1221,Luz María,Romero,Maldonado,Madre,luz.romero42@gmail.com,2794145659,t.lromero675,s1g#n9HzyI8,1,202401057
+TUT-1222,Daniel,Cruz,Ibáñez,Padre,daniel.cruz49@gmail.com,2281852525,t.dcruz175,2l9l!tr1LsO,1,202401057
+TUT-1223,Carlos,Reyes,Romero,Abuelo,carlos.reyes72@outlook.com,2796159467,t.creyes729,6wHe4X&knu5,1,202401058
+TUT-1224,Montserrat,Barradas,Torres,Abuela,montserrat.barradas36@yahoo.com.mx,2284622770,t.mbarradas407,022qge$kPnD,1,202401058
+TUT-1225,Zoe,Santiago,Córdoba,Madre,zoe.santiago25@gmail.com,2285034939,t.zsantiago853,p7l&4ghDwF9,1,202401059
+TUT-1226,Paola,Rivera,Mendoza,Abuela,paola.rivera17@outlook.com,2288076790,t.privera969,e$3f8xde2XC,1,202401059
+TUT-1227,Victoria,Morales,Ramírez,Madre,victoria.morales64@outlook.com,2728816296,t.vmorales687,jz5ZssjQ4%8,1,202401060
+TUT-1228,Axel,Hurtado,Maldonado,Padre,axel.hurtado94@gmail.com,2284799225,t.ahurtado102,0m2ur2Y#Odo,1,202401060
+TUT-1229,María Fernanda,Carrillo,Villegas,Madre,maria.carrillo91@yahoo.com.mx,2298721629,t.mcarrillo264,6ouU4e9Hjz?,1,202401061
+TUT-1230,Miguel Ángel,Sánchez,Domínguez,Padre,miguel.sanchez19@hotmail.com,2799597169,t.msanchez925,q5C!nylBo13,1,202401061
+TUT-1231,Guadalupe,Cervantes,Martínez,Madre,guadalupe.cervantes50@yahoo.com.mx,2797530688,t.gcervantes462,K7x$u9Lzj3b,1,202401062
+TUT-1232,Carlos,Lara,Orozco,Padre,carlos.lara94@outlook.com,2284662284,t.clara736,q87Hl6Aon?c,1,202401062
+TUT-1233,Ofelia,Guzmán,Quiroz,Madre,ofelia.guzman63@outlook.com,2298004749,t.oguzman710,Dggo!6Hw40u,1,202401063
+TUT-1234,Camila,Tapia,Ramírez,Madre,camila.tapia46@gmail.com,2283356932,t.ctapia392,qy5d7NpB5*z,1,202401064
+TUT-1235,Santiago,Aguirre,Cházaro,Padre,santiago.aguirre28@hotmail.com,2296765421,t.saguirre626,Mllc19%kdQ3,1,202401064
+TUT-1236,Zoe,Escobar,Delgado,Hermana mayor,zoe.escobar86@outlook.com,2721478838,t.zescobar177,?zrCIj28cw3,1,202401064
+TUT-1237,Ivonne,Báez,Martínez,Madre,ivonne.baez72@hotmail.com,2281881583,t.ibaez302,3zud?Hi6Ib3,1,202401065
+TUT-1238,Karla,Ruiz,Escobar,Hermana mayor,karla.ruiz58@hotmail.com,2285425557,t.kruiz588,yi04Bh?zSv2,1,202401065
+TUT-1239,Patricia,Navarro,Bautista,Madre,patricia.navarro56@yahoo.com.mx,2297774578,t.pnavarro406,c6qW54mTxv*,1,202401066
+TUT-1240,Ricardo,Navarro,Ríos,Padre,ricardo.navarro52@hotmail.com,2281190837,t.rnavarro966,19QMoh#wm2l,1,202401066
+TUT-1241,Guadalupe,Soto,Villegas,Madre,guadalupe.soto25@hotmail.com,2285447733,t.gsoto559,lmt3JJg6a?7,1,202401067
+TUT-1242,Sergio,Moreno,Espinosa,Padre,sergio.moreno78@gmail.com,2793740506,t.smoreno491,ssEb2Lxg6&9,1,202401067
+TUT-1243,Erick,Galván,Salazar,Tío,erick.galvan88@gmail.com,2291909364,t.egalvan723,9m&mg9WBnp3,1,202401067
+TUT-1244,Valeria,Rodríguez,Soto,Madre,valeria.rodriguez24@outlook.com,2285251260,t.vrodriguez243,46Ta#sa3lrD,1,202401068
+TUT-1245,Erick,Castro,Contreras,Padre,erick.castro55@gmail.com,2791290407,t.ecastro560,0jF3nt8!spB,1,202401068
+TUT-1246,Ángel,Rodríguez,Orozco,Tutor legal,angel.rodriguez71@hotmail.com,2286999614,t.arodriguez929,Wzs440rKep#,1,202401069
+TUT-1247,Carlos,Castro,González,Hermano mayor,carlos.castro74@yahoo.com.mx,2297887827,t.ccastro363,z$Z0qmK47gd,2,202401069; 202401249
+TUT-1248,Gabriela,Trujillo,Torres,Madre,gabriela.trujillo78@yahoo.com.mx,2797956089,t.gtrujillo966,nl!s4Q86Upw,1,202401070
+TUT-1249,Daniel,Domínguez,Castillo,Padre,daniel.dominguez62@outlook.com,2796900394,t.ddominguez557,w0g$rTShs42,1,202401070
+TUT-1250,Daniela,Cabrera,Tapia,Madre,daniela.cabrera89@gmail.com,2283684493,t.dcabrera668,2x5Co5Hssz!,1,202401071
+TUT-1251,Ángel,Galván,Rivera,Padre,angel.galvan24@outlook.com,2286296184,t.agalvan802,XdrKk87&lh2,1,202401072
+TUT-1252,Arturo,Ramos,Cabrera,Padre,arturo.ramos74@hotmail.com,2281239373,t.aramos859,?sJ19gTj4ri,1,202401073
+TUT-1253,Paola,Espinosa,López,Madre,paola.espinosa91@hotmail.com,2723320822,t.pespinosa264,3P?1Onfut6d,1,202401073
+TUT-1254,Andrea,Villa,Ibarra,Madre,andrea.villa50@hotmail.com,2285253624,t.avilla684,uN&1Cs0yvd1,1,202401074
+TUT-1255,Kevin,Reyes,Sánchez,Padre,kevin.reyes29@gmail.com,2288844039,t.kreyes284,R5fpXv6o6&t,1,202401074
+TUT-1256,Ángel,Cervantes,Carrillo,Padre,angel.cervantes31@outlook.com,2288135220,t.acervantes855,7CUnpxs#t11,1,202401075
+TUT-1257,Mónica,Zepeda,Morales,Madre,monica.zepeda46@gmail.com,2282126836,t.mzepeda148,Dqx5mvd4C8%,1,202401075
+TUT-1258,Valeria,Bautista,Díaz,Madre,valeria.bautista39@gmail.com,2281726875,t.vbautista607,&ez1Jn74Oys,1,202401076
+TUT-1259,Rocío,Vázquez,Acosta,Madre,rocio.vazquez33@yahoo.com.mx,2795649525,t.rvazquez487,sR#ld8n52Ua,1,202401077
+TUT-1260,Gael,Morales,Martínez,Padre,gael.morales17@gmail.com,2281553879,t.gmorales214,15lg!qv0LDz,1,202401077
+TUT-1261,Renata,Morales,Herrera,Abuela,renata.morales90@gmail.com,2797329206,t.rmorales663,14lgSnJq2x*,1,202401077
+TUT-1262,María,Gutiérrez,Herrera,Tutor legal,maria.gutierrez53@hotmail.com,2727764808,t.mgutierrez453,#91fEkSa2tq,1,202401078
+TUT-1263,Dulce,Gutiérrez,Morales,Hermana mayor,dulce.gutierrez77@outlook.com,2292302887,t.dgutierrez172,Pu8rrv5$8bP,1,202401078
+TUT-1264,Manuel,Chávez,Escobar,Padre,manuel.chavez20@outlook.com,2287398549,t.mchavez291,5rqT$e82pwV,1,202401079
+TUT-1265,Ofelia,Aguilar,Córdoba,Madre,ofelia.aguilar16@gmail.com,2288131576,t.oaguilar339,gz$kH34dUg1,1,202401079
+TUT-1266,Carlos,Villa,Quiroz,Padre,carlos.villa17@gmail.com,2288812659,t.cvilla673,4e$8P1Ncelh,1,202401080
+TUT-1267,Estefanía,Herrera,Ibarra,Madre,estefania.herrera38@hotmail.com,2288170732,t.eherrera270,9PB&xer01xo,1,202401080
+TUT-1268,Emiliano,Fuentes,Domínguez,Padre,emiliano.fuentes85@yahoo.com.mx,2284088623,t.efuentes912,psaP7H$5wt3,1,202401081
+TUT-1269,Jorge,Romero,Escobar,Padre,jorge.romero70@gmail.com,2297710780,t.jromero835,06aix9Wo#Rr,1,202401082
+TUT-1270,Renata,Domínguez,Báez,Madre,renata.dominguez10@yahoo.com.mx,2723464804,t.rdominguez351,Z1k3E5m$kzu,1,202401082
+TUT-1271,Victoria,Cruz,Montiel,Madre,victoria.cruz75@hotmail.com,2284817037,t.vcruz483,p&A7g0w2Kjy,1,202401083
+TUT-1272,Erick,González,Vázquez,Padre,erick.gonzalez60@gmail.com,2288520151,t.egonzalez224,Wgy?8gS19kn,1,202401083
+TUT-1273,Valeria,Zamora,Pacheco,Abuela,valeria.zamora72@yahoo.com.mx,2299341814,t.vzamora827,5g#3Gam5teR,2,202401083; 202401186
+TUT-1274,Brenda,Mendoza,Ortiz,Madre,brenda.mendoza15@gmail.com,2727205113,t.bmendoza448,cgrS#d6v1Q8,1,202401084
+TUT-1275,Joaquín,Rodríguez,Navarro,Padre,joaquin.rodriguez50@outlook.com,2285043384,t.jrodriguez123,Gg!9f46bOxe,1,202401085
+TUT-1276,Zoe,Cabrera,Montiel,Madre,zoe.cabrera25@gmail.com,2288964960,t.zcabrera573,3c&99AFpflj,1,202401085
+TUT-1277,Eduardo,Galván,Pérez,Padre,eduardo.galvan91@yahoo.com.mx,2285857102,t.egalvan831,hoTlWg5v08?,1,202401086
+TUT-1278,Citlali,Cervantes,Chávez,Madre,citlali.cervantes63@outlook.com,2792942776,t.ccervantes775,M6h9t3qT#vm,1,202401086
+TUT-1279,Lucía,Rangel,González,Madre,lucia.rangel91@gmail.com,2288627535,t.lrangel198,ddBrH!549pa,1,202401087
+TUT-1280,Ernesto,Luna,Guzmán,Padre,ernesto.luna26@yahoo.com.mx,2285694595,t.eluna403,TrP5eu9*wd0,1,202401087
+TUT-1281,Montserrat,Zamora,Lagunes,Madre,montserrat.zamora25@yahoo.com.mx,2296586901,t.mzamora652,Z!76nZ4uzjn,1,202401088
+TUT-1282,Miguel Ángel,Lagunes,Espinosa,Padre,miguel.lagunes49@outlook.com,2797891388,t.mlagunes332,W2rXh$1pzw1,1,202401089
+TUT-1283,Nayeli,Gutiérrez,Zamora,Madre,nayeli.gutierrez48@outlook.com,2297851530,t.ngutierrez685,Tjw3b?0rT7p,1,202401089
+TUT-1284,Gabriel,López,García,Tutor legal,gabriel.lopez46@gmail.com,2284510845,t.glopez668,2nl4Hyb0jK#,1,202401089
+TUT-1285,Fernando,Sosa,Aguilar,Padre,fernando.sosa13@hotmail.com,2288488380,t.fsosa361,tdcZ&9sL0z4,1,202401090
+TUT-1286,Karen,Luna,Soto,Madre,karen.luna51@yahoo.com.mx,2291585350,t.kluna307,dIj92d?rrC9,1,202401090
+TUT-1287,Regina,Romero,Salazar,Tutor legal,regina.romero33@yahoo.com.mx,2288639378,t.rromero529,!rT7I3abv5w,1,202401090
+TUT-1288,Ivonne,Hernández,Hurtado,Madre,ivonne.hernandez55@outlook.com,2794301245,t.ihernandez265,&iQule3P6y1,1,202401091
+TUT-1289,Gabriel,Espinosa,Ortiz,Padre,gabriel.espinosa17@outlook.com,2793941759,t.gespinosa714,75lucaLG3x#,1,202401091
+TUT-1290,Antonio,Álvarez,Cervantes,Padre,antonio.alvarez56@yahoo.com.mx,2797229427,t.aalvarez269,!4sI4oq4hRu,1,202401092
+TUT-1291,Teresa,López,Cabrera,Madre,teresa.lopez77@gmail.com,2288330266,t.tlopez295,?uc6JpnI84q,1,202401092
+TUT-1292,Alejandro,Zepeda,Lara,Padre,alejandro.zepeda19@yahoo.com.mx,2286812865,t.azepeda401,0q%q7Prd8eG,1,202401093
+TUT-1293,Isabella,Orozco,Vázquez,Madre,isabella.orozco29@yahoo.com.mx,2288974000,t.iorozco902,bvy6$dB5M6w,1,202401093
+TUT-1294,Abigail,Navarro,Pérez,Madre,abigail.navarro36@gmail.com,2726261620,t.anavarro734,?tYytup5N71,1,202401094
+TUT-1295,Ernesto,Aguirre,Ramírez,Padre,ernesto.aguirre66@yahoo.com.mx,2281578895,t.eaguirre777,!wgyQ5i2uR8,1,202401094
+TUT-1296,Arturo,Herrera,Aguilar,Padre,arturo.herrera54@gmail.com,2286452823,t.aherrera623,ZAirc8l$07s,1,202401095
+TUT-1297,Renata,Lagunes,Navarro,Madre,renata.lagunes53@hotmail.com,2793836383,t.rlagunes307,j3y0%5lGrMt,1,202401095
+TUT-1298,Ana Sofía,Orozco,Sosa,Madre,ana.orozco37@gmail.com,2726303934,t.aorozco299,7cFec0j&6dH,1,202401096
+TUT-1299,Juan Carlos,Zepeda,Castillo,Padre,juan.zepeda22@gmail.com,2795059697,t.jzepeda167,vAU6ko5u#x6,1,202401096
+TUT-1300,Óscar,Santiago,García,Padre,oscar.santiago92@gmail.com,2282035055,t.osantiago616,8oaz2!qA8pD,1,202401097
+TUT-1301,Sandra,Galván,Herrera,Madre,sandra.galvan98@gmail.com,2797112084,t.sgalvan804,sm85di4AcT%,1,202401097
+TUT-1302,Natalia,Carrillo,Soto,Madre,natalia.carrillo52@gmail.com,2282026585,t.ncarrillo959,52tzRnFhn%9,1,202401098
+TUT-1303,Gael,Ramos,Cruz,Padre,gael.ramos27@gmail.com,2286728250,t.gramos355,1d8p!kVq9Pw,1,202401098
+TUT-1304,Samuel,Sosa,Ortiz,Padre,samuel.sosa56@gmail.com,2792559219,t.ssosa377,gNd%jv703Yo,1,202401099
+TUT-1305,Jimena,Domínguez,Ramírez,Madre,jimena.dominguez44@gmail.com,2726186928,t.jdominguez125,y0Uob4#mkJ2,1,202401099
+TUT-1306,Jesús,Galván,Quiroz,Hermano mayor,jesus.galvan12@gmail.com,2728757270,t.jgalvan894,X0#9pbNq4qn,1,202401099
+TUT-1307,María,Hernández,Santiago,Tía,maria.hernandez65@hotmail.com,2288928523,t.mhernandez305,y#Gpd2E7e0o,1,202401100
+TUT-1308,Francisco,Barradas,Pacheco,Tío,francisco.barradas97@outlook.com,2725232260,t.fbarradas778,4v03z?eCLur,1,202401100
+TUT-1309,Helena,Torres,Ríos,Tutor legal,helena.torres45@gmail.com,2281925434,t.htorres795,a95*Dw1xiBw,1,202401100
+TUT-1310,Juan,Jiménez,Gómez,Tío,juan.jimenez21@hotmail.com,2288402165,t.jjimenez841,!3TbcCsb54n,1,202401101
+TUT-1311,Emanuel,Maldonado,Franco,Abuelo,emanuel.maldonado51@outlook.com,2286162282,t.emaldonado475,hif*eP0U88h,1,202401101
+TUT-1312,Alejandro,Peña,Martínez,Padre,alejandro.pena89@hotmail.com,2298894973,t.apena229,a3b1zfMD!w8,1,202401102
+TUT-1313,Juan Carlos,Mora,Fuentes,Abuelo,juan.mora15@gmail.com,2285884390,t.jmora445,8r71waaGK#c,1,202401103
+TUT-1314,Ana Sofía,Sánchez,Rangel,Hermana mayor,ana.sanchez65@gmail.com,2727375086,t.asanchez831,kD&T2u1vci1,1,202401103
+TUT-1315,Manuel,Castillo,Herrera,Tío,manuel.castillo95@hotmail.com,2284206635,t.mcastillo338,S23hR$0hlkz,1,202401103
+TUT-1316,Emanuel,Guzmán,Barradas,Tío,emanuel.guzman89@yahoo.com.mx,2793194889,t.eguzman218,S!Er9ajzx92,1,202401104
+TUT-1317,Ana,Pacheco,Zamora,Madre,ana.pacheco89@gmail.com,2286110604,t.apacheco445,91N4*kyrzGq,1,202401105
+TUT-1318,Santiago,Delgado,Moreno,Padre,santiago.delgado87@hotmail.com,2288241852,t.sdelgado584,3h7#scSbR9b,1,202401105
+TUT-1319,Nayeli,Ibáñez,Sánchez,Madre,nayeli.ibanez64@yahoo.com.mx,2285579058,t.nibanez507,173z!HysuQw,1,202401106
+TUT-1320,Joaquín,Gómez,Cabrera,Padre,joaquin.gomez47@hotmail.com,2722249232,t.jgomez813,5#r3cDgtL2h,1,202401106
+TUT-1321,Renata,Orozco,Rivera,Madre,renata.orozco37@yahoo.com.mx,2291729702,t.rorozco529,7P2s%k0htfP,1,202401107
+TUT-1322,Pablo,Franco,Chávez,Padre,pablo.franco27@hotmail.com,2792244319,t.pfranco878,n35cotT#So5,1,202401107
+TUT-1323,Carlos,Ortiz,Vargas,Padre,carlos.ortiz49@yahoo.com.mx,2792161375,t.cortiz684,#lM08mh6cSm,1,202401108
+TUT-1324,Hugo,Torres,Bautista,Tío,hugo.torres42@hotmail.com,2791467960,t.htorres782,6xaut8xWP6#,1,202401108
+TUT-1325,Héctor,Vázquez,Santiago,Tío,hector.vazquez41@gmail.com,2724097253,t.hvazquez475,9e*l84ChiVd,1,202401108
+TUT-1326,Nayeli,Chávez,Zamora,Madre,nayeli.chavez29@outlook.com,2282107334,t.nchavez552,orTT70wq#6g,1,202401109
+TUT-1327,Gustavo,Bautista,Vargas,Padre,gustavo.bautista21@hotmail.com,2289735999,t.gbautista978,310us&hQgrE,1,202401110
+TUT-1328,Natalia,Ibáñez,Navarro,Madre,natalia.ibanez96@hotmail.com,2287953446,t.nibanez435,&3vsREk87oy,1,202401110
+TUT-1329,Mariana,Flores,Vargas,Madre,mariana.flores26@gmail.com,2281940474,t.mflores782,!rO07nG8jkr,1,202401111
+TUT-1330,Sergio,Chávez,Maldonado,Padre,sergio.chavez19@yahoo.com.mx,2292137103,t.schavez458,V6zbK8jcc2$,1,202401112
+TUT-1331,Fátima,Báez,Carrillo,Madre,fatima.baez69@yahoo.com.mx,2722496444,t.fbaez333,E4P6fl1#uzn,1,202401112
+TUT-1332,Sofía,Morales,Zepeda,Madre,sofia.morales95@outlook.com,2798618994,t.smorales696,!r2mG2Hohs4,1,202401113
+TUT-1333,Sergio,Galván,Zamora,Padre,sergio.galvan83@hotmail.com,2721336309,t.sgalvan991,H99ntJ#rh6j,1,202401113
+TUT-1334,Ana,Lagunes,Chávez,Madre,ana.lagunes77@outlook.com,2287230636,t.alagunes496,s8o&xzqX3E9,1,202401114
+TUT-1335,Brenda,Lara,Uscanga,Madre,brenda.lara45@hotmail.com,2798209280,t.blara462,haq6i$g2OD1,1,202401115
+TUT-1336,Antonio,Villegas,Ibarra,Padre,antonio.villegas46@gmail.com,2289784951,t.avillegas378,%4vhbe5jZM0,1,202401115
+TUT-1337,Gael,Zamora,Gómez,Padre,gael.zamora35@gmail.com,2296191472,t.gzamora190,2xo56Jd!Fvj,1,202401116
+TUT-1338,Luis,Rodríguez,Díaz,Tío,luis.rodriguez60@hotmail.com,2793322382,t.lrodriguez330,zNX9nu0l&q9,1,202401116
+TUT-1339,Ximena,Cortés,Mora,Madre,ximena.cortes48@gmail.com,2293940940,t.xcortes913,l?ztvYG22d2,1,202401117
+TUT-1340,Ricardo,Rodríguez,Escobar,Padre,ricardo.rodriguez96@hotmail.com,2281590046,t.rrodriguez799,h#0DwqqzI86,1,202401118
+TUT-1341,Teresa,Herrera,Solís,Madre,teresa.herrera54@yahoo.com.mx,2288777568,t.therrera531,ksmj24ZM#2c,1,202401118
+TUT-1342,Adrián,Uscanga,Aguilar,Padre,adrian.uscanga53@yahoo.com.mx,2295586257,t.auscanga261,ss6U6pm!6Og,1,202401119
+TUT-1343,Citlali,Ramos,Franco,Madre,citlali.ramos85@outlook.com,2794830195,t.cramos104,g60joj%2WcK,1,202401119
+TUT-1344,Mariana,Torres,Martínez,Madre,mariana.torres20@outlook.com,2285909005,t.mtorres642,!yqdNk12d1O,1,202401120
+TUT-1345,Cristian,Carrillo,Tapia,Padre,cristian.carrillo91@outlook.com,2792562056,t.ccarrillo466,89Q%Gfsy5sf,1,202401120
+TUT-1346,Gabriela,García,Soto,Madre,gabriela.garcia76@yahoo.com.mx,2292503917,t.ggarcia499,2Ez%f0S5htb,1,202401121
+TUT-1347,Jesús,Bautista,Cruz,Padre,jesus.bautista85@outlook.com,2289022338,t.jbautista133,cPu3V#cv6h0,1,202401122
+TUT-1348,Mariana,Carrillo,Navarro,Madre,mariana.carrillo81@outlook.com,2795751934,t.mcarrillo902,0in6pz%Sd4D,1,202401122
+TUT-1349,Ximena,Cabrera,Luna,Madre,ximena.cabrera54@outlook.com,2795320047,t.xcabrera271,a?KrmuY64i2,1,202401123
+TUT-1350,Kevin,Hernández,Ruiz,Padre,kevin.hernandez32@yahoo.com.mx,2291092540,t.khernandez137,n*u0hiKs51D,1,202401123
+TUT-1351,María,Fuentes,Medina,Madre,maria.fuentes97@outlook.com,2287351406,t.mfuentes214,01ku8n%pdLU,1,202401124
+TUT-1352,Fernando,Maldonado,Delgado,Padre,fernando.maldonado92@outlook.com,2288157454,t.fmaldonado352,$A0r6kq6Bav,1,202401124
+TUT-1353,Santiago,Sánchez,García,Padre,santiago.sanchez68@gmail.com,2286893116,t.ssanchez505,F93pFg5!zod,1,202401125
+TUT-1354,Abigail,Hurtado,Quiroz,Madre,abigail.hurtado47@yahoo.com.mx,2729391202,t.ahurtado182,j938vzUa!Ju,1,202401125
+TUT-1355,Leonardo,Flores,Pacheco,Hermano mayor,leonardo.flores21@gmail.com,2798055286,t.lflores412,mm1*48ILfoy,1,202401125
+TUT-1356,Yaretzi,Bautista,González,Tutor legal,yaretzi.bautista34@outlook.com,2287163332,t.ybautista804,0#szt2ysGX0,1,202401126
+TUT-1357,Rocío,Bautista,Rangel,Tía,rocio.bautista12@outlook.com,2282198973,t.rbautista320,jfug#Rh93H4,1,202401126
+TUT-1358,Axel,Hernández,Solís,Padre,axel.hernandez90@gmail.com,2287779727,t.ahernandez695,18d?kyH3gQy,1,202401127
+TUT-1359,Isabella,Pacheco,Santiago,Madre,isabella.pacheco48@gmail.com,2298657660,t.ipacheco978,qk38b*lRF8z,1,202401127
+TUT-1360,Emanuel,Romero,Escobar,Padre,emanuel.romero44@gmail.com,2721998246,t.eromero538,6S?7nlMc0ly,1,202401128
+TUT-1361,María Fernanda,Tapia,Castro,Madre,maria.tapia68@outlook.com,2728846168,t.mtapia822,K4m#gbq0uM7,1,202401128
+TUT-1362,Héctor,Maldonado,Sánchez,Padre,hector.maldonado39@gmail.com,2297973606,t.hmaldonado209,x*66mhug6BY,1,202401129
+TUT-1363,Sofía,Ortiz,Mora,Madre,sofia.ortiz53@hotmail.com,2288840349,t.sortiz930,86?xSzs3Ewr,1,202401129
+TUT-1364,Patricia,Orozco,Cabrera,Madre,patricia.orozco74@yahoo.com.mx,2287661610,t.porozco886,$9bA54dDenz,1,202401130
+TUT-1365,Sergio,Rojas,Villa,Padre,sergio.rojas20@outlook.com,2281828534,t.srojas276,2Pxr76Wwsc&,1,202401130
+TUT-1366,Renata,Uscanga,Domínguez,Madre,renata.uscanga12@outlook.com,2297066029,t.ruscanga390,&pla6biH7W3,1,202401131
+TUT-1367,Antonio,Sánchez,Rivera,Padre,antonio.sanchez62@gmail.com,2285035426,t.asanchez828,0ioy9eu#N7H,1,202401131
+TUT-1368,Andrés,Torres,Cortés,Padre,andres.torres87@outlook.com,2282004411,t.atorres947,r6Y%af7rS5y,1,202401132
+TUT-1369,Pablo,Quiroz,Flores,Padre,pablo.quiroz35@hotmail.com,2795010032,t.pquiroz962,a6Zsy45*cFo,1,202401133
+TUT-1370,Karen,García,Quiroz,Madre,karen.garcia72@hotmail.com,2721777492,t.kgarcia770,2$h5Qsv0Was,1,202401134
+TUT-1371,Karen,Vargas,Cabrera,Madre,karen.vargas97@outlook.com,2799494401,t.kvargas614,s#6fIrus4Z0,1,202401135
+TUT-1372,Marco,Aguilar,Acosta,Padre,marco.aguilar76@yahoo.com.mx,2723820732,t.maguilar840,w4#JjcDf52z,1,202401135
+TUT-1373,Julián,Cortés,Contreras,Padre,julian.cortes25@yahoo.com.mx,2298993495,t.jcortes840,76V*A5icnry,1,202401136
+TUT-1374,Itzel,Sosa,Torres,Madre,itzel.sosa48@outlook.com,2796652270,t.isosa467,8s8#1xSLigo,1,202401137
+TUT-1375,Samuel,Reyes,Sánchez,Padre,samuel.reyes96@gmail.com,2286519335,t.sreyes164,rlbiG?2M97w,1,202401137
+TUT-1376,Carolina,Álvarez,Barradas,Abuela,carolina.alvarez91@hotmail.com,2295292855,t.calvarez609,50aa&iAeRx4,1,202401137
+TUT-1377,Daniela,Cortés,Franco,Madre,daniela.cortes93@gmail.com,2297677005,t.dcortes702,mI54Dxs3g#s,1,202401138
+TUT-1378,Patricia,Jiménez,Sánchez,Abuela,patricia.jimenez22@outlook.com,2727293004,t.pjimenez813,$U5tCs91uuv,1,202401139
+TUT-1379,Victoria,Martínez,Maldonado,Hermana mayor,victoria.martinez27@hotmail.com,2289717082,t.vmartinez626,a7Od44Gl%bo,1,202401139
+TUT-1380,Itzel,Aguirre,Peña,Madre,itzel.aguirre38@gmail.com,2724535836,t.iaguirre653,6*bFll6alD6,1,202401140
+TUT-1381,Óscar,Carrillo,Carrillo,Padre,oscar.carrillo17@gmail.com,2284573555,t.ocarrillo626,ac3C&Zqc19e,1,202401140
+TUT-1382,Diego,Mora,Castillo,Padre,diego.mora75@hotmail.com,2284786035,t.dmora293,8t1HrivcW%6,1,202401141
+TUT-1383,Montserrat,Reyes,Zepeda,Madre,montserrat.reyes24@yahoo.com.mx,2283210181,t.mreyes224,dK2if1Oc#8v,1,202401142
+TUT-1384,Manuel,Álvarez,Escobar,Padre,manuel.alvarez11@hotmail.com,2291157321,t.malvarez260,Z0W!omb8zg5,1,202401142
+TUT-1385,Jimena,Cortés,Vargas,Madre,jimena.cortes50@yahoo.com.mx,2729959833,t.jcortes882,Tf#b2qA33qc,1,202401143
+TUT-1386,Cristian,Báez,Solís,Padre,cristian.baez61@gmail.com,2283615731,t.cbaez215,e9O%buXd88z,1,202401143
+TUT-1387,Nayeli,Bautista,Cervantes,Madre,nayeli.bautista44@hotmail.com,2287153408,t.nbautista620,7qCg$Oh3v7r,1,202401144
+TUT-1388,Ernesto,Orozco,Montiel,Padre,ernesto.orozco47@outlook.com,2282513079,t.eorozco332,cK1&ruw5Wn5,1,202401144
+TUT-1389,Sofía,Gómez,Rojas,Madre,sofia.gomez73@gmail.com,2294486901,t.sgomez238,7ohU?9bG4lq,1,202401145
+TUT-1390,Emiliano,Guzmán,González,Padre,emiliano.guzman65@gmail.com,2281411090,t.eguzman219,Oz2x4gSs0%j,1,202401145
+TUT-1391,Abigail,Cortés,Reyes,Madre,abigail.cortes33@yahoo.com.mx,2288434720,t.acortes990,8WA$tu9iyp6,1,202401146
+TUT-1392,José Luis,Cervantes,Galván,Padre,jose.cervantes19@outlook.com,2289202104,t.jcervantes818,96K2yhKz!dc,1,202401147
+TUT-1393,Guadalupe,Villa,Ruiz,Madre,guadalupe.villa82@outlook.com,2799256267,t.gvilla965,#i5nMjvbR72,1,202401148
+TUT-1394,José Luis,Fuentes,Sánchez,Abuelo,jose.fuentes62@gmail.com,2283091008,t.jfuentes598,vf0#4zaYy3J,1,202401149
+TUT-1395,Nayeli,Cortés,Santiago,Abuela,nayeli.cortes40@yahoo.com.mx,2721679393,t.ncortes185,i30uruT*u5W,1,202401149
+TUT-1396,Cristian,Villa,Acosta,Padre,cristian.villa74@gmail.com,2284231427,t.cvilla219,Cc58yw?lwK6,1,202401150
+TUT-1397,Valeria,Orozco,Herrera,Madre,valeria.orozco25@gmail.com,2291202590,t.vorozco558,gmNg63bh3*M,1,202401150
+TUT-1398,Miguel,Fuentes,Ibarra,Padre,miguel.fuentes76@gmail.com,2286001425,t.mfuentes870,07mn8aEmEk?,1,202401151
+TUT-1399,Ivonne,Torres,Mora,Madre,ivonne.torres37@outlook.com,2281226287,t.itorres264,u*W8ryuqJ03,1,202401151
+TUT-1400,María José,Chávez,Solís,Madre,maria.chavez61@yahoo.com.mx,2286609387,t.mchavez739,ymASys8w&71,1,202401152
+TUT-1401,Antonio,Tlapa,Martínez,Padre,antonio.tlapa27@yahoo.com.mx,2298177527,t.atlapa647,wQ&4yqSk9x7,1,202401152
+TUT-1402,Camila,Rivera,Navarro,Madre,camila.rivera21@hotmail.com,2291107400,t.crivera390,lLqh15Ojm&0,1,202401153
+TUT-1403,Arturo,Villa,Sánchez,Padre,arturo.villa36@yahoo.com.mx,2729295661,t.avilla585,1bE9t1Rqmu$,1,202401153
+TUT-1404,Isabella,Cházaro,Delgado,Madre,isabella.chazaro17@gmail.com,2799061561,t.ichazaro989,bo9yVt&28Wg,1,202401154
+TUT-1405,José Luis,Quiroz,Espinosa,Padre,jose.quiroz83@outlook.com,2723245118,t.jquiroz368,8%Q7nwjDad0,1,202401154
+TUT-1406,Diego,Hernández,Acosta,Tutor legal,diego.hernandez65@yahoo.com.mx,2296635422,t.dhernandez377,4J2xu0F$ffo,1,202401155
+TUT-1407,Mónica,Cervantes,Delgado,Abuela,monica.cervantes27@gmail.com,2724548819,t.mcervantes437,dco8%w7Hm4I,1,202401155
+TUT-1408,Cristian,Romero,Villegas,Padre,cristian.romero55@gmail.com,2288752186,t.cromero246,J6s3rz!nEs9,1,202401156
+TUT-1409,Lucía,Ramírez,Tapia,Madre,lucia.ramirez42@outlook.com,2299493794,t.lramirez100,qz6bYo53hE?,1,202401157
+TUT-1410,Axel,Moreno,Orozco,Padre,axel.moreno35@outlook.com,2726993710,t.amoreno658,0wAAb2#uvw1,1,202401157
+TUT-1411,Miguel Ángel,Cervantes,Gutiérrez,Padre,miguel.cervantes33@gmail.com,2792841426,t.mcervantes582,qhz5#z0Dt1Y,1,202401158
+TUT-1412,Elena,Pacheco,Morales,Madre,elena.pacheco39@hotmail.com,2284429480,t.epacheco168,okPkmgS!499,1,202401158
+TUT-1413,Héctor,Gómez,Escobar,Padre,hector.gomez29@outlook.com,2794416191,t.hgomez727,204?pNqneMm,1,202401159
+TUT-1414,Yaretzi,Sosa,Martínez,Madre,yaretzi.sosa93@yahoo.com.mx,2285766791,t.ysosa546,4*3W8sapPvf,1,202401159
+TUT-1415,Zoe,Rangel,Aguilar,Madre,zoe.rangel56@hotmail.com,2281030657,t.zrangel994,RYizg04q&w1,1,202401160
+TUT-1416,Víctor,Mendoza,Cortés,Padre,victor.mendoza82@gmail.com,2289657708,t.vmendoza659,qp!pgV09Xn8,1,202401160
+TUT-1417,Isabella,Sánchez,Zepeda,Madre,isabella.sanchez91@yahoo.com.mx,2286964148,t.isanchez816,98xK3rg?yOl,1,202401161
+TUT-1418,Antonio,Lagunes,Mora,Padre,antonio.lagunes11@gmail.com,2287582272,t.alagunes971,r8%kz4Swh1J,1,202401161
+TUT-1419,José,Martínez,Sánchez,Padre,jose.martinez13@outlook.com,2292482678,t.jmartinez701,j*D6Qekh3r0,1,202401162
+TUT-1420,Nayeli,Escobar,Lara,Madre,nayeli.escobar30@gmail.com,2286124414,t.nescobar620,tLi0q1%Qgm5,1,202401162
+TUT-1421,Alejandro,Jiménez,Reyes,Padre,alejandro.jimenez66@hotmail.com,2285794419,t.ajimenez647,96zl3oLgK*t,1,202401163
+TUT-1422,Rocío,Vargas,Navarro,Madre,rocio.vargas34@gmail.com,2729386432,t.rvargas995,9S02v%byRje,1,202401164
+TUT-1423,Gabriel,Carrillo,Vargas,Padre,gabriel.carrillo94@yahoo.com.mx,2283014858,t.gcarrillo642,sVF#gr16g8g,1,202401164
+TUT-1424,Ana,Córdoba,Ibarra,Tía,ana.cordoba35@yahoo.com.mx,2724098674,t.acordoba790,emh*B7C06as,1,202401164
+TUT-1425,Renata,Acosta,Galván,Madre,renata.acosta47@hotmail.com,2287753384,t.racosta111,0hP66u?Nema,1,202401165
+TUT-1426,Julián,Martínez,Orozco,Padre,julian.martinez20@hotmail.com,2286036080,t.jmartinez891,c!3uz30ZbcB,1,202401165
+TUT-1427,Diego,Castro,Galván,Tío,diego.castro13@hotmail.com,2299129749,t.dcastro485,1r?9yfAJ6ca,1,202401165
+TUT-1428,Yaretzi,Báez,Córdoba,Madre,yaretzi.baez81@outlook.com,2729420061,t.ybaez813,j6m$0R3dlbP,1,202401166
+TUT-1429,Teresa,Delgado,Álvarez,Madre,teresa.delgado54@gmail.com,2795285930,t.tdelgado709,1Egd&m8L1hw,1,202401167
+TUT-1430,Hugo,Villa,Jiménez,Padre,hugo.villa14@hotmail.com,2723572685,t.hvilla533,j7%SaS6zef9,1,202401167
+TUT-1431,Mariana,Chávez,Vargas,Madre,mariana.chavez50@hotmail.com,2287505207,t.mchavez925,5otvOnQ6d8!,1,202401168
+TUT-1432,Emanuel,Aguirre,Peña,Padre,emanuel.aguirre40@hotmail.com,2287043781,t.eaguirre738,cj9z1M8aw!F,1,202401169
+TUT-1433,Laura,Cházaro,Villa,Madre,laura.chazaro51@outlook.com,2283225268,t.lchazaro737,n7nLVnv2!k5,1,202401169
+TUT-1434,Mateo,Mora,Quiroz,Tío,mateo.mora94@gmail.com,2284437435,t.mmora666,53hi!OzyXg2,1,202401170
+TUT-1435,Emiliano,Orozco,Orozco,Padre,emiliano.orozco39@yahoo.com.mx,2799706077,t.eorozco887,u8h0s8&rQIu,1,202401171
+TUT-1436,Carolina,Cházaro,Acosta,Madre,carolina.chazaro81@gmail.com,2299665911,t.cchazaro970,ceH$Sqmm815,1,202401171
+TUT-1437,Brenda,Martínez,Trujillo,Madre,brenda.martinez68@gmail.com,2727109277,t.bmartinez534,eh2I7Z8hrv&,1,202401172
+TUT-1438,Óscar,Pérez,Mora,Tío,oscar.perez78@gmail.com,2286266639,t.operez537,3ys?hIf42tQ,1,202401173
+TUT-1439,Zoe,Vázquez,Orozco,Tía,zoe.vazquez75@outlook.com,2725200459,t.zvazquez163,9rw?MGyo75k,1,202401173
+TUT-1440,Laura,Torres,Domínguez,Madre,laura.torres20@gmail.com,2289112801,t.ltorres698,?sv2saOS1q4,1,202401174
+TUT-1441,Antonio,Báez,Ibarra,Padre,antonio.baez76@gmail.com,2795949930,t.abaez119,Kt#72xxjp5D,1,202401174
+TUT-1442,Citlali,Franco,Martínez,Abuela,citlali.franco84@gmail.com,2796778161,t.cfranco360,hZu1H6b6$iw,1,202401174
+TUT-1443,Abigail,Salazar,Báez,Madre,abigail.salazar58@yahoo.com.mx,2288962943,t.asalazar955,jqc4XgNo*70,1,202401175
+TUT-1444,Fátima,Cruz,Carrillo,Madre,fatima.cruz21@outlook.com,2791657294,t.fcruz527,mx24%xF6Ikb,1,202401176
+TUT-1445,Teresa,Santiago,Salazar,Madre,teresa.santiago13@hotmail.com,2281550771,t.tsantiago943,h23Kwl#oo3H,1,202401177
+TUT-1446,Víctor,Vargas,Lara,Padre,victor.vargas81@gmail.com,2281035652,t.vvargas767,fntB22#Z8wb,1,202401177
+TUT-1447,Emiliano,Ortiz,Vázquez,Padre,emiliano.ortiz76@outlook.com,2281718979,t.eortiz755,9y6y6s&NFtn,1,202401178
+TUT-1448,Ofelia,Moreno,Cortés,Madre,ofelia.moreno21@gmail.com,2283058701,t.omoreno147,ibj821F*bqC,1,202401179
+TUT-1449,Rocío,Espinosa,Luna,Madre,rocio.espinosa52@outlook.com,2287284859,t.respinosa250,H8g4!sO6tpf,1,202401180
+TUT-1450,Iván,Luna,Fuentes,Padre,ivan.luna73@gmail.com,2282620370,t.iluna877,&Jb48mEkb2t,1,202401180
+TUT-1451,Natalia,Jiménez,Reyes,Madre,natalia.jimenez69@gmail.com,2723351765,t.njimenez810,n9Sr6dNt#m7,1,202401181
+TUT-1452,Teresa,Villegas,Martínez,Madre,teresa.villegas23@gmail.com,2283281184,t.tvillegas500,0nrvTHp5r9?,1,202401182
+TUT-1453,Rodrigo,Cortés,Santiago,Hermano mayor,rodrigo.cortes39@gmail.com,2294977308,t.rcortes405,Zr9Zyl8i4%y,1,202401182
+TUT-1454,Dulce,Vázquez,Mora,Madre,dulce.vazquez17@yahoo.com.mx,2285367654,t.dvazquez182,hS0u2$w9mtA,1,202401183
+TUT-1455,Kevin,Herrera,Reyes,Padre,kevin.herrera36@outlook.com,2284739602,t.kherrera883,CftxI33$6hs,1,202401183
+TUT-1456,Rodrigo,Guzmán,Tapia,Padre,rodrigo.guzman21@gmail.com,2288375414,t.rguzman655,lt92u2oM?jW,1,202401184
+TUT-1457,Camila,Martínez,Rivera,Madre,camila.martinez68@yahoo.com.mx,2794181437,t.cmartinez638,Szgk64eQ&c2,1,202401184
+TUT-1458,Julieta,Córdoba,Navarro,Madre,julieta.cordoba40@outlook.com,2291566258,t.jcordoba319,K8Ja5g?mey0,1,202401185
+TUT-1459,Ismael,Orozco,Solís,Padre,ismael.orozco31@gmail.com,2791331284,t.iorozco791,4lmk0jGzR%5,1,202401185
+TUT-1460,Pablo,López,Escobar,Padre,pablo.lopez37@outlook.com,2726291070,t.plopez445,x#RrA4x84qa,1,202401186
+TUT-1461,Elena,Barradas,Santiago,Madre,elena.barradas17@yahoo.com.mx,2284465109,t.ebarradas177,98kEm#dFq3j,1,202401186
+TUT-1462,Ana Sofía,Ruiz,Domínguez,Madre,ana.ruiz69@yahoo.com.mx,2291954822,t.aruiz681,YVb7if0f2?z,1,202401187
+TUT-1463,Rodrigo,Castillo,Romero,Padre,rodrigo.castillo68@hotmail.com,2795195812,t.rcastillo717,sv8Uh0j$4Et,1,202401188
+TUT-1464,Teresa,Hurtado,Tapia,Madre,teresa.hurtado34@hotmail.com,2297811214,t.thurtado298,S8rupn9H8s*,1,202401188
+TUT-1465,Isabella,Villegas,Ortiz,Madre,isabella.villegas73@outlook.com,2292985084,t.ivillegas460,04n&mtd9uWT,1,202401189
+TUT-1466,Sergio,Rodríguez,Córdoba,Abuelo,sergio.rodriguez60@outlook.com,2281053428,t.srodriguez251,djn9T33Eo!j,2,202401189; 202401270
+TUT-1467,Leonardo,Maldonado,Cabrera,Padre,leonardo.maldonado17@gmail.com,2285466963,t.lmaldonado442,I9rq1vgnG3$,1,202401190
+TUT-1468,Laura,Villegas,Álvarez,Madre,laura.villegas67@hotmail.com,2288231469,t.lvillegas217,3gCyk#4a1Ew,1,202401190
+TUT-1469,Jimena,Quiroz,Ortiz,Madre,jimena.quiroz97@yahoo.com.mx,2287707160,t.jquiroz585,luZl2Ox&80q,1,202401191
+TUT-1470,Yaretzi,Solís,Delgado,Abuela,yaretzi.solis25@hotmail.com,2297743837,t.ysolis370,r9&uPF6k8hl,1,202401192
+TUT-1471,Mónica,Guzmán,Córdoba,Madre,monica.guzman94@gmail.com,2291839826,t.mguzman236,fB28vuXs*m5,1,202401193
+TUT-1472,Gustavo,Maldonado,Delgado,Padre,gustavo.maldonado67@hotmail.com,2726145726,t.gmaldonado361,9pc2$lSfOs2,1,202401193
+TUT-1473,Jimena,Cházaro,Báez,Madre,jimena.chazaro44@gmail.com,2284720133,t.jchazaro939,u5mytU?N8o5,1,202401194
+TUT-1474,Ernesto,Zepeda,Tapia,Padre,ernesto.zepeda90@gmail.com,2283946390,t.ezepeda598,pWh*3lE6r2j,1,202401194
+TUT-1475,Yaretzi,Cruz,Pacheco,Madre,yaretzi.cruz36@gmail.com,2283270286,t.ycruz861,ADo?i5zg23b,1,202401195
+TUT-1476,Francisco,Vázquez,Vargas,Padre,francisco.vazquez72@gmail.com,2289929064,t.fvazquez700,aiYR5!62lua,1,202401195
+TUT-1477,Valeria,Villa,Orozco,Madre,valeria.villa95@outlook.com,2286745217,t.vvilla557,7j9ePjp!6Ym,1,202401196
+TUT-1478,Axel,Ríos,Carrillo,Tío,axel.rios28@gmail.com,2299781420,t.arios829,59keLs2!hbV,1,202401197
+TUT-1479,Emanuel,Cruz,Tapia,Abuelo,emanuel.cruz25@outlook.com,2282845546,t.ecruz928,5y0T8nracZ!,1,202401197
+TUT-1480,Fernando,Montiel,Aguirre,Abuelo,fernando.montiel73@hotmail.com,2282636624,t.fmontiel869,iPj8#m9eqQ6,1,202401197
+TUT-1481,José,Jiménez,Villa,Padre,jose.jimenez96@gmail.com,2298562528,t.jjimenez183,tdQ8L$rvz33,1,202401198
+TUT-1482,Montserrat,Gómez,Soto,Madre,montserrat.gomez52@gmail.com,2282247120,t.mgomez504,*wenf1d7NP9,1,202401198
+TUT-1483,Valeria,Ruiz,Pacheco,Abuela,valeria.ruiz62@gmail.com,2724247896,t.vruiz797,8Iy*huc24dX,1,202401198
+TUT-1484,Daniel,Villa,Santiago,Padre,daniel.villa45@outlook.com,2296105972,t.dvilla809,Tt!8pZ3h1aw,1,202401199
+TUT-1485,Marco Antonio,Rodríguez,Gutiérrez,Hermano mayor,marco.rodriguez35@hotmail.com,2727811029,t.mrodriguez108,uob*33HOn3k,1,202401199
+TUT-1486,Luis,Guzmán,Vargas,Padre,luis.guzman36@yahoo.com.mx,2288991281,t.lguzman672,h#z1oXb7Mb2,1,202401200
+TUT-1487,Brenda,Mora,Trujillo,Madre,brenda.mora13@gmail.com,2296214505,t.bmora874,okJ2$U3qa9q,1,202401200
+TUT-1488,Andrea,Uscanga,Franco,Madre,andrea.uscanga12@gmail.com,2281461763,t.auscanga191,8vky4Bs4Dn&,1,202401201
+TUT-1489,Manuel,Fuentes,Santiago,Padre,manuel.fuentes42@gmail.com,2791581946,t.mfuentes913,!60c0yYlnlR,1,202401201
+TUT-1490,Gael,García,Guzmán,Padre,gael.garcia44@outlook.com,2285429195,t.ggarcia638,57$aGmfE6ht,1,202401202
+TUT-1491,Itzel,Rivera,Montiel,Madre,itzel.rivera50@hotmail.com,2798521115,t.irivera752,8r2mfdDK#8t,1,202401203
+TUT-1492,José,Cházaro,Mora,Padre,jose.chazaro57@hotmail.com,2289257367,t.jchazaro293,Ozfmg105*eX,1,202401203
+TUT-1493,María,Mendoza,Delgado,Madre,maria.mendoza48@outlook.com,2282336967,t.mmendoza667,NYfu30lvt#7,1,202401204
+TUT-1494,Miguel Ángel,Medina,Reyes,Padre,miguel.medina52@yahoo.com.mx,2283260487,t.mmedina667,8dgY5xu4fH$,1,202401204
+TUT-1495,Helena,Galván,Castro,Hermana mayor,helena.galvan58@yahoo.com.mx,2283709172,t.hgalvan900,P&s4kiCne50,1,202401204
+TUT-1496,Sergio,Rodríguez,Carrillo,Padre,sergio.rodriguez46@gmail.com,2287590293,t.srodriguez428,42oqPa%5niX,1,202401205
+TUT-1497,Fernanda,Orozco,Castro,Madre,fernanda.orozco71@hotmail.com,2797684505,t.forozco750,lwXh1b&74jE,1,202401205
+TUT-1498,Teresa,Ríos,Soto,Madre,teresa.rios86@yahoo.com.mx,2294103490,t.trios795,2mgoy6$r4RG,1,202401206
+TUT-1499,Axel,Barradas,Reyes,Abuelo,axel.barradas12@hotmail.com,2721170930,t.abarradas620,09py*obTVc1,1,202401206
+TUT-1500,Estefanía,Maldonado,Peña,Abuela,estefania.maldonado95@hotmail.com,2286280332,t.emaldonado401,9cLA0*zgdy7,1,202401207
+TUT-1501,Renata,Hernández,Hurtado,Madre,renata.hernandez10@gmail.com,2282711002,t.rhernandez133,aFQ0%wxna61,1,202401208
+TUT-1502,Héctor,Díaz,Ramos,Padre,hector.diaz22@outlook.com,2299057251,t.hdiaz280,p5an7LsUd9#,1,202401208
+TUT-1503,Carlos,Maldonado,Solís,Padre,carlos.maldonado80@hotmail.com,2296687905,t.cmaldonado351,uW#qu89w8hH,1,202401209
+TUT-1504,Laura,Díaz,Delgado,Madre,laura.diaz17@yahoo.com.mx,2291264525,t.ldiaz676,84oQ?wThd2u,1,202401209
+TUT-1505,Héctor,Cabrera,Chávez,Padre,hector.cabrera89@yahoo.com.mx,2729813505,t.hcabrera750,!qp8vY0k9Od,1,202401210
+TUT-1506,Brenda,Tlapa,Reyes,Madre,brenda.tlapa76@gmail.com,2288172163,t.btlapa795,xs3kD?kL91c,1,202401210
+TUT-1507,Arturo,Sánchez,Gutiérrez,Padre,arturo.sanchez81@yahoo.com.mx,2286543984,t.asanchez393,GcN2r8bd2&r,1,202401211
+TUT-1508,Karen,Cházaro,Uscanga,Madre,karen.chazaro33@outlook.com,2287233685,t.kchazaro291,x4*ZSwxlo35,1,202401211
+TUT-1509,Ernesto,Martínez,Montiel,Abuelo,ernesto.martinez74@outlook.com,2289999465,t.emartinez697,Ec17dpb7?Pq,1,202401211
+TUT-1510,Gustavo,Cabrera,Martínez,Padre,gustavo.cabrera44@outlook.com,2282331989,t.gcabrera197,0wdp3ksOT!9,1,202401212
+TUT-1511,Jimena,Cervantes,Salazar,Madre,jimena.cervantes91@yahoo.com.mx,2287651990,t.jcervantes804,Z5Bl8o*v8ji,1,202401212
+TUT-1512,Sergio,Rodríguez,Villa,Padre,sergio.rodriguez59@outlook.com,2286862125,t.srodriguez369,7Mu0No$k2mc,1,202401213
+TUT-1513,Ofelia,Rivera,Villegas,Madre,ofelia.rivera92@yahoo.com.mx,2288630529,t.orivera181,2x3x#sCeK4i,1,202401213
+TUT-1514,Andrea,Cabrera,Orozco,Madre,andrea.cabrera76@gmail.com,2281864601,t.acabrera574,8ozNd$8xE3r,1,202401214
+TUT-1515,Marco,Flores,Maldonado,Padre,marco.flores54@hotmail.com,2791399199,t.mflores682,A4eHpi7bv?4,1,202401214
+TUT-1516,María,Morales,Díaz,Hermana mayor,maria.morales28@hotmail.com,2299404168,t.mmorales287,9Gz&7juk7sN,1,202401214
+TUT-1517,María Fernanda,Montiel,Carrillo,Madre,maria.montiel67@yahoo.com.mx,2289435781,t.mmontiel195,d5M%Pxox5i7,1,202401215
+TUT-1518,Jimena,Hernández,Ruiz,Tía,jimena.hernandez26@outlook.com,2283121601,t.jhernandez925,i2Sqz*8fp8E,1,202401215
+TUT-1519,Diana,Castillo,Pérez,Madre,diana.castillo97@yahoo.com.mx,2282023399,t.dcastillo477,t0c?Tcmk32M,1,202401216
+TUT-1520,Nayeli,Montiel,Córdoba,Madre,nayeli.montiel30@gmail.com,2289212364,t.nmontiel774,syW6q6yZ3o?,1,202401217
+TUT-1521,Samuel,Tapia,Castro,Padre,samuel.tapia55@yahoo.com.mx,2287779810,t.stapia453,8q3yBnz0Zu$,1,202401217
+TUT-1522,Teresa,Castillo,Carrillo,Madre,teresa.castillo56@gmail.com,2286130258,t.tcastillo766,ovDT4*af1y9,1,202401218
+TUT-1523,Andrés,Santiago,Rodríguez,Padre,andres.santiago88@yahoo.com.mx,2287193327,t.asantiago366,%gT06yazLs4,1,202401218
+TUT-1524,Rodrigo,Acosta,Delgado,Padre,rodrigo.acosta27@gmail.com,2727015074,t.racosta113,Ewx208fp%Od,1,202401219
+TUT-1525,Gabriel,Uscanga,Gutiérrez,Abuelo,gabriel.uscanga34@hotmail.com,2281932234,t.guscanga719,ob8cR?7h1Wi,1,202401220
+TUT-1526,Ivonne,Lagunes,Espinosa,Madre,ivonne.lagunes32@hotmail.com,2796281198,t.ilagunes159,2mkc4Yi7tP*,1,202401221
+TUT-1527,Hugo,Rodríguez,Morales,Padre,hugo.rodriguez75@hotmail.com,2792781020,t.hrodriguez371,7Bk5u4o!aAa,1,202401221
+TUT-1528,Verónica,Rojas,Lara,Madre,veronica.rojas52@hotmail.com,2287012146,t.vrojas982,efuw6O3L1f&,1,202401222
+TUT-1529,Carolina,Santiago,Herrera,Abuela,carolina.santiago23@gmail.com,2281690438,t.csantiago476,xPq7f3*z3Xo,1,202401222
+TUT-1530,Camila,Domínguez,Tapia,Madre,camila.dominguez73@yahoo.com.mx,2796611371,t.cdominguez501,vk9t#16MVqo,1,202401223
+TUT-1531,Ismael,Torres,Soto,Padre,ismael.torres88@yahoo.com.mx,2795910929,t.itorres971,ar5M5s&sI4x,1,202401223
+TUT-1532,Diana,Domínguez,Montiel,Madre,diana.dominguez24@yahoo.com.mx,2799078868,t.ddominguez547,N1e&olt5e1P,1,202401224
+TUT-1533,Fernando,Montiel,Martínez,Tío,fernando.montiel33@yahoo.com.mx,2294928534,t.fmontiel745,hL#o2uSv4y3,1,202401224
+TUT-1534,Victoria,Rojas,Córdoba,Madre,victoria.rojas66@hotmail.com,2284736950,t.vrojas915,1%hgc15cInX,1,202401225
+TUT-1535,Víctor,Ruiz,Gutiérrez,Padre,victor.ruiz46@gmail.com,2726144643,t.vruiz352,5my9a0g&TDe,1,202401225
+TUT-1536,Ximena,Castillo,Herrera,Madre,ximena.castillo22@gmail.com,2285626824,t.xcastillo268,&s1Q6Cxse9s,1,202401226
+TUT-1537,Leonardo,Guzmán,Barradas,Padre,leonardo.guzman21@yahoo.com.mx,2288796397,t.lguzman706,Bx!79k3pvoG,1,202401226
+TUT-1538,Erick,Martínez,Delgado,Padre,erick.martinez86@hotmail.com,2293911489,t.emartinez295,62huO8xYlu#,1,202401227
+TUT-1539,Francisco,Aguirre,Castro,Abuelo,francisco.aguirre43@yahoo.com.mx,2287947136,t.faguirre560,zq347vm&BdG,1,202401227
+TUT-1540,Daniel,Gómez,Zepeda,Padre,daniel.gomez43@yahoo.com.mx,2282715553,t.dgomez690,66fTtf#zBi1,1,202401228
+TUT-1541,Lucía,Ramírez,Castro,Madre,lucia.ramirez86@gmail.com,2288438433,t.lramirez629,%Fvzv13Ftc3,1,202401228
+TUT-1542,Karla,Ruiz,Carrillo,Abuela,karla.ruiz86@yahoo.com.mx,2284325661,t.kruiz224,!54BmyK3rnn,1,202401228
+TUT-1543,Roberto,Uscanga,Castro,Padre,roberto.uscanga60@outlook.com,2283728037,t.ruscanga231,rm!n61aZq3U,1,202401229
+TUT-1544,Zoe,Cortés,Castro,Madre,zoe.cortes51@hotmail.com,2293629811,t.zcortes239,9idCo04i%Es,1,202401229
+TUT-1545,Fernanda,Soto,Vargas,Madre,fernanda.soto91@outlook.com,2287349133,t.fsoto971,Pm7gwLy1%4j,1,202401230
+TUT-1546,Ángel,Cortés,Trujillo,Padre,angel.cortes50@gmail.com,2292079048,t.acortes984,g3en5?TdOb3,1,202401230
+TUT-1547,Ofelia,Jiménez,Castillo,Madre,ofelia.jimenez87@outlook.com,2725945940,t.ojimenez978,?v56IgaG2ms,1,202401231
+TUT-1548,Mónica,Montiel,Tapia,Tía,monica.montiel38@gmail.com,2796288161,t.mmontiel370,9a#3b2uEuiF,1,202401231
+TUT-1549,Francisco,Navarro,López,Padre,francisco.navarro47@hotmail.com,2723496628,t.fnavarro158,?Hmp31cR4oy,1,202401232
+TUT-1550,Montserrat,Ibarra,Ramírez,Madre,montserrat.ibarra28@hotmail.com,2289239151,t.mibarra460,75b!mL7hshK,1,202401232
+TUT-1551,María José,Ortiz,Tapia,Madre,maria.ortiz57@yahoo.com.mx,2281901668,t.mortiz141,Gd1a?3yhj1G,1,202401233
+TUT-1552,Zoe,Cházaro,Cruz,Madre,zoe.chazaro62@gmail.com,2281638647,t.zchazaro914,dkJx216mF&x,1,202401234
+TUT-1553,Isabella,Uscanga,Cabrera,Abuela,isabella.uscanga23@hotmail.com,2284633216,t.iuscanga887,N8*zwo07gGs,1,202401235
+TUT-1554,Lucía,Ibáñez,Cervantes,Tía,lucia.ibanez42@outlook.com,2283287711,t.libanez768,9*2Xe5mmepG,1,202401235
+TUT-1555,Sofía,Villegas,Ruiz,Hermana mayor,sofia.villegas41@hotmail.com,2724344535,t.svillegas167,ndh9d7YE$z6,1,202401235
+TUT-1556,Víctor,Cervantes,Acosta,Padre,victor.cervantes85@yahoo.com.mx,2722584572,t.vcervantes346,ww5u24sUGg!,1,202401236
+TUT-1557,Sofía,Romero,Vázquez,Madre,sofia.romero56@yahoo.com.mx,2287160218,t.sromero667,6*pmcpT6wY6,1,202401236
+TUT-1558,Nayeli,Sosa,Cabrera,Abuela,nayeli.sosa42@gmail.com,2724535130,t.nsosa590,m1Yx2!7zFcc,1,202401237
+TUT-1559,Ernesto,Cortés,Medina,Abuelo,ernesto.cortes82@hotmail.com,2299877360,t.ecortes770,dbs3mK91*By,1,202401237
+TUT-1560,Roberto,Zepeda,Peña,Abuelo,roberto.zepeda68@gmail.com,2295875830,t.rzepeda453,C3f?6Jkrlq6,1,202401238
+TUT-1561,Yaretzi,Zepeda,Morales,Madre,yaretzi.zepeda60@hotmail.com,2283622413,t.yzepeda141,24$o7NmOglx,1,202401239
+TUT-1562,Jimena,Díaz,Vargas,Madre,jimena.diaz57@gmail.com,2285809824,t.jdiaz179,zgj#p4W54Ds,1,202401240
+TUT-1563,Antonio,Trujillo,Zepeda,Padre,antonio.trujillo96@outlook.com,2721989144,t.atrujillo618,5ymFt8R8kv#,1,202401240
+TUT-1564,Regina,Villegas,Chávez,Tía,regina.villegas61@outlook.com,2296726847,t.rvillegas476,ljL&G7wwt62,1,202401241
+TUT-1565,Daniel,Lara,Uscanga,Abuelo,daniel.lara27@gmail.com,2283757130,t.dlara450,2z3a5WeDuf#,1,202401241
+TUT-1566,Santiago,Castro,Acosta,Padre,santiago.castro47@yahoo.com.mx,2286336820,t.scastro517,oPq2D6mp?2q,1,202401242
+TUT-1567,Fátima,Quiroz,Guzmán,Madre,fatima.quiroz45@outlook.com,2283915968,t.fquiroz755,vw3wY35H$om,1,202401242
+TUT-1568,Marco Antonio,Santiago,Vázquez,Padre,marco.santiago58@hotmail.com,2724108063,t.msantiago174,9o%olP23moI,1,202401243
+TUT-1569,Andrea,Vázquez,Bautista,Madre,andrea.vazquez32@hotmail.com,2725694131,t.avazquez257,s%32wq3fsRC,1,202401244
+TUT-1570,Juan Carlos,Torres,Torres,Padre,juan.torres74@gmail.com,2289756657,t.jtorres510,hm4Ko$n71Uu,1,202401244
+TUT-1571,Camila,Córdoba,Álvarez,Madre,camila.cordoba63@outlook.com,2285977408,t.ccordoba554,*kwc71gaVP2,1,202401245
+TUT-1572,Juan Carlos,Orozco,Escobar,Padre,juan.orozco41@gmail.com,2797332899,t.jorozco460,o7au!A8Oe3w,1,202401245
+TUT-1573,Luz María,Escobar,Tlapa,Madre,luz.escobar58@yahoo.com.mx,2296740491,t.lescobar908,n3xF7u$nM4n,1,202401246
+TUT-1574,Ernesto,Pacheco,Galván,Padre,ernesto.pacheco93@gmail.com,2285816745,t.epacheco700,3AC&se71qen,1,202401246
+TUT-1575,Isabella,Báez,Flores,Tía,isabella.baez51@gmail.com,2293850139,t.ibaez163,xvCv7dy6?R7,1,202401246
+TUT-1576,Jesús,Domínguez,Zepeda,Padre,jesus.dominguez16@gmail.com,2793611992,t.jdominguez7925,Rw#l4y2Eja7,1,202401247
+TUT-1577,Gustavo,Flores,Galván,Abuelo,gustavo.flores52@gmail.com,2283388456,t.gflores352,6*3phMrmW1d,2,202401247; 202401274
+TUT-1578,Paola,Torres,Guzmán,Madre,paola.torres64@hotmail.com,2282685922,t.ptorres654,BgJ8hm6t7v#,1,202401248
+TUT-1579,Francisco,Aguirre,Zepeda,Padre,francisco.aguirre52@hotmail.com,2283234417,t.faguirre889,*pYV1i7wg4k,1,202401248
+TUT-1580,Adrián,Herrera,Pacheco,Abuelo,adrian.herrera50@gmail.com,2289662670,t.aherrera8485,fr2wX&0xo5X,1,202401248
+TUT-1581,Patricia,Quiroz,Mendoza,Madre,patricia.quiroz11@gmail.com,2282313700,t.pquiroz357,GfQ&4gr2l8k,1,202401249
+TUT-1582,Manuel,Lagunes,Mendoza,Padre,manuel.lagunes31@gmail.com,2798673693,t.mlagunes307,ZbfrV&w9f38,1,202401249
+TUT-1583,Roberto,Hernández,Peña,Tío,roberto.hernandez89@hotmail.com,2724960721,t.rhernandez584,evhsPl704!Y,1,202401250
+TUT-1584,Verónica,Díaz,Carrillo,Hermana mayor,veronica.diaz11@gmail.com,2291792313,t.vdiaz169,Z3pwjx6E5u%,1,202401250
+TUT-1585,Verónica,Cruz,Escobar,Madre,veronica.cruz44@gmail.com,2287602880,t.vcruz559,J7lGp%l12lb,1,202401251
+TUT-1586,Ernesto,Moreno,Rangel,Padre,ernesto.moreno95@yahoo.com.mx,2797807148,t.emoreno471,1a4iRW3rpw?,1,202401251
+TUT-1587,Citlali,Chávez,Gutiérrez,Madre,citlali.chavez96@yahoo.com.mx,2282547791,t.cchavez382,nL?xZ9c9a5g,1,202401252
+TUT-1588,Ángel,Castillo,Vargas,Padre,angel.castillo31@outlook.com,2796439939,t.acastillo931,s67c5q#XMxn,1,202401252
+TUT-1589,Arturo,Martínez,Domínguez,Padre,arturo.martinez10@yahoo.com.mx,2294615327,t.amartinez566,#1a9xC6Fbqs,1,202401253
+TUT-1590,Regina,Ibáñez,Guzmán,Madre,regina.ibanez22@outlook.com,2794316890,t.ribanez556,M6fd2$iB5lb,1,202401253
+TUT-1591,Renata,Álvarez,Escobar,Abuela,renata.alvarez68@hotmail.com,2299184206,t.ralvarez457,&yiif0R5eC2,1,202401254
+TUT-1592,Axel,Morales,Galván,Abuelo,axel.morales20@gmail.com,2284170692,t.amorales527,?usr411hMQt,1,202401254
+TUT-1593,Yaretzi,Vázquez,Hernández,Madre,yaretzi.vazquez15@hotmail.com,2288583875,t.yvazquez674,47ur$Qo8rkU,1,202401255
+TUT-1594,Karen,Salazar,Castro,Madre,karen.salazar10@yahoo.com.mx,2284814481,t.ksalazar191,y79sRWr4g!q,1,202401256
+TUT-1595,María,Sosa,Ibáñez,Madre,maria.sosa12@hotmail.com,2722584750,t.msosa534,tg$o6N6nJv7,1,202401257
+TUT-1596,Rodrigo,Vázquez,Peña,Padre,rodrigo.vazquez11@hotmail.com,2792517270,t.rvazquez448,?m0NkyIy68w,1,202401257
+TUT-1597,Carolina,Fuentes,Ortiz,Madre,carolina.fuentes53@gmail.com,2286238366,t.cfuentes274,Pon11y?Na6q,1,202401258
+TUT-1598,Samuel,Cabrera,Cervantes,Padre,samuel.cabrera62@outlook.com,2286322943,t.scabrera291,txq654wjE?I,1,202401258
+TUT-1599,Rocío,Rivera,Soto,Madre,rocio.rivera35@gmail.com,2793132553,t.rrivera347,Tc?Xrf3nu77,1,202401259
+TUT-1600,Mateo,Moreno,Ortiz,Padre,mateo.moreno54@outlook.com,2281063741,t.mmoreno858,j3B41pqfSu#,1,202401259
+TUT-1601,Nayeli,Pérez,Lara,Tía,nayeli.perez94@yahoo.com.mx,2798185303,t.nperez617,uq2qjmW38K?,1,202401260
+TUT-1602,Lucía,Ríos,Tlapa,Hermana mayor,lucia.rios62@outlook.com,2289865909,t.lrios536,cx2Bu%J01to,1,202401260
+TUT-1603,Laura,Cruz,Rivera,Abuela,laura.cruz90@gmail.com,2286925131,t.lcruz419,h43&gzI1opT,1,202401260
+TUT-1604,Alejandra,Martínez,Medina,Madre,alejandra.martinez83@gmail.com,2281259050,t.amartinez988,61%k5fbUhFm,1,202401261
+TUT-1605,Kevin,Aguilar,Acosta,Padre,kevin.aguilar55@hotmail.com,2726703143,t.kaguilar924,3LRcd8*n4tx,1,202401261
+TUT-1606,Sofía,Álvarez,Ramírez,Madre,sofia.alvarez17@gmail.com,2797074292,t.salvarez110,9c%z3DlbxV3,1,202401262
+TUT-1607,Ismael,Rodríguez,Escobar,Padre,ismael.rodriguez68@gmail.com,2288993950,t.irodriguez143,6GYr94sg*yy,1,202401262
+TUT-1608,Axel,Quiroz,Torres,Abuelo,axel.quiroz20@gmail.com,2285889169,t.aquiroz215,H9n%mQlx5h2,1,202401262
+TUT-1609,Daniela,Reyes,Morales,Madre,daniela.reyes18@gmail.com,2283262388,t.dreyes881,&09reetO7xE,1,202401263
+TUT-1610,Miguel Ángel,Contreras,Pacheco,Padre,miguel.contreras25@hotmail.com,2289084443,t.mcontreras726,K#ek8Meel50,1,202401263
+TUT-1611,Fernanda,Tapia,Espinosa,Madre,fernanda.tapia60@gmail.com,2288938711,t.ftapia966,tH653?Ktgio,1,202401264
+TUT-1612,Bruno,Montiel,Sánchez,Padre,bruno.montiel81@yahoo.com.mx,2727695167,t.bmontiel614,zusV!8v4Cz3,1,202401264
+TUT-1613,Emiliano,Flores,Ibarra,Tío,emiliano.flores97@yahoo.com.mx,2287791944,t.eflores554,vrfNrO!701b,1,202401264
+TUT-1614,Jorge,Fuentes,Hernández,Padre,jorge.fuentes34@hotmail.com,2284098832,t.jfuentes446,kg?Bd61oC0c,1,202401265
+TUT-1615,Adrián,García,Santiago,Tío,adrian.garcia12@gmail.com,2794349996,t.agarcia671,Kyg*j8qD98a,1,202401265
+TUT-1616,Juan,Cabrera,Franco,Padre,juan.cabrera92@hotmail.com,2289066721,t.jcabrera146,98h1eTaav%V,1,202401266
+TUT-1617,Guadalupe,Rodríguez,Orozco,Madre,guadalupe.rodriguez74@hotmail.com,2284914606,t.grodriguez403,P8eje4g1X*i,1,202401267
+TUT-1618,Raúl,Castro,Hernández,Padre,raul.castro59@yahoo.com.mx,2798961499,t.rcastro251,51sHffJa4j%,1,202401268
+TUT-1619,Héctor,López,Medina,Tío,hector.lopez59@gmail.com,2288443992,t.hlopez732,gOa%r7Ih53o,1,202401269
+TUT-1620,Fátima,Ríos,Domínguez,Abuela,fatima.rios97@yahoo.com.mx,2797054831,t.frios471,tHD7gbjk&43,1,202401269
+TUT-1621,Itzel,Quiroz,García,Abuela,itzel.quiroz20@outlook.com,2287857561,t.iquiroz306,L7z1sDiqn8#,1,202401269
+TUT-1622,Joaquín,Romero,Ibáñez,Padre,joaquin.romero39@gmail.com,2724221744,t.jromero110,dc1Jm5O$e7y,1,202401270
+TUT-1623,Guadalupe,Hernández,Ramírez,Madre,guadalupe.hernandez27@gmail.com,2724714070,t.ghernandez590,wjH2lq21Fj#,1,202401270
+TUT-1624,Jimena,Santiago,Zepeda,Madre,jimena.santiago37@outlook.com,2298272332,t.jsantiago359,*43oJxtiBd7,1,202401271
+TUT-1625,Itzel,Montiel,Romero,Tía,itzel.montiel54@gmail.com,2794885485,t.imontiel490,4?su7qwPgF7,1,202401271
+TUT-1626,Roberto,Santiago,Aguirre,Tío,roberto.santiago71@gmail.com,2793291646,t.rsantiago811,%ptj0A2eu8Q,1,202401272
+TUT-1627,Fátima,Trujillo,Tlapa,Madre,fatima.trujillo55@hotmail.com,2285315305,t.ftrujillo906,d2t8l4F*Wux,1,202401273
+TUT-1628,Adrián,Hurtado,Peña,Abuelo,adrian.hurtado44@gmail.com,2283336760,t.ahurtado851,q7vX7eX7r#e,1,202401273
+TUT-1629,Iván,Contreras,Mora,Padre,ivan.contreras25@yahoo.com.mx,2285167072,t.icontreras348,3py7!fR0mJk,1,202401274
+TUT-1630,José,Mora,Galván,Hermano mayor,jose.mora38@yahoo.com.mx,2795193199,t.jmora472,8g!M6Myxk5p,1,202401274
+TUT-1631,Julieta,Fuentes,Sosa,Madre,julieta.fuentes20@gmail.com,2281747476,t.jfuentes595,6%Kmv9thrQ9,1,202401275
+TUT-1632,Hugo,Vargas,Zepeda,Padre,hugo.vargas77@gmail.com,2296630999,t.hvargas385,9!6bdVb0kRm,1,202401275
+TUT-1633,Roberto,Guzmán,Reyes,Tío,roberto.guzman61@gmail.com,2796085398,t.rguzman319,u#7bMLior86,1,202401275
+TUT-1634,Yaretzi,Castro,Córdoba,Madre,yaretzi.castro17@gmail.com,2795836776,t.ycastro439,i4?B1iVcgm8,1,202401276
+TUT-1635,Emiliano,Hernández,Salazar,Padre,emiliano.hernandez19@outlook.com,2294254654,t.ehernandez567,Luzr50y2?lI,1,202401276
+TUT-1636,Zoe,Ramos,Escobar,Madre,zoe.ramos41@yahoo.com.mx,2282206324,t.zramos469,!PjM8yqwx58,1,202401277
+TUT-1637,Ismael,Álvarez,Lagunes,Padre,ismael.alvarez50@gmail.com,2729128503,t.ialvarez565,CWvm8qcw0?3,1,202401278
+TUT-1638,Luz,Cortés,Álvarez,Madre,luz.cortes50@gmail.com,2723470125,t.lcortes611,r1NR*cepg31,1,202401278
+TUT-1639,Andrea,Sosa,Ruiz,Madre,andrea.sosa31@yahoo.com.mx,2284066651,t.asosa209,9GdO9oya7q$,1,202401279
+TUT-1640,Axel,Flores,Peña,Padre,axel.flores15@gmail.com,2298723803,t.aflores746,3*1s6EaRbsm,1,202401279
+TUT-1641,Ana,Delgado,Carrillo,Madre,ana.delgado64@hotmail.com,2285495423,t.adelgado842,r8n%NN1fv3f,1,202401280
+TUT-1642,Arturo,Chávez,Ortiz,Padre,arturo.chavez12@yahoo.com.mx,2283792332,t.achavez809,5Ng3ex$s7tG,1,202401280
+TUT-1643,Víctor,Trujillo,Galván,Padre,victor.trujillo36@yahoo.com.mx,2286127166,t.vtrujillo135,Npn9s%35wQg,1,202401281
+TUT-1644,Ana,Moreno,Morales,Madre,ana.moreno71@outlook.com,2298858446,t.amoreno398,*bT4e0h3fiF,1,202401282
+TUT-1645,Renata,Ríos,Jiménez,Hermana mayor,renata.rios19@yahoo.com.mx,2299414806,t.rrios887,7J#oxr5p5Vz,1,202401282
+TUT-1646,Itzel,Medina,Ibáñez,Madre,itzel.medina51@yahoo.com.mx,2722227072,t.imedina790,P23u2xwfe?X,1,202401283
+TUT-1647,Zoe,Ruiz,Castillo,Madre,zoe.ruiz14@outlook.com,2289779048,t.zruiz883,5gBl$x4j6Lc,1,202401284
+TUT-1648,Jorge,Chávez,Lagunes,Padre,jorge.chavez64@gmail.com,2285294910,t.jchavez688,kz7YY4lq0%v,1,202401285
+TUT-1649,Karen,Ramírez,Cruz,Madre,karen.ramirez25@yahoo.com.mx,2283776748,t.kramirez412,g*3pKfKg40k,1,202401285
+TUT-1650,Hugo,Maldonado,Salazar,Padre,hugo.maldonado72@hotmail.com,2288779655,t.hmaldonado311,kypg9&92SAa,1,202401286
+TUT-1651,Mariana,Galván,Luna,Madre,mariana.galvan36@yahoo.com.mx,2283704960,t.mgalvan192,iTbt!8s4yX9,1,202401286
+TUT-1652,Zoe,Hurtado,Sosa,Abuela,zoe.hurtado15@hotmail.com,2797191857,t.zhurtado468,uu7#J05hDkq,1,202401286
+TUT-1653,Mateo,Tlapa,Díaz,Padre,mateo.tlapa18@gmail.com,2792981259,t.mtlapa695,r5a&y7CQ0bq,1,202401287
+TUT-1654,Nayeli,Quiroz,Ibáñez,Hermana mayor,nayeli.quiroz44@gmail.com,2729763489,t.nquiroz857,%j8GhJ4z1sc,1,202401287
+TUT-1655,Rocío,Torres,Mora,Tía,rocio.torres51@outlook.com,2721540044,t.rtorres212,pr0m54Jo#wH,1,202401287
+TUT-1656,Fernando,Domínguez,Escobar,Padre,fernando.dominguez26@outlook.com,2291630462,t.fdominguez420,5B%8loVyd9e,1,202401288
+TUT-1657,Victoria,Tapia,Ramos,Madre,victoria.tapia86@hotmail.com,2284248113,t.vtapia532,Go#hd612Pqd,1,202401288
+TUT-1658,Patricia,Zamora,Ibáñez,Madre,patricia.zamora39@gmail.com,2281703433,t.pzamora482,?UsQl35ad2x,1,202401289
+TUT-1659,Marco Antonio,Vázquez,Cabrera,Padre,marco.vazquez26@outlook.com,2796131602,t.mvazquez220,Pst9eq61Lv%,1,202401289
+TUT-1660,Andrea,Orozco,Franco,Madre,andrea.orozco82@gmail.com,2283065485,t.aorozco448,oaOP0u8!rq2,1,202401290
+TUT-1661,Erick,Pacheco,Torres,Padre,erick.pacheco67@gmail.com,2794857253,t.epacheco407,0p46AEbo%bj,1,202401290
+TUT-1662,Itzel,Díaz,Martínez,Madre,itzel.diaz88@yahoo.com.mx,2724546962,t.idiaz789,We3G!00cwdn,1,202401291
+TUT-1663,Ángel,Álvarez,Trujillo,Padre,angel.alvarez86@hotmail.com,2287482431,t.aalvarez881,ey914JM%qin,1,202401291
+TUT-1664,Alejandra,Guzmán,Delgado,Madre,alejandra.guzman76@yahoo.com.mx,2282667327,t.aguzman529,22oYnx8Rau*,1,202401292
+TUT-1665,Óscar,Vázquez,Lagunes,Padre,oscar.vazquez15@hotmail.com,2298472973,t.ovazquez513,L#b72kXyx3n,1,202401292
+TUT-1666,Zoe,Villegas,Castillo,Madre,zoe.villegas53@gmail.com,2793197015,t.zvillegas462,*nvy1Eb6fX5,1,202401293
+TUT-1667,Daniela,Cabrera,Morales,Hermana mayor,daniela.cabrera98@yahoo.com.mx,2282591270,t.dcabrera801,y8?Kn6n5kNu,1,202401293
+TUT-1668,Axel,Rodríguez,Aguirre,Tío,axel.rodriguez28@yahoo.com.mx,2296733177,t.arodriguez892,b%8m5gHU5hi,1,202401293
+TUT-1669,Carlos,Mendoza,Uscanga,Tío,carlos.mendoza14@gmail.com,2289102098,t.cmendoza698,3u7q?W2sscB,1,202401294
+TUT-1670,Yaretzi,Guzmán,Acosta,Abuela,yaretzi.guzman98@gmail.com,2286629837,t.yguzman450,&labl5U20eG,1,202401294
+TUT-1671,Verónica,García,Pérez,Tía,veronica.garcia36@gmail.com,2285696133,t.vgarcia432,vCv5nc#x9I9,1,202401294
+TUT-1672,José,Contreras,Zamora,Padre,jose.contreras76@outlook.com,2282504030,t.jcontreras602,w*5cV3gb2kH,1,202401295
+TUT-1673,Helena,Ramos,Hernández,Madre,helena.ramos81@hotmail.com,2289688814,t.hramos531,0lnzb%o17ZS,1,202401295
+TUT-1674,Andrés,Rivera,Lara,Padre,andres.rivera47@outlook.com,2795651400,t.arivera283,fs47YhJ4m?i,1,202401296
+TUT-1675,Jimena,González,Villa,Madre,jimena.gonzalez56@hotmail.com,2284359794,t.jgonzalez785,Ced0n1x?c9R,1,202401296
+TUT-1676,María,Romero,Rangel,Tía,maria.romero78@outlook.com,2295257512,t.mromero311,pBg2Kq2&p2h,1,202401297
+TUT-1677,Ernesto,Orozco,Sosa,Padre,ernesto.orozco77@hotmail.com,2797785409,t.eorozco159,oMm6n!wtL71,1,202401298
+TUT-1678,Helena,Torres,Acosta,Madre,helena.torres94@outlook.com,2281792816,t.htorres378,vei1a?gP8M4,1,202401298
+TUT-1679,Daniela,Herrera,Lagunes,Madre,daniela.herrera44@yahoo.com.mx,2284807406,t.dherrera489,bv11kE$8Pgp,1,202401299
+TUT-1680,Roberto,Hernández,Carrillo,Padre,roberto.hernandez42@outlook.com,2723688689,t.rhernandez703,c5kUdh!6e7O,1,202401299
+TUT-1681,Isabella,Barradas,Ríos,Madre,isabella.barradas50@gmail.com,2798680700,t.ibarradas393,7$dihP3lrL3,1,202401300
+TUT-1682,Carolina,Lara,Reyes,Madre,carolina.lara22@yahoo.com.mx,2298345947,t.clara816,4thgS1%Kbo7,1,202401301
+TUT-1683,Arturo,Vargas,Mendoza,Padre,arturo.vargas39@gmail.com,2288642803,t.avargas932,g0LnaGz!90r,1,202401301
+TUT-1684,Karen,Cabrera,Trujillo,Madre,karen.cabrera24@gmail.com,2282464481,t.kcabrera932,Y55qqeQn3$a,1,202401302
+TUT-1685,Axel,Maldonado,Peña,Hermano mayor,axel.maldonado70@hotmail.com,2286796065,t.amaldonado726,bGl9o7Ai8!p,1,202401302
+TUT-1686,Ismael,Rodríguez,Aguirre,Padre,ismael.rodriguez57@outlook.com,2799229010,t.irodriguez915,!sk6Ahj2jG2,1,202401303
+TUT-1687,Rocío,Ramos,Reyes,Madre,rocio.ramos72@yahoo.com.mx,2799535762,t.rramos939,azGm6I0mq5*,1,202401303
+TUT-1688,Victoria,Villa,Soto,Madre,victoria.villa47@outlook.com,2283957882,t.vvilla623,ID2vx*x5qm5,1,202401304
+TUT-1689,Rodrigo,Aguirre,Villegas,Padre,rodrigo.aguirre24@outlook.com,2288256852,t.raguirre941,19Qgu%ih0Yv,1,202401305
+TUT-1690,Citlali,Quiroz,Cabrera,Madre,citlali.quiroz45@gmail.com,2293761946,t.cquiroz996,bcHae#t0Q87,1,202401305
+TUT-1691,Sergio,Castro,Martínez,Tutor legal,sergio.castro23@yahoo.com.mx,2285762775,t.scastro974,7qsEbN41l$y,1,202401305
+TUT-1692,Brenda,Delgado,Gutiérrez,Madre,brenda.delgado44@gmail.com,2296748546,t.bdelgado130,T4&juit06Dp,1,202401306
+TUT-1693,Jesús,Ibarra,Villegas,Padre,jesus.ibarra12@gmail.com,2286644025,t.jibarra316,n2e9Tc$3Fhd,1,202401306
+TUT-1694,Nayeli,Jiménez,Fuentes,Abuela,nayeli.jimenez85@yahoo.com.mx,2284392654,t.njimenez567,v372zjF?jQa,1,202401306
+TUT-1695,Mariana,Fuentes,Gómez,Madre,mariana.fuentes70@gmail.com,2287858121,t.mfuentes163,H9n%5hrvgN1,1,202401307
+TUT-1696,Julián,Lara,Cortés,Padre,julian.lara54@gmail.com,2296841994,t.jlara267,qFRe9m6q!b6,1,202401307
+TUT-1697,Regina,Villegas,Ibarra,Madre,regina.villegas85@yahoo.com.mx,2284275707,t.rvillegas222,ntA71v4#kIf,1,202401308
+TUT-1698,Andrés,García,Franco,Padre,andres.garcia36@hotmail.com,2724739134,t.agarcia872,b!rFe6oZ3l6,1,202401308
+TUT-1699,Renata,Cabrera,Barradas,Madre,renata.cabrera59@gmail.com,2281093612,t.rcabrera102,x8DcYm4t6#t,1,202401309
+TUT-1700,Arturo,Herrera,Lagunes,Padre,arturo.herrera62@outlook.com,2728696221,t.aherrera932,vXu#Q446rut,1,202401309
+TUT-1701,Gabriel,Ruiz,Aguirre,Padre,gabriel.ruiz98@gmail.com,2723461331,t.gruiz761,%88cpdXNhe3,1,202401310
+TUT-1702,Gustavo,Cabrera,Mendoza,Padre,gustavo.cabrera54@yahoo.com.mx,2793918568,t.gcabrera609,04ZbrtpTr%1,1,202401311
+TUT-1703,Gabriela,Martínez,Ramos,Madre,gabriela.martinez35@hotmail.com,2295665230,t.gmartinez564,9Pfmw%Eq9l4,1,202401311
+TUT-1704,Bruno,Villegas,Guzmán,Padre,bruno.villegas67@outlook.com,2727447218,t.bvillegas590,3e7pe4R&uKj,1,202401312
+TUT-1705,Eduardo,Cabrera,Cortés,Hermano mayor,eduardo.cabrera35@gmail.com,2283745715,t.ecabrera234,v24vyi7FbG!,1,202401312
+TUT-1706,Dulce,Gutiérrez,Jiménez,Madre,dulce.gutierrez51@gmail.com,2795774553,t.dgutierrez292,j4b3o3d$HJm,1,202401313
+TUT-1707,Eduardo,Cervantes,Franco,Padre,eduardo.cervantes19@hotmail.com,2726414406,t.ecervantes772,1glSGud25#w,1,202401313
+TUT-1708,Julieta,Jiménez,Solís,Madre,julieta.jimenez57@hotmail.com,2285916818,t.jjimenez468,6dzvECl?p29,1,202401314
+TUT-1709,Marco,Jiménez,Ibarra,Padre,marco.jimenez93@gmail.com,2722560489,t.mjimenez422,QtGvbk1$7m5,1,202401314
+TUT-1710,Abigail,Montiel,Carrillo,Madre,abigail.montiel96@gmail.com,2291341660,t.amontiel356,mgiQ3uj0M*2,1,202401315
+TUT-1711,Jesús,Carrillo,Gómez,Padre,jesus.carrillo51@yahoo.com.mx,2282330200,t.jcarrillo479,Leqstt17?6Q,1,202401315
+TUT-1712,Luz María,Cházaro,Cabrera,Madre,luz.chazaro40@outlook.com,2798478719,t.lchazaro449,xc2jo6B#j0K,1,202401316
+TUT-1713,Ernesto,Cervantes,Orozco,Padre,ernesto.cervantes68@outlook.com,2295079578,t.ecervantes488,b87sremTQ#3,1,202401316
+TUT-1714,Daniela,Cabrera,Guzmán,Madre,daniela.cabrera17@gmail.com,2288021464,t.dcabrera802,$Tq1jBb0l7q,1,202401317
+TUT-1715,Ricardo,Trujillo,Luna,Padre,ricardo.trujillo29@gmail.com,2286541236,t.rtrujillo906,%f7UWiw9ik4,1,202401318
+TUT-1716,Renata,Orozco,Contreras,Abuela,renata.orozco98@yahoo.com.mx,2293613095,t.rorozco378,dt22#lWlW7c,1,202401318
+TUT-1717,Miguel,Cruz,Díaz,Tío,miguel.cruz33@hotmail.com,2793746794,t.mcruz659,PR3mbep2*7a,1,202401318
+TUT-1718,Yaretzi,Sánchez,Torres,Tía,yaretzi.sanchez65@hotmail.com,2281217581,t.ysanchez769,C!8a5dk7sYu,1,202401319
+TUT-1719,Fátima,Sánchez,Morales,Tía,fatima.sanchez57@gmail.com,2795830592,t.fsanchez659,Wzh8Z9%cn4w,1,202401319
+TUT-1720,Manuel,Castro,Luna,Padre,manuel.castro66@gmail.com,2286349489,t.mcastro220,l!s39JubWa4,1,202401320
+TUT-1721,Alejandra,Salazar,Fuentes,Madre,alejandra.salazar96@gmail.com,2284692088,t.asalazar595,*7w12nTksLm,1,202401320

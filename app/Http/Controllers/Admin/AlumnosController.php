@@ -96,9 +96,12 @@ class AlumnosController extends Controller
      */
     public function store(Request $request)
     {
-        Validator::make($request->all(), $this->rules($request), $this->mensajes())->validate();
+        Validator::make($request->all(), $this->rules($request, null, null, false), $this->mensajes())->validate();
 
-        $datos = $this->datosAlumno($request);
+        // El grupo ya no se captura en el alta: se asigna después desde el
+        // módulo de grupos, para respetar la pertenencia al semestre.
+        $datos = $this->datosAlumno($request, false);
+        $datos['id_grupo'] = null;
 
         // La cuenta y el perfil deben crearse juntos: si algo falla, no queda usuario huérfano.
         DB::transaction(function () use ($request, $datos) {
@@ -344,12 +347,12 @@ class AlumnosController extends Controller
     /**
      * @return array<string, mixed>
      */
-    private function datosAlumno(Request $request): array
+    private function datosAlumno(Request $request, bool $conGrupo = true): array
     {
         $camposSemestre = $this->camposPorSemestre($request);
 
         return [
-            'id_grupo' => $request->input('id_grupo') ?: null,
+            'id_grupo' => $conGrupo ? ($request->input('id_grupo') ?: null) : null,
             'id_estado_alumno' => $request->input('id_estado_alumno') ?: EstadoAlumno::PREINSCRITO,
             'id_plan' => $request->input('id_plan') ?: null,
             'id_semestre' => $request->input('id_semestre') ?: null,
@@ -390,7 +393,7 @@ class AlumnosController extends Controller
     /**
      * @return array<string, array<int, mixed>>
      */
-    private function rules(Request $request, ?User $usuario = null, ?Alumno $alumno = null): array
+    private function rules(Request $request, ?User $usuario = null, ?Alumno $alumno = null, bool $conGrupo = true): array
     {
         $usernameRule = Rule::unique('usuarios', 'username');
         if ($usuario) {
@@ -404,16 +407,7 @@ class AlumnosController extends Controller
             $correoRule->ignore($alumno->id_alumno, 'id_alumno');
         }
 
-        return [
-            'id_grupo' => [
-                'nullable',
-                'exists:grupos,id_grupo',
-                function (string $attribute, mixed $value, Closure $fail) use ($request, $alumno) {
-                    if (! $this->grupoEsValido($request, $alumno)) {
-                        $fail('El grupo seleccionado no corresponde al semestre, área o avance escolar del alumno, o tiene un R pendiente.');
-                    }
-                },
-            ],
+        $reglas = [
             'id_estado_alumno' => [
                 'nullable',
                 'exists:estados_alumno,id_estado_alumno',
@@ -453,6 +447,22 @@ class AlumnosController extends Controller
                 : ['required', 'string', 'min:8', 'confirmed'],
             'is_active' => ['boolean'],
         ];
+
+        // El grupo solo se valida en edición: en el alta se asigna después
+        // desde el módulo de grupos, respetando el semestre del alumno.
+        if ($conGrupo) {
+            $reglas['id_grupo'] = [
+                'nullable',
+                'exists:grupos,id_grupo',
+                function (string $attribute, mixed $value, Closure $fail) use ($request, $alumno) {
+                    if (! $this->grupoEsValido($request, $alumno)) {
+                        $fail('El grupo seleccionado no corresponde al semestre, área o avance escolar del alumno, o tiene un R pendiente.');
+                    }
+                },
+            ];
+        }
+
+        return $reglas;
     }
 
     /**
