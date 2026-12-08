@@ -122,8 +122,10 @@
             @csrf
             <div class="filtros">
                 <div class="filtro" style="flex:2;">
-                    <label for="nombre_plantilla_periodo">Nombre de la plantilla global</label>
-                    <input type="text" id="nombre_plantilla_periodo" name="nombre_plantilla_periodo" maxlength="120" placeholder="Ej. Plantilla {{ $periodo->nombre }} completa">
+                    <p class="periodo-nota" style="margin:0;">
+                        <i class="fas fa-circle-info"></i>
+                        <span>Se guardarán los horarios actuales de todos los grupos de los 3 semestres de {{ $periodo->nombre }}. El nombre se asigna automáticamente (ej. "Plantilla {{ $periodo->nombre }} completa v1").</span>
+                    </p>
                 </div>
                 <div class="filtro" style="align-self:flex-end;">
                     <button type="submit" class="btn-modulo btn-primario" style="width:100%;">
@@ -131,10 +133,6 @@
                     </button>
                 </div>
             </div>
-            <p class="periodo-nota">
-                <i class="fas fa-circle-info"></i>
-                <span>Se guardarán los horarios actuales de todos los grupos de los 3 semestres de {{ $periodo->nombre }}.</span>
-            </p>
         </form>
 
         @if(($plantillasPeriodo ?? collect())->isNotEmpty())

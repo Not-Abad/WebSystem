@@ -263,24 +263,27 @@ class GruposController extends Controller
                 ->withErrors(['periodo' => 'Solo se puede trabajar en el periodo habilitado.']);
         }
 
-        $nombre = trim((string) $request->input('nombre_plantilla_periodo', ''));
-        if ($nombre === '') {
-            $nombre = 'Plantilla '.$periodo->nombre.' '.now()->format('d/m/Y H:i');
+        $base = 'Plantilla '.$periodo->nombre.' completa';
+        $existentes = PlantillaPeriodo::where('id_periodo', $periodo->id_periodo)
+            ->where('nombre', 'like', $base.' v%')
+            ->pluck('nombre');
+        $maxVersion = 0;
+        foreach ($existentes as $n) {
+            if (preg_match('/ v(\d+)$/', (string) $n, $m)) {
+                $maxVersion = max($maxVersion, (int) $m[1]);
+            }
         }
+        $nombre = $base.' v'.($maxVersion + 1);
 
         $payload = $this->payloadPlantillaPeriodo($periodo);
         $totalCeldas = collect($payload['semestres'])->flatMap(fn ($s) => collect($s['grupos'] ?? [])->flatMap(fn ($g) => $g['celdas'] ?? []))->count();
 
-        $plantilla = PlantillaPeriodo::updateOrCreate(
-            [
-                'id_periodo' => $periodo->id_periodo,
-                'nombre' => mb_substr($nombre, 0, 120),
-            ],
-            [
-                'payload_json' => $payload,
-                'creado_por' => auth()->id(),
-            ]
-        );
+        $plantilla = PlantillaPeriodo::create([
+            'id_periodo' => $periodo->id_periodo,
+            'nombre' => mb_substr($nombre, 0, 120),
+            'payload_json' => $payload,
+            'creado_por' => auth()->id(),
+        ]);
 
         BitacoraService::registrar(
             'plantillas_periodo',
