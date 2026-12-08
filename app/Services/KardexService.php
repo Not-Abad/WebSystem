@@ -76,6 +76,12 @@ final class KardexService
         }
 
         $materias = Materia::where('id_plan', $alumno->id_plan)
+            ->when(empty($alumno->id_area_propedeutica), function ($q) {
+                $q->where(function ($q2) {
+                    $q2->where('es_tronco_comun', true)
+                        ->orWhereNull('id_area_propedeutica');
+                });
+            })
             ->with('semestre')
             ->orderBy('id_semestre')
             ->orderBy('clave')
