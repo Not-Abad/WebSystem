@@ -310,7 +310,7 @@ class GruposController extends Controller
 
         $total = 0;
         DB::transaction(function () use ($periodo, $semestresPayload, &$total) {
-            $semestres = $periodo->semestres()->get()->keyBy('numero_semestre');
+            $semestres = $periodo->semestres()->keyBy('numero_semestre');
             foreach ($semestresPayload as $semPayload) {
                 $numero = (int) ($semPayload['numero_semestre'] ?? 0);
                 $semestre = $semestres->get($numero);
@@ -359,7 +359,7 @@ class GruposController extends Controller
      */
     private function payloadPlantillaPeriodo(Periodo $periodo): array
     {
-        $semestres = $periodo->semestres()->orderBy('numero_semestre')->get();
+        $semestres = $periodo->semestres();
         $resultado = [];
 
         foreach ($semestres as $semestre) {
