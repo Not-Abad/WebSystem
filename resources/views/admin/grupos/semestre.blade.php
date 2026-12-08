@@ -90,13 +90,6 @@
                                     <a href="{{ route('admin.horarios.index', ['id_plan' => $grupo->id_plan, 'id_grupo' => $grupo->id_grupo]) }}">
                                         <i class="fas fa-calendar-day"></i> Crear / cargar / guardar horario
                                     </a>
-
-                                    @if ($plantillasPorGrupo[$grupo->id_grupo] ?? false)
-                                        <form method="POST" action="{{ route('admin.grupos.grupo.plantilla', [$periodo, $semestre, $grupo]) }}">
-                                            @csrf
-                                            <button type="submit"><i class="fas fa-bookmark"></i> Cargar plantilla</button>
-                                        </form>
-                                    @endif
                                 </div>
                             </td>
                         </tr>
