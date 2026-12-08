@@ -154,6 +154,8 @@ Route::middleware(['auth', 'role:SuperUsuario,Administrador'])
         Route::put('/grupos/periodos/{periodo}/semestres/{semestre}/plan', [GruposController::class, 'actualizarPlanSemestre'])->name('grupos.semestre.plan');
         Route::post('/grupos/periodos/{periodo}/plantilla-periodo', [GruposController::class, 'guardarPlantillaPeriodo'])->name('grupos.periodo.plantilla.guardar');
         Route::post('/grupos/periodos/{periodo}/plantilla-periodo/{plantillaPeriodo}/aplicar', [GruposController::class, 'aplicarPlantillaPeriodo'])->name('grupos.periodo.plantilla.aplicar');
+        Route::post('/grupos/periodos/{periodo}/semestres/{semestre}/plantilla-semestre', [GruposController::class, 'guardarPlantillaSemestre'])->name('grupos.semestre.plantilla.guardar');
+        Route::post('/grupos/periodos/{periodo}/semestres/{semestre}/plantilla-semestre/{plantillaSemestre}/aplicar', [GruposController::class, 'aplicarPlantillaSemestre'])->name('grupos.semestre.plantilla.aplicar');
         Route::post('/grupos/periodos/{periodo}/semestres/{semestre}/grupos/{grupo}/plantilla', [GruposController::class, 'precargarPlantilla'])->name('grupos.grupo.plantilla');
         Route::get('/grupos/periodos/{periodo}/semestres/{semestre}/grupos/{grupo}/alumnos', [GruposController::class, 'alumnos'])->name('grupos.grupo.alumnos');
         Route::post('/grupos/periodos/{periodo}/semestres/{semestre}/grupos/{grupo}/alumnos', [GruposController::class, 'asignarAlumnos'])->name('grupos.grupo.alumnos.asignar');

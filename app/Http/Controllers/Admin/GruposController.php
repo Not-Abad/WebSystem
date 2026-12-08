@@ -19,6 +19,7 @@ use App\Models\Periodo;
 use App\Models\PlanEstudio;
 use App\Models\PlantillaHorario;
 use App\Models\PlantillaPeriodo;
+use App\Models\PlantillaSemestre;
 use App\Models\Semestre;
 use App\Services\BitacoraService;
 use App\Services\PlantillaHorarioService;
@@ -157,6 +158,7 @@ class GruposController extends Controller
             'etiqueta' => 'Grupos y clases',
             'periodo' => $periodo,
             'semestres' => $semestres,
+            'plantillasPeriodo' => PlantillaPeriodo::where('id_periodo', $periodo->id_periodo)->orderByDesc('updated_at')->get(),
         ]);
     }
 
@@ -194,7 +196,8 @@ class GruposController extends Controller
             return [$grupo->id_grupo => $plantillas->has($grupo->id_grupo)];
         });
 
-        $plantillasPeriodo = PlantillaPeriodo::where('id_periodo', $periodo->id_periodo)
+        $plantillasSemestre = PlantillaSemestre::where('id_periodo', $periodo->id_periodo)
+            ->where('id_semestre', $semestre->id_semestre)
             ->orderByDesc('updated_at')
             ->get();
 
@@ -209,7 +212,7 @@ class GruposController extends Controller
             'planes' => PlanEstudio::where('is_active', true)->orderBy('clave')->pluck('nombre', 'id_plan'),
             'idPlanCompartido' => $idPlanCompartido,
             'plantillasPorGrupo' => $plantillasPorGrupo,
-            'plantillasPeriodo' => $plantillasPeriodo,
+            'plantillasSemestre' => $plantillasSemestre,
         ]);
     }
 
@@ -404,6 +407,145 @@ class GruposController extends Controller
             'periodo' => $periodo->nombre,
             'id_periodo' => $periodo->id_periodo,
             'semestres' => $resultado,
+        ];
+    }
+    public function guardarPlantillaSemestre(Request $request, Periodo $periodo, Semestre $semestre)
+    {
+        if (! $periodo->habilitado || ! $periodo->contieneSemestre($semestre)) {
+            return redirect()->route('admin.grupos.index')
+                ->withErrors(['periodo' => 'Solo se puede trabajar en el periodo habilitado.']);
+        }
+
+        $base = 'Plantilla '.$periodo->nombre.' '.$semestre->numero_semestre.'° semestre v';
+        $existentes = PlantillaSemestre::where('id_periodo', $periodo->id_periodo)
+            ->where('id_semestre', $semestre->id_semestre)
+            ->where('nombre', 'like', $base.'%')
+            ->pluck('nombre');
+        $maxVersion = 0;
+        foreach ($existentes as $n) {
+            if (preg_match('/ v(\d+)$/', (string) $n, $m)) {
+                $maxVersion = max($maxVersion, (int) $m[1]);
+            }
+        }
+        $nombre = $base.($maxVersion + 1);
+
+        $payload = $this->payloadPlantillaSemestre($periodo, $semestre);
+        $totalCeldas = collect($payload['grupos'] ?? [])->flatMap(fn ($g) => $g['celdas'] ?? [])->count();
+
+        $plantilla = PlantillaSemestre::create([
+            'id_periodo' => $periodo->id_periodo,
+            'id_semestre' => $semestre->id_semestre,
+            'nombre' => mb_substr($nombre, 0, 120),
+            'payload_json' => $payload,
+            'creado_por' => auth()->id(),
+        ]);
+
+        BitacoraService::registrar(
+            'plantillas_semestre',
+            'EDICION',
+            'Plantilla semestral guardada: '.$plantilla->nombre.' ('.$totalCeldas.' bloques).',
+            $plantilla->id_plantilla_semestre
+        );
+
+        return back()->with('status', 'Plantilla semestral guardada ('.$totalCeldas.' bloques).');
+    }
+
+    public function aplicarPlantillaSemestre(Request $request, Periodo $periodo, Semestre $semestre, PlantillaSemestre $plantillaSemestre)
+    {
+        if (! $periodo->habilitado || ! $periodo->contieneSemestre($semestre)) {
+            return redirect()->route('admin.grupos.index')
+                ->withErrors(['periodo' => 'Solo se puede trabajar en el periodo habilitado.']);
+        }
+
+        if ((int) $plantillaSemestre->id_semestre !== (int) $semestre->id_semestre) {
+            return back()->withErrors(['plantilla_semestre' => 'La plantilla no corresponde a este semestre.']);
+        }
+
+        $payload = is_array($plantillaSemestre->payload_json) ? $plantillaSemestre->payload_json : [];
+        $gruposPayload = is_array($payload['grupos'] ?? null) ? $payload['grupos'] : [];
+        if (empty($gruposPayload)) {
+            return back()->withErrors(['plantilla_semestre' => 'La plantilla semestral no tiene datos.']);
+        }
+
+        $total = 0;
+        DB::transaction(function () use ($periodo, $semestre, $gruposPayload, &$total) {
+            $this->precargarGruposBase($periodo, $semestre);
+            $grupos = Grupo::where('id_semestre', $semestre->id_semestre)->get();
+            foreach ($gruposPayload as $gPayload) {
+                $grupo = $grupos->first(function (Grupo $g) use ($gPayload) {
+                    return $g->nombre === (string) ($gPayload['nombre'] ?? '')
+                        && (int) ($g->id_area_propedeutica ?? 0) === (int) ($gPayload['id_area_propedeutica'] ?? 0);
+                });
+                if (! $grupo) {
+                    continue;
+                }
+                $celdas = is_array($gPayload['celdas'] ?? null) ? $gPayload['celdas'] : [];
+                if (empty($celdas)) {
+                    continue;
+                }
+                $plantillaFake = new PlantillaHorario([
+                    'id_plan' => $grupo->id_plan,
+                    'id_semestre' => $grupo->id_semestre,
+                    'id_area_propedeutica' => $grupo->id_area_propedeutica,
+                    'id_grupo' => $grupo->id_grupo,
+                    'nombre' => 'Semestral',
+                    'celdas_json' => $celdas,
+                ]);
+                $total += $this->plantillas->aplicar($grupo->fresh(['semestre', 'area', 'plan']), $plantillaFake);
+            }
+        });
+
+        BitacoraService::registrar(
+            'plantillas_semestre',
+            'EDICION',
+            'Plantilla semestral aplicada: '.$plantillaSemestre->nombre.' ('.$total.' bloques).',
+            $plantillaSemestre->id_plantilla_semestre
+        );
+
+        return back()->with('status', 'Plantilla semestral aplicada ('.$total.' bloques precargados). Los bloques con conflicto se omitieron.');
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    private function payloadPlantillaSemestre(Periodo $periodo, Semestre $semestre): array
+    {
+        $grupos = Grupo::with(['clases.horarios'])
+            ->where('id_semestre', $semestre->id_semestre)
+            ->orderBy('nombre')
+            ->get();
+
+        $gruposPayload = [];
+        foreach ($grupos as $grupo) {
+            $celdas = [];
+            foreach ($grupo->clases as $clase) {
+                foreach ($clase->horarios as $horario) {
+                    $celdas[] = [
+                        'dia' => $horario->dia_semana,
+                        'inicio' => substr((string) $horario->hora_inicio, 0, 5),
+                        'fin' => substr((string) $horario->hora_fin, 0, 5),
+                        'id_materia' => (int) $clase->id_materia,
+                        'id_docente' => (int) $clase->id_docente,
+                        'id_salon' => (int) $horario->id_salon,
+                    ];
+                }
+            }
+
+            $gruposPayload[] = [
+                'id_grupo' => $grupo->id_grupo,
+                'nombre' => $grupo->nombre,
+                'id_area_propedeutica' => $grupo->id_area_propedeutica,
+                'id_plan' => $grupo->id_plan,
+                'celdas' => $celdas,
+            ];
+        }
+
+        return [
+            'periodo' => $periodo->nombre,
+            'id_periodo' => $periodo->id_periodo,
+            'id_semestre' => $semestre->id_semestre,
+            'numero_semestre' => $semestre->numero_semestre,
+            'grupos' => $gruposPayload,
         ];
     }
     public function precargarPlantilla(Periodo $periodo, Semestre $semestre, Grupo $grupo)

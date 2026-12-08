@@ -106,29 +106,29 @@
     <section class="modulo-card">
         <div class="modulo-card-header">
             <div>
-                <h2><i class="fas fa-copy"></i> Plantilla global del periodo</h2>
-                <p>Guarda una plantilla de los 3 semestres del periodo con todos los horarios puestos hasta el momento. Cada grupo conserva su propia plantilla por separado.</p>
+                <h2><i class="fas fa-copy"></i> Plantilla semestral</h2>
+                <p>Guarda una plantilla de este semestre ({{ $semestre->numero_semestre }}°) con todos los horarios puestos hasta el momento.</p>
             </div>
         </div>
 
-        <form method="POST" action="{{ route('admin.grupos.periodo.plantilla.guardar', $periodo) }}" class="form-plan-semestre" style="margin-bottom: 1rem;">
+        <form method="POST" action="{{ route('admin.grupos.semestre.plantilla.guardar', [$periodo, $semestre]) }}" class="form-plan-semestre" style="margin-bottom: 1rem;">
             @csrf
             <div class="filtros">
                 <div class="filtro" style="flex:2;">
                     <p class="periodo-nota" style="margin:0;">
                         <i class="fas fa-circle-info"></i>
-                        <span>Se guardarán los horarios actuales de todos los grupos de los 3 semestres de {{ $periodo->nombre }}. El nombre se asigna automáticamente (ej. "Plantilla {{ $periodo->nombre }} completa v1").</span>
+                        <span>Se guardarán los horarios actuales de todos los grupos de {{ $semestre->numero_semestre }}° semestre ({{ $periodo->nombre }}). El nombre se asigna automáticamente (ej. "Plantilla {{ $periodo->nombre }} {{ $semestre->numero_semestre }}° semestre v1").</span>
                     </p>
                 </div>
                 <div class="filtro" style="align-self:flex-end;">
                     <button type="submit" class="btn-modulo btn-primario" style="width:100%;">
-                        <i class="fas fa-save"></i> Guardar plantilla del periodo completo
+                        <i class="fas fa-save"></i> Guardar plantilla del semestre
                     </button>
                 </div>
             </div>
         </form>
 
-        @if(($plantillasPeriodo ?? collect())->isNotEmpty())
+        @if(($plantillasSemestre ?? collect())->isNotEmpty())
             <div class="tabla-wrap">
                 <table class="tabla-modulo">
                     <thead>
@@ -139,15 +139,15 @@
                         </tr>
                     </thead>
                     <tbody>
-                        @foreach($plantillasPeriodo as $pp)
+                        @foreach($plantillasSemestre as $ps)
                             <tr>
-                                <td><strong>{{ $pp->nombre }}</strong></td>
-                                <td class="texto-sutil">{{ optional($pp->updated_at)->format('d/m/Y H:i') }}</td>
+                                <td><strong>{{ $ps->nombre }}</strong></td>
+                                <td class="texto-sutil">{{ optional($ps->updated_at)->format('d/m/Y H:i') }}</td>
                                 <td>
-                                    <form method="POST" action="{{ route('admin.grupos.periodo.plantilla.aplicar', [$periodo, $pp]) }}" onsubmit="return confirm('¿Aplicar esta plantilla global al periodo? Se precargarán los horarios faltantes en los grupos coincidentes.');">
+                                    <form method="POST" action="{{ route('admin.grupos.semestre.plantilla.aplicar', [$periodo, $semestre, $ps]) }}" onsubmit="return confirm('¿Aplicar esta plantilla semestral? Se precargarán los horarios faltantes en los grupos coincidentes del semestre.');">
                                         @csrf
                                         <button type="submit" class="btn-modulo" style="padding:.35rem .7rem;">
-                                            <i class="fas fa-upload"></i> Cargar en el periodo
+                                            <i class="fas fa-upload"></i> Cargar en el semestre
                                         </button>
                                     </form>
                                 </td>
@@ -157,7 +157,7 @@
                 </table>
             </div>
         @else
-            <p class="texto-sutil" style="margin:0;">Aún no hay plantillas globales guardadas para este periodo.</p>
+            <p class="texto-sutil" style="margin:0;">Aún no hay plantillas semestrales guardadas para este semestre.</p>
         @endif
     </section>
 @endsection
